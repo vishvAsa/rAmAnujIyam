@@ -2,7 +2,6 @@
 title = "१ कान्तस् ते"
 
 +++
-
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 कान्तस् ते पुरुषोत्तमः, फणि-पतिः शय्या, ऽऽसनं, वाहनं  
@@ -12,6 +11,24 @@ title = "१ कान्तस् ते"
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः (en)</summary>
+
+hE bhagavathi! How do we praise you? Your consort is nArAyaNa, purushOththama the supreme among men.; Adhi sEsha the best among the serpents is your bed and seat; garuda the figure of scriptures is your mount; mAyA that which confuses/confounds the world from knowing you is the veil; brahmA, Siva and other gods with their consorts are your servants; your name is SrI the word that stands before any word indicating supremacy. How do we celebrate you with so much of magnificance?
+</details>
+
+<details><summary>तोताद्रि-सारथिः (हि)</summary>
+
+हे भगवति ! हम आपकी प्रसंशा कैसे करें ? पुरुषों में श्रेष्ठ , पुरुषोत्तम नारायण आपके धर्मपति हैं ; सर्पों में श्रेष्ठ आदिसेश आपकेँ शैय्या अथवा आसन हैं ; वेद स्वरूपी गरुड़ आपके वाहन हैं ;सारे सँसार को चौंकाने वाली माया आपकि घूँघट हैं ;अपने देवियों के संग ब्रह्मा, शिव आपके सेवक हैं ; किसी भी शब्द के पहले आने से ही “श्री” नाम कि प्रधानता साबित होति हैं। इतने गुण संपन्न आपकी हम कैसे प्रशंसा करें ?
+</details>
+
+<details><summary>तोताद्रि-सारथिः (ता)</summary>
+
+हे पगवदि! उऩ्ऩै नाम् ऎप्पडिच् चॊल्लुवोम्! उऩक्कुक् कणवऩ् पुरुषर्गळिल् सिऱन्द नारायणऩ्; सर्प्पङ्गळिल् सिऱन्द आदिसेषऩो पडुक्कै, आसऩम्; वेद स्वरूबियाऩ करुडाऴ्वाऩ् वाहऩम्; उलगत्तै मोहिक्कुम् मायै उऩ्ऩै अऱियवॊट्टामल् तडुक्कुम् तिरै; पिरम्मा, सिवऩ् मुदलिय तेवर् कुऴु अवरवर् मऩैविगळुडऩ् उऩक्कु वेलैयाट्कळ्; उऩक्कुप् पॆयरो श्री ऎऩ्ऱु ऎल्लाच् चॊल्लुक्कुम् मेऩ्मैयैत् तॆरिवित्तुक्कॊण्डु मुऩ् निऱ्पदु। इप्पडि इव्वळवु महिमै उळ्ळ उऩ्ऩै ऎव्वाऱु सॊल्लुवदु?
+</details>
+</details>
 
 <details><summary>मूलम्</summary>
 

@@ -89,6 +89,15 @@ The passage, therefore, asserts that he exists in the abode, that transcends the
 
 इमां त्रिगुणात्मिकां प्रकृतिमतिक्रम्य स्थिते स्थाने क्षयन्तम् वसन्तमित्यर्थः । 
 </details>
+
+<details><summary>सुदर्शन-भट्टः - तात्पर्यदीपिका</summary>
+
+उदाहृत-वाक्यान्तरं [[व्याचक्षयन्नम्|व्याचष्टे — क्षयन्तम्]] इति ।  
+"क्षि निवास-गत्योः" इति [[मनुः|धातुः]] ।[^450_5]  
+पराके — [[परस्तात :|परस्तात्]] ।
+
+[^450_5]: [[चातुः|धातुः]] तुदादौ ।
+</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -132,6 +141,11 @@ From this it is understood that Vishnu’s abode is beyond objects characterized
 <details><summary>मूलम्</summary>
 
 अनेन त्रिगुणात्मकात्क्षेत्रज्ञस्य भोग्यभूताद्वस्तुनः परस्ताद्विष्णोर्वासस्थानमिति गम्यते । 
+</details>
+
+<details><summary>सुदर्शन-भट्टः - तात्पर्यदीपिका</summary>
+
+[[फलितमा|फलितम् अर्थम् आह —]] अनेन इति ।
 </details>
 </details>
 
@@ -236,6 +250,13 @@ This extension of meaning also follows from the principle that pure tamas cannot
 
 रजसः पराके क्षयन्तमित्यनेनैक-वाक्यत्वात्तमसः परस्ताद्वसन्तं महान्तमादित्यवर्णं पुरुषमहं वेदेत्ययमर्थोऽवगम्यते ।
 </details>
+
+<details><summary>सुदर्शन-भट्टः - तात्पर्यदीपिका</summary>
+
+वेदाहम् इति ।  
+अस्मिन् वाक्ये ऽपि निवास-शब्दार्थो ऽनुसन्धेय इत्याह — रजसः इति ।  
+"एक-वाक्यत्वात्" — एकार्थ-प्रतिपादकत्वात् ।
+</details>
 </details>
 
 
@@ -266,6 +287,12 @@ This extension of meaning also follows from the principle that pure tamas cannot
 <details><summary>मूलम्</summary>
 
 सत्यं ज्ञानमनन्तं ब्रह्म, यो वेद निहितं गुहायां परमे व्योमन् (तै.उ.आ.१.१), 
+</details>
+
+<details><summary>सुदर्शन-भट्टः - तात्पर्यदीपिका</summary>
+
+अस्य [[परमव्योपशब्दवाच्यत्व|परम-व्योम-शब्द-वाच्यत्व]]-निर्विकारत्वे दर्शयति — सत्यं ज्ञानम् इत्यादिना ।  
+स्पष्टम् ।
 </details>
 </details>
 
@@ -405,6 +432,11 @@ In the same way, in the texts ‘Where the a ancient sadhyas and the devas are (
 
 अक्षरे परमे व्योमन्नित्यस्य स्थानस्याक्षरत्वश्रवणात्क्षररूपादित्य-मण्डलादयो न परमव्योमशब्दाभिधेयाः । 
 </details>
+
+<details><summary>सुदर्शन-भट्टः - तात्पर्यदीपिका</summary>
+
+व्याख्या-विशेष-व्यावृत्त्य्-अर्थम् आह — अक्षरे इति ।
+</details>
 </details>
 
 
@@ -436,5 +468,16 @@ The passage ‘The seers of intelligence, given to praise and of unfailing knowl
 <details><summary>मूलम्</summary>
 
 यत्र पूर्वे साध्याः सन्ति देवाः (तै.आ.पु.३.१२.१८), 
+</details>
+
+<details><summary>सुदर्शन-भट्टः - तात्पर्यदीपिका</summary>
+
+यत्र इति ।  
+"यत्र पूर्वे"[^1] इत्य् अत्र [[यच्छन्दः|यच्-छब्दः]] परम-पद-परामर्शी, तद् धि नाक-शब्देन प्रकृतम्;  
+"नास्मा अकं भवति"[^2] इति हि श्रुतिः;  
+अतो नाक-शब्दः [[परमपद व|परम-पद]]-मुख्यार्थः ।
+
+[^1]: पुरुष-सूक्तम् १८ ।
+[^2]: यजु. २-अ. ६० ।
 </details>
 </details>

@@ -538,6 +538,332 @@ Bhakti at the lotus feet of the Lord.
 (This prayer to SrI is acceded by Her).
 </details>
 
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः (en)</summary>
+
+srImath varavaramunayE nama:
+
+Full Series
+
+SrIranganAchchiyAr (periya pirAttiyAr) – SrIrangam
+
+Sri rAmAnuja – SrIrangam
+
+**2nd chUrNai**:
+
+avathArikai (Introduction)**
+
+In the first chUrNai, SrI rAmAnuja elaborated about pirAtti’s ability to grant SaraNAgathi , his own inability to go to anyone else; he then performs SaraNAgathi to her lotus feet. She asks him as to what he desires. He responds saying that he wants involvement in *kainkaryam* (carrying out service to dhivya dhampathi) and to have complete belief in SaraNAgathi (our pUrvAchAryas call this as *mahaviSvAsam*). When a person performs SaraNAgathi to the lotus feet of perumAL, it also ensures that he gets to carry out *kainkaryam*. Even then, it is expected of a person who performs SaraNAgathi to the lotus feet of perumAL to have strong desire for kainkaryam and also possess strong belief in SaraNAgathi. Is it that SrI rAmAnuja did not have these two qualities (desire for kainkaryam and belief in SaraNAgathi) earlier? Compared to what the result is (after performing SaraNAgathi), i.e. getting to reach mOksham and performing kainkaryam, we have to think that we do not have anything in us to reach that goal. And this is true too. Moreover, our pUrvAchAryas always thought that they did not have anything good in them, out of *naichyAnusandhAnam* (thinking very lowly of oneself) in order to reach SrIvaikuNtam.
+
+Let us now look at the 2nd chUrNai:
+
+**chUrNai**
+
+*pAramArthika bhagavachcharaNAravindha yugala aikAnthikAthyanthika parabhakthi paragyAna paramabhakthikrutha paripUrNAnavaratha nithya viSadhathama ananyaprayOjana anavadhikAthiSaya priya bhagavadhanubhavajanitha anavadhikAthiSaya prIthikAritha aSEshavasthOchitha aSEsha SEshathaikarithirUpa nithya kainkarya prApthapEkshayA, pAramArthikI bhagavachcharaNAravindha SaraNAgathi: yathAvasthithA avirathAsthu mE II*
+
+**Word-by-Word meaning**
+
+pAramArthika – fully true; that which gives meaning to the *parama purushArtham* (highest degree of benefit).
+
+bhagavan – one who possesses 6 essential qualities (already seen in chUrNai 1)
+
+charaNa – holy feet
+
+aravindha – lotus
+
+yugala – two
+
+aikAnthika – nothing beyond this (Ekam – one; antham – end); bhakthi (devotion )only in *thiruvadi* (exalted feet) and nothing beyond this.
+
+Athyanthika – that which does not have an end (antham – end; athyantham – without end)
+
+parabhakthi – growing desire to be with God
+
+paragyAna – ability to have dharSan (vision) of God
+
+paramabhakthi – to reach God
+
+krutha – that which was done
+
+paripUrNa – fully
+
+anavaratha – continuously (without any hurdle)
+
+nithya – permanently
+
+viSadhathama – experiencing through paramabhakthi
+
+ananya prayOjana – having only God as the end result and nothing else
+
+anavadhika – without reducing (also, without any limit)
+
+athiSaya – wondrous
+
+priya – lovingly
+
+bhagavadh – of bhagavan
+
+anubhava – experience
+
+janitha – born
+
+anavadhika – without reducing
+
+athiSaya – wondrous
+
+prIthi – deep love
+
+kAritha – to be effected
+
+aSEsha – without leaving anything
+
+avasthOchitha – relevant to all states
+
+aSEsha – without leaving anything
+
+SEshathaikarathirUpa – epitome of loving kainkaryam as his sEshan (servitor)
+
+nithya kainkarya prApthi – to get to carry out permanent kainkaryam
+
+apEkshaya – expect; desire
+
+pAramArthikI – truly
+
+bhagavach charaNaravindha – lotus like feet of bhagavan
+
+SaraNAgathi – surrender
+
+yathAvasthithA – in whatever state it is in
+
+aviratha – without break or gap
+
+asthu mE – happen to me
+
+**Explanatory note (Detailed vyAkhyAnam)
+
+pAramArthika** – artham means both prayOjanam (end result) and truth. If it is used as an adjective for parabhakthi (*paramArthika parabhakthi*), pAramArhtika refers to bhakthi’s causelessness (*nirhEthukathvam*). In other words, if the bhakthi comes from bhagavan‘s blessings, it is *sidhdha* bhakthi, a bhakthi which comes readily to us without any effort from our part. If on the other hand we take efforts to get bhakthi, it is *sAdhana* bhakthi, a bhakthi which comes out of our efforts.
+
+If **pAramArthika** is taken as an adjective for *charaNAravindham* (lotus feet) (*pAramArthika charaNAravindham*), it refers to *prayOjana thiruvadi*i.e. attaining and enjoying the lotus feet for carrying out kainkaryam to lotus feet.
+
+**bhagavach charaNa aravindha** – the term bhagavAn is added here to highlight the superiority of his lotus feet. This indicates the sweetness that happens to the lotus feet due to the qualities of bhagavAn. Since his qualities are enjoyable, these lead to paramabhakthi which makes the enjoyment even more desirable. charaNa aravindha – the lotus feet are indicative of the entire physical being of bhagavAn and are hence enjoyable.
+
+**yugala** – enjoyment borne out of the pair of lotus feet
+
+**aikAnthika** – there is only one end; there is no second; i.e. not looking at anything beyond this.
+
+**Athyanthika** – focused on bhagavAn alone; not having bhakthi elsewhere and on bhagavAn too.
+
+**parabhakthi** – the prEmam (love) with bhagavAn is such that there is joy when being with him and sorrow when not being with him.
+
+**paragyAna** – parabhakthi stage blooms into seeing bhagavAn. Thus it is called *dharSana sAkshAthkAram* – i.e. having true vision of bhagavAn.
+
+**paramabhakthi** – the end stage of parabhakthi wherein it is impossible to be away from bhagavAn. Life ceases when separation happens. SrI rAmAnuja initially asked for gyAna, then bhakthi; with these two, bhagavAn takes him to the stage reached by bhakthi yOgi so that he attains paramabhakthi without having to go through the efforts put in by a bhakthi yOgi. Beyond this, SrI rAmAnuja desires other stages as explained below.
+
+**krutha** – resulting from parabhakthi, paragyAna, paramabhakthi
+
+**paripUrNa** – here it refers to the ability to experience bhagavAn‘s svarUpa, rUpa, guNa, vibhava – all at the same time, completely, without any hurdle. With our limited sensory organs, it is not possible even to think of enjoying these qualities of bhagavAn which are unlimited in nature. Only after attaining parabhakthi, paragyAna and paramabhakthi, can we enjoy these.
+
+**anavaratha** – experiencing and enjoying bhagavAn‘s qualities continuously, without any break.
+
+**nithya** – permanently; until such time that AthmA exists (since AthmA always exists, the experience also will be always existing).
+
+**viSadha thama** – the third stage of anubhavam or experience. First stage is viSadha which is attained through parabhakthi. The 2nd stage, viSadha thara is attained through paragyAna and the final, through paramabhakthi.
+
+**ananya prayOjana** – experiencing and enjoying bhagavAn‘s qualities without expecting anything in return. Not even the prIthi (love) born out of experience or kainkaryam resulting from prIthi. Experience bhagavAn only for the sake of experience and nothing else.
+
+**anavadhika athiSaya priya** – love towards bhagavAn that is never reducing despite experiencing continuously, in a wonderful manner
+
+**bhagavadhanubhava** – the experience that AthmA gets after it leaves behind the last physical form (in which it carried out SaraNAgathi) and reaches paramapadham (SrIvaikuNtam) through archirAdhigathi (the path that takes the AthmA through 12 different worlds before crossing vrajA river and getting into SrIvaikuNtam). The bhagavadhanubhavam that one gets on *leelA vibhUthi* (samsAram – material realm) is limited while at *nithya vibhUthi* (SrIvaikuNtam – spiritual realm) it is unlimited.
+
+**janitha anavadhika athiSaya prIthi kAritha** – the bhagavadhanubhavam gives birth to *prIthi*which is deep love that is always overflowing and is wonderful.
+
+**aSEsha avasthOchitha** – without leaving anything, in all states, doing what he \[emperumAn\] desires
+
+**aSEsha SEshathaikarathirUpa** – just as *ananthAzhwAn*(Adhi SEshan) carries out *kainkaryam* in multifarious ways, carrying out all kainkaryams in itself becomes the shape ofAthmA‘s love
+
+**nithya** – the kainkaryam done is not just once or twice but for ever; permanently. The AthmA once it reaches SrIvaikuNtam, does not ever get back to earth for another birth. Hence it is kainkaryam that is there for ever.
+
+**kainkarya prApthi apEkshayA** – desire for carrying out such kainkaryam
+
+**pAramArthikI** – being completely and totally involved in kainkaryam
+
+**bhagavath** – as one who possesses the 6 qualities (already seen) he does not expect anything in order to reach his lotus feet
+
+**charaNa aravindha** – highlights the means for SaraNAgathi
+
+**SaraNAgathi** – holding on to him in the way that he should be held
+
+**yathAvasthithA** – as it is; i.e. leaving aside whatever should not be held (desire for worldly things) and holding on to what should be held (bhagavan’s lotus feet). Since this is *rahasyam*,(secret) he does not reveal here how to carry out SaraNAgathi.
+
+**avirathAsthu mE** – this should happen to me without any break or hurdle; i.e. having reached his lotus feet, and getting the opportunity to carry out kainkaryam, it should be there for me for ever without any break.
+
+Let us now move on to the 3rd and 4th chUrNai, which are very short. Both have been spoken by pirAtti, as a response to SrI rAmAnuja‘s first two chUrNais.
+</details>
+
+
+<details><summary>तोताद्रि-सारथिः (हि)</summary>
+
+श्री- श्रीमते शठकोपाय नमः श्रीमते रामानुजाय नमः श्रीमद्वरवरमुनये नम-
+
+शरणागति गद्य
+
+\<\< चूर्णिका 1
+
+[श्रीरंगनाच्चियार *(पेरिय पिराट्टीयार)*](https://guruparamparaihindi.wordpress.com/2013/08/31/dhivya-dhampati/) – श्रीरंगम
+
+[श्रीरामानुज स्वामीजी](https://guruparamparaihindi.wordpress.com/2014/03/07/emperumanar/) – श्रीरंगम
+
+**चूर्णिका 2:
+
+अवतारिका (भूमिका)**
+
+प्रथम चूर्णिका में, [श्रीरामानुज स्वामीजी](https://guruparamparaihindi.wordpress.com/2014/03/07/emperumanar/) ने सर्वप्रथम [श्रीजी](https://guruparamparaihindi.wordpress.com/2013/08/31/dhivya-dhampati/) द्वारा आश्रय प्रदान करने के सामर्थ्य और कही और आश्रय न पाने की स्वयं की असमर्थता को दर्शाया; तदन्तर वे श्रीजी के चरण कमलों में शरणागति निवेदन करते हैं। श्रीजी उनसे उनकी अभिलाषा पूछती है तब वे निवेदन करते हैं कि वे कैंकर्य में सम्मिलित होना चाहते हैं (दिव्य दंपत्ति की सेवा) और शरणागति में सम्पूर्ण विश्वास रखना चाहते हैं (हमारे [पूर्वाचार्यों](https://guruparamparaihindi.wordpress.com/2013/08/29/introduction-2/) द्वारा इसे *महाविश्वास* कहा गया है)। जब कोई मनुष्य भगवान के चरण कमलों में शरणागति करता है, इसका अभिप्राय होता है कि वह कैंकर्य सेवा कीप्राप्ति भी चाहता है। फिर भी, भगवान के चरण कमलों में शरणागति करने वाले शरणागत से यह अपेक्षित है कि उसे भगवत कैंकर्य की उत्कट अभिलाषा हो और शरणागति में अटूट विश्वास हो। क्या इसका आशय यह है कि पहले [श्रीरामानुज स्वामीजी](https://guruparamparaihindi.wordpress.com/2014/03/07/emperumanar/) में यह दो गुण निहित नहीं थे (कैंकर्य की उत्कट चाहत और शरणागति में विश्वास)? (शरणागति करने के पश्चाद) परिणाम की तुलना में, अर्थात मोक्ष प्राप्त कर कैंकर्य करने में, हमें यही विचार करना चाहिए कि उस लक्ष्य तक पहुँचाने वाला कोई तत्व हमारे अंदर नहीं है। और यही सत्य भी है। और हमारे पूर्वाचार्यों ने भी *नैच्यानुसंधान* के फलस्वरूप सदा यही विचार किया है कि श्रीवैकुंठ पहुँचने के लिए उनमें कुछ भी सात्विक, सद्गुण नहीं है।
+
+आईये अब हम द्वितीय चूर्णिका को देखते हैं-
+
+**चूर्णिका**
+
+*पारमार्थिक भगवच्चरणारविंद युगल ऐकांतिकात्यन्तिक परभक्ति परज्ञान परमभक्तिकृत परिपूर्णानवरत नित्य विशदतम अनन्यप्रयोजन अनवाधिकातिशयप्रिय भगवदनुभवजनित अनवाधिकातिशय प्रीतिकारित अशेषावस्थोचित अशेषशेषतैकरीतिरुप नित्य कैंकर्य प्राप्त्यपेक्षया, पारमार्थिकी भगवच्चरणारविंद शरणागति- यथावस्तिथा अविरतास्तु मे II*
+
+**शब्दार्थ**
+
+पारमार्थिक – सम्पूर्ण सत्य; वह जो *परम पुरुषार्थ* (सबसे उत्तम पुरुषार्थ) को अर्थ प्रदान करता है।
+
+भगवान – 6 आवश्यक दिव्य गुणों को धारण करने वाले हैं (जिन्हें चूर्णिका 1 में देखा जा सकता है)
+
+चरण – दिव्य चरण
+
+अरविंद – कमल
+
+युगल – दो
+
+ऐकांतिक– इसके अतिरिक्त और कुछ नहीं (एकं – एक; अन्तम – अंत); तिरुवड़ी (चरणों) के प्रति भक्ति और इसके अतिरिक्त और कुछ भी नहीं।
+
+आत्यन्तिक – वह जिसका कोई अंत नहीं है (अन्तम – अंत; अत्यन्तं – अनंत)
+
+परभक्ति – भगवान के साथ सदा रहने की बढती चाहत
+
+परज्ञान – भगवान के दिव्य दर्शन करने की योग्यता
+
+परमभक्ति – भगवान तक पहुँचना
+
+कृत – वह जो किया गया है
+
+परिपूर्ण – सम्पूर्ण
+
+अनवरत – सतत/ निरंतर (बिना किसी बाधा के)
+
+नित्य – स्थायी
+
+विषदतम – परमभक्ति द्वारा अनुभव करना
+
+अनन्य प्रयोजन – मात्र भगवान को ही अंतिम परिणाम मानना और कुछ नहीं
+
+अनवधिक – कभी कम न होने वाला (और असीमित)
+
+अतिशय – अद्भुत
+
+प्रिय – प्रेमपूर्वक
+
+भगवद – भगवान का
+
+अनुभव – अनुभूति
+
+जनित – द्वारा जन्मा
+
+अनवधिक – कभी कम न होने वाला
+
+अतिशय – अद्भुत
+
+प्रीति – गहरा प्रेम
+
+कारित – किया जाने वाला
+
+अशेष – बिना त्यागे
+
+अवस्थोचित – सभी स्थिति में प्रासंगिक
+
+शेषतैकरतिरुप – अपने स्वामी के शेष (भृत्य) के रूप में प्रेमपूर्वक कैंकर्य का प्रतीक
+
+नित्य कैंकर्य प्राप्ति – स्थायी कैंकर्य की प्राप्ति
+
+अपेक्षय – अपेक्षित; इच्छित
+
+पारमार्थिकी – सच्चा
+
+भगवच् चरणारविन्द – भगवान के कमल के समान चरण
+
+शरणागति – आश्रय
+
+यथावस्थिता – जिस किसी स्थिति में जो हो
+
+अविरत – बिना रुकावट या विराम के
+
+अस्तु मे – मेरी नियति हो
+
+**विस्तृत व्याख्यान
+
+पारमार्थिका** – अर्थम् का अभिप्राय –प्रयोजन (परिणाम) और सत्य दोनों हैं। जब इसका उपयोग परभक्ति के विशेषण के रूप में होता है तब पारमार्थिक भक्ति, अकारणत्व (निर्हेतुकत्व) को दर्शाता है। अन्य शब्दों में, यदि भक्ति [भगवान](https://srivaishnavagranthamshindi.wordpress.com/2016/08/05/thathva-thrayam-iswara-who-is-god/) की कृपा से प्राप्त होती है, उसे सिद्ध भक्ति कहते हैं, अर्थात वह भक्ति जो स्वतः ही, हमारी ओर से बिना किसी प्रयास के ही हमें प्राप्त हुई है। वही दूसरी ओर जब हम भक्ति प्राप्त करने हेतु स्व-प्रयासों की सहायता लेते हैं, उसे साधन भक्ति कहते हैं, वह भक्ति जो हमारे प्रयासों से जनित है।
+
+जब हम **पारमार्थिका** को **चरणारविन्दम** (चरण कमल) के विशेषण के रूप में देखते हैं (*पारमार्थिका* *चरणारविंदम*), इससे *प्रयोजन तिरुवड़ी* अर्थात चरण कमलों को प्राप्त कर, उन चरणारविंदों के नित्य कैंकर्य करने का बोध प्राप्त होता है।
+
+**भगवच् चरण अरविंद** – यहाँ [भगवान](https://srivaishnavagranthamshindi.wordpress.com/2016/08/05/thathva-thrayam-iswara-who-is-god/) शब्द का प्रयोग चरण कमलों की श्रेष्ठता को दर्शाने के लिए किया गया है। यह उस मधुरता का सूचक है, जो भगवान के दिव्य गुणों के कारण उनके चरण कमलों से जुडी है।क्यूंकि उनके गुण आनंददाई है, वे परमभक्ति की ओर अग्रसर करते हैं, जो इस आनंद की चाहतको और बढाती है। चरण अरविंद – चरण कमल [भगवान](https://srivaishnavagranthamshindi.wordpress.com/2016/08/05/thathva-thrayam-iswara-who-is-god/) के सम्पूर्ण दिव्य विग्रह के सूचक है और इसलिए आनंददाई है।
+
+**युगल**– चरण कमलों से जनित आनंद/ प्रसन्नता
+
+**ऐकांतिक**– केवल एक ही परिणाम/ प्रयोजन है; अन्य कोई प्रयोजन नहीं है अर्थात इसके अतिरिक्त और कुछ भी देखने के लिए नहीं है।
+
+**आत्यन्तिक** – मात्र [भगवान](https://srivaishnavagranthamshindi.wordpress.com/2016/08/05/thathva-thrayam-iswara-who-is-god/) पर केन्द्रित; अन्य कही भक्ति नहीं होना।
+
+**परभक्ति** – [भगवान](https://srivaishnavagranthamshindi.wordpress.com/2016/08/05/thathva-thrayam-iswara-who-is-god/) से प्रेम ऐसा है कि उनके साथ होने पर सदा आनंद है और उनसे वियोग सदा ही दुःख जनित है।
+
+**परज्ञान** – परभक्ति की अवस्था [भगवान](https://srivaishnavagranthamshindi.wordpress.com/2016/08/05/thathva-thrayam-iswara-who-is-god/) के दर्शनलाभ में पुष्पित होती है। इस प्रकार इसे *दर्शन साक्षातकारं* भी कहा जाता है अर्थात भगवान के सच्चे दर्शन की दृष्टि।
+
+**परमभक्ति** – यह परभक्ति की अंतिम अवस्था है, जहाँ [भगवान](https://srivaishnavagranthamshindi.wordpress.com/2016/08/05/thathva-thrayam-iswara-who-is-god/) से एक क्षण भीदूर रहना असंभव है। वियोग होने पर जीवन समाप्त हो जाता है। [श्रीरामानुज स्वामीजी](https://guruparamparaihindi.wordpress.com/2014/03/07/emperumanar/) सर्वप्रथम ज्ञान के लिए प्रार्थना करते है, तदन्तर भक्ति हेतु; इन दोनों के साथ, भगवान उन्हें उस अवस्था तक ले जाते हैं जो भक्ति योगि को प्राप्त होती है, जिससे वह परमभक्ति प्राप्त करता है, वो भी भक्ति योगी द्वारा किये जाने वाले प्रयासों के बिना ही। इसके अतिरिक्त, श्रीरामानुज स्वामीजी आगे बतायी गयी अवस्था की चाहतभी करते हैं।
+
+**कृत** – परभक्ति, परज्ञान, परमभक्ति से जनित
+
+**परिपूर्ण** – यहाँ इसका अभिप्राय है – [भगवान](https://srivaishnavagranthamshindi.wordpress.com/2016/08/05/thathva-thrayam-iswara-who-is-god/) के स्वरुप, रूप, गुण, विभव सभी का एक ही समय में, संपूर्णतः, बिना किसी रूकावट, के प्रत्यक्ष अनुभव दर्शन करने का सामर्थ्य। हमारे शरीर की सिमित ज्ञानेन्द्रियों द्वारा, इन अपरिमित स्वरुप वाले गुणों के आनंद के विषय के बारे में सोचना भी असंभव है। केवल परभक्ति, परज्ञान और परमभक्ति की प्राप्ति के पश्चाद ही, हम भगवान के इन गुणों का आनंद प्राप्त कर सकते हैं।
+
+**अनवरत**– [भगवान](https://srivaishnavagranthamshindi.wordpress.com/2016/08/05/thathva-thrayam-iswara-who-is-god/) के गुणों को सदा अनवरत, बिना रुकावट अनुभव करना और आनंद प्राप्त करना।
+
+**नित्य** – स्थायी; उस समय तक जब तक आत्मा रहती है (क्यूंकि आत्मा अनित्य है, क्षीण नहीं होती, इसीलिए अनुभव भी सदा विद्यमान रहेगा)।
+
+**विषाद तम**– अनुभव अथवा अनुभूति की तृतीय अवस्था। प्रथम अवस्था विषद है, जो परभक्ति द्वारा प्राप्त होती है। द्वितीय अवस्था विषदतर है, जो परज्ञान के द्वारा प्राप्त की जाती है और अंततः, परमभक्ति द्वारा।
+
+**अनन्य प्रयोजन** – [भगवान](https://srivaishnavagranthamshindi.wordpress.com/2016/08/05/thathva-thrayam-iswara-who-is-god/) के गुणों की अनुभूति और आनंद प्राप्त करना, बदले में कुछ भी चाहे बिना। यहाँ तक कि अनुभूति से जनित प्रीति अथवा प्रीति से जनित कैंकर्य भी नहीं। भगवान की अनुभूति केवल अनुभव योग्य ही होना चाहिए, इसमें और कोई प्रयोजन नहीं होना चाहिए।
+
+**अनवधिक अतिशय प्रिय** – भगवान के प्रति प्रेम की अनुभूति जो अनवरत है, कभी कम नहीं होती, अद्भुत है
+
+**भगवदनुभव** – वह अनुभव जो [आत्मा](https://srivaishnavagranthamshindi.wordpress.com/2016/07/07/thathva-thrayam-chith-who-am-i/) को अपने अंतिम शरीर (जिसमें शरणागति निवेदन किया गया था) के त्यागने के पश्चाद, अर्चिरादीगति (वह मार्ग जो आत्मा को १२ विभिन्न संसारों से लेकर, विरजा नदी पार श्रीवैकुंठ तक पहुँचाता है) द्वारा परमपद (श्रीवैकुंठ) पहुँचने पर प्राप्त होती है। भगवदनुभव जो हम लीला विभूति में प्राप्त करते हैं, वह सीमित है यद्यपि नित्य विभूति में यह अनुभव असीमित है।
+
+**जनित अनवधिक अतिशय प्रीति कारित** – भगवदनुभव से प्रीति उत्पन्न होती है, प्रीति – गहरा प्रेम जो सदा उमड़ता हुआ और अद्भुत है।
+
+**अशेष अवस्थोचित** – किसी को भी त्यागे बिना, सभी अवस्थाओं में, वही कार्य करना जो वे चाहते हैं।
+
+**अशेषशेषतैकरतिरूप** – जिस प्रकार अनंताल्वान (आदि शेषजी) बहुतेरे कैंकर्य किया करते थे, सभी कैंकर्य करना अपने आप में ही आत्मा के प्रेम का रूप हो जाता है।
+
+**नित्य** – कैंकर्य एक या दो बार नहीं अपितु सदैव/ नित्य के लिए है; स्थायी। एक बार श्रीवैकुंठ पहुंचे के पश्चाद [आत्मा](https://srivaishnavagranthamshindi.wordpress.com/2016/07/07/thathva-thrayam-chith-who-am-i/) दोबारा अगले जन्म के लिए पृथ्वी पर नहीं आती। इसलिए यह कैंकर्य सदा, नित्य ही वहां उपलब्ध है।
+
+**कैंकर्य प्राप्ति अपेक्षया** – ऐसे कैंकर्य करने को सदा चाहना
+
+**पारमार्थिकी** – ऐसे कैंकर्य में कुशलता और पूर्ण रूप से संयुक्त होना
+
+**भगवत** – जो 6 गुणों को धारण करते हैं, अपने चरण कमलों में शरण/ आश्रय प्रदान करतेहैं, बदले में कुछ भी अपेक्षा न करते हुए
+
+**चरण अरविन्द** – शरणागति के साधन को प्रदर्शित करते हैं
+
+**शरणागति**– उनके आश्रित होकर रहना इस प्रकार से की केवल वे ही इसके लिए सर्वोत्तम हैं
+
+**यथावस्थिता** – यथा स्थिति अर्थात धारण न करने योग्य (लौकिक सुखों की चाहना) सभी को त्यागकर,आश्रित होने को जो सर्वोत्तम है अर्थात [भगवान](https://srivaishnavagranthamshindi.wordpress.com/2016/08/05/thathva-thrayam-iswara-who-is-god/) के चरण कमल कोपकड़े। क्यूंकि यह रहस्य है, यहाँ यह प्रदर्शित नहीं करते कि शरणागति किस प्रकार की जाती है।
+
+**अविरस्तास्तु मे** – यही मेरी नियति हो, बिना किसी विराम अथवा रूकावट के; अर्थात उनके चरण कमल प्राप्त कर, कैंकर्य सेवा का अवसर प्राप्त करना, यह सभी सदा के लिए बिना विराम के मुझे प्राप्त हो।
+
+अब हम तृतीय और चतुर्थ चूर्णिका की और अग्रसर होंगे, जो बहुत ही छोटी है। यह दोनों ही [श्रीरामानुज स्वामीजी](https://guruparamparaihindi.wordpress.com/2014/03/07/emperumanar/) की प्रथम दो चूर्णिकाओं के प्रत्युत्तर में श्रीजी द्वारा कही गयी है।
+</details>
+</details>
+
 <details><summary>मूलम्</summary>
 
 पारमार्थिक भगवच्चरणारविन्दयुगल ऐकान्तिकात्यन्तिक परभक्ति परज्ञान परमभक्तिकृत परिपूर्णानवरत नित्यविशदतम अनन्यप्रयोजन अनवधिकातिशयप्रिय भगवदनुभवजनित अनवधिकातिशय प्रीतिकारित अशेषावस्थोचित अशेषशेषतैकरतिरूप नित्यकैङ्कर्यप्राप्त्यपेक्षया पारमार्थिकी भगवच्चरणारविन्द शरणागतिः यथावस्थिता अविरता अस्तु मे ।
@@ -636,6 +962,60 @@ Says Sri:-"So shall it be, Thus done, All is attained,"
 <details><summary>FX Clooney</summary>
 
 (So shall it be Thus done, All is attained).
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः (en)</summary>
+
+**3rd chUrNai:
+
+chUrNai**
+
+*asthu thEII*
+
+**Explanatory note (Detailed vyAkhyAnam)**
+
+Let it happen to you!
+
+**4th chUrNai:
+
+chUrNai**
+
+*thayaiva sarvam sampathsyathEII*
+
+**Explanatory note (Detailed vyAkhyAnam)**
+
+Whatever you have prayed for, starting from parabhakthi to carrying out kainkaryam, with all the intervening stages such as paramagyAna, paramabhakthi etc, let it all happen to you!
+
+With this , we have completed the first part of SaraNAgathi gadhyam, in which SrI rAmAnuja first approaches pirAtti as a prelude to carrying out SaraNAgathi to bhagavAn so that she will perform her role of purushakAra bhUthai (one who recommends). Next he moves on to bhagavAn for performing SaraNAgathi. We shall see that from the 5th chUrNai.
+</details>
+
+
+<details><summary>तोताद्रि-सारथिः (हि)</summary>
+
+**3 चूर्णिका-
+
+चूर्णिका**
+
+*अस्तु तेII*
+
+**विस्तृत व्याख्यान**
+
+(आपके विषय में) ऐसा ही हो !
+
+**4 चूर्णिका-
+
+चूर्णिका**
+
+*थयैव सर्वं संपतस्यते II*
+
+**विस्तृत व्याख्यान**
+
+आपने जो भी प्रार्थना की है, परमभक्ति से प्रारंभ कर, कैंकर्य सेवा करने पर्यंत, सभी बीच की अवस्थाओं जैसे परमज्ञान, परमभक्ति आदि सहित, सभी आपको प्राप्त हो!
+
+इसके साथ हम शरणागति गद्य के प्रथम भाग को पूर्ण किया, जहाँ [श्रीरामानुज स्वामीजी](https://guruparamparaihindi.wordpress.com/2014/03/07/emperumanar/) सर्वप्रथम [भगवान](https://srivaishnavagranthamshindi.wordpress.com/2016/08/05/thathva-thrayam-iswara-who-is-god/) के चरणों में शरणागति न करते हुए, [श्रीजी](https://guruparamparaihindi.wordpress.com/2013/08/31/dhivya-dhampati/) के चरणों में शरणागति करते है क्यूंकि वे पुरुष्कार भूता रूप में भगवान से हमें अपनाने की सिफारिश करती है। अगले भाग में वे भगवान के चरणों में शरणागति निवेदन करेंगे। यह हम चूर्णिका-5 से देखेंगे।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>

@@ -77,6 +77,12 @@ Now this supreme Brahman, the supreme Person is to be attained. The pathway thro
 
 ज्ञानयोगकर्मयोगसंस्कृतान्तःकरणस्येत्यर्थः । 
 </details>
+
+<details><summary>सुदर्शन-भट्टः - तात्पर्यदीपिका</summary>
+
+अस्यार्थस्य सांप्रदायिकत्वम् आह — "तद् उक्तम्" इति ।  
+"उभय-परिकर्मित"-शब्दं व्याचष्टे — "ज्ञान" इति ।
+</details>
 </details>
 
 
@@ -138,6 +144,12 @@ The Eruti also says:- "He who knows both vidya and avidya overcomes his sins by 
 विद्ययामृतम् अश्नुते । 
 
 इति। 
+</details>
+
+<details><summary>सुदर्शन-भट्टः - तात्पर्यदीपिका</summary>
+
+उक्तार्थे प्रमाणानि दर्शयन् प्रथमं कर्मानुगृहीतत्वे प्रमाणम् आह — "तथा च" इति ।  
+[[अल|अत्र]] कर्म-वाचि-पदं किम् ? इत्य् अत्राह — "[[अल|अत्र]]" इति ।
 </details>
 </details>
 
@@ -238,5 +250,12 @@ Here, the word avidya means avidya means that which is other than vidya, namely,
 तर्तुं मृत्युम् अविद्यया । 
 
 इति । 
+</details>
+
+<details><summary>सुदर्शन-भट्टः - तात्पर्यदीपिका</summary>
+
+अविद्या-शब्दस्य कर्म-वाचित्वे प्रयोगं दर्शयति — "यथोक्तम्" इति ।  
+ज्ञान-व्यपाश्रयः — शास्त्र-जन्य-ज्ञानवान् ।  
+"ब्रह्म-विद्याम् अधिष्ठाय" — विवेकजं ज्ञानम् अवलम्ब्य — उद्दिश्य इत्य् अर्थः ।
 </details>
 </details>

@@ -308,6 +308,148 @@ However, you have somehow or other uttered the words of dvaya mantra.
 By My mere DayA, 
 </details>
 
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः (en)</summary>
+
+Full Series
+
+**avathArikai (Introduction)**
+
+bhagavadh rAmAnuja completes the explanation for *dhvaya mahAmanthram* (first part of which involves surrendering to bhagavAn and the second part, asking for *kainkaryam* (service to bhagavAn and pirAtti)) with the 16th chUrNai. What is remaining to be done now? vyAkyAthA (one who wrote the explanation for gadhya thrayam) SrI periyavAchchAn piLLai says that due to the extreme fondness that periyA perumAL has towards SrI rAmAnuja, bhagavAn repeats all that swAmy rAmAnuja had said till now to him (his faults as well as his requests) and tells him “due to my grace, let all good things happen to you without any hindrance”, thus making SrI rAmAnuja very happy. One may wonder, SrI rAmAnuja surrendered to pirAtti and namperumAL only, on the most auspicious *uththirath thirunAL* (the day of pirAtti’s *thirunakshathram*, her star, *uththaram*). If this be the case, how is it that periya perumAL, who is in reclining posture inside the *garbhagruham*(sanctum sanctorum) responds to rAmAnuja? We have to take it that namperumAL speaks the *thiruvuLLam* (mind) of periya perumAL. embAr, rAmAnuja‘s disciple as well as his cousin, who was among the gathering when SrI rAmAnuja surrendered to bhagavAn, asks a very pertinent question here, which many of us would be having in our minds: “We heard you speak to periya perumAL. How are we to believe that periya perumAL said all these things (starting with chUrNai 17 and going on till the end) to you?” rAmAnuja says that “periya perumAL showed me his *svarUpam* (basic nature), *rUpam* (his physical eminence), *guNam* (auspicious qualities), *vibhavam* (wealth) etc and I repeated what is there in his *thiruvuLLam (divine mind)*, which you believed; in the same way, you have to believe now when I quote him as I will not say anything that is not there in his *thiruvuLLam*“.
+
+Let us look at the chUrNai. It is a fairly lengthy one and we have to see this too in parts, like the 5th chUrNai:
+
+*EvambhUtha math kainkarya prApthyupAthayA avakluptha samasthavasthu vihInOpi, anantha thadhvirOdhi pApAkrAnthOpi,anantha madhapachArayukthOpi, anantha madhIyApachArayukthOpi, anantha – asahyApachArayukthOpi, EthathkAryakAraNabhUtha – anAdhi viparIthAhankAra vimUdAthma svabhAvOpi, EthadhubhayakArya kAraNabhUtha – anAdhi viparItha vAsanA sambadhdhOpi, EthadhanuguNa prakruthi viSEsha sambhadhdhOpi, EthanmUla – AdhyAthmika – Adhibhaudhika – Adhidhaivika sukhadhu:khathadhdhEthu thadhitharOpEkshaNeeya vishyAnubhavagyAnasankOcharUpa machcharaNAvindha yugaLa aikAnthikAthyanthikaparabhakthi paragyAna paramabhakthi vigna prathihathOpi, yEnakEnapi prakArENa dhvayavakthA thvam kEvalam madhIyayaivadhayayA niSSEsha vinashta sahEthuka machcharaNAravindhayugaLa aikAnthikAthyathanthika parabhakthi paragyAna paramabhakthi vigna:,mathprasAdha labhdha – machcharaNAravindha yugaLa aikAnthikAthyanthikaparabhakthi paragyAna paramabhakthi:, mathprasAdhAdhEva SAkshAthkrutha yathAvasthitha mathsvarUpa rUpa guNa vibhUthileelOpakaraNa visthAra:, aparOkshasidhdha manniyAmyathAmadhdhAsyaika svabhAvAthmasvarUpa:, madhEkAnubhava:,madhdhAsyaikapriya:, paripUrNAnavaratha nithya viSadhathama – ananyaprayOjana – anavadhikAthiSaya priya madhanbhavashtham thathAvidha madhanubhava janitha – anavadhikASaya prIthikAritha – aSEshavasthOchitha – aSEsha SEshathaikarathirUpa nithya kinkarObhava* II
+
+**Word-by-Word meaning
+
+*EvambhUtha*** – like this  
+***math*** – my  
+***kainkarya*** – service  
+***prApthi*** – to gain or to obtain  
+***upAyathayA*** – means  
+***avakluptha*** – mentioned  
+***samastha*** – entire  
+***vasthu*** – things  
+***vihInopi*** – though you do not have  
+***anantha*** – without end  
+***thadh*** – to that  
+***virOdhi*** – inimical  
+***pApa*** – sin  
+***AkrAnthOpi*** – though seized by or taken over by  
+***anantha*** – endless  
+***madh*** – towards me  
+***apachAra*** – fault or misdeed  
+***yukthOpi*** – though possessed of  
+***anantha*** – endless  
+***madhIya*** – mine (refers to his devotees)  
+***apachAra*** – misdeed  
+***yukthOpi*** – though possessed of  
+***anantha*** – endless  
+***asahya*** – without any reason or compulsion  
+***apachAra*** – misdeed  
+***yukthOpi*** – though having  
+***Ethath*** – like this  
+***kArya*** – effect  
+***kAraNa*** – cause  
+***bhUtha*** – being  
+***anAdhi*** – without end  
+***viparItha*** – false or reverse  
+***ahankAra*** – conceited or egoistic  
+***vimUda*** – hidden  
+***Athma*** – sentient soul  
+***svabhAvOpi*** – though having basic nature  
+***Ethath*** – this  
+***ubhaya*** – two  
+***kArya*** – effect  
+***kAraNa*** – cause  
+***bhUtha*** – being  
+***anAdhi*** – without beginning  
+***viparItha*** – false  
+***vAsanA*** – knowledge derived from memory  
+***sambadhdhOpi*** – though bound or linked  
+***Ethath*** – this  
+***anuguNa*** – suitable to  
+***prakruthi*** – primordial matter  
+***viSEsha*** – special  
+***sambadhdhOpi*** – though bound to.  
+***Ethath*** – this  
+***mUla*** – root  
+***AdhyAthmika*** – dhEha vyAdhi (physical ailments) and manO vyAdhi (mental ailments)  
+***sukha*** – happiness  
+***dhu:kha*** – sadness  
+***thath*** – that  
+***hEthu*** – cause  
+***thadh*** – self  
+***ithara*** – others  
+***upEkshanIya*** – not worthy of regard  
+***vishaya*** – matter  
+***math*** – my  
+***charaNa*** – exalted feet  
+***aravindha*** – lotus like  
+***yugala*** – two  
+***aikAnthika*** – only one and nothing else  
+**a*thyanthika*** – only end  
+***parabhakthi*** – having knowledge of bhagavAn  
+***paragyAna*** – having ability to have dharshan (vision) of bhagavAn  
+***paramabhakthi*** – attaining bhagavAn  
+***vigna*** – hurdle  
+***prathihathOpi*** – though defeated by.  
+***yenakEnApi*** – in some/whatever  
+***prakArENa***– method  
+***dhvaya***–[dhvaya mahAmanthram](http://ponnadi.blogspot.com/2015/12/rahasya-thrayam.html)  
+**vakthA** – said.  
+**thvam**– you
+
+**Explanatory Notes:
+
+EvambhUtha math kainkaryaprApthi** – *EvambhUtha* – like this; *math* – my; *kainkarya* – service; *prApthi* – to gain or to obtain. bhagavAn says of bhagavadh rAmAnuja that for carrying out kainkaryam to him, he does not have…..
+
+**upAyathayAvakluptha** – *upAyathayA* – means; *avakluptha* – mentioned. bhagavAn says that vEdhas (scriptures) have mentioned that one needs to have *karma*(doing as per what vEdhas have ordained to do), *gyAna (*knowledge about bhagavAn), *bhakthi*(devotion to bhagavAn) as *upAyams* (paths or means)**for reaching God.
+
+bhagavan now tells SrI rAmAnuja about various things that he doesn’t have. Yet despite SrI rAmAnuja not having these things, bhagavAn is granting him certain things. Let’s look at what he doesn’t have and what bhagavAn grants him.
+
+**samastha vasthu vihInOpi** – *samastha* – entire; *vasthu* – things; *vihInopi* – though you do not have. bhagavAn says that “you do not have *karma, gyAna, bhakthi yOgam* which the scriptures have told you in order to carry out kainkaryam to me.” A subtle meaning is to be taken here. It is not that SrI rAmAnuja does not have these yOgams. Even if he has them, he will not reach bhagavAn with the help of these*upAyAntharams* (other paths to reach bhagavAn) as it is against his *svarUpam*. Hence we should look at this in a different way: Not only that,you do not have the basic qualification for these, which is knowledge about *jIvAthmA* and *paramAthmA*; not only that,you do not have the basic requirement for this, which is *varNaSrama anushtAnam* (carrying out activities following one’s *varNam*, a classification by one’s qualities and work and one’s *ASram*, one of 4 states in one’s life, being a *brahmachAri*, bachelor, a *gruhasthan*, married man, a sanyAsi, mendicant, and *vAnaprasthan*, retiring to forest to lead a simple life, towards the end of one’s life); not only that, you do not have the knowledge of *AthmaguNas*, the characteristic qualities of a jIvAthmA. In short, bhagavAn tells SrI rAmAnuja that he does not possess anything mentioned by vEdhas for reaching him and carrying out kainkaryam to him. But despite this……
+
+**anantha thadhvirOdhi pApAkrAnthOpi**–*anantha* – without end; *thadh* – to that; *virOdhi* – inimical; *pApa* – sin; *AkrAnthOpi* – though seized by or taken over by. bhagavAn says that it is acceptable to an extent if you do not have *gyAna* and other *guNas* mentioned above. One day you may earn these. However, you also have all the unwanted things as you are surrounded by inimical sins which will prevent you from even attempting to get that *gyAna*. But despite this…
+
+**anantha madhapachAra yukthOpi** – *anantha* – endless; *madh* – towards me; *apachAra* – fault or misdeed; *yukthOpi* – though possessed of. It is bad enough that you have all the inimical things as seen in the previous verse. Worse still, you are also having faults or misdeeds towards me, says bhagavAn. But despite this….
+
+**anantha madhIyApachAra yukthOpi** – *anantha* – endless; *madhIya* – mine (refers to his devotees); *apachAra* – misdeed; *yukthOpi* -though possessed of. bhagavAn says that he would even tolerate misdeed towards himself. But he would never tolerate anyone harming or carrying out misdeed towards his devotees. But despite this……
+
+**anantha asahyApachAra yukthOpi** – *anantha* – endless; *asahya* – without any reason or compulsion; *apachAra* – misdeed; *yukthOpi* – though having. Apart from the above, you are also carrying out misdeeds without any reason, says bhagavAn. Despite this….
+
+**Ethath kArya kAraNa bhUtha anAdhi viparItha ahankAra** – *Ethath* – like this; *kArya* – effect; *kAraNa* – cause; *bhUtha* – being; *anAdhi* – without end; *viparItha* – false or reverse; *ahankAra* – conceited or egoistic. bhagavAn says that one commits all these misdeeds due to misplaced conceit or ego. *viparItha ahankAram*(false sense of ego) is considering what is not AthmA (sentient soul) as AthmA; in other words, considering body as AthmA. The causative factor for this is our *pApa* (sins) and the cause for that is *dhEhAthmAbhimAnam* (mistaking body for AthmA). AthmA’s *svarUpam*(nature) is *gyAnam* (knowledge) and *Anandham* (happiness). AthmA is different from and superior to *prakruthi* (primordial nature). But the sin that we commit is that we consider AthmA as being full of sorrow, insentient and equating it to the constantly changing *prakruthi*. This is both cause and effect. The false knowledge about AthmA is the cause for mistaking body for AthmA and the effect of this wrong knowledge is getting deeper and deeper into that wrong knowledge, inextricably. What is the result of this?
+
+**vimUdAthma svabhAvOpi**– *vimUda* – hidden; *Athma* – sentient soul; *svabhAvOpi* – though having basic nature. Due to the*viparItha ahankAram*, the basic nature of AthmA, which is SEshathvam (being servitor to bhagavAn) is hidden. But despite this……
+
+**Ethathubhaya kAryakAraNa bhUtha anAdhi viparItha vAsanA sambadhdhOpi** –*Ethath* – this; *ubhaya* – two; *kArya* – effect; *kAraNa* – cause; *bhUtha* – being; *anAdhi* – without beginning; *viparItha* – false; *vAsanA* – knowledge derived from memory; *sambadhdhOpi* – though bound or linked. bhagavAn explains the cause and effect for the two faults that we had seen in the earlier verse, namely *pApam*and *ahankAram*. He says that the false knowledge that we had been carrying in our mind from time immemorial, with which we are bound strongly, is the culprit for our *pApa* and *ahankAram*. What is this false knowledge? That this *dhEham* (body) of ours is the “real me” and that there is no AthmA and that we should look after this body for ever. bhagavAn says that even though you are bound by this false knowledge…..
+
+**Ethath anuguNa prakruthi viSEsha sambadhdhOpi** – *Ethath* – this; *anuguNa* – suitable to; *prakruthi* – primordial matter; *viSEsha* – special; *sambadhdhOpi* – though bound to. bhagavAn goes to the root of the *viparItha vAsanA*which is *dhEha sambhandham*or connection to the body, which is due to the endless binding of *prakruthi* on us. Thus, due to endless *dhEha sambhandham*, we have *dhehAthmAbhimAnam*; due to *dhEhAthmAbhimAnam*, we have *viparItha vAsanA*; due to *vipareetha vAsanA,* we indulge in *apachAram* and *ahankAram*. This is a vicious circle, which even bhagavAn finds difficult to snap. But despite this….
+
+**EthanmUla AdhyAthmika Adhibhaudhika Adhidhaivika** – *Ethath* – this; *mUla* – root; *AdhyAthmika* – dhEha vyAdhi (physical ailments) and manO vyAdhi (mental ailments). Examples of mental ailments are desire, anger, fear, hatred, sadness, jealousy, shame, distress etc. Examples of physical ailments are headache, fever, pain in the eyes, skin disease etc. *Adhibhoudhika* – ailments due to animals, birds, human beings, demons, reptiles etc. *Adhidhaivika* – ailments due to heat, cold, storms, thunder, lightning,rain etc caused by nature.
+
+**sukha dhu:kha thadhdhEthu** – *sukha* – happiness; *dhu:kha* – sadness; *thath* – that; *hEthu* – cause. Happiness and sadness which are caused by the three different factors that we had seen in the previous verse (AdhyAthmika, Adhibhaudhika, Adhidhaivika). What are these (happiness and sadness)?
+
+**thatdhitharOpEkshanIya vishaya** – *thadh*– self; *ithara* – others; *upEkshanIya* – not worthy of regard; *vishaya* – matter. Here he explains what are happiness and sadness to self and others. Desirable or happiness for self is when one gets what he wants; undesirable (or sadness) for self is when one does not get what he wants. Regarding others, they may be either friends or enemies or not known to us. If they are friends, we are happy when they get what they want and we are sad if they do not get what they want. In the case of enemies, it is the opposite – we feel sad if they are happy and we feel happy if they are sad. It does not matter to us if the other person is not known to us (neither friend nor enemy).
+
+**anubhava gyAna sankOcharUpa** – *anubhava* – experience; *gyAna* – knowledge; *sankOcharUpa* – contracting in form (withering away). What is meant here is that when we start getting happy or sad based on our needs or the needs of others, we start forgetting about bhagavAn and focus more on the physical state of life. This leads to contracting of our knowledge (about bhagavAn).
+
+**machcharaNAravindha yugalaikAnthika Athyanthika parabhakthi paragyAna paramabhakthi vigna prathihathOpi** – *math* – my; *charaNa* – exalted feet; *aravindha* – lotus like; *yugala* – two; *aikAnthika* – only one and nothing else; a*thyanthika* – only end; *parabhakthi* – having knowledge of bhagavAn; *paragyAna* – having ability to have dharshan (vision) of bhagavAn; *paramabhakthi* – attaining bhagavAn; *vigna* – hurdle; *prathihathOpi* – though defeated by. bhagavAn says that instead of being focused on my wondrous and exalted feet and carrying out *kainkaryam* (service) through unique and permanent*parabhakthi, paragyAna, paramabhakthi*, you have squandered it all by enjoying worldly pleasures and contracting your knowledge about me. But despite this………
+
+**yEnakEnApi prakArENa** – *yenakEnApi* – in some/whatever; *prakArENa* – method.
+
+**dhvaya vakthA** – *dhvaya* – [dhvaya mahAmanthram](http://ponnadi.blogspot.com/2015/12/rahasya-thrayam.html); vakthA – said.
+
+bhagavAn says that even though bhagavadh SrI rAmAnuja had many faults in him and due to all these faults he had lost his focus on the exalted feet of bhagavAn, since he (rAmAnuja), in some way or the other, had recited the *dhvaya mahAmanthram*, he (bhagavAn) is granting him (SrI rAmAnuja) all his wishes. It does not matter how one says *dhvayam* – whether he says with an agreeable mind or not; whether the person is craving for mOksham (SrIvaikuNtam) immediately or is willing to wait till the end of that particular birth, whether he says knowing the meaning of the words or without knowing the meaning; there is no issue. However, it should be only *dhvayam* which should be recited and not any other *manthram*. It should not even be the *vyApaka manthram* (there are three names of bhagavAn which, when added with Om nama:, are called vyApaka manthram as these names bring out the meaning of bhagavAn pervading the universe – the three names are nArAyana, vAsudeva and vishNu and these three names are superior to all the other names of bhagavAn). It should not even be *thirumanthram*(Om namO nArAyanAya). It should only be *dhvayam* that should be recited. Even in that, both sentences should be recited and not either the first or the second sentence alone. If we recite only the first sentence, the *purushArtham* (benefit of surrendering) will not be clear as the prayer for kainkaryam is given only in the second sentence. If we recite only the second sentence, the *upAyam* (path to attain bhagavAn) will not be clear as only in the first sentence we say that we surrender unto the exalted feet of bhagavAn.
+
+**thvam** – you. bhagavAn says all these to SrI rAmAnuja, addressing him this way.
+
+We shall see the the remainder in the next part.
+</details>
+</details>
+
 <details><summary>मूलम्</summary>
 
 येनकेनापि प्रकारेण द्वयवक्ता त्वम्, केवलं मदीययैव दयया,
@@ -575,6 +717,133 @@ Then, finding your enjoyment only in Me only and desirous of serving Me only and
 you will be My servant for ever and ever as stated above. Take it that you have become My servant as described above.
 </details>
 
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः (en)</summary>
+
+Full Series
+
+In the previous part, we had seen bhagavAn informing bhagavadh rAmAnuja that inspite of rAmAnuja’s various misdeeds, he was fulling his desires only because SrI rAmAnuja recited dvayam, somehow or the other. We shall continue from there.
+
+**Word-by-Word meaning
+
+*kEvalam*** – only  
+***madhIyaiva dhayayA*** – my mercy alone  
+***niSSEsha*** – without leaving anything  
+***vinashta*** – completely removed  
+***sahEthuka*** – with causes  
+***math*** – my  
+***charaNa*** – exalted feet  
+***aravindha*** – lotus  
+***yugala*** – two  
+***aikAnthika*** – absolute or complete  
+**a*thyanthika*** – endless  
+***parabhakthi*** – knowledge about bhagavAn  
+***paragyAna*** – ability to have *dharshan* (vision) of bhagavAn  
+***paramabhakthi*** – attaining bhagavAn  
+***vigna*** – hurdle  
+***math*** – my  
+***prasAdha*** – grace  
+***labhdha***– obtain  
+***math*** – my  
+***prasAdha*** – grace  
+***Eva*** – only  
+**s*AkshAthkrutha*** – obtain through one’s own eyes  
+***yathAvasthitha*** – as it is  
+***math*** – my  
+***svarUpa*** – basic nature  
+***rUpa*** – physical form  
+***guNa*** – auspicious qualities  
+***vibhUthi*** – SrIvaikuNtam  
+***leelOpakaraNa*** – tool for my pastime  
+***visthAra**:*– extent (dimensions or boundary)  
+***aparOksha*** – perceptible  
+***sidhdha*** – ready  
+***math*** – my  
+***niyAmyatha*** – control  
+***math*** – my  
+***dhAsyaika*** – servant only  
+***svabhAva*** – nature  
+***Athma*** – self  
+***svarUpa***– nature  
+**math** – my  
+**Eka** – only one  
+**anubhava** – experience  
+***math*** – my  
+***dhAsyaika*** – servant only  
+***priya**:*– love  
+***paripUrNa*** – completely  
+***anavaratha*** – incessantly  
+***nithya*** – permanently  
+***viSadhathama*** – very clearly  
+***ananyaprayOjana*** – without any other benefit  
+***anavadhika*** – unllimited  
+***adhiSaya*** – wondrous  
+***priya*** – loving  
+***math*** – my  
+***anubhavasthvam***– experience  
+***thathAvidha*** – like that  
+***math*** – my  
+***anubhava*** – experience  
+***janitha*** – born out of  
+***anavadhika*** – unlimited  
+***adhiSaya*** – wondrous and supreme  
+***prIthikAritha***– caused by love  
+***aSEsha*** – without leaving anything  
+***avasthOchitha*** – appropriate states  
+***aSEsha*** – without leaving anything  
+***SEshathaika***– only serving  
+***rathirUpa*** – in a loving form  
+***nithya*** – permanent  
+***kinkarO bhava***– be servitor  
+**Evam bhUthOsi**– be like this
+
+**Explanatory Note:
+
+kEvalam madhIyaiva dhayayA niSSEsha vinashtasahEthuka** – *kEvalam* – only; *madhIyaiva dhayayA* – my mercy alone; *niSSEsha* – without leaving anything; *vinashta*– completely removed; *sahEthuka* – with causes.
+
+bhagavAn says that it was only due to his mercy that all the hurdles (without leaving anything) mentioned earlier were totally removed, along with their causative factors. By using the word “kEvalam” bhagavAn says that to remove the effect of the hurdles mentioned, there is no need to seek any remedy or atonement. His mercy alone is sufficient. What are these hurdles?
+
+**machcharaNAvindha yugalaikAnthikAthyanthika parabhakthi paragyAna paramabhakthi vigna** – *math* – my; *charaNa* – exalted feet; *aravindha* – lotus; *yugala* – two; *aikAnthika* – absolute or complete; a*thyanthika* – endless; *parabhakthi* – knowledge about bhagavAn; *paragyAna* – ability to have *dharshan* (vision) of bhagavAn; *paramabhakthi* – attaining bhagavAn; *vigna* – hurdle.
+
+The hurdles are those which prevented SrI rAmAnuja (all the sins and misdeeds that he had committed, as we had seen in the first part of this chUrNai) from realising *parabhakthi, paragyAna, paramabhakthi*at the two exalted lotus-like feet of bhagavAn and carrying out *kainkaryam* to him.
+
+**math prasAdha labhdha** – *math* – my; *prasAdha* – grace; *labhdha* – obtain.
+
+bhagavAn says that SrI rAmAnuja will get, out of his grace, these also. What are these?
+
+**machcharaNAvindha yugalaikAnthikAthyanthika parabhakthi paragyAna paramabhakthi**–*math* – my; *charaNa* – exalted feet; *aravindha* – lotus; *yugala* – two; *aikAnthika* – absolute or complete; *Athyanthika* – endless; *parabhakthi* – knowledge about bhagavAn; *paragyAna* – ability to have *dharshan* (vision) of bhagavAn; *paramabhakthi* – attaining bhagavAn.
+
+In the earlier verse, bhagavAn mentions about the removal of hurdles for carrying out kainkaryam to his exalted feet. In this verse, he says that SrI rAmAnuja will get complete and infinite knowledge about bhagavAn, have vision of bhagavAn and attain him so that he could carry out kainkaryam to his exalted feet. Not only these, but further also.
+
+**math prasAdhAdhEva sAkshAthkrutha yathAvasthitha mathsvarUparUpa guNavibhUthi leelOpakaraNa visthAra:**– *math* – my; *prasAdha* – grace; *Eva* – only; s*AkshAthkrutha* – obtain through one’s own eyes; *yathAvasthitha* – as it is; *math* – my; *svarUpa* – basic nature; *rUpa* – physical form; *guNa* – auspicious qualities; *vibhUthi* – SrIvaikuNtam; *leelOpakaraNa* – tool for my pastime; *visthAra:* – extent (dimensions or boundary).
+
+bhagavAn says that only due to his grace, SrI rAmAnuja would be able to see with his own eyes all the entities of bhagavAn – his basic nature, his wonderful physical beauty, his auspicious qualities, his wealth, both in the *leelA vibhUthi* (this world where we live) and *nithya vibhUthi* (SrIvaikuNtam) as they are. One may wonder, is there anything other than “as they are”? Can we also see things which aren’t there? *vyAkyAthA* periyavAchchAn piLLai says that in *bruhadhAraNyaka upanishadh*, under the chapter*gArgy vidhyA*, someone says that these are all bhagavAn’s entities, which are all false. Hence bhagavAn says that SrI rAmAnuja will see his entities as they exist. Also, if SrI rAmAnuja were to see on his own, he might not see the proper entities, and hence bhagavAn says *mathprasAdhAdhEva* – with my grace alone. More than that…….
+
+**aparOkshasidhdha manniyAmyathA madhdhAsyaika svabhAvAthmasvarUpa:** – *aparOksha* – perceptible; *sidhdha* – ready; *math* – my; *niyAmyatha* – control; *math* – my; *dhAsyaika* – servant only; *svabhAva* – nature; *Athma* – self; *svarUpa* – nature.
+
+We can hear about bhagavAn; we can think about him and meditate continuously about him. But if we are able to see him directly with his grace, isn’t this far superior to the other methods (of hearing, thinking etc)? Once his grace comes to us, our *AthmasvarUpam* (nature of oneself) blossoms in all its grandeur and we see ourselves for what we are: that we are under his control (he directs us from inside) and that we are his servitors (*dhAsya*). This is called us *Athma svarUpa sAkshAthkAram (*seeing*/*understanding the self as is*)*. Once we get this *AthmasvarUpa sAkshAthkAram*…….
+
+**madhEkAnubhva:** – math – my; Eka – only one; anubhava – experience.
+
+Once we get this *AthmasvarUpa sAkshAthkAram*we can not stop without experiencing him. Once the knowledge about self dawns on us, it will not stop at knowing that AthmA is full of *gyAna* (knowledge) and *Anandha* (bliss). It will take us to *svarUpa yAthAthmyam* (knowing about self, as it is). What is this*svarUpa yAthAthmyam?*It is knowing that we are fully subsistent on bhagavAn for everything.It is not our nature to enjoy ourselves (*kaivalyam* or AthmA enjoying self). It is our nature to serve him always. This service to bhagavAn will make him happy. It is not our nature tofeel happy that we are serving him. This is very important to understand. We should not enjoy ourselves as it becomes *kailvalyam*. We should not feel happy enjoying bhagavAn as it becomes *svArtha param*(benefit for one’s own purpose). We should feel happy that we have become an entity which bhagavAn will enjoy for his pleasure and his pleasure should be the cause for our happiness. We should be bhOgyam (entity for pleasure) and not bhOkthA (one who enjoys pleasure). Our happiness comes out of his happiness. We should not say that “he is ***my*** Lord”, but we should say that “I am ***his*** servitor”. While both mean the same, in the first part it is “I” who is prominent while in the second, it is “He” who is prominent.
+
+**madhdhAsyaikapriya:** – *math* – my; *dhAsyaika* – servant only; *priya:* – love
+
+The AthmA’s love comes out of being bhagavAn’s servant. In thiruvAimozhi 3.3.1, nammAzhwAr says that throughout his life, he should be with bhagavAn and carry out faultless service. What is the fault in service? It is the thought that the service will bring happiness to me. kainkaryamresults from love born out of experience. The experience is not mine but it is his.
+
+**paripUrNAnavaratha nithyaviSadhathamAnanyaprayOjanAnavadhikAdhiSaya priya madhanubhavasthvam** – *paripUrNa* – completely; *anavaratha* – incessantly; *nithya* – permanently; *viSadhathama* – very clearly; *ananyaprayOjana* – without any other benefit; *anavadhika* – unllimited; *adhiSaya* – wondrous; *priya* – loving; *math* – my; *anubhavasthvam* – experience.
+
+bhagavAn blesses bhagavadh rAmAnuja with experience which is fulfilling, without any break, always permanent, which is very clear, not looking at other benefits, unlimited, absolutely wondrous and supreme, and is full of love.
+
+**thathAvidha madhanubhavajanithAnavadhikAthiSaya prIthikAritha** – *thathAvidha* – like that; *math* – my; *anubhava* – experience; *janitha* – born out of;*anavadhika* – unlimited; *adhiSaya* – wondrous and supreme; *prIthikAritha* – caused by love.
+
+**aSEshavasthOchitASEsha SEshathaikarathirUpa nithyakinkarO bhava**– *aSEsha* – without leaving anything; *avasthOchitha*– appropriate states; *aSEsha* – without leaving anything; *SEshathaika*– only serving; *rathirUpa* – in a loving form; *nithya* – permanent; *kinkarO bhava* – be servitor.
+
+bhagavAn grants SrI rAmAnuja his wish. He tells rAmAnuja that he can carry out all services to him with the love born out of the experience that SrI rAmAnuja obtained from bhagavAn. This service would be rendered in all states, leaving nothing behind, would be permanent, unlimited, supreme. Thus bhagavAn fulfils all that Sri rAmAnuja had prayed to him, starting with removing all the hurdles in the path of getting parabhakthi, paramagyAna, paramabhakthi and ending with carrying out service in all situations with love born out of bhagavAn’s experience.
+</details>
+</details>
+
 <details><summary>मूलम्</summary>
 
 तथाविध मदनुभवजनित अनवधिकातिशय प्रीतिकारित अशेषावस्थोचित अशेषशेषतैकरतिरूप नित्यकिङ्करो भव !
@@ -634,6 +903,20 @@ This is the great boon and gain.
 
 [^6_pg68]: अन्येन -अ ।
 
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः (en)</summary>
+
+We shall now move on to the 18th chUrNai which is just one line (spoken by SrI ranganAtha):
+
+**Evam bhUthOsi** – be like this (Let your desire become true).
+
+bhagavAn grants SrI rAmAnuja’s prayer to be a servitor at his exalted feet, always like this.
+
+We shall now go on to the 19th chUrNai.
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -839,6 +1122,74 @@ Thus relieved and not troubled by the obstructions in the least degree which are
 always uttering dvaya mantra with full understanding of its meaning and significance,  
 
 You shall reside in Srirangam till the body falls to the ground (death).
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः (en)</summary>
+
+Full Series
+
+**avathArikai (Introduction):**
+
+bhagavadh rAmAnuja wonders how suddenly bhagavAn has granted all his wishes. bhagavAn says that it is because he has somehow recited [*dhvayam*](http://ponnadi.blogspot.com/2015/12/rahasya-thrayam.html). rAmAnuja further asks bhagavAn whether it is that great. bhagavAn responds asking, what does it lack? By merely reciting *dhvayam* will I get so many benefits asks rAmAnuja. Yes, says bhagavAn, adding that because of that only, he told him in the 18th chUrNai *Evam bhUthOsi*(you get everything fully). Whatever kainkaryam you would get to do in SrIvaikuNtam, you have been granted thesame kainkaryam \[here itself\] with this physical body of yours,says bhagavAn. rAmAnuja says that this body is enslaved by *thApathrayam* (three tormentors that we had seen earlier, *AdhyAthmika* – physical and mental ailments; *Adhibhauthika* – ailments caused by animals, demons, human beings etc and *Adhidhaivika*– ailments due to nature such as heat, cold, storm etc). He further says that “I do not know when it will fall down (leave the *samsAram*), don’t know how to pass the time till I leave this place and I don’t know where to live”. When there are so many shortcomings, you say that I will have everything fully, laments rAmAnuja. bhagavAn says, “Oh, this is what you say! Hear from me what else you can do” and goes on to reveal these in the 19th chUrNai.
+
+*AdhyAthmika – Adhibauthika – Adhidhaivika dhu:kka*  
+*vignagandha rahithasthvam dhvayam arthAnusandhAnEna*  
+*saha sadhaivam vakthA yAvachcharIrapAtham athraiva SrIrangE*  
+*sukhamAsva* II
+
+**Word-by-Word meaning
+
+*AdhyAthmika*** – ailment due to AthmA caused by physical and mental issues  
+***Adhibhauthika*** – ailment due to animals, birds, human beings, demons etc  
+***Adhidhaivika*** – ailment due to nature, such as summer, winter, rain, storm etc.  
+***dhu:kka*** – sadness  
+***vigna*** – obstacle  
+***gandha*** – smell  
+***rahitha**:* – devoid of  
+**thvam** – you  
+***[dhvayam](http://ponnadi.blogspot.com/2015/12/rahasya-thrayam.html)*** – the twin sentences  
+***artham*** – meaning  
+***anusandhAnEna*** – keep meditating/saying  
+***saha***– with.  
+***sadhA*** – always  
+***Evam*** – like this  
+***vaktha***– say  
+**yAvath** – until  
+**Sareera** – body  
+**pAtha** – falls  
+***athra*** – here  
+***Eva*** – only  
+***SrIrangE*** – in SrIrangam  
+***sukhamAsva*** – stay with happiness
+
+**Explanatory Note:
+
+AdhyAthmika Adhibhauthika Adhidhaivika dhu:kka vigna gandha rahitha:** – *AdhyAthmika* – ailment due to AthmA caused by physical and mental issues; *Adhibhauthika* – ailment due to animals, birds, human beings, demons etc; *Adhidhaivika* – ailment due to nature, such as summer, winter, rain, storm etc. *dhu:kka* – sadness; *vigna* – obstacle; *gandha* – smell; *rahitha:* – devoid of.
+
+bhagavAn says that SrI rAmAnuja will not be affected by any of the *thApathrayams.*Even their smell will not come anywhere near him, assures bhagavAn. rAmAnuja wonders how that is possible when he has this body. That is because that person happens to be….
+
+**thvam** – you. bhagavAn says that it is “you!!”. When it is you, why should these ailments trouble you, asks bhagavAn. Here the reference is to the fact that bhagavadh rAmAnuja has surrendered himself to bhagavAn and hence these ailments will not trouble such a person. The person who surrenders has given up everything and has held on only to bhagavAn. All the happiness and sadness will no more trouble such a person as he has left everything to bhagavAn. bhagavAn says that he has granted SrI rAmAnuja “*Evam bhUthOsi*“. You are such a capable person. Once a person surrenders, the time (to reach bhagavAn) starts contracting; karma starts diminishing; he looks forward to being with bhagavAn very soon. Hence one need not bother about these ailments at all. SrI rAmAnuja says that even if that be so, how should be spend his time? bhagavAn responds…
+
+**dhvayamarthAnusandhAnEna saha** – *[dhvayam](http://ponnadi.blogspot.com/2015/12/rahasya-thrayam.html)* – the twin sentences; *artham* – meaning; *anusandhAnEna* – keep meditating/saying; *saha* – with.
+
+bhagavAn tells bhagavadh rAmAnuja to keep repeating *dhvayam* continuously, with the meanings of the words. Keeping aside all relationships with people here, without getting involved in*samsAram*, praying for kainkaryam to bhagavAn, for a person who surrenders himself to *SrIman nArAyanan*, the only companion is *dhvayam* and he should keep repeating it, knowing fully, its meaning. Earlier, in order to grant him his wishes, bhagavAn had told SrI rAmAnuja that it was sufficient for him to have somehow recited *dhvayam*. But now, he is asking rAmAnuja to recite *dhvayam*knowing its meaning. Why such a difference? This is because, to get bhagavAn’s recognition, it is enough to recite it. But here, the need is different. rAmAnuja now wants to know how to spend the rest of his life. For this, bhagavAn tells him to recite [*dhvayam*](http://ponnadi.blogspot.com/2015/12/rahasya-thrayam.html), but knowing fully well, its meaning. rAmAnuja wants to know how often he has to say *dhvayam*…
+
+**sadhaivam vaktha** – *sadhA*– always; *Evam* – like this; *vaktha* – say.
+
+SrI rAmAnuja had surrendered to bhagavAn in three ways – (1) his way (as performed in gadhyam); (2) following the way of preceptors; (3) the way mentioned in *ithihAsam* (epics). We have seen these in 6th to 8th chUrNais. Of these three, bhagavAn is pleased with the way SrI rAmAnuja had surrendered in gadhyam and asks him to recite it in this way itself, always. *vaktha* – it is not enough to say it within oneself, in one’s mind or heart; it should be recited verbally because it is so sweet and enjoyable. Since SaraNAgathi gadhyam already contains the meaning of *dhvayam*, saying gadhyam is like saying dhvayam with all its meanings. But then why should it be said always? Is it not enough to say it once? bhagavAn himself, in *rAmAvathAram*, says that one should surrender once (*sakrudhEva* – only once). So why say it repeatedly? Living in this *samsAram*, we keep thinking of other paths to attain bhagavAn (*upAyAntharam*) and keep thinking of other benefits to ask of him (*prayOjanAntharam*). To ward off these evils, bhagavAn tells SrI rAmAnuja to recite *dhvayam,**sadhA*. Moreover, for the person living in *samsAram*, there is connection with both *prakruthi* (primordial matter) and with bhagavAn. While *prakruthi*connection will push us into worldly matters (*prayOjanAntharam*) leading to surrendering to the five senses, bhagavAth connection will make us realise our *svarUpam*and act accordingly. However, Sri rAmAnuja has now surrendered to bhagavAn; thus he need not fear about *prakruthi*. Since full-time kainkaryam will have to wait till he reaches SrIvaikuNtam, bhagavAn ordains him to recite *dhvayam*“*sadhA*” (always). SrI rAmAnuja now desires to know as to until when he should recite *dhvayam.* bhagavAn says…
+
+**yAvachchareerapAtham** – yAvath – until; Sareera – body; pAtha – falls.
+
+SrI rAmAnuja is not asking this question (until when?) seen in the previous verse because he is trying to attain bhagavAn through some other path (*karma* etc *yOgam*). He knows very well, as reiterated by nammAzhwAr that bhagavAn will grant mOksham (SrIvaikuNtam) when death occurs (thiruvAimozhi 9.10.5). He asks because of his craving for reaching *mOksham* (SrIvaikuNtam) and the apparent lengthy waiting time between the day of surrendering and the day of liberation. It is due to this that he compels bhagavAn. bhagavAn says he has to keep reciting *dhvayam* until the body falls down. rAmAnuja accepts it but says that he finds it difficult to stay in this *samsAram*(the materialistic realm) that breeds only ignorance. Having been told to recite *dhvayam* until the body falls down, rAmAnuja implores bhagavAn to also show him the place where he should stay. bhagavAn tells him that he need not stay in *samsAram*. Relieved, rAmAnuja asks him whether he is granting him SrIvaikuNtam immediately. bhagavAn says that it is not time yet for him to come to SrIvaikuNtam and at the same time, he need not stay in *samsAram*. Instead, he can stay in………
+
+**athraiva SrIrangE sukhamAsva** – *athra* – here; *Eva* – only; *SrIrangE* – in SrIrangam; *sukhamAsva* – stay with happiness.
+
+bhagavAn says that SrI rAmAnuja can stay in a place which is not part of samsAram as it is not touched by its ignorance. it is not a part of SrIvaikuNtam too as there are times when it is touched by sadness prevalent in samsAram. rAmAnuja wants to know which place it is and bhagavAn tells him to stay comfortably in SrIrangam. It is neither a part of*leelA vibhUthi* nor a part of*nithya vibhUthi* but it is his third *vibhUth*i, also known as *bhUlOka vaikuNtam* (SrivaikuNtam on earth). People living here are different from *samsAris*as well as from *nithya/mukthAthmAs*. This is the right place for SrI rAmAnuja, says bhagavAn. It is a place which is incomparable to either of the two other *vibhUthis* (*leelA and nithya*). He adds, for someone who is living with this inimical body and who has experienced bhagavAn, no one from either of the two other vibhUthis would equal him. bhagavAn adds that since he has left *paramapadham*(SrIvaikuNtam) and taken a posture in the temple (at SrIrangam), nothing in either of the two other vibhUthis would equal this SrIrangam. Hence he ordains SrI rAmAnuja to stay in SrIrangam without any shortcoming.
+
+We shall proceed to the 20th chUrNai.
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1121,6 +1472,141 @@ you will at once attain the privilege of constant and ever service (as stated ab
 
 </details>
 
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः (en)</summary>
+
+Full Series
+
+varAha perumAL who vowed to deliver his devotees at the time of their death
+
+**avathArikai (Introduction):**
+
+In the previous chUrNai, starting with *Evam bhUthOsi*, bhagavAn has narrated all that a person (bhagavadh SrI rAmAnuja) who surrenders gets and also what the person should do to spend the intervening period here until he dies. In this chUrNai, bhagavAn narrates about events happening during the time of separation from the body and how he takes care of him even if the person does not think of him in the final moments.
+
+*SarIrapAthasamayE thu kEvalam madhIyaiva dhayayA*  
+*athiprabudhdha: mAmEva avalOkayan aprachyutha pUrva*  
+*samskAra manOratha:, jIrNamiva vasthram sukhEna imAm*  
+*prakruthim sthUla sUkshma rUpAm visrujya, thadhAnImEva*  
+*math prasAdha labdha machcharaNAravindha yugala – aikAnthikAthyanthika*  
+*parabhakthi paragyAna paramabhakthikrutha paripUrNAnavaratha nithya*  
+*viSadha thama – ananyaprayOjana – anavadhikAthiSaya priya*  
+*madhanubhavasthvam thathAvidha madhanubhavajanitha – anavadhikASaya*  
+*prIthikAritha – aSEshAvasthOchitha – aSEsha SEshathaikarathirUpa nithya kinkarO bhavishyasi* II
+
+**Word-by-Word meaning
+
+*SarIra*** – body  
+***pAtha*** – fall  
+***samayE*** – time  
+***kEvalam*** – only  
+***madhIyaiva*** – only due to me  
+***dhayayA*** – compassion  
+***athiprabhudhdha**:*– highly enlightened  
+**mAm** – me  
+**Eva** – only  
+**avalOkayan** – to look at continuously  
+***aprachyutha*** – without slipping  
+***pUrva*** – earlier  
+***samskAra*** – ceremonial deeds  
+***manOratha***– wish or desire  
+***jIrNam*** – torn  
+***iva*** – like  
+***vasthram*** – clothing  
+***sukEna*** – with joy  
+***imAm*** – this  
+***prakruthim***– here, it refers to the body which is connected to*prakruthi* (primordial matter)  
+***sthUla*** – the large, physical body  
+***sUkshma*** – the subtle, infinitesimal body  
+***rUpam*** – body  
+***visrujya***– to be disposed of.  
+***thadhAnIm*** – at that time  
+***Eva***– only (itself).  
+***math*** – my  
+***prasAdha*** – grace  
+***labhdha***– to get or attain  
+***math*** – my  
+***charaNa*** – exalted feet  
+***aravindha*** – lotus  
+**y*ugala*** – two  
+***aikAnthika*** – absolute or complete  
+**a*thyanthika*** – endless  
+***parabhakthi***– knowledge onbhagavAn  
+***paragyAna*** – vision of bhagavAn  
+***paramabhakthi***– reaching bhagavAn  
+***krutha*** – obtained  
+***paripUrNa*** – entire  
+***anavaratha*** – incessant  
+***nithya*** – permanent  
+***viSadhathama*** – of highest clarity  
+***ananyaprayOjana***– not mindful of other benefits (as*purushArtham*)  
+***anavadhika*** – without reducing even after taking repeatedly  
+***athiSaya*** – wondrous  
+***priya*** – full of love  
+***math*** – my  
+***anubhava***– experience  
+***janitha*** – born out of  
+***anavadhika*** – without reducing  
+***athiSaya*** – wondrous  
+***prIthi*** – love  
+***kAritha*** – caused  
+***aSesha*** – without leaving anything  
+***avastha*** – situation  
+***uchitha*** – proper  
+***aSEsha*** – without leaving anything  
+***SEshathaikarathirUpa*** – in the form of loving kainkaryam  
+***nithya*** – permanent  
+***kinkarO*** – to be a servitor  
+***bhavishyasi***– you will become
+
+**Explanatory Note:
+
+SarIrapAthasamayE thu kEvalam madhIyaiva dhayayA athiprabhudhdha:** – *SarIra* – body; *pAtha* – fall; *samayE* – time; *kEvalam* – only; *madhIyaiva* – only due to me; *dhayayA* – compassion; *athiprabhudhdha:* – highly enlightened.
+
+bhagavAn says that around the time when the body finally comes to rest (when the soul is about to depart from the body), due to his (bhagavAn’s) grace, the person who surrenders reaches a highly enlightened state. bhagavadh rAmAnuja asks him whether this is happening due to his grace that he had mentioned earlier? (we had seen this in chUrNai 17). bhagavAn says that this is new. And, it does not happen because the person who surrenders has done something in this birth. It is absolutely causeless, due to his grace alone. In fact, one of the prerequisites for bhagavAn’s grace is that we should not have done anything (other than surrendering fully to him). Whether it is having experience of bhagavAn or getting hurdles removed or creating favourable conditions to reach bhagavAn, there is nothing that the jIvAthmA can do; he has only emptiness in him. It is only the grace of bhagavAn that gets him all these.
+
+In the earlier chUrNai also, bhagavAn had granted *gyAna* (knowledge) to SrI rAmAnuja. Here also, he is giving him knowledge to a very high extent (*athiprabhudhdha:*). bhagavAn says that this is something special. What is it? SrI rAmAnuja wants to know…
+
+**mAmEva avalOkayan** – mAm – me; Eva – only; avalOkayan – to look at continuously.
+
+When earlier knowledge was granted, the jIvAthmA was still very much caught in samsAram; on the one hand, he had to look after the needs of the *dhEham* (body), even if minimal, and on the other hand, meditate on bhagavAn. Now, when the soul is about to depart, there is no need to look after the physical needs. The focus now is only bhagavAn. Hence this (*athiprabhdudhdha:*) knowledge is superior. Moreover…
+
+**aprachyutha pUrvasamskAra manOratha:** – *aprachyutha* – without slipping; *pUrva* – earlier; *samskAra* – ceremonial deeds; *manOratha* – wish or desire.
+
+To wish that various ceremonial deeds carried out previously (before the last moments) would not slip away; that they would bear fruit after death. Let us assume that a person, after he performs [*samASrayaNam* (a ceremony in which the person approaches his *AchAryan*(spriritual teacher) and undergoes five different stages of purification](http://ponnadi.blogspot.com/2015/12/simple-guide-to-srivaishnavam-pancha-samskaram.html), one of which is reciting [*dhvayam*](http://ponnadi.blogspot.com/2015/12/rahasya-thrayam.html), when he surrenders to bhagavAn), indulges in materialistic path, unmindful of what the AchAryan had told him to do, carrying out various misdeeds (*apachArams*, that we have seen several times before). Just when he is about to die, he starts wondering “am I going to die? How would bhagavAn be disposed towards me? Which path will I take after death – the *archiraAdhi* path that leads to *mOksha* or the *dhUmAdhi* path that leads to heaven or hell and would bring me to back to earth? Where all will I go next? What will I do?”
+
+This is why bhagavAn reassures him, “don’t worry; only due to my grace”. Instead of feeling despondent at the time of death, as described above, what should I do? bhagavAn says that it is only due to his grace that he was able to approach an *AchAryan*, able to listen to the *AchAryan*‘s good words, able to carryout [*samAsrayaNam*](http://ponnadi.blogspot.com/2015/12/simple-guide-to-srivaishnavam-pancha-samskaram.html),able to get strong and deep belief that bhagavAn would take him one day under him, able to gradually mould himself to reach a stage where he craves to be with bhagavAn continuously. Hence he need not fear about losing all the good deeds done earlier. Not only this……
+
+**jIrNamiva vasthram sukEna imAm prakruthim sthUla sUkshmarUpAm visrujya** – *jIrNam* – torn; *iva* – like; *vasthram* – clothing; *sukEna* – with joy; *imAm* – this; *prakruthim* – here, it refers to the body which is connected to *prakruthi* (primordial matter); *sthUla* – the large, physical body; *sUkshma* – the subtle, infinitesimal body; *rUpam* – body; *visrujya* – to be disposed of.
+
+bhagavAn further says that one should feel happy that one is discarding the *sthUla* (large, physical body) and the sUkshma (the subtle, infinitesimally small) body just as one would feel happy about discarding torn, dirty clothes. He says that the relationship between the body and AthmA (soul) isthe same as that between the body and a torn dirty clothing. With contempt and disdain we discard the torn clothing. Why then should we feel unhappy about discarding this body, asks bhagavAn. Since death occurs due to his mercy, we should get rid of the body with ease. Not only this, further ripening starts taking place, says bhagavAn. How does that happen…..
+
+**thadhAnImEva** – *thadhAnIm* – at that time; *Eva* – only (itself).
+
+Just at the moment that AthmA gets released from the body, various entities get ripened. For example, starting with *parabhakthi*(knowledge about bhagavAn) this matures into *paragyAna* (having vision of bhagavAn) and then on to *paramabhakthi* (attaining bhagavAn). Whether one gets such maturity or not is not going to decide on his attaining *mOksham*. If they are there, bhagavAn enjoys them as a source of enjoyment. If these are not there at the time of separation from body, they are granted by his sheer grace. In the case of a *bhakthi yOgi* (one who attempts to reach bhagavAn through bhakthi), if there is any shortcoming at the last moment, he has to take another birth and continue from where he left. But in the case of a *prapanna*(one who has performed *SaraNAgathi*), due to bhagavAn’s grace, there is no such issue. SrI rAmAnuja wonders whether this is possible….
+
+**math prasAdha labdha** – *math* – my; *prasAdha* – grace; *labhdha* – to get or attain.
+
+Problems would come to one who decides on the path to reach bhagavAn (*karma, gyAna, bhakthi yOga*). But since the *prapanna*has left everything to bhagavAn, he need not get troubled by such problems. bhagavAn ensures that the *prapanna*gets everything due to his grace. There will be no hurdle in reaching mOksham too. bhagavadh rAmAnuja wishes to know what all one would get due to bhagavAn’s grace….
+
+**machcharANaravindhayugalaikAnthikAthyanthika parabhakthi paragyAna paramabhakthi** – *math* – my; *charaNa* – exalted feet; *aravindha* – lotus; y*ugala* – two; *aikAnthika* – absolute or complete; a*thyanthika* – endless;*parabhakthi* – knowledge on bhagavAn; *paragyAna* – vision of bhagavAn; *paramabhakthi* – reaching bhagavAn.
+
+Due to bhagavAn‘s grace, he would get complete, endless knowledge on bhagavAn’s exalted feet (here the term ‘feet’ is indicative of his entire *thirumEni*, his exalted form) and would gradually get his *dharSan* (vision of bhagavAn) and would ultimately attain bhagavAn.
+
+**kruthaparipUrNAnavaratha nithya viSadhathama ananyaprayOjana anavadhikAthiSaya priya madhanubhava** – *krutha* – obtained; *paripUrNa* – entire; *anavaratha* – incessant; *nithya* – permanent; *viSadhathama* – of highest clarity; *ananyaprayOjana* – not mindful of other benefits (as *purushArtham*); *anavadhika* – without reducing even after taking repeatedly; *athiSaya* – wondrous; *priya* – full of love; *math* – my; *anubhava* – experience.
+
+bhagavAn grants SrI rAmAnuja his experience. How is this experience? It is obtained from parabhakthi, paragyAna, paramabhakthi; it is complete; it is endless. viz without any break; it is permanent and is absolutely clear; it does not look at other benefits; it will never reduce even if SrI rAmAnuja goes on enjoying that experience; it is wondrous, i.e. of a very high stature; and, it is full of love.
+
+**janitha anavadhikAthiSaya prIthikAritha aSEshAvasthOchitha aSEsha SEshathaikarathirUpa nithya kinkarO bhavishyasi** – *janitha* – born out of; *anavadhika* – without reducing; *athiSaya* – wondrous; *prIthi* – love; *kAritha* – caused; *aSesha* – without leaving anything; *avastha* – situation; *uchitha* – proper; *aSEsha* – without leaving anything; *SEshathaikarathirUpa* – in the form of loving kainkaryam; *nithya* – permanent; *kinkarO* – to be a servitor; *bhavishyasi* – you will become.
+
+Carrying on from the previous verse, bhagavAn says that the prIthi (love) that he \[SrI rAmAnuja\] had got from his experience would propel him towards carrying out service that will be beyond abundance, of a very high order, full of love, leaving out nothing, in all situations, and that he (SrI rAmAnuja) will become a truly great servitor to bhagavAn. Thus*parabhakthi, paragyAna, paramabhakthi*will lead to getting *anubhavam* (experience) of bhagavAn. This experience will result in prIthi (unlimited love for bhagavAn) which will ultimately lead to permanent *kainkaryam* (service) at his exalted feet. This kainkaryam is given in a wondrous place from which no one ever returns (SrIvaikuNtam).
+
+Thus far, whatever bhagavadh rAmAnuja had asked of bhagavAn, has been granted to him. What does he want next?
+
+Let us explore that in the next chUrNai.
+</details>
+</details>
+
 <details><summary>मूलम्</summary>
 
 तथाविध मदनुभवजनित अनवधिकातिशय प्रीतिकारित अशेषावस्थोचित अशेषशेषतैकरतिरूप नित्यकिङ्करो भविष्यसि । २१ ॥  
@@ -1351,6 +1837,142 @@ Therefore, you may rest free of doubt or fear in the matter of obtaining true kn
 
 Thus ends the translation of the original text ot the Saranaagati Gadya.
 
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः (en)</summary>
+
+Full Series
+
+21st chUrNai:
+
+*mA thE bhUdhathra samSaya:* II
+
+**Word-by-Word meaning
+
+*mA*** – no  
+***thE*** – to you  
+***bhUth*** – to be  
+***athra*** – here  
+***samSaya**:* – doubt  
+***anrutham*** – false  
+***na*** – no  
+***uktham*** – said  
+***pUrvam*** – past  
+***mE*** – by me  
+***na*** – no  
+***cha*** – also  
+***vakshyE*** – future  
+***kadhAchana***– ever  
+***rAma**:* – SrI rAma  
+***dhvi*** – two  
+***na*** – no  
+***abhibhAshathE***– utter  
+***sakruth*** – once  
+***Eva*** – only  
+***prapannAya*** – surrender to me  
+***thavAsmi*** – I belong to you  
+***cha*** – also  
+***yAchathE*** – beg or solicit  
+***abhayam*** – without fear  
+***sarva*** – all  
+***bhUthebhyO*** – from living beings  
+***dhadhAmi*** – I give  
+***Ethath*** – this  
+***vratham*** – vow  
+***mama***– my  
+***sarva*** – all  
+***dharmAn*** – dharmams (paths)  
+***parithyajya*** – giving up fully  
+***mAm*** – me  
+***Ekam*** – only  
+***SaraNam*** – surrender  
+***vraja*** – hold onto  
+***aham*** – I  
+***thvA*** – you  
+***sarva*** – all  
+***papEbhya:*** – sins  
+***mOkshaishyAmi*** – shall liberate from  
+***mA*** – no  
+***Sucha***– feel sad  
+**ithi** – this  
+**mayA** – by me  
+**Eva** – only  
+**hi** – surely  
+**uktham** – said  
+***atha*** – hence;  
+***thvam*** – you  
+***thava*** – your  
+***thathvatha:*** – truly  
+***math*** – my  
+***gyAna*** – knowledge  
+***dharSana*** – vision  
+***prApthishu*** – attain  
+***nissamSaya*:** – without any doubt  
+***sukhamAsva***– be happy
+
+**Explanatory Notes:
+
+mA thE bhUdhathra samSaya:** – *mA* – no; *thE* – to you; *bhUth* – to be; *athra* – here; *samSaya:* – doubt.
+
+bhagavAn tells SrI rAmAnuja not to have any doubts at this stage. But why is he saying this when SrI rAmAnuja has not uttered a word? Sri rAmAnuja thinks over whatever has happened so far. He feels that what he has done (surrendering to bhagavAn) is a very small effort. The fruit of this labour, i.e. the benefit accrued out of this is very huge (getting mOksham, SrIvaikuNtam). And, the hurdles in getting there are monstrous (all the ills in samsAram, our world). In this world, even to get a small benefit, one has to put in lot of efforts. Hence, would such an exalted benefit come to me for such a small effort, wonders SrI rAmAnuja. He doesn’t say this, but only thinks. And, is that not enough for *sarvagyan* (omniscient) to respond? bhagavAn says that he could expect this from someone who has tried to attain mOksham with his own efforts through *upAyAntharams*, the other paths (*karma, gyAna, bhakthi yOga)*. But SrI rAmAnuja has given up everything else and surrendered to bhagavAn himself. Why then should he have this doubt? There is no need, says bhagavAn. The basic feature to be noticed here is that the effort that we think we have put in (in surrendering to bhagavAn) is not really our effort, but his mercy.
+
+Let us now move on to the 22nd chUrNai:
+
+*anrutham nOktha pUrvam mE na cha vakshyE kadhAchana* I  
+*rAmO dhvir nAbhibhAshathE*,  
+*sakrudhEva prapannAya thavAsmIthi cha yAchathE* I  
+*abhayam sarva bhUthEbhyO dhadhamyEthadh vratham mama* II  
+*sarva dharmAn parithyajya mAmEkam SaraNam vraja* I  
+*aham thvA sarva pApEbhyO mOkshayishyAmi mA Sucha:* II  
+*ithi mayaiva hyuktham* II
+
+**Explanatory Notes:**
+
+There are three sentences, spoken by three different persons – the first is by namperumAL, the 2nd by SrI rAma and the 3rd by krishNa. In our sampradhAyam, namperumAL is considered to be SrI rAma and periya perumAL is krishNa.
+
+**anrutham nOktham pUrvam mE na cha vakshyE kadhAchana:** – *anrutham* – false; *na* – no; *uktham* – said; *pUrvam* – past; *mE* – by me; *na* – no; *cha* – also; *vakshyE* – future; *kadhAchana* – ever.
+
+namperumAL says that there has been no falsehood in whatever he has spoken in the past. It is not that it is due to some destiny. He doesn’t have even the smell of falsehood anywhere near him. When there is no connection at all with falsehood, how can he be expected to speak falsehood in future? That is also impossible (one may wonder whether he is presently speaking falsehood since he has ruled out falsehood both in the past and in the future; but then present is future when one is in the time-frame of past and it is past when one is in the frame of future; hence if past and future are mentioned, it goes without saying that present is also included in these two). But SrI rAmAnuja still wonders that thiruppANAzhwAr had spoken of periya perumAL as krishNa…..And, krishNa has uttered falsehood many times, even ANdAL has said so in nAchchiyAr thirumozhi (143 verses sung by ANdAL)….
+
+**rAmO dhvir nAbhibhAshathE –** *rAma:* – SrI rAma; *dhvi* – two; *na* – no; *abhibhAshathE* – utter.
+
+This was uttered by SrI rAma himself amidst the merciful rushis (seers or ascetics) in dhaNadAraNyam (a forest area in present day madhya pradhESam). namperumAL says that he is the representative of SrI rAma and hence he will not say two things. SrI rAma had steadfastly held on to this (not speaking two words) throughout his *avathAram* (incarnation). SrI rAmAnuja now wonders as to where he had said as SrI rAma which did not require repetition. namperumAL says
+
+**sakrudhEva prapannAya thavAsmIthi cha yAchathE  
+abhayam sarva bhUthEbhyO dhadhamyEthadh vratham mama**– *sakruth* – once; *Eva* – only; *prapannAya*– surrender to me; *thavAsmi* – I belong to you; *cha* – also; *yAchathE* – beg or solicit; *abhayam* – without fear; *sarva* – all; *bhUthebhyO*– from living beings ;*dhadhAmi* – I give; *Ethath* – this; *vratham* – vow; *mama* – my.
+
+SrI rAma says in SrI rAmAyaNam when vibhIshaNa comes to surrender to him at thiruppullANi shore (sEthukkarai) that it is his vow to grant fearlessness from all living beings to a person who has surrendered to him once and who wholeheartedly feels that he (the person) belongs to him (SrI rAma). Now SrI rAmAnuja further wonders whether this is what he (namperumAL) said? namperumAL says that even as the next incarnation to SrI rAma, as krishNa he had said similarly. What is it that you had said as krishNa, wonders SrI rAmAnuja……
+
+**sarva dharmAn parithyajya mAmEkam SaraNam vraja  
+aham thvA sarva pApEbhyO mOkshayishyAmi mA Sucha:**– *sarva* – all; *dharmAn* – dharmams (paths); *parithyajya* – giving up fully; *mAm* – me; *Ekam* – only; *SaraNam* – surrender; *vraja* – hold onto; *aham* – I; *thvA* – you; *sarva* – all; *papEbhya:* – sins; *mOkshaishyAmi* – shall liberate from; *mA* – no; *Sucha* – feel sad.
+
+As charioteer for arjun, krishNa had said this *charama SlOkam* (ultimate verse) in the battlefield of kurukshEthra as part of bhagavadh gIthA. He had told arjun to leave all the other paths and hold on to him as the only path and that he would liberate him from all his sins and that he need not feel sad. Thus, namperumAL quotes from both *rAmAvathAram* and *krishNAvathAram*, the two *charama SlOkams*. Still doubt lingers in Sri rAmAnuja’s mind as the two avathArams are different (in rAmAvathAram, he spoke only truths; in krishNAvathAram, he had spoken lies too) and would they not cancel each other? bhagavAn says that whether it was truth or lie that he spoke, he did so for his followers who surrendered to him and so long as they hold on to him, he will not let them down. And he further says…
+
+**ithi mayaiva hyuktham** – ithi – this; mayA – by me; Eva – only; hi – surely; uktham – said.
+
+namperumAL further assures that it was said only by him, whether it was said in *vEdhas* (scriptures) or by *vaidhikas* (those who follow scriptures). Since he is the one to whom his devotees surrender, his word is always correct.
+
+Let us now move on to the next, and last chUrNai in this gadhyam, the 23rd:
+
+*athasthvam thava thathvathO magyAna dharSana prApthishu*  
+*nissamSayas sukhamAsva* II
+
+**Explanatory Notes:
+
+athasthvam thava thathvathO magyAna dharSana prApthishu  
+nissamSayas sukhamAsva**– *atha* – hence; *thvam* – you; *thava* – your; *thathvatha:* – truly; *math* – my; *gyAna* – knowledge; *dharSana* – vision; *prApthishu* – attain; *nissamSaya*: – without any doubt; *sukhamAsva* – be happy.
+
+bhagavAn tells SrI rAmAnuja that a person such as SrI rAmAnuja who had surrendered himself fully to bhagavAn, will get full knowledge about him, have his *dharSan* (vision of bhagavAn) and will ultimately reach him (this is *parabhakthi, paragyAna, paramabhakthi* as we have seen several times). He assures him that this will happen and that he need not have any doubt about this and blesses him to remain happily for ever.
+
+With this we complete SaraNagathi gadhyam.
+
+*periya pirAttiyAr samEdha namperumAL thiruvadigaLE SaraNam*  
+*bhagavadh rAmAnujar thiruvadigaLE SaraNam*  
+*periyavAchchAn piLLai thiruvadigaLE SaraNam*  
+*jIyar thiruvadigaLE SaraNam*
+</details>
 </details>
 
 <details><summary>मूलम्</summary>

@@ -2,7 +2,6 @@
 title = "३ ईषत्-त्वत्-करुणा"
 
 +++
-
 <details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>वेङ्कटनाथः</summary>
@@ -21,6 +20,24 @@ title = "३ ईषत्-त्वत्-करुणा"
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः (en)</summary>
+
+The three worlds are protected by the nectar that is the mercy showering glance of your eyes. The same realm which was in total destruction due to the lack of your glance is now seen in variegated forms \[due to the merciful glance\]. All the best results such as worldly pleasures, pure self-enjoyment and serving bhagavAn eternally are acquired by men not without the mercy of pirAtti who is the divine consort of puNdarikAksha (lotus eyed Lord).
+</details>
+
+<details><summary>तोताद्रि-सारथिः (हि)</summary>
+
+आपकीदयामयी दृष्टी जो मधु हैं तीनों लोकोंकी रक्षक है। आपकी दृष्टिहीन काल में विनाशित लोक भी अब आपकी करुणा पूर्ण दृष्टी से विभिन्न रूप में प्रकट आ रही हैं। सांसारिक आनंद तथा भगवान के प्रति निरंतर सेवा भगवान पुण्डरीकाक्ष के दिव्य महिषि के कृपा के बिना प्राप्त नहीं होंगे।
+</details>
+
+<details><summary>तोताद्रि-सारथिः (ता)</summary>
+
+इन्द मूवुलगुम् कॊञ्जम् करुणैयुडऩ् कूडिय उऩ् पार्वै ऎऩ्ऩुम् अम्रुदत्तिऩुडैय नऩैप्पदाल् इरट्चिक्कप् पडुगिऱदु। अदु किडैक्काददाल् मुऩ्बु अऴिन्ददु इप्पोदु पलवगैयागत् तोऱ्ऱमळिक्किऱदु ऐहिगम्, कैवल्यम्, परमबदम्, ऎऩ्गिऱ मूवगैयाऩ सुगङ्गळुम् मऩिदर्गळुक्कुत् तामरैक् कण्णऩुडैय तिरुवुळ्ळत्तुक्कु इऩियवळाऩ उऩ् तिरुवरुळल्लदु मेऩ्मै ऒरुबोदुम् ऎदिर् पार्क्कप् पडुवदिल्लैयऩ्ऱो।
+</details>
+</details>
 
 <details><summary>मूलम्</summary>
 

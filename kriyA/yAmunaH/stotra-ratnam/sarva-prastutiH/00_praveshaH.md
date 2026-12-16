@@ -1,6 +1,7 @@
 +++
 title = "०० प्रवेशः"
 +++
+
 <details open><summary>विश्वास-प्रस्तुतिः - कर्तृ-प्रशस्तिः</summary>
 
 **स्वादयन्न्** इह सर्वेषां  
@@ -20,6 +21,120 @@ title = "०० प्रवेशः"
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः (en)</summary>
+
+Full Series
+
+ALavandhAr – kAttumannAr kOyil
+
+*svAdhayanniha sarvEshAm thrayyanthArtham sudhurgraham \|*  
+*sthOthra yAmAsa yOgIndhra: tham vandhE yAmunAhvayam \|\|*
+
+I worship that ALavandhAr who is the best among the yOgis who revealed the vEdhAntha principles which are difficult to comprehend, in sthOthram (SlOkams of praise) format to be understood easily by all.
+
+*namO namO yAmunAya yAmunAya namO nama: \|*  
+*namO namO yAmunAya yAmunAya namO nama: \|\|*
+
+I worship ALavandhAr again and again. I cannot stop paying obeisances to him.
+</details>
+
+
+<details><summary>तोताद्रि-सारथिः (en सरलम्)</summary>
+
+Full Series
+
+ALavandhAr – kAttumannAr kOyil
+
+*svAdhayanniha sarvEshAm thrayyanthArtham sudhurgraham \|*  
+*sthOthra yAmAsa yOgIndhra: tham vandhE yAmunAhvayam \|\|*
+
+I worship that ALavandhAr who is the best among the yOgis who revealed the vEdhAntha principles which are difficult to comprehend, in sthOthram (SlOkams of praise) format to be understood easily by all.
+
+*namO namO yAmunAya yAmunAya namO nama: \|*  
+*namO namO yAmunAya yAmunAya namO nama: \|\|*
+
+I worship ALavandhAr again and again. I cannot stop paying obeisances to him.
+</details>
+
+
+<details><summary>तोताद्रि-सारथिः (हि)</summary>
+
+श्री- श्रीमते शठकोपाय नमः श्रीमते रामानुजाय नमः श्रीमद्वरवरमुनये नमः
+
+पूरी श्रृंखला
+
+**तनियन्  
+*स्वादयन्निह सर्वेषां त्रय्यंतार्थं सुदुर्ग्रहम ।  
+स्तोत्रयामास योगीन्द्र- तं वन्दे यामुनाह्वयम् ॥**  * मैं उन श्री आळवन्दार् स्वामीजी के चरणों में नमन करता हूँ, जो योगियों में उत्तम हैं, जिन्होंने वेदान्त के अत्यंत कठिन सिद्धांतों को जन सामान्य के समझने योग्य स्तोत्र प्रारूप में प्रस्तुत किया है।
+
+*नमो नमो यामुनाय यामुनाय नमो नमः ।  
+नमो नमो यामुनाय यामुनाय नमो नमः ॥*  
+मैं श्री आळवन्दार् स्वामीजी के चरणों में बारंबार नमन करता हूँ। मैं उनके चरणों में नमस्कार करने से रुक नहीं सकता।
+
+अगले भाग में हम अवतारिका देखेंगे।
+</details>
+
+
+<details><summary>तोताद्रि-सारथिः (ता)</summary>
+
+श्री: श्रीमदे सडगोबाय नम: श्रीमदे रामानुजाय नम: श्रीमत् वरवरमुनये नम:
+
+स्तोत्र रत्ऩम् – ऎळिय विळक्कवुरै
+
+आळवन्दार् – काट्टु मऩ्ऩार् कोयिल्
+
+*स्वादयन्निह सर्वेषाम् त्रय्यन्दार्त्तम् सुदुर्क्रहम् \|  
+स्तोत्र यामास योगीन्द्र: तम् वन्दे यामुनाह्वयम् \|\|*
+
+योगिगळुक्कुळ् सिऱन्दवरुम्, पुरिन्दु कॊळ्ळ अरिदाऩ वेदान्द अर्त्तङ्गळै ऎल्लोरुम् पुरिन्दु कॊळ्ळुम्बडि स्तोत्रङ्गळाग अरुळिच्चॆय्दवरुमाऩ आळवन्दारै वणङ्गुगिऱेऩ्।
+
+*नमो नमो यामुनाय यामुनाय नमो नम: \|  
+नमो नमो यामुनाय यामुनाय नमो नम: \|\|*
+
+आळवन्दारै मीण्डुम् मीण्डुम् वणङ्गुगिऱेऩ्। ऎऩ्ऩाल् अवरै वणङ्गुवदै निऱुत्त मुडियविल्लै।
+
+आदारम् –
+</details>
+
+
+<details><summary>तोताद्रि-सारथिः (कन्नड)</summary>
+
+*श्री- श्रीमते शठकोपाय नम- श्रीमते रामानुजाय नम- श्रीमद् वरवरमुनये नम-*
+
+स्तोत्र रत्न
+
+***स्वादयन्निह सर्वेषाम् त्रय्यन्तार्तम् सुदुर्ग्रहम् ।  
+स्तोत्र यामास योगीन्द्रः तम् वन्दे यामुनाह्वयम् ॥*
+
+*नमो नमो यामुनाय यामुनाय नमो नमः ।  
+नमो नमो यामुनाय यामुनाय नमो नमः ॥***
+</details>
+
+
+<details><summary>तोताद्रि-सारथिः (तेलुगु)</summary>
+
+श्रीः श्रीमते शठकोपाय नमः श्रीमते रामानुजाय नमः श्रीमत् वरवरमुनये नमः
+
+स्तोत्र रत्नमु
+
+आळवंदार्लु – काट्टुमन्नार् कोयिल्
+
+ई ग्रंथं तनियन्ल गुरिंचि तॆलुसुकुंदां.
+
+*स्वादयन्निह सर्वेषां त्रय्यंतार्थं सुदुर्ग्रहं ।*  
+*स्तोत्रयामास योगींद्रः तं वंदे यामुनाह्वयं ॥*
+
+ग्राह्यमुनकु दुर्गमैन वेदांत रहस्यमुलनु सुलभमुगा ग्राह्यमगुनट्लु तम स्तोत्ररत्नमुन विशदीकरिंचिन, योगुललो श्रेष्ठुलैन यामुनाचार्युलकु वंदनं.
+
+*यत् पदां भोरुह ध्यान विध्वस्ताशेषकल्मषः ।*  
+*वस्तुतामुपयातोऽहं यामुनेयं नमामितं ॥*
+
+ऎवरि दिव्य कृपतो ना कल्मषमुलन्नी नाशनमु चॆंदिनवो, ऒक वस्तुवुगा गुर्तिंचबड्डानो, पूर्वमु असत् (अचेतनमु) गा उंडि यामुनाचार्युल तिरुवडि ध्यानमुतो प्रस्तुतं सत् (आत्म / चेतनमु) गा भाविस्तुन्नानो आ श्री यामुनाचार्युलनकु नमस्करिस्तुन्नानु.
+</details>
+</details>
 
 <details><summary>मूलम् - कर्तृ-प्रशस्तिः</summary>
 

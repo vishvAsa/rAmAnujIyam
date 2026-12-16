@@ -1,6 +1,7 @@
 +++
 title = "४६-६५ नमः"
 +++
+
 <details><summary>सर्वा अवतारिकाः</summary>
 
 <details><summary>वेङ्कतनाथार्यः - सङ्गतिः</summary>
@@ -48,6 +49,111 @@ What is begun in Sloka 32 is concluded in Sloka 46 with the word "bhavantam" (Mo
 Yamuna uses also the word "sanathajivitah". He has become an orphan, essentially due to the lack of grace of the Lord. This orphanship can be cured only by the will of the Lord to shower His Grace on the hapless devotee.
 
 The concluding words "bhavantam praharshayishyami" needs a special comment. Translated literally this means, "when will I make you happy?" (and not when will you make me happy). Where is the question of the devotee making the Lord happy? Is it happiness for the beseecher or the One who blesses when the devotee attains the Lord? Sampradaya tells us that the reclamation of the jiva gives greater happiness to the Lord as it is a gain for the Svami. The pleasure or happiness which the Lord derives from such reclamation makes the jiva also happy, but the source of such happiness is the Lord.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः (en)</summary>
+
+Full Series
+
+**Introduction**
+
+ALavandhAr says – When will I give up attachment to worldly aspects and engage in kainkaryam for your pleasure to fulfil the purpose of my existence, unto your highness who is complete in the previously explained svarUpam (nature), rUpa (form), guNa (qualities) and vibhUthi (wealth, opulence, control) \[explained in from 32nd SlOkam to the previous SlOkam\]?
+
+*bhavanthamEvAnucharan nirantharam*  
+*praSAntha niSSEsha manOrathAnthara: \|*  
+*kadhA’hamaikAnthika nithya kinkara:*  
+*praharshayishyAmi sanAthajIvitha: \|\|*
+
+**Word by word meaning**
+
+bhavantham Eva – you only  
+nirantharam – continuously  
+anucharan – following  
+praSAntha niSSEsha manOrathAnthra: – being relieved from all other attachments with the trace  
+aikAnthika nithya kinkara: – having eternal kainkaryam  
+sanAtha jIvitha: – living with a purpose  
+kadhA aham praharshayishyAmi – when I will please you only?
+
+**Simple Translation**
+
+Being relieved from all other attachments with the trace and continuously following you only, when will I please you only by having eternal kainkaryam \[to you\] and by living with a purpose?
+
+**vyAkyAnam (Commentary)**
+
+- *bhavantham* – Your highness who is complete in svarUpa, rUpa, guNa and vibhava. The completeness that is explained in thiruvAimozhi 7.10.1 “*inbam payakka … ALginRa engaL pirAn*” (our lord who is comfortably situated along with his divine consorts and rules over everything), is highlighted here.
+- *Eva* – As said in thiruvAimozhi 2.9.4 “*thanakkEyAga*” (exclusively for emperumAn), whatever my favourable acts are, let them be fully for your pleasure only.
+- *anucharan* – Following emperumAn as said in parama samhithA “*yEna yEna dhAthA gachchathi*” (wherever the lord goes, the servitor follows), thaiththirIya bhrugu valli 10.5 “*Etham Anandhamayam AthmAnam upasangramya \| imAn lOkAn kAmAnnI kAmarUpyanusancharan \|*” (Approaching the blissful bhagavAn, assuming the desired forms, following the lord in his desires and worlds, AthmA is singing the sAma gAnam), and SrI rAmAyaNam ayOdhyA kANdam 31.22 “*kurushva mAmanucharam*” (bless me to travel along with you).
+- *nirantharam* – without any break.
+- *praSAntha* … – As said in thiruppAvai 29 “*maRRai nam kAmangaL mARRu*” (change my desires in other matters), eliminating all the desires with their traces in matters other than your highness.
+- *kadhA* – As said in thiruvAimozhi 3.6.10 “*enRu kol kaNgaL kANbadhu*” (when will the eyes see?) and thiruvAimozhi 3.2.1 “*ennAL yAn unnai ini vandhu kUduvan*” (When will I come and unite with you?), you have to tell the boundary of the time \[when I will reach you and serve you\].
+- *aham* – I who only have ruchi (taste) \[for this service\] but have no means to achieve it.
+- *aikAnthika nithya kinkara:* – Having a particular specific service which is eternal, as my identity.
+- *praharshayishAmi* – I will bring him great joy \[in this manner\]. The prApya (goal) for a chEthana is the joy which occurs in emperumAn on receiving his service.
+</details>
+
+
+<details><summary>तोताद्रि-सारथिः (en सरलम्)</summary>
+
+**SlOkam 46** – ALavandhAr says – When will I give up attachment to worldly aspects and engage in kainkaryam for your pleasure to fulfil the purpose of my existence, unto your highness who is complete in the previously explained svarUpam (nature), rUpam (form), guNam (qualities) and vibhUthi (wealth, opulence, control) \[explained from 32nd SlOkam to the previous SlOkam\]?
+
+*bhavanthamEvAnucharan nirantharam  
+praSAntha niSSEsha manOrathAnthara: \|  
+kadhA’hamaikAnthika nithya kinkara:  
+praharshayishyAmi sanAthajIvitha: \|\|*
+
+Being relieved from all other attachments with their traces and continuously following you only, when will I please you only by having eternal kainkaryam \[to you\] and by living with a purpose?
+</details>
+
+
+<details><summary>तोताद्रि-सारथिः (हि)</summary>
+
+**श्लोक 46** – आळवन्दार् कहते हैं, “मैं कब इन सांसारिक विषयों में आसक्ति को छोड़कर, आपके खुशी के लिए आपका कैंङ्कर्य करके, मेरे जीवन की उद्देश्य का पालन करूँगा, आपके महामहिम के प्रति, जो पहले बताये गए स्वरूप (स्वभाव), रूप, गुण और विभूति (संपत्ति, ऐश्वर्य, शासन) से पूर्ण हैं \[३२ श्लोक से लेकर पिछले श्लोक तक समझाये गये\]?
+
+*भवन्तमेवानुचरन् निरन्तरं  
+प्रशान्त निश्शेषमनोरथान्तर- ।  
+कदाऽहमैकान्तिक नित्यकिङ्कर-  
+प्रहर्षयिष्यामि सनाथ जीवित- ॥*
+
+अपने सारे अवशेष सहित बंधन से विमुक्त होकर और केवल आपका निरंतर अनुसरण करते हुए, \[आपके\] नित्य कैंङ्कर्य में होकर और इसी उद्देश्य से जीकर, मैं कब आपको प्रसन्न कर सकता हूँ?
+</details>
+
+
+<details><summary>तोताद्रि-सारथिः (ता)</summary>
+
+**श्लोगम् ४६** –आळवन्दार् “ऎप्पॊऴुदु उलग विषयङ्गळिल् आसैयैविट्टु तेवरीरुडैय आऩन्दुक्कागवुम् ऎऩ्ऩुडैय इरुप्पिऩ् पयऩागवुम्, मुऩ्बु सॊऩ्ऩ स्वरूबम्, रूबम्, कुणम्, विबूदि आगियवैगळिल् पूर्त्तियै उडैय तेवरीरुक्कुक् कैङ्गर्यम् सॆय्वेऩ्?” ऎऩ्ऱु केट्किऱार्।
+
+*पवन्द मेवानुसरन् निरन्दरम्*  
+*प्रशान्द निश्शेष मनोरदान्दर: \|*  
+*कदा’हम् ऐगान्दिग नित्य किङ्गर:*  
+*प्रहर्षयिष्यामि सनादजीविद: \|\|*
+
+मऱ्ऱ ऎल्ला विषयङ्गळिलुमिरुक्कुम् आसैयै अडियोडु विट्टु उऩ्ऩैये तॊडरुम्बडि इरुन्दु, ऎप्पॊऴुदुम् उऩक्कु नित्य कैङ्गर्यम् सॆय्दु उऩक्कु आऩन्दत्तैक् कॊडुत्तु ऎऩ् वाऴ्गैक्कुम् ऒरु पयऩैप् पॆऱुवेऩ्?
+</details>
+
+
+<details><summary>तोताद्रि-सारथिः (कन्नड)</summary>
+
+***श्लोक-46*** – आळवंदार् ऎंदु नानु लौकिक विषयगळल्लि संगवन्नु बिट्टु हिंदॆ (श्लोक 32यरिंद) हॆळल्पट्ट स्वरूप, रूप, गुण विभूतियुक्तराद निमगॆ आनंदिसुवंतॆ नन्न अरुविकॆगॆ सार्तकतॆयन्नु तरुवंतॆ कैंकर्यवन्नु माडुवॆ ?  
+***भवंतमेवानुचरन् निरंतरं  
+प्रशान्त निश्शेष मनोरतान्तरः ।  
+कदा£हमैकान्तिक नित्य किन्करः  
+प्रहर्शयिश्यामि सनातजीवितः ॥***
+</details>
+
+
+<details><summary>तोताद्रि-सारथिः (तेलुगु)</summary>
+
+श्लोकमु 46 –ई श्लोकमुलो – नेनॆप्पुडु ई लौकिकांशालपै आसक्तिनि वदुलुकॊनिना जन्मसाफल्यंगा उद्देश्यमुतो, क्रिंदट श्लोकमुललो विवरिंचिन रूप, गुण, विभव गुणमुललो संपूर्णुडवैन नी प्रीति कॊरकै नी कैंकर्यमुलो ऎप्पुडु पाल्गॊंटानो अनि आळवंदार्लु भगवानुडि चिंतनचेस्तुन्नारु.
+
+भवंत मेवानुचरन् निरंतरं  
+प्रशांत निश्शेष मनोरथांतरः।  
+कधाऽहमैकांतिक नित्यकिंकरः  
+प्रहर्षयिष्यामि सनाथ जीवितः॥
+
+आनवालु लेकुंडा अन्नि बंधमुल नुंडि विमुक्ति पॊंदि निन्ने अनुसरिस्तू, निन्नॆप्पुडु नित्य कैंकर्यमुतो मॆप्पिस्तानो?
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -114,6 +220,120 @@ In the previous sloka, Alavandar has said "when will I be able to make you happy
 Alavandar says that he does not have the above feelings. Why should he have them in the first instance? He should have them because the Lord cannot have any desire or wish for service from such a person like him, when the nitya suris like Adisesha, Garuda and Vishvaksena are constantly attending on Him. Such a thought of an ineligible person wanting to serve the Lord will not cross the mind of people like Brahma, Siva, Sanaka and other sages. He says that for this reason, he needs to be condemned.
 
 The pitiable condition of the aspirant does not admit of delay. To express his overwhelming eagerness and anxiety to attain the Lord, the hymnologist is indulging in self-deprecation. Actually, Sri Yamuna equals the Nityasuris in his eligible qualities. This line is really intended for the vast number of persons who are ineligible and are seeking to attain the Lord. This is most relevant for all of them, of largely ineligible qualities, who are seeking the Lord, of exemplary qualities.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः (en)</summary>
+
+Full Series
+
+**Introduction**
+
+In this SlOkam, ALavandhAr looks at the attainable ISvara‘s distinguished nature, and his own previous state, and thinks “How can I, a samsAri (worldly person) desire for the kainkaryam which is too far for the minds of brahmA, rudhra et al and is desired by nithyasUris who are untouched by material aspects? How can royal food become touched by poison!” and condemns himself as done by nammAzhwAr in “*vazhavEzhulgu*“.
+
+*dhigaSuchimavinItham nirdhayam mAmalajjam*  
+*paramapurusha! yO’ham yOgivaryAgragaNyai: \|*  
+*vidhiSivasankAdhyair dhyAthumathyanthadhUram*  
+*thava parijanabhAvam kAmayE kAmavruththa: \|\|*
+
+**Word by word meaning**
+
+paramapurusha – Oh purushOththama (supreme lord)!  
+kAma vruththa: ya: aham – me who is popularly known to act according to (my own) whims and fancies  
+yOgivarya agragaNyai: – those who are considered as foremost among the best yOgis  
+vidhi Siva sanaka Adhyai: – brahmA, Siva, sanaka et al  
+dhyAthum – even to think  
+athyantha dhUram – being very far  
+thava parijana bhAvam – service to you  
+kAmayE – desiring  
+aSuchim – impure  
+avinItham – not reformed (by an AchArya)  
+nirdhayam – merciless  
+alajjam – shameless  
+(tham) mAm dhik – I should condemn such me
+
+**Simple Translation**
+
+Oh purushOththama! I who is popularly known to act according to (my own) whims and fancies, should condemn myself who is impure, not reformed, merciless and shamless yet desiring for service to you which is very far to even think for those brahmA, Siva, sanaka et al who are considered as foremost among the best yOgis.
+
+**vyAkyAnam (Commentary)**
+
+- *aSuchim* – Me who is connected to the material body since time immemorial. nithyaSudhdha (those who are eternally pure) are those who have had no connection with material body ever.
+- *avinItham* – Since I have not done any service towards an AchArya who will help me realize that this body is the cause for impurity, I am not reformed.
+- *nirdhayam* – Like nectar is countered with poison, me who ignored the distinguished bhagavath vishayam (matters relating to bhagavAn) and tried to counter it.
+- *alajjam* – Shameless me for not even knowing that it is laughable for me to trying to approach bhagavAn like a bawd (woman incharge of brothel) tries to engage with the emperor.
+- *mAm dhik* – ALavandhAr is condemning himself for having these inauspicious qualities.
+- *paramapurusha* – Oh supreme lord of all!
+- *yO’ham* – Me who is best known as the worst of fallen persons.
+- *yOgi varya* … – brahmA, Siva et al who are the foremost among the best yOgis, sanaka et al who are brahma bhAva nishta (fully focussed on emperumAn) – even for these, that which is too far to even think about.
+- *thava parijana bhAvam* – The kainkaryAmrutham (nectar of performing service) to your highness who is the lord of all and most enjoyable; I desired for that which is performed by the nithyasUris (eternally free souls) who sustain themselves by their attachment to bhagavAn and who are distinguished themselves.
+- *kAmayE* – Did I stop with just having the attachment? I am at a state where I cannot bear myself anymore without it. I called out saying “*kadhA nu sAkshAthkaravANi*” and “*kadhA praharshayishyAmi*“.
+- *kAma vruththa:* – Me who did whatever I desired like a person attached to sensual pleasures will do anything without checking if it can be done or not. Desire will not see one’s nature \[I am also doing this without knowing my own nature\].
+</details>
+
+
+<details><summary>तोताद्रि-सारथिः (en सरलम्)</summary>
+
+**SlOkam 47** – In this SlOkam, ALavandhAr looks at the attainable ISvara‘s distinguished nature, and his own previous state, and thinks “How can I, a samsAri (worldly person) desire for the kainkaryam which is too far for the minds of brahmA, rudhra et al and is desired by nithyasUris who are untouched by material aspects? How can royal food become contaminated by poison!” and condemns himself as done by nammAzhwAr in “*vazhavEzhulgu*“.
+
+*dhigaSuchimavinItham nirdhayam mAmalajjam  
+paramapurusha! yO’ham yOgivaryAgragaNyai: \|  
+vidhiSivasankAdhyair dhyAthumathyanthadhUram  
+thava parijanabhAvam kAmayE kAmavruththa: \|\|*
+
+Oh purushOththama! I who am famously known to act according to (my own) whims and fancies, should condemn myself, being impure, not reformed, merciless and shamless, yet desiring for service to you which is unattainable to even think for those brahmA, Siva, sanaka et al who are considered as foremost among the best yOgis.
+</details>
+
+
+<details><summary>तोताद्रि-सारथिः (हि)</summary>
+
+**श्लोक 47** – इस श्लोक में, आळवन्दार् प्राप्य ईश्वर के विलक्षण स्वरुप को देखते हैं, स्वयं अपने पूर्व स्तिथि को देखते हैं और सोचते हैं, “कैसे मैं, एक संसारी (सांसारिक व्यक्ति) उस कैंङ्कर्य की अभिलाषा कर सकता हूँ जो ब्रह्मा और रुद्र के विचार से भी दूर की बात है और उन नित्यसूरियों द्वारा कामना की जाती है, जो भौतिक आशाओं से अप्रभावित हैं ? कैसे राजसी भोजन विष से अशुद्ध हो सकता है!” और स्वयं की निंदा करते हैं जैसे नम्माऴ्वार् *“वऴवेऴुल्गु”* में स्वयं अपनी निंदा करते हैं।
+
+*धिगशुचिमविनीतं निर्दयं मामलज्जं  
+परम पुरुष!योऽहं योगीवर्याग्रगण्यै- ।  
+विधिशिव सनकाद्यैर्ध्यातुमत्यंत दूरं  
+तव परिजनभावं कामये कामवृत्त- ॥*
+
+हे पुरुषोत्तम! मैं, जो अपने मनचाहे ढंग से कार्य करने में प्रसिद्ध हूँ, स्वयं अपनी निंदा करनी चाहिए, अशुद्ध होते हुए , बिना सुधारे, निर्दय और निर्लज्ज, फिर भी आपकी कैंङ्कर्य में इच्छुक हूँ, जो ब्रह्मा, शिव और सनक जैसे श्रेष्ठ योगियों के लिए भी अप्राप्य है ।
+</details>
+
+
+<details><summary>तोताद्रि-सारथिः (ता)</summary>
+
+**श्लोगम् ४७** – इदिल्, आळवन्दार् ईश्वरऩिऩ् अडैयत्तक्क उयर्न्द निलैयैयुम् तऩ्ऩुडैय मुन्दैय (ताऴ्न्द) निलैयैयुम् पार्त्तु “संसारियाऩ नाऩ् ऎप्पडि प्रह्मा रुत्रऩ् पोऩ्ऱवर्गळिऩ् ऎण्णत्तुक्कुम् अप्पाऱ्पट्ट, इव्वुलग विषयङ्गळाल् तीण्डप्पडाद नित्यसूरिगळ् आसैप्पडुम् कैङ्गर्यत्तै आसैप्पडलाम्? ऎप्पडि उयर्न्द उणवाऩदु विषत्ताल् तीण्डप्पडलाम्?” ऎऩ्ऱु निऩैत्तु, नम्माऴ्वार् “वळवेऴुलगिल्” सॆय्ददैप्पोले तऩ्ऩैत् ताऩे कडिन्दु कॊळ्गिऱार्।
+
+*तिगशुसिम् अविनीदम् निर्त्तयम् मामलज्जम्  
+परमबुरुष! यो’हम् योगिवर्याक्रगण्यै: \|  
+विदिशिव सनगात्यैर् त्यादुम् अत्यन्द तूरम्  
+तव परिजनबावम् कामये कामव्रुत्त: \|\|*
+
+पुरुषोत्तमऩे! ऎऩ्ऩुडैय (तवऱाऩ) ऎण्णप्पडि नडक्कुम् तऩ्मैयै उडैय कारणत्ताल् प्रसित्तमाऩ नाऩ्, ऎऩ्ऩुडैय पुऩिदमऱ्ऱ तऩ्मैयालुम्, सीर् सॆय्यप्पडाद तऩ्मैयालुम्, करुणैयुम्, वॆट्कमुम् इल्लाद तऩ्मैयालुम्, प्रह्मा, सिवऩ्, सऩगादि मुऩिवर्गळ् पोऩ्ऱ उयर्न्द योगिगळुक्कुम् ऎट्टाददाऩ उऩ् कैङ्गर्यत्तै आसैप्पट्टदै ऎऩ्ऩैये निऩैत्तु नॊन्दुगॊळ्ळ वेण्डुम्।
+</details>
+
+
+<details><summary>तोताद्रि-सारथिः (कन्नड)</summary>
+
+***श्लोक-47 –*** ई श्लोकदल्लि आळवंदार् प्राप्यनाद विलक्षणवाद ईश्वरनन्नु तम्म हिंदिन स्थितियन्नु कंडु, ” ब्रह्म रुद्रादिगळ मनसिगू दूरवदंतहद्दु हागु संसारिक विषयगळिंद अस्पृष्टराद नित्यसूरिगळिंद इच्छिसल्पडुव कैंकर्यवन्नु संसारियाद नानु हेगॆ इच्छिसुवॆनु?”. राज भोगवादद्दु विषदिंश कलुशितवागबहुदॆ ! हागु “वऴवेऴुल्गु”नल्लि आऴ्वारिन हागॆ तम्मन्नु निंड्गिसिकॊळुतिद्दारॆ.  
+***धिगशुचिमविनीतम् निर्दयम् मामलज्जं  
+परमपुरुष! यो£हम् योगिवर्याग्रगण्यैः ।  
+विदिशिवसनकाद्यैर् द्यातुमत्यंत दूरम्  
+तव परिजनभावम् कामये कामवृत्तः ॥***  
+ओ पुरुषोत्तम! नन्न स्वॆच्छॆयंतॆ नडॆदुकॊळ्ळुवुदल्लि विख्यातनागिरुववनु अशुद्धनु, विनयरहितनु, दयारिहतनु, लाज्जा रहितनाद नानु नन्नन्नु निंदिसिकॊळ्ळबेकु, आदरू योगिश्रेष्ठराद ब्रह्म, शिव, सनकादिगळिंदलू अचिंत्यवद निन्न सेवॆयन्नॆ इच्छिसुतिद्देनॆ.
+</details>
+
+
+<details><summary>तोताद्रि-सारथिः (तेलुगु)</summary>
+
+श्लोकमु 47 –ई श्लोकमुन, आळवंदार्लु तन मुनुपटि स्थितिनि, पॊंदतग्ग ईश्वरुनि विशिष्ट स्वरूपान्नि चूसि, ब्रह्म रुद्रुलु मॊदलैन वारिकि कूडा अंदनि कैंकर्यमु, ई भौतिक अंशालतो ताकबडनि नित्यसूरुलचे कोरबडिन आ कैंकर्यमुनु, ई संसारिनैन नेनॆला आशिंचगलनु? राज भोगमुलो विषान्नि ऎला कलपगलमु!”अनि भविस्तू, “वळवेळुल्गु” अनि नम्माळ्वार्लु चेसिनट्टु तननु तानु खंडिंचुकुन्नारु.  
+
+दिगषुचिमविनीतं निर्दयं मामलज्जं  
+परमपुरुष! योऽहं योगिवर्याग्रगण्यैः।  
+विदिशिवसनकाद्यैः ध्यातु मत्यंतदूरं  
+तव परिजनभावं कामये कामवृत्तः॥
+
+ओ पुरुषोत्तम! (ना स्वंत) इष्टालु मरियु अभिरुचुलकु अनुगुणंगा व्यवहरिंचडानिकि प्रसिद्ढुडनैन नेनु,नन्नु नेनु खंडिंचुकोवालि, अपवित्रंगा, संस्कारहीनुडिगा, निर्लज्जगा, निर्दयगा उन्न नेनु, योगुललो उत्तमुलुगा भाविंचबडे ब्रह्म, रुद्रुडु, सनकुलु मॊदलैनवारु आलोचिंचडनिकि कूडा साध्यं कानि नी सेवनु कोरुतुन्नानु.
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -187,6 +407,115 @@ He appeals to Hari. Please see the third line in the sloka. He confesses that he
 71 One may refer here to sloka (9) of Mukunda Mala. Says Kulasekhara. "I plunge in the sacred lake called Hari....the depth of the lake is unknown; but the very touch of its waters is most refreshing. I plunge in this lake and drink of the divine light that is its water and leave aside the long drawn weariness of my wanderings in that vast mirage of a world".
 </details>
 
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः (en)</summary>
+
+Full Series
+
+**Introduction**
+
+ALavandhAr, thinking about his disqualification, set out to leave emperumAn but remained due to attachment \[towards him\], emperumAn says “Your surrender caused by my grace is the only remedy for your disqualification”, ALavandhar realises and thinks in the line of most confidential aspect of vEdhAntham “Yes, this surrender highlighting my emptyness is the only remedy for my disqualification which is the cause for all aparAdhams (faults)” and says “Out of your mercy only, kindly remove my sins and accept me”. Alternative explanation – Since he did not attain his goal when he desired for that, he condemns himself thinking “How can I, a samsAri (mundane person), desire for this?”, but remains there due to his attachment \[towards emperumAn\], prays to emperumAn “Your highness should remove all sins that delay the attainment of the goal for me”. Previously he left emperumAn seeing the ultimate greatness of emperumAn; here, he approaches emperumAn thinking about emperumAn’s ultimate simplicity.
+
+*aparAdhasahasrabhAjanam*  
+*pathitham bhImabhavArNavOdharE \|*  
+*agathim SaraNAgatham harE!*  
+*krupayA kEvalamAthsamAth kuru \|\|*
+
+**Word by word meaning**
+
+harE! – Oh my saviour who eliminates the sorrows!  
+aparAdha sahasra bhAjanam – being the abode of countless faults  
+bhIma bhava arNava udharE – in the terrible ocean of samsAra (material realm)  
+pathitham – fallen  
+agathim – without any refuge (other than you)  
+SaraNAgatham – me who declares to be surrendered unto you  
+kEvalam krupayA – only through your mercy  
+AthmasAth kuru – accept as yours
+
+**Simple Translation**
+
+Oh my saviour who eliminates the sorrows! I am the abode of countless faults, am fallen in the terrible ocean of samsAra (material realm), have no other refuge and declare to be surrendered unto you; by your mercy only, you should accept me as yours.
+
+**vyAkyAnam (Commentary)**
+
+- *aparAdha sahasra bhAjanam* – Like you are the abode of countless auspicious qualities, I am the abode of countless faults. The word “aparAdham” indicates bhagavAn‘s anugraha (reward) and nigraha (punishment) based on one’s puNya (virtues) and pApa (sins). Thus, he reveals this principle of vEdham.
+- *pathitham* – I am calling out from this samsAram which instigates such sins. thiruvAimozhi 4.3.9 “*koduvinaith thURRuL ninRu*” (Staying in this terrible material realm).
+- *bhima* – For those who are realised, this realm is totally fearful. jithanthE 1.8 “*aham bhIthO’smi dhEvESa samsArE’smin bhayAvahE*” (Oh lord of nithyasUris! I am scared in this material realm).
+- *bhavArNava* – Cannot be comprehended and thus difficult to cross over. For those who are caught in this samsAram, vishNupOtham (the boat of lord vishNu) is the only means to cross over. nAchchiyAr thirumozhi 5.4 “*vaikundhan enbadhOr thONi peRAdhuzhalginREn*” (I am suffering due to not having the boat of SrIman nArAyaNa).
+- *udharE* – As said in thiruvAimozhi 3.2.2 “*nin pal mA mAyap piRaviyil padiginRa yAn*” (me who is fitting well in this material realm of yours), even I am difficult to reach for you.
+- *pathitham* – Fallen due to being pushed by karma.
+- *agathim* – Me who has no other refuge than you.
+- *SaraNAgatham* – Me who is denoted by the word SaraNAgatha (refugee).
+- *harE* – Oh one who is the natural eliminator of all the sorrows, due to being the well-wisher.
+- *kEvalam krupayA* – Instead of claiming any real desire in me \[which could be the trigger for your grace\], ALavandhAr is saying “Do it purely out of your grace, without any action from my side” as said in thaiththirIya bhruguvalli 10.5 “*krupAmAthra manOvruththi:*” (with the divine heart filled with grace).
+- AthmasAth kuru – Make me close to you. Accept me as yours.
+</details>
+
+
+<details><summary>तोताद्रि-सारथिः (en सरलम्)</summary>
+
+**SlOkam 48** – ALavandhAr requests emperumAn to remove the sins and accept him, out of grace. Alternative explanation – ALavandhAra prays to emperumAn “Your highness should remove all sins that delay the attainment of the goal for me”. Previously he left emperumAn seeing the ultimate greatness of emperumAn; here, he approaches emperumAn thinking about emperumAn’s ultimate simplicity.
+
+*aparAdhasahasrabhAjanam  
+pathitham bhImabhavArNavOdharE \|  
+agathim SaraNAgatham harE!  
+krupayA kEvalamAthsamAth kuru \|\|*
+
+Oh my saviour who eliminates the sorrows! I am the abode of countless faults; I have fallen in the terrible ocean of samsAra (material realm), have no other refuge and declare to be surrendered unto you; by your mercy only, you should accept me as yours.
+</details>
+
+
+<details><summary>तोताद्रि-सारथिः (हि)</summary>
+
+**श्लोक 48** – इस श्लोक में आळवन्दार्, एम्पेरुमान् से विनती करते हैं कि वे दयापूर्वक, उनके सारे पापों को हटाएँ और उनको स्वीकार करें। पर्याय व्याख्या – आळवन्दार् एम्पेरुमान् से प्रार्थना करते हैं, “हे प्रभु! आप मेरे सारे पाप को नाश करें जो आपको प्राप्त करने की मेरी उद्देश्य में विलंब करे।” पहले स्वामी आळवन्दार्, एम्पेरुमान् की महानता को देखकर , उनसे दूर रहे; अब एम्पेरुमान् की सौलभ्यता को देखकर एम्पेरुमान् के समीप आ रहें हैं ।
+
+*अपराध सहस्रभाजनं  
+पतितं भीमभवार्णवोदरे ।  
+अगतिं शरणागतं हरे !  
+कृपया केवलमात्मसात् कुरु ॥*
+
+हे मेरे रक्षक जो शोक को हटाते हैं! मैं अनगिनत पापों का निवास स्थान हूँ; मैं इस भयानक सांसारिक सागर (भौतिक क्षेत्र) में गिर चुका हूँ; मेरा और कोई आश्रय नहीं है और मैं तुम्हारे प्रति समर्पित होने की घोषणा करता हूँ; केवल तुम्हारी कृपा से, तुम मुझे स्वीकार करो।
+</details>
+
+
+<details><summary>तोताद्रि-सारथिः (ता)</summary>
+
+**श्लोगम् ४८** – आळवन्दार् ऎम्बॆरुमाऩिडत्तिल् “उऩ्ऩुडैय करुणैयाल्, ऎऩ्ऩुडैय पाबङ्गळैप् पोक्कि ऎऩ्ऩै एऱ्ऱुक्कॊळ्ळ वेण्डुम्” ऎऩ्ऱु प्रार्त्तिक्किऱार्। अल्लदु – आळवन्दार् ऎम्बॆरुमाऩिडत्तिल् “ऎऩ्ऩुडैय कुऱिक्कोळै अडैवदऱ्कुत् तडैयाग इरुक्कुम् पाबङ्गळै नीये पोक्क वेण्डुम्” ऎऩ्ऱु प्रार्त्तिक्किऱार्। मुऩ्बु, ऎम्बॆरुमाऩिऩ् मेऩ्मैयिऩ् उच्चक्कट्ट निलैयैप् पार्त्तु विलगिऩार्; इप्पॊऴुदु ऎम्बॆरुमाऩिऩ् ऎळिमैयिऩ् उच्चक्कट्ट निलैयै निऩैत्तु अवऩै अणुगुगिऱार्।
+
+*अबराद सहस्र पाजनम्  
+पदिदम् पीमबवार्णवोदरे \|  
+अगदिम् शरणागदम् हरे!  
+क्रुबया केवलमात्समात् कुरु \|\|*
+
+तुऩ्बङ्गळैप् पोक्कि ऎऩ्ऩै रक्षिप्पवऩे! कणक्किल्लाद अबरादङ्गळुक्कु इरुप्पिडम् नाऩ्; इप्पॊऴुदु इन्द संसारम् ऎऩ्गिऱ क्रूरमाऩ कडलिल् मुऴुगियुळ्ळेऩ्; ऎऩक्कु वेऱु पुगल् इल्लै; उऩ्ऩिडत्तिले सरणडैन्दुळ्ळेऩ्; उऩ्ऩुडैय करुणैयिऩाले ऎऩ्ऩै उऩ्ऩुडैयवऩाग एऱ्ऱुक्कॊळ्ळ वेण्डुम्।
+</details>
+
+
+<details><summary>तोताद्रि-सारथिः (कन्नड)</summary>
+
+***श्लोक- 48 –*** आळवंदार् तम्म पापगळन्नु कळिसि करुणॆयिंद स्वीकरिसबेकु. अथवा इन्नोंदु निर्वाहवु, “ननगॆ प्राप्य विरोधियाद पापगळन्नु नीवॆ कळिसबेकु.”, ऎंदु आळवंदर् प्राथिसुतिद्दारॆ. मुंचॆ ऎम्पॆरुमानिन उत्कर्षवन्नु कंडु ऎम्पॆरुमानिंद दूर सरिदरु, ईग ऎम्पॆरुमानिन अत्यंत सौलभ्यवन्नु चिंतिसि आश्रयिसुतिड्दारॆ.  
+***अपरादसहस्रभाजनम्  
+पतितम् भीमभवार्णवोदरे ।  
+अगतिम् शरणागतम् हरे!  
+क्रुपया केवलमात्समात् कुरु ॥***  
+शोकवन्नु हरिसुववनॆ ! असंख्यवाद अपरादगळ भाजनादवनु, भीतियन्नु जनिसुव संसार सागरदल्लि बिद्दिरुववनु, इन्नॊंदु गतियिल्लदवनु, निम्म शरणागतनॆंदु घोषिसुतिद्देनॆ, निम्म करुणॆयिंदले निम्मवनॆंदु अंगीकरिसबेकु.
+</details>
+
+
+<details><summary>तोताद्रि-सारथिः (तेलुगु)</summary>
+
+श्लोकमु 48 –ई श्लोकमुलो – आळवंदार्लु तन पापमुलनु तॊलगिंचि कृपतो तननु स्वीकरिंचमनि ऎंबॆरुमानुनिकि विन्नपिस्तुन्नारु. मरो विवरण – “नन्नु ना लक्ष्यन्नि चेरुकुने दारिलो अड्डमुवच्चे ना पापमुलन्नी नीवु औन्नत्यमुतो तॊलगिंचालि” अनि आळवंदार्लु भगवानुडिनि प्रार्थिस्तुन्नारु. इंतकु मुंदु ऎंबॆरुमानुडि यॊक्क अत्युन्नत गॊप्पतनान्नि चूसि वॆळ्लिपोयि इप्पुडु, भगवानुडि सौलभ्य गुणान्नि चूसि वारिनि आश्रयिस्तुन्नारु.
+
+अपराधसहस्रभाजनं  
+पतितं भीमभवार्णवोदरे।  
+अगतिं शरणागतं हरे!  
+कृपया केवलमात्मसात्कुरु॥
+
+ओ ना दुःखालनु तॊलगिंचे आपद्भांधवा! नेनु अनेक पापालकु पुट्ट लांटिवाडनु; नेनु घोरमैन ई संसार सागरमुलो पड्डानु, नीवु तप्पा नाकु आश्रयमु लेदु, निन्नु शरणु वेडुतुन्नानु; नी कृपतो मात्रमे, नीवु नन्नु नीवाडिगा स्वीकरिंचालि.
+</details>
+</details>
+
 <details><summary>मूलम्</summary>
 
 अपराधसहस्रभाजनं पतितं भीमभवार्णवोदरे ।  
@@ -245,6 +574,114 @@ This sloka elaborates what was said in sloka 22. The Lord is both the 'upaya' an
 The day when the shining sun is not seen is a gloomy day. "Samsara" has been compared to a gloomy day ("bhava durdine"). Ignorance is like a cloud ("aviveka ghana"). This cloud of ignorance is covering the rays of the Sun, called knowledge. The rain which is coming down due to the cloud (ignorance) is the samsaric sorrow ('santata dukha varshini'). Because of all this, he has lost the way. Alavandar is praying to the Lord to show him the way, to him who has lost his way due to "samsara" (pathah skhalitam maam avalokaya").
 
 Alavandar is addressing the Lord - bhagavan. The Lord alone is capable of giving him liberation. He is further addressed as Achyuta - one who remains steadfast by His devotees. Alavandar wishes to reinforce his prayer by reminding Him that He is Achyuta and therefore does not address Him by the other names. He calls Samsara as a gloomy day (bhava durdine) to emphasise that it is what is opposed to the salvation of the individual. It is this same samsara which has made him to lose his way meaning that it is what made him to stray from the path of dharma. What does he seek from the Lord? He calls on the Lord to look ('avalokaya'), meaning to have mercy on him, to shower His grace on him so that he gives up his 'aviveka'.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः (en)</summary>
+
+Full Series
+
+**Introduction**
+
+emperumAn asks ALavandhAr “When you have abundance of faults, instead of pursuing different upAyams to eradicate those faults or holding on to me giving up everything else, why are you forcing me saying ‘*krupayA kEvalamAthmasAth kuru‘* (accept me as yours, only due to your mercy)?”. ALavandhAr replies “I have no knowledge to engage in SAsthrIyAnushtAnam (practices/means highlighted in SAsthram) \[so no engagement in upAyAntharam\]; since I have no other refuge, I cannot give up completely. So your special glance out of your great kindness, is the only means for my uplifting”.
+
+*avivEka ghanAntha dhingmukhE*  
+*bahudhA santhatha dhu:khavarshiNi \|*  
+*bhagavan! bhavadhurdhinE padha:*  
+*skalitham mAmavalOkayAchyutha \|\|*
+
+**Word by word meaning**
+
+bhagavan – Oh bhagavAn who is filled with gyAnam (knowledge), Sakthi (power) etc \[6 primary qualities\]!  
+achyutha – Oh one who does not abandon your devotees!  
+avivEka ghana antha dhingmukhE – having directions which is covered with clouds of darkness  
+bahudhA – in many ways  
+santhatha dhu:kha varshiNi – pouring down sorrows continuously  
+bhava dhurdhinE – the rainy season darkness of samsAram (material realm)  
+padha: skalitham – falling off from virtuous path  
+mAm – me  
+avalOkaya – bless me with your kind glance.
+
+**Simple Translation**
+
+Oh bhagavAn who is filled with gyAnam, Sakthi etc \[6 primary qualities\]! Oh one who does not abandon your devotees! I am falling off from virtuous path due to the rainy season darkness of samsAram which is having directions which is covered with clouds of darkness and pouring down sorrows continuously in many ways; bless me with your kind glance.
+
+**vyAkyAnam (Commentary)**
+
+- *avivEka* – That is, vivEka abhAvam (non-existence of wisdom, proper judgment); jIva para vivEka abhAvam (unable to distinguish between jIvAthmA and paramAthmA); dhEha Athma vivEka abhAvam (unable to distinguish between body and soul); thyAjya upAdhEya vivEka abhAvam (unable to distinguish between what is to be given up and what is to be pursued); bandha vimOchana vivEka abhAvam (unable to distinguish between bondage and liberation); having the mind covered by clouds of such aspects, not even knowing direction for uplifting oneself; further,
+- *bahudhA santhatha dhu:kha varshiNi* – Due to being bombarded continously with sorrows in many ways. avivEkam (lack of wisdom, proper judgement) causes dhu:kham (sorrow) means – ignorance leads to karma (actions of virtues/vices), that leads to birth in dhEva (celestial), manushya (human), thiryak (animal), sthAvara (plant) forms, and such birth leads to dhu:kham (sorrows) in the form of thApa thrayam \[AdhyAthmika (sufferings caused by self), Adhi bauthika (sufferings caused by other entities), Adhi dhaivika (sufferings caused by nature) sorrows\]. This is explained in thiruviruththam 1 “*poyn ninRa gyAnamum pollA ozhukkum azhukkudambum*” (ignorance, bad actions and dirty body).
+- *bahudhA* – \[Sufferings\] In many different forms such as AdhyAthmika, Adhi bauthika, Adhi dhaivika.
+- *bhagavan* – ALavandhAr is saying “Don’t you know that I do not have gyAnam, Sakthi etc to eliminate such suffering and only your highness can eliminate them?”.
+- *bhava dhurdhinE* – In this samsAram which is like darkness in rainy season. dhurdhinam – mEgathimira (darkness caused by clouds).
+- *padha: skalitham* – As said in thiruvAimozhi 3.2.9 “*koduvinaith thURRuL ninRu* *pAviyEn pala kAlam vazhi thigaiththu alamaruginREn*” (Being very sinful, I am being confused about the way (to escape), toiling and staying here for a long time, being caught in the quagmire (samsAram – material realm, where one cannot escape from)).
+- *mAm* – Me who is fallen from pursuing upAyams such as karma yOga etc. When I am suffering like this, where is the questioning of me pursuing practices recommended in SAsthram? Implies that “there is none other than your highness \[for my help\]”.
+- *avalOkaya* – As said in SrIvishNu purANam 1.20.16 “*avalOkanadhAnEna bhUyO mAm pAlayAchyutha*” (prahlAdha says – Protect me by glancing at me again), you should mercifully glance at me to free me from all sufferings. Even for those who pursue other means, your merciful glance will be uplifting. Even to become qualified to be your devotee, the merciful glance of your highness is required as said in mahAbhAratham SAnthi parvam 358.73 “*jAyamAnam hi purusham yam paSchEnmadhusUdhana:*” (One who is blessed by madhusUdhana’s merciful glance at the time of birth, will be born with sathva guNam (goodness)). As said in jithanthE sthOthram 1 “*jithanthE puNdarikAksha*” (Let the lotus-eyed lord be victorious), it is your merciful glance which removes attachment from worldly aspects.
+- *achyutha* – As said in thiruvAimozhi 1.7.2 “*adiyarai valvinaith thuppAm pulanaindhum thunjak kodAn*” (he protects his devotees from being perished by being caught in the powerful senses that are controlled by the popular karmas), your highness will never let your devotees perish. It is said in thiruvAimozhi 2.3.6 “*avar uyiraich* *chOrndhE pOgal kodAch chudarai*” (you manifest your divine form to them and keep them from moving/dying away from you (by engaging in worldly matters)).
+</details>
+
+
+<details><summary>तोताद्रि-सारथिः (en सरलम्)</summary>
+
+**SlOkam 49** – emperumAn asks ALavandhAr “When you have abundance of faults, instead of pursuing different upAyams to eradicate those faults or holding on to me giving up everything else, why are you forcing me saying ‘*krupayA kEvalamAthmasAth kuru**‘* (accept me as yours, only due to your mercy)?”. ALavandhAr replies “I have no knowledge to engage in SAsthrIyAnushtAnam (practices/means highlighted in SAsthram) \[so no engagement in upAyAntharam\]; since I have no other refuge, I cannot give up completely. So your special glance out of your great kindness, is the only means for my uplifting”.
+
+*avivEka ghanAntha dhingmukhE  
+bahudhA santhatha dhu:khavarshiNi \|  
+bhagavan! bhavadhurdhinE padha:  
+skalitham mAmavalOkayAchyutha \|\|*
+
+Oh bhagavAn who is filled with gyAnam, Sakthi etc \[6 primary qualities\]! Oh one who does not abandon your devotees! I am falling off from virtuous path due to the rainy season darkness of samsAram which is having directions covered with clouds of darkness and pouring down sorrows continuously in many ways; bless me with your kind glance.
+</details>
+
+
+<details><summary>तोताद्रि-सारथिः (हि)</summary>
+
+**श्लोक 49** – एम्पेरुमान् आळवन्दार् से पूछते हैं, “जब तुम्हारे पास अनगिनत और अपार कमियाँ हैं, तो कई प्रकार के उपायों के माध्यम से उन कमियों को दूर करने के बदले या सभी उपायों को छोड़कर मुझे पकड़ने के बदले, तुम मुझसे बलपूर्वक क्यों कहते हो *“कृपया केवलमात्मसात् कुरु?”* (केवल आपकी कृपा के कारण, मुझे अपनाइए)। आळवन्दार् उत्तर देते हैं, “मुझे कोई शास्त्रीयानुष्ठान (शास्त्रों में कहा गया अभ्यास/साधन) करने का ज्ञान नहीं है \[अर्थात उपायांतर में कोई व्यस्तता नहीं है\]; मेरा और कोई आश्रय नहीं होने के नाते , मैं पूरी तरह से त्याग नहीं सकता। इसलिए केवल आपकी उस विशेष कटाक्ष ही मेरे उज्जीवन का एकमात्र उपाय है ।”
+
+*अविवेक घनान्त दिङ्मुखे  
+बहुधा सन्तत दु-खवर्षिणि ।  
+भगवन् ! भवदुर्दिने पद-  
+स्खलितं मामवलोकयाच्युत ॥*
+
+हे भगवान जो ज्ञान, शक्ति इत्यादि \[६ प्रधान लक्षण\] से भरपूर हो! वे जो अपने भक्तों को कभी न छोड़ते! मैं वर्षा ऋतु की अन्धकार जैसे संसार के कारण नैतिक पथ से गिर रहा हूँ , जहाँ सभी दिशाएँ बादलों की अन्धकार में आवृत हैं और कई प्रकार के शोक निरंतर बरसते हैं; मुझे तुम्हारी कृपालु कटाक्ष से आशीर्वाद दें ।
+</details>
+
+
+<details><summary>तोताद्रि-सारथिः (ता)</summary>
+
+**श्लोगम् ४९** –ऎम्बॆरुमाऩ् आळवन्दारैप् पार्त्तु “इत्तऩै तोषङ्गळै उडैय नीर्, वेऱु उबायङ्गळैक् कॊण्डो अल्लदु मऱ्ऱवैगळै विट्टु ऎऩ्ऩैये पिडित्तुक् कॊण्डो अवऱ्ऱैप् पोक्किक्कॊळ्ळामल्, ऎऩ्ऩै ‘क्रुबया केवलम् आत्मसात् कुरु’ (उऩ्ऩिडैय करुणैयाले, ऎऩ्ऩै उऩ्ऩुडैयवऩाग एऱ्ऱुक् कॊळ् ऎऩ्ऱु एऩ् निर्बन्दिक्किऱीर्?” ऎऩ्ऱु केट्क, अदऱ्कु आळवन्दार् “सास्त्रत्तिल् सॊल्लप्पट्ट अऩुष्टाऩङ्गळिल् ईडुबड ऎऩक्कु ञाऩम् इल्लै, आगैयाल् मऱ्ऱ उबायङ्गळिल् ईडुबड वऴियिल्लै; ऎऩक्कु वेऱु पुगल् इल्लाददाल्, इरुप्पवऱ्ऱैक् कैविडवुम् मुडियादु। आगैयाल् उऩ्ऩुडैय पॆरिय करुणैयिऩाल्, उऩ्ऩुडैय कडाक्षमे ऎऩक्कु उज्जीवऩत्तुक्कु वऴि” ऎऩ्गिऱार्।
+
+*अविवेग कनान्द तिङ्मुगे  
+पहुदा सन्दद तु:क्कवर्षिणि \|  
+पगवन्! पवदुर्दिने पद:  
+स्कलिदम् माम् अवलोगयाच्युद \|\|*
+
+ञाऩम्, पलम् मुदलिय आऱु कुणङ्गळाल् पूर्त्तियै उडैय पगवाऩे! उऩ्ऩुडैय अडियार्गळै नऴुव विडादवऩे! तिसैगळ् करिय मेगङ्गळाल् मऱैक्कप्पट्टिरुक्कुम्, मऴैक्काल इरुट्टै उडैय, पॆरिय मऴै तॊडर्न्दु पॊऴियुम् इन्द संसारत्तिल्, नल्वऴियिल् इरुन्दु नाऩ् नऴुवुगिऱेऩ्; उऩ्ऩुडैय करुणैक् कडाक्षत्तै ऎऩक्कु अरुळ्।
+</details>
+
+
+<details><summary>तोताद्रि-सारथिः (कन्नड)</summary>
+
+***श्लोक- 49 –*** “नीवु दोषभूरिष्टरागिरुवाग अव्न्नु नशिसुव उपयवन्नु आचिरुसुवुदल्लदॆ, अथवा ऎल्लवन्नु बिट्टु नन्नन्नॆ हिडियुवुदल्लदॆ “कृपयाकेवलमत्म्सात्कुरु”ऎंदु निर्बंदिसुतिद्दीरि?” ऎंदु ऎम्पॆरुमान् आळवंदारन्नु केळुतिद्दारॆ. “नानु शास्त्रानुष्ठानक्कॆबेकाद ज्ञानरहितनु (आदरिंद उपयांतरसंगविल्ल), इन्नोंदु गतियिल्लद नन्निन्निम्द पुर्णवागि तजिसलु साद्यविल्ल. आदरिंद निम्म महत्ताद दयॆयिंद विशेष कटाक्षवे नन्न उज्जेवनक्कॆ सादनवागिदॆ.”ऎंदु उत्तरिसुतिद्दारॆ.  
+***अविवेक घनान्त धिंग्मुखॆ  
+बहुदा संतत दुःखवर्षिणि ।  
+भगवन्! भवदुर्दिने पदः  
+स्कलितम् मामवलोकयाच्युत ॥***  
+ज्ञान शक्त्यादिगळिंद (शड्गुणगळिंद) कूडिरुव भगवानॆ! निन्न भक्तरन्नु त्यजिसदवने! दुःखगलन्नु सततवागि वर्षिसुव दिक्ककळन्नु कण्मरॆसुव संसारद वर्षाकालद अंधकारदिंद सुपथदिंद बीळुत्तिरुव नन्नन्नु निम्म कटाक्ष विशेषदिंद अनुग्रहिसबेकु.
+</details>
+
+
+<details><summary>तोताद्रि-सारथिः (तेलुगु)</summary>
+
+श्लोकमु 49 –ई श्लोकमुलो – “नीलो पुष्कलंगा लोपालु उन्नप्पुडु, आ लोपालनु तॊलगिंचुकुने मार्गमुलनु वॆदककुंडा लेदा अन्नी विडिचि नन्नु वेडुकोकुंडा, “कृपया केवलमात्मसात्कुरु”(नी कृप कारणंगा नन्नु स्वीकरिंचु) अनि नन्नॆंदुकु बलवंत पॆडुतुन्नावु अनि भगवानुडु आळवंदार्नि प्रश्निस्तुन्नाडु. दानिकि आळवंदार्लु बदुलिस्तू “शास्त्र अनुष्थानमुललो नाकु ए ज्ञानमु लेदु” (शास्त्रमुलो चॆप्पबडिन पद्दतुलु /साधनमुलु) \[उपयांतरमुललो पाल्गॊनकपोवुट\]; नाकु रक्षण ऎवरु लेरु काबट्टि, नेनु वदुलुकोलेनु. काबट्टि कृपतो कूडिन नी ऒक्क चूपु मात्रमे ना उद्दरणकि सोपानमु”.
+
+अविवेक घनान्थ दिङ्मुखे  
+बहुधा संतत दुःखवर्षिणि।  
+भगवन्! भवदुर्धिने पथः  
+स्कलितं मामवलोकयाच्युत॥
+
+ज्ञान, शक्ति मॊदलैन 6 गुणाललो परिपूर्णुडवैन ओ भगवानुडा! नी भक्तुलनु ऎन्नडु विडुवनि वाडा! कारु मब्बुलु अलुमुकॊनि अनेक रकालुगा घोरमैन दुःख वर्षान्नि कुरिपिस्तुन्न ई संसारपु चीकटिलो नेनु धर्म मार्गमु नुंडि दारि तप्पानु; नी चल्लनि चूपुतो नन्नु अनुग्रहिंचु.
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -317,6 +754,126 @@ Again, says Desika in Saranagati Dipika, "O Master! Every moment I do things whi
 "O Bhagavan, enough of Your going on thinking about me. I, the bold one, bear the name of a prapanna. Therefore, make me the object of Your grace, so as to avoid Your getting a bad name (Since You have already promised to protect a person who even entertains the idea of doing prapatti"). 
 </details>
 
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः (en)</summary>
+
+Full Series
+
+nammAzhwAr, a mahAthmA who considered krishNa as everything
+
+**Introduction**
+
+ALavandhAr says “As I have no refuge other than your mercy, there is no better recipient than me for your mercy; so do not leave this opportunity”.
+
+*na mrushA paramArthamEva mE*  
+*SruNu vigyApanamEkamagratha: \|*  
+*yadhi mE na dhayishyasE thathO*  
+*dhayanIyas thava nAtha dhurlabha: \|\|*
+
+**Word by word meaning**
+
+nAtha – Oh my lord!  
+mE – my  
+Ekam vigyApanam – a request  
+agratha: – first  
+SruNu – mercifully hear;  
+na mrushA – (this request) is not false;  
+paramArtham Eva – truth only;  
+mE – to me  
+yadhi na dhayishyasE – if you don’t show your mercy  
+thatha: – after (losing me)  
+thava – for you  
+dhayanIya: – qualified to receive your mercy  
+dhurlabha: – will not get
+
+**Simple Translation**
+
+Oh my lord! first mercifully hear my request; (this request) is not false; it is truth only; if you don’t show your mercy and after losing me, you will not get any one who is qualified to receive your mercy.
+
+**vyAkyAnam (Commentary)**
+
+- *na mrushA paramArtham Eva* – To remove the doubt in ISvara‘s heart “Since this \[request\] is not heard in this samsAram (material realm), this may not be true”, ALavandhAr says in affirmation and negation.
+- *na mrushA* – These are not false words which are said to stimulate your mercy towards worldly people without true intentions.
+- *paramArtham Eva* – In front of your highness who knows every thought being present at the originating place \[heart\] of those thoughts, these words are complete truth to be presented in front of you.
+- *mE vigyApanam* – The request of me who remains “Requesting in front of your highness who is sarvagya (omniscient), is the only means for uplifting oneself”. nammAzhwAr too said in thiruviruththam “*mey ninRu kEttaruLAy adiyEn seyyum viNNappamE*” (Placing my request in front of you, hear truthfully).
+- *Ekam* – adhvithIyam (unique); this is my final verdict; there is nothing more to say.
+- *agratha: SruNu:* – Whether you act on my words or not, first you must mercifully hear them. Instead of ignoring saying such conversations are not common in this material realm, you should patiently hear.
+- *yadhi mE na dhayishyasE* – If you protect me who is protected only by your mercy.
+- *thatha:* – If this AthmA (me) becomes lost after approaching you, then.
+- *dhayanIyas thava* – For your highness who is seeking some one to be protected, some one who is with faults and who repents for such faults.
+- *nAtha* – Not only his mercy which makes him seek out for those who are to be protected but also his natural relationship (as the lord) is present.
+- *dhurlabha:* – Those who fully depend on your mercy to be protected, are rare. Your highness yourself said in SrI bhagavath gIthA 7.19 “*sa mahAthmA sa dhurlabha:*” (Such large-hearted souls are rare to attain).
+</details>
+
+
+<details><summary>तोताद्रि-सारथिः (en सरलम्)</summary>
+
+**SlOkam 50** – ALavandhAr says “As I have no refuge other than your mercy, there is no better recipient than I for your mercy; so do not leave this opportunity”.
+
+*na mrushA paramArthamEva mE  
+SruNu vigyApanamEkamagratha: \|  
+yadhi mE na dhayishyasE thathO  
+dhayanIyas thava nAtha dhurlabha: \|\|*
+
+Oh my lord! First mercifully hear my request; (this request) is not false; it is truth only; if you don’t show your mercy and after losing me, you will not get any one who more qualified than I, to receive your mercy.
+</details>
+
+
+<details><summary>तोताद्रि-सारथिः (हि)</summary>
+
+**श्लोक 50** – आळवन्दार् कहते हैं, “जैसे मुझे तुम्हारी कृपा के सिवा और कोई आश्रय नहीं है, उसी प्रकार तुम्हारी कृपा को भी मेरे सिवा और कोई बेहतर ग्रहीता नहीं है; इसलिए इस अवसर को मत छोड़ना।”
+
+*न मृषा परमार्थमेव मे  
+श्रुणु विज्ञापनमेकमग्रत- ।  
+यदि मे न दयिष्यसे ततो  
+दयनीयस्तव नाथ दुर्लभ- ॥*
+
+हे मेरे भगवान्! पहले मेरे निवेदन को दयापूर्वक सुनिए; (यह निवेदन) असत्य नहीं है; यह सत्य ही है; अगर आप मेरे ऊपर कृपा न करे तो मुझे खोने के बाद आपको और कोई भी नहीं मिलेगा जो आपकी दया का पात्र बनने का मुझसे भी अधिक योग्य हो।
+</details>
+
+
+<details><summary>तोताद्रि-सारथिः (ता)</summary>
+
+**श्लोगम् ५०** – आळवन्दार् “ऎऩक्कु उऩ्ऩुडैय करुणैयैत् तविर वेऱु पुगल् इल्लाददाल्, उऩ्ऩुडैय करुणैक्कुम् ऎऩ्ऩैविड सिऱन्द पात्तिरम् किडैयादु; आगैयाल् इन्द वाय्प्पै नऴुव विडादे” ऎऩ्गिऱार्।
+
+*न म्रुषा परमार्त्तमेव मे  
+श्रुणु विज्ञाबनम् एगमक्रद: \|  
+यदि मे न तयिष्यसे तदो  
+तयनीयस् तव नाद तुर्लब: \|\|*
+
+स्वामि! मुदलिल् ऎऩ्ऩुडैय प्रार्त्तऩैयैक् केळ्; इदु पॊय्यल्ल; इदु उण्मैये; उऩ्ऩुडैय करुणैयै ऎऩक्कु अळिक्कामल् ऎऩ्ऩै इऴन्दुविट्टाय् ऎऩ्ऱाल्, उऩ्ऩुडैय करुणैयैप् पॆऱ ऎऩ्ऩैविडत् तगुन्द ऎवरैयुम् नी पॆऱमाट्टाय्।
+
+आदारम् –
+</details>
+
+
+<details><summary>तोताद्रि-सारथिः (कन्नड)</summary>
+
+***श्लोक- 50 –*** “ननगॆ निम्म करुणॆयल्लदॆ इन्नॊंदु गतियिल्लदहागॆयॆ निम्म करुणॆगॆ ननगिंत सूक्तपात्ररु बेरॆयारु यिल्ल आदरिंद ई अवकाशवन्नु कळॆदुकोळ्ळबेडि” ऎंदु आळवंदार् हेलुतिद्दारॆ.  
+***न म्रुशा परमार्तमेव मे  
+श्रुणु विज्ञापनमेकमग्रतः ।  
+यदि मे न दयिश्यसे ततो  
+दयनीयस् तव नाथ दुर्लभः ॥***  
+ओ भगवान्, नन्न (ई) विज्ञापनॆयन्नु दयॆमाडि केळबेकु; (ई विज्ञापनॆयु) सुळ्ळल्ला, इदुसत्यवे, ननगॆ निम्म करुणॆयन्नु तोरदिदल्लि, निम्म दयॆगॆ ननगिंतलू सूक्तराद पात्ररु सिगुवुदिल्ल.
+</details>
+
+
+<details><summary>तोताद्रि-सारथिः (तेलुगु)</summary>
+
+श्लोकमु 50 –ई श्लोकमुलो – “नी कृप तप्पा नाकिंके रक्षण लेदु, नीकु तगिन कृपा पात्रुडनु नेने; काबट्टि ई अवकाशान्नि वदलवद्दु” अनि आळवंदार्लु चॆबुतुन्नारु.
+
+न मृषा परमार्थमेव मे  
+शृणु विज्ञापनमेक मग्रतः।  
+यदि मे न दयिष्यसे ततो  
+दयनीयस्तव नाथ दुर्लभः॥
+
+ओ ना स्वामि! मुंदु दयतो ना विन्नपान्नि विनंडि; (इदि विनति) वास्थवमैनदि, तप्पु कादु; नापैन नीवु नी दय चूपिंचक पोते, नन्नु कोल्पोयिन तरुवात, नी दय पॊंदटानिकि अर्हत गलवारु नीकु वॆरॆवरु दॊरकरु.
+
+अडियॆन् श्रीदेवि रामानुज दासि
+</details>
+</details>
+
 <details><summary>मूलम्</summary>
 
 न मृषा परमार्थमेव मे शृणु विज्ञापनमेकमग्रतः ।  
@@ -385,6 +942,118 @@ Alavandar goes on to say that this relationship of Protector - Protectee is fate
 75 In the previous sloka, we had quoted from Vedanta Desika to explain how he had also expatiated on the theme of the beseecher being the most sinful person. Since this sloka of Yamuna carried forward the same theme, we may once again, with advantage, quote from Desika. Says Desika in "Sri Devanayaka Panchasat": "O Vibudhanatha, having obtained me, who is an oçan of ignorance, leader of the wrong doers, breaker of commands and emperor among the destitute, why do You, the omniscient, think of any one else as the proper recipient of your compassion?" (Sloka 49).
 
 Says Desika in Nyasa Dasakam: "O Divine Lord, Remover of the distress of those who bow down! Forgive every thing - my doing forbidden things and not doing things that ought to be done". (Sloka 9).
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः (en)</summary>
+
+Full Series
+
+**Introduction**
+
+ALavandhAr says “This relationship between one who needs mercy and one who has mercy, was established by the mercy of your highness; that being the case, you should protect me without abandoning me”.
+
+*thadhaham thvadhruthE na nAthavAn*  
+*madhruthE thvam dhayanIyavAn na cha \|*  
+*vidhinirmithamEthadhanvayam*  
+*bhagavan! pAlaya mA sma jIhapa: \|\|*
+
+**Word by word meaning**
+
+bhagavan – Oh lord who is filled with knowledge!  
+thath – thus  
+aham – I  
+thvath ruthE – other than you  
+na nAthavAn – without (any other) lord  
+thavam cha – you too  
+math ruthE – (anyone) other than me  
+na dhayanIyavAn – not having the target of your mercy.  
+vidhi nirmitham – caused by your mercy  
+Ethadhanvayam – this relationship  
+pAlaya – protect  
+mA sma jIhapa: – do not abandon
+
+**Simple Translation**
+
+Oh lord who is filled with knowledge! Thus I am without (any) lord other than you and you too are not having (anyone) other than me as the target of your mercy. This relationship which was caused by your mercy must be protected and do not abandon it.
+
+**vyAkyAnam (Commentary)**
+
+- *thath* – Thus, since it is difficult for you to find a proper recipient of your mercy.
+- *aham* – Being with defects, and repenting for the same.
+- *thvadhruthE na nAthavAn* – As said in SrI rAmAyaNam ayOdhyA kANtam 2.42 “*vyasanEshu cha manushyANAm bruSam bhavathi dhu:khitha:*” (when his subjects suffered, SrI rAma felt more agony than they), I have no other lord than your highness who cannot bear my sorrow more than I can bear myself. *dhayA* (mercy) means “*para dhu:kha asihishNuthva”* (unable to tolerate others’ suffering).
+- *madhruthE thvam dhayanIyavAn na cha* – If you missed showing mercy towards me who is fully dependent on your mercy for my protection, your mercy will be wasted.
+- *Ethadhanvayam vidhi nirmitham* – This relationship where each one cannot survive without the other occurred due to your mercy only, as said in thiruvAimozhi 10.6.1 “*vidhi vAykkinRu kAppArAr*” (If emperumAn‘s mercy takes effect, who can avoid that?). In this view, the “*thath*” Sabdham (word) in “*thadhaham*” is applicable before the second part of the SlOkam also. Alternative explanation – vidhi implies dhaivam (bhagavAn). As said in SrIvaikuNta sthavam 36 “*ichchAtha Eva thava viSvapadhArthasaththA*” (Existence of all entities occurs due to your desire only), this explains the relationship which is the cause for sustenance.
+- *bhagavan* – Do I have to say anything to you in this regard \[you, being bhagavAn, already know everything\]?
+- *pAlaya* – Please protect me; please mercifully consume this.
+- *mA sma jIhapa:* – Whether seeing my previous faults or your completeness, in either case you cannot abandon me.
+</details>
+
+
+<details><summary>तोताद्रि-सारथिः (en सरलम्)</summary>
+
+**SlOkam 51** – ALavandhAr says “This relationship between one who needs mercy and one who has mercy, was established by the mercy of your highness; that being the case, you should protect me without abandoning me”.
+
+*thadhaham thvadhruthE na nAthavAn  
+madhruthE thvam dhayanIyavAn na cha \|  
+vidhinirmithamEthadhanvayam  
+bhagavan! pAlaya mA sma jIhapa: \|\|*
+
+Oh lord who is filled with knowledge! Thus I am without (any) lord other than you and you too are not having (anyone) other than me as the target of your mercy. This relationship which was caused by your mercy must be protected and do not abandon it.
+</details>
+
+
+<details><summary>तोताद्रि-सारथिः (हि)</summary>
+
+**श्लोक 51 –** आळवन्दार् कहते हैं “दयालु और दया पात्र के बीच का यह संबंध, आपकी ही दया से स्थापित किया गया था प्रभो, ऐसे होने के नाते, आपको ही, परित्याग किये बिना, मेरी रक्षा करना चाहिए” ।
+
+*तदहं त्वदृते न नाथवान्  
+मदृते त्वं दयनीयवान् न च ।  
+विधिनिर्मितमेतदन्वयं  
+भगवन् ! पालय मा स्म जीहप- ॥*
+
+हे भगवान जो ज्ञान पूर्ण हो! इस प्रकार, न मुझे आपके सिवा और कोई भगवान है, और न मेरे सिवा आपके दया का लक्ष्य बनने का और कोई पात्र है। आपकी ही दया से स्थापित किया गया इस संबंध की रक्षा आपको करनी चाहिए और उसका परित्याग नहीं करना चाहिए ।
+</details>
+
+
+<details><summary>तोताद्रि-सारथिः (ता)</summary>
+
+**श्लोगम् ५१** – आळवन्दार् “उऩ्ऩुडैय अरुळै वेण्डुम् ऎऩक्कुम् अरुळै उडैय उऩक्कुम् उळ्ळ इन्द सम्बन्दम्, तेवरीरुडैय करुणैयिऩाले एऱ्पट्टदु; आगैयाल् इदैक् कैविडामल् नी काक्क वेण्डुम्” ऎऩ्गिऱार्।
+
+*तदहम् त्वत्रुदे न नादवान्  
+मत्रुदे त्वम् तयनीयवान् न स \|  
+विदि निर्मिदम् एददन्वयम्  
+पगवन्! पालय मा स्म जीहब: \|\|*
+
+ञाऩम् निऱैन्द स्वामिये! आदलाल् उऩ्ऩैत् तविर ऎऩक्कु वेऱु ऒरु स्वामि किडैयादु; अदे पोल उऩ्ऩुडैय करुणैक्कुम् ऎऩ्ऩैत् तविर वेऱु यारुम् सरियाऩ पात्तिरम् किडैयादु। उऩ्ऩुडैय करुणैयाल् एऱ्पडुत्तप्पट्ट इन्द सम्बन्दम् काक्कप्पड वेण्डुम्; अदै नऴुव विडादे।
+</details>
+
+
+<details><summary>तोताद्रि-सारथिः (कन्नड)</summary>
+
+श्लोक-51 – “करुणॆय अवश्यकतॆयिरुववनु हागु करुणावानिन संबंधवन्नु निम्म दयॆयिंद एर्पडिसल्पट्टिरलु, नन्नन्नु त्यजिसदॆ रक्षिसबेकु”, ऎंदु आळवंदार् हेळुतिद्दारॆ.
+
+***तदहम् त्वदृते न नातवान्  
+मदृते त्वम् दयनीयवान् न च ।  
+विदिनिर्मितमेतदन्वयम्  
+भगवन्! पालय मा स्म जीहपः ॥***
+
+ज्ञानवानाद भगवंतने! नीवल्लदॆ ननगॆ इन्नॊब्ब नाथनिल्ल, हागॆयॆ निमगू नानल्लदॆ निम्म दयॆगॆ इन्नॊब्ब पात्ररिल्ल. निम्म दयॆयिंद निर्मितवाद इदन्नु त्यजिसदॆ रक्षिसु.
+</details>
+
+
+<details><summary>तोताद्रि-सारथिः (तेलुगु)</summary>
+
+श्लोकमु 51 – “नी गॊप्प कृपतोने, ई दय कलिगिनवारि मरियु दय कोरे वारि मध्य संबंधमु स्थापिंचबडिंदि; ई संधर्भमुगा, नीवु नन्नु त्यजिंचकुंडा नन्नु रक्षिंचालि”, अनि आळवंदार्लु तॆलुपुतुन्नारु.
+
+तदहं त्वदृते न नाथवान्  
+मदृते त्वं दयनीयवा न्न च।  
+विधिनॊर्मितमेतदन्वयं  
+भगवान्! पालय मा स्म जीहपः॥
+
+ज्ञान संपूर्णुडवैन ओ भगवान्! नीवु तप्पा वॆरॆवरिनी स्वामिगा भाविंचनि वाडिनि, नी दयापात्रुडिगा नीकु नेनु तप्पा वेरॆवरु लेरु. नी कृपतो एर्पडिन ई संबंधान्नि परित्यजिंचकुंडा रक्षिंचालि.
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -469,6 +1138,119 @@ Sri Yamunacharya's question which Alavandar answers in this sloka. He says that 
 In the fourth line of the sloka the word "aham" is used. This is to be taken to mean "atma". The 'atma' has been said to be different things by different persons. Some say that the body is the atma; some say that the prana is the atma; some say that it is intelligence. Alavandar does not wish to enter into any such intellectual disputation. He says that in the opinion of the Lord whatever form 'atma' assumes, Alavandar is willing to submit at the lotus feet of the Lord that 'aham' ("Ayamham tava padapadmayoh adya eva maya samarpitah"). In effect, what Alavandar is saying is that what is important is servitude.
 
 Alavandar is submitting to the Lord that he is giving up his attachment to the organs, to the body and not being able to realise the self, he is solely depending on the feet of the Lord and that the Lord should save him (as He did save Gajendra and Draupadi).
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः (en)</summary>
+
+Full Series
+
+**Introduction**
+
+emperumAn says “My protection will be according to the nature of the soul; ascertaining your own nature, you submit yourself unto me” and ALavandhAr as done \[by nammAzhwAr\] in thiruvAimozhi 2.9.5 “*siRappil vIdu*“, says “there is no such restriction for me; this entity (me) which is known as AthmA, is submitted unto the divine feet of your highness”.
+
+*vapurAdhishu yO’pi kO’pi vA*  
+*guNathO’sAni yathAthathAvidha: \|*  
+*thadhayam thava pAdhapadhmayO:*  
+*ahamadhyaiva mayA samarpitha: \|\|*
+
+**Word by word meaning**
+
+vapurAdhishu – among SarIram (body) etc  
+ya: api ka: api vA – may be any one  
+guNatha: – characteristically  
+yathA thathAvidha: – may be of any nature  
+asAni – let me be;  
+\[I have no restriction on such aspect.\]  
+thath – thus  
+ayam aham – I, this entity  
+thava – your  
+pAdha padhmayO: – at your divine lotus feet  
+adhyaiva – right now  
+mayA – by me  
+samarpitha: – submitted.
+
+**Simple Translation**
+
+Let me be any one among SarIram (body) etc and characteristically be of any nature \[svarUpa – nature and guNa – qualities\]; \[I have no restriction on such aspect\] thus, I, this entity is submitted by me at your divine lotus feet right now.
+
+**vyAkyAnam (Commentary)**
+
+- *vapurAdhishu* – Talking about dhEha (body), indhriya (senses), mana (mind) and prANa (vital air). There is difference of opinion on what is AthmA – there are those who say AthmA is one among these \[body, senses etc\] and there are others who says AthmA is beyond matter, and that which is identified by gyAnam (knowledge), Anandham (bliss) etc. Let the AthmA be any one of these.
+- *guNathO’sAni yathAthathAvidha:* – While defining the characteristic of the AthmA, there is difference of opinion in it being aNuthva (being miniscule), vibhuthva (being omnipresent), SarIra parimANathva (being a transformation of body), nithyathva (being eternal), anithyathva (being temporary) and gyAthruthva (being the knowledge/knower). I don’t care if any of these is the characteristic of the AthmA.
+- *thath* – Since, I do not care about AthmA’s nature and characteristics.
+- *aham* – I, who is different from [matter](http://ponnadi.blogspot.in/2013/03/thathva-thrayam-achith-what-is-matter.html), who is the soul, who is shining visibly.
+- *thava pAdha padhmayO:* – At the enjoyable divine feet of your highness, who is the protector.
+- *adhyaiva* – Even if the AthmA is *kshaNika* (only exists for a moment), I am submitting in that same moment.
+- *mayA samarpitha:* – is submitted by me. \[Many pramANams are quoted for submitting oneself\] yajur brAhmaNam 3.7 “*yO’hamasmi sa san yajE*” (Whoever I am, let me be that (and submit myself)). yajur brAhmaNam 3.7 “*yasyAsmi na thamantharEmi*” (For whomever I am a servitor, I will not leave him and go to anyone else). mahAbhAratham SAnthi parvam 343.24 “*AthmA rAjyam dhanam mithram kaLathram vAhanAni cha \| Ethath bhagavathE sarvamithi thathprEkshitham sadhA \|\|*” (uparicharavasu always thought “\[my\] self, kingdom, wealth, friends, wife, vehicles are all for bhagavAn“). SrI rAmAyaNam ayOdhyA kANdam 82.12 “*katham dhaSarathAjjAthO bhavEdh rAjyApahAraka: \| rAjyam chAham cha rAmasya dharmam vakthumihArhasi \|\|*” (How can one born to dhaSaratha steal the kingdom? Both the kingdom and I are SrI rAma’s possessions. You have to state the truth here).
+</details>
+
+
+<details><summary>तोताद्रि-सारथिः (en सरलम्)</summary>
+
+**SlOkam 52** – emperumAn says “My protection will be according to the nature of the soul; ascertaining your own nature, you submit yourself unto me” and ALavandhAr as done \[by nammAzhwAr\] in thiruvAimozhi 2.9.5 “*siRappil vIdu*“, says “there is no such restriction for me; this entity (me) which is known as AthmA, is submitted unto the divine feet of your highness”.
+
+*vapurAdhishu yO’pi kO’pi vA  
+guNathO’sAni yathAthathAvidha: \|  
+thadhayam thava pAdhapadhmayO:  
+ahamadhyaiva mayA samarpitha: \|\|*
+
+Let me be any one among SarIram (body) etc and characteristically be of any nature \[svarUpa – nature and guNa – qualities\]; \[I have no restriction on such aspect\] thus, this entity, called as AthmA, is submitted by me at your divine lotus feet right now.
+</details>
+
+
+<details><summary>तोताद्रि-सारथिः (हि)</summary>
+
+**श्लोक 52 –** एम्पेरुमान् आळवन्दार् से कहते हैं, “मेरा संरक्षण उन आत्माओं के गुणों के अनुसार होगा; अपने स्वभाव को सुनिश्चित करके तुम मेरे प्रति आत्म समर्पण करो।” जैसे नम्माऴ्वार् *“सिऱप्पिल वीडु”* में कहते हैं, उसी प्रकार आळवन्दार् भी कहते हैं, “मुझे ऐसा कोई निर्बंधन नहीं है, यह वस्तु (मैं) जिसे आत्मा कहते हैं, आपके दिव्य चरण कमलों में समर्पित हो चुका है ।”
+
+*वपुरादिषु योऽपि कोऽपि वा  
+गुणतोऽसानि यथा तथाविध- ।  
+तदयं तव पादपद्मयो-  
+अह्मद्यैव मया समर्पित- ॥*
+
+मैं शरीरों (इत्यादि) में जो भी हूँ, और विशेषता से जो भी प्रकृति से हूँ \[स्वरूप – प्रकृति; गुण – लक्षण\]; \[मुझे ऐसा कोई निर्बंधन नहीं है\] इसलिए, यह वस्तु जिसे आत्मा कहते हैं, इसी समय आपके दिव्य चरण कमलों में समर्पित हो चुका है।
+</details>
+
+
+<details><summary>तोताद्रि-सारथिः (ता)</summary>
+
+**श्लोगम् ५२** – ऎम्बॆरुमाऩ् “ऎऩ्ऩुडैय रक्षणम् आत्माविऩ् स्वरूबत्तिऩ्बडि इरुक्कुम्; उम्मुडैय स्वरूबत्तै आराय्न्दु, ऎऩ्ऩिडत्तिल् उम्मै समर्प्पियुम्” ऎऩ्ऱु सॊल्ल, आळवन्दारुम् आऴ्वार् तिरुवाय्मॊऴि २.९.६इल् “सिऱप्पिल् वीडु” ऎऩ्ऱु सॆय्दबडि, “ऎऩक्कु ऎन्द निर्बन्दमुम् इल्लै; आत्मा ऎऩ्ऱु सॊल्लप्पडुम् इन्द वस्तु तेवरीरिऩ् तिरुवडिगळिल् ऎऩ्ऩाल् समर्प्पिक्कप्पट्टदु”
+
+*वबुरादिषु यो’पि को’पि वा  
+कुणदो’सानि यदा तदाविद: \|  
+तदयम् तव पाद पत्मयो:  
+अहमत्यैव मया समर्प्पिद: \|\|*
+
+नाऩ् सरीरम् मुदलाऩ ऎदुवागवो ऎप्पडिप्पट्ट तऩ्मैयै उडैयवऩागवुम् इरुक्कलाम्; अदैप्पऱ्ऱि ऎऩक्कु ऒरु निर्बन्दमुम् इल्लै; नाऩ् ऎऩ्ऱु सॊल्लप्पडुम् इन्द वस्तु इप्पॊऴुदु उऩ्ऩुडैय तिरुवडित्तामरैगळिल् ऎऩ्ऩाल् समर्प्पिक्कट्टदु।
+</details>
+
+
+<details><summary>तोताद्रि-सारथिः (कन्नड)</summary>
+
+श्लोक-52 –”नन्न रक्षणॆ आत्मविन स्वरूपानुगुणवागिरुवुदु; निम्म स्वरूपवन्नु निश्चयिसि, निमन्नु नन्नल्लि समर्पिसि. ” ऎंदु ऎम्पॆरुमान् हॆळुतिद्दानॆ. “सिऱप्पिल् वीडु (तिरुवाय्मॊऴि 2.9.5)यल्लि हेळिदंतॆ “हाव निर्बंदनॆयागलि संकोचविल्लदॆ आत्मवॆंदु अरियल्पडुव ई वस्तुवन्नु (ननन्नु) निम्म पादरक्ष्र्गळागि समर्पितवागिदॆ.”
+
+***वपुरादिषु यो£पि को£पि वा  
+गुणतोSसानि यतातताविदः ।  
+तदयम् तव पादपद्मयोः  
+अहमद्यैव मया समर्पितः ॥***
+
+शरीरादिगळल्लि (नानु यारॆ आगिरलि) यावुदॆ (स्वरूप गुणगळिंद) लक्षितनागलि (इदरल्लि यावुदॆ निर्बंदविल्लदॆ) आत्मवॆंदु अरियल्पडुव ई वस्तुवु इद्र् क्षणदल्लि निम्म पादपंकाजगळल्लि नन्निंद समर्पिसल्पट्टिदॆ.
+</details>
+
+
+<details><summary>तोताद्रि-सारथिः (तेलुगु)</summary>
+
+श्लोकमु 52 – “आत्म यॊक्क स्वरूपान्नि बट्टि रक्षण उंडुनु; नीवु स्वरूप निर्धारण चेसि नाकु शरणागति चेयि” अनि ऎंबॆरुमानुडु तॆलियजेस्तुन्नारु. तिरुवाय्मॊळि 2.9.5लो नम्मळ्वार्लु “सिऱप्पिल् वीडु” अनि चॆप्पिनट्टुगा, “नाकु ऎटुवंटि निर्बंधमु लेदु; ई आत्म नी पादपद्ममुल यंदु शरणागति चेसिनदि” अनि आळवंदार्लु तॆलुपुतुन्नारु.
+
+वपुरादिषु योऽपि कोऽपि वा  
+गुणतोऽसानि यथातथाविधः।  
+तदयं तव पादपद्मयोः  
+अहमध्यैव मया समर्पितः॥                           
+          
+
+अनेक शरीराललो नादॊक शरीरमुगा, ए गुणालुन्ना सरे \[स्वरूप, गुण\]; ई विषयालतो नाके नियंत्रण लेदु, कावुन, आत्म अनु ई अंशमुनु, नेनु नी चरणारविंदमुल यंदु अप्पुडे समर्पण चेसानु..
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -662,6 +1444,121 @@ In the previous sloka, Alavandar had said that he is offering the body and the '
 In this sloka, the Lord has been addressed as "Madhava" to signify his eternal Lordship. We are all dependent on the goddess Sri and She is dependent on the Lord.
 </details>
 
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः (en)</summary>
+
+Full Series
+
+**Introduction**
+
+emperumAn mercifully thinks “How can I let ALavandhArbe bewildered?” and asks “Who are you and to whom did you submit yourself?” ALavandhAr determined \[his own nature\], as said in thiruvAimozhi 2.3.4 “*enadhAvi Aviyum nI … enadhAvi yAr? yAnAr?*“, ALavandhAr says “You have accepted your own possession; even Athma samarpaNam (submitting oneself) is like AthmApahAram (stealing the AthmA)” and regrets his act of submitting of the self. Two reasons are given for submitting oneself:
+
+- For AthmA which is fully dependent on bhagavAn, due to independence caused by time immemorial ignorance, turning away from bhagavAn, as a result fearing to be finished, \[one submits oneself to bhagavAn\] realizing oneself to be a servitor/possession of bhagavAn, a vow taken by the mind.
+- Like one will carefully protect the ornaments of a king and submit to the king at the appropriate time, submitting the self to Isvara.
+
+But both these principles do not make sense. One can only accept that oneself is his original possession, and samarpaNam (submitting oneself) is also considered as AthmApahAram (stealing of AthmA or claiming that AthmA is now owned by self and is being submitted to ISvara).
+
+*mama nAtha ! yadhasthi yO’smyaham*  
+*sakalam thadhdhi thavaiva mAdhava \|*  
+*niyathasvamithi prabudhdhadhI:*  
+*athavA kinnu samarpayAmi thE \|\|*
+
+**Word by word meaning**
+
+nAtha mAdhava! – Oh emperumAn who is sarvasvAmi (lord of all) and lakshmI nAtha (divine consort of SrI mahAlakshmi)!  
+mama yath asthi – whatever is owned by me  
+ya: aham asmi – I who am existing  
+thath sakalam – all of those  
+thava Eva – by you only  
+niyatha svam – always owned  
+ithi – as  
+prabudhdha dhI: – me who knows this  
+thE – for you  
+kim nu samarpayAmi – what can I submit?
+
+**Simple Translation**
+
+Oh emperumAn who is sarvasvAmi (lord of all) and lakshmI nAtha (divine consort of SrI mahAlakshmi)! All of whatever is owned by me and I who am existing are always owned by you only. What can I, who knows this, submit for you?
+
+- *nAtha* – akhila jagath svAmin (Oh lord of all the world)! \[It’s\] Explaining his relationship with all.
+- *mama yath asthi yO’ham asmi* – qualities, wealth etc which are part of my ownership; and I, the abode of such aspects.
+- *thath sakalam* – Whatever is aupAdhika (incidental) and svAbhAvika (natural).
+- *mAdhava thavaiva* – They belong to you who is SrIya:pathi (divine consort of SrI mahAlakshmi) and sarva SEshi (lord of all). Usage of the term “*Eva*” (only) eliminates anything belonging to any one else.
+- *hi* – Highlighting the popularity of this principle as said in mahAbhAratham AraNya parvam 192.56 “*sarvEshAmEva lOkAnAm pithA mAthA cha mAdhava: \| …*” (lakshmInAtha (lord of SrI mahAlakshmi) is the father and mother of all worlds; Oh best among men! you surrender unto him who is the apt refuge).
+- *nAtha mAdhava* – Saying that all entities are exclusively subservient to the one who is sarvasvAmi and SrIya:pathi. thiruvAimozhi 2.9.9 “*yAnE nI en udaimaiyum nIyE*” (I am yours and my belongings are also yours).
+- *niyathasvam ithi* … – \[Always your belonging\] Even the samarpaNam (submitting) is unnecessary. Whether I am clear in knowledge or bewildered.
+- *ithi prabudhdhadhI:* – I who is having such clear knowledge.
+- *athavA* – Now highlighting the difference \[of the true nature\] from the principle of samarpaNam (submission) which was explained previously.
+- *thE kinnu samarpayAmi* – What will I submit to you who \[already\] owns this \[I\]? Who is accepting? Who is submitting? Since I am not the lord, I cannot accept. And since I am not independent, I cannot submit. Until one attains liberation, this act of submitting oneself due to fear in samsAram and repenting such submission due to knowing the true nature of self will go on.
+</details>
+
+
+<details><summary>तोताद्रि-सारथिः (en सरलम्)</summary>
+
+**SlOkam 53** – emperumAn mercifully thinks “How can I let ALavandhAr be bewildered?” and asks “Who are you and to whom did you submit yourself?” ALavandhAr determined \[his own nature\], as said in thiruvAimozhi 2.3.4 “*enadhAvi Aviyum nI … enadhAvi yAr? yAnAr?*“, says “You have accepted your own possession; even Athma samarpaNam (submitting oneself) is like AthmApahAram (stealing the AthmA)” and regrets his act of submitting the self.
+
+*mama nAtha ! yadhasthi yO’smyaham  
+sakalam thadhdhi thavaiva mAdhava \|  
+niyathasvamithi prabudhdhadhI:  
+athavA kinnu samarpayAmi thE \|\|*
+
+Oh emperumAn who is sarvasvAmi (lord of all) and lakshmI nAtha (divine consort of SrI mahAlakshmi)! All of whatever is owned by me and I who am existing are always owned by you only. What can I, knowing this, submit for you?
+</details>
+
+
+<details><summary>तोताद्रि-सारथिः (हि)</summary>
+
+**श्लोक 53 –** एम्पेरुमान् दयापूर्वक सोचते हैं, “मैं आळवन्दार् को कैसे व्यग्र रहने दे सकता हूँ?” और पूछते हैं, “तुम कौन हो और किससे अपने आप को समर्पित किया था ?” आळवन्दार् अपने स्वरूप के बारे में दृढ़ निश्चय के साथ, जैसे तिरुवाय्मोऴि २.३.४ में कहा गया है, *“यनदावि आवियुम् नी….यनदावि यार्? यानार्?”* कहते हैं, “तुमने अपनी ही संपत्ति को स्वीकार किया है; आत्म समर्पण \[स्वयं की निवेदन करना\] भी आत्म अपहरण \[आत्मा को चुराने\] के समान है” और अपने आप को आत्मसमर्पण करने पर पश्चताप करते हैं।
+
+*मम नाथ ! यदस्ति योऽस्म्यहं  
+सकलं तद्धि तवैव माधव ।  
+नियतस्वमिति प्रबुद्धधी-  
+अथवा किं नु समर्पयामि ते ॥*
+
+हे एम्पेरुमान्, जो सर्वोच्च स्वामी हो (सबके स्वामी) और लक्ष्मीनाथ हो (श्री महालक्ष्मी के दिव्य पति)! जो कुछ भी मेरे स्वामित्व में है और मैं जो अस्तित्व में हूँ, सब कुछ तुम्हारा है। यह जानकार मैं तुम्हें क्या समर्पण कर सकता हूँ?
+</details>
+
+
+<details><summary>तोताद्रि-सारथिः (ता)</summary>
+
+**श्लोगम् ५३** –ऎम्बॆरुमाऩ् करुणैयुडऩ् “ऎप्पडि नाम् आळवन्दारैक् कलक्कत्तिल् इरुक्कुम्बडि विडुवदु?” ऎऩ्ऱु ऎण्णि “नीर् यार्; नीर् यारै ऎऩ्ऩिडम् समर्प्पित्तीर्?” ऎऩ्ऱु केट्क, आळवन्दार्, तऩ्ऩुडैय स्वरूबत्तै आऴ्वार् तिरुवाय्मॊऴि २.३.४इल् “ऎऩदावि आवियुम् नी … ऎऩदावि यार्? याऩार्?” (नीये ऎऩक्कु अन्दरात्मा; ऎऩ्ऩुडैय आत्मा यार्? नाऩ् यार्? ऎल्लाम् उऩ्ऩुडैयवैये) ऎऩ्ऱबडि “उऩ्ऩुडैय उडैमैयै नीये एऱ्ऱुक्कॊण्डाय्; आत्मावै समर्प्पिप्पदुम् आत्मावैत् तिरुडुवदु पोलऩ्ऱो?” ऎऩ्ऱु सॊल्लि तऩ्ऩुडैय आत्म समर्प्पणच् चॆयलुक्कु वरुन्दुगिऱार्।
+
+*मम नाद ! यदस्ति यो’स्म्यहम्  
+सगलम् तत्ति तवैव मादव \|  
+नियदस्वम् इदि प्रबुत्तदी:  
+अदवा किन्नु समर्प्पयामि ते \|\|*
+
+सर्वस्वामियाऩ ऎम्बॆरुमाऩे! लक्ष्मीनादऩे! ऎऩ्ऩुडैय ऎल्ला उडैमैप् पॊरुळ्गळुम् नाऩुम् ऎप्पॊऴुदुम् उऩ्ऩुडैयवैये। इदु तॆरिन्द नाऩ्, उऩक्कु ऎदै समर्प्पिप्पेऩ्?
+</details>
+
+
+<details><summary>तोताद्रि-सारथिः (कन्नड)</summary>
+
+श्लोक-53 – “आळवंदारन्नु भ्रमितरागि हेगॆ बिडलि” ऎंदु करुणॆयिंद ऎम्पॆरुमान् चिंतिसि, “नीवु यारु? मत्तु निम्मन्नु यारिगॆ समर्पिसिदिरि?” ऎंदु केळिदनु.”ऎनदावि आवियुम् नी … ऎनदावि यार्? यानार्?“ (तिरुवाय्मॊऴि 2.3.4)यल्लि हेळिदंतॆ तम्म स्वरूपवन्नु निश्चयिसि, “निम्म सॊत्तन्नु नीवॆ स्वीकरिसिद्दीर, आत्मसमर्पणवु आत्मापहारदंतिदॆ( आत्मविन चौर्य)” आळवंदार् तम्म आत्मसमर्पणवन्नु (कंडु) दुःखिसुतिद्दारॆ.
+
+***मम नात ! यदस्ति यो£स्म्यहम्  
+सकलम् तद्धि तवैव मादव ।  
+नियतस्वमिति प्रबुद्धधीः  
+अथवा किन्नु समर्पयामि ते ॥***
+
+सर्वस्वामि हागु लक्ष्मीनाथनाद ऎम्पॆरुमाने! नन्न स्वत्तु ऎंदु इरुववु हागु नानु इब्बरु ऎंदू निनगॆ सेरिदवरु (निन्न स्वत्तु) इदन्नु तिळिदु नानु एनन्नु समर्पिसलि ?
+</details>
+
+
+<details><summary>तोताद्रि-सारथिः (तेलुगु)</summary>
+
+श्लोकमु 53 – “आळवंदार्लनि कलवरपडु स्थितिलो ऎला वदलगलनु?” अनि भगवानुडु आलोचिस्तू, “नीवॆवरु, नीवॆवरिकि निन्नु नीवु समर्पिंचुकुन्नावु?” अनि अडुगुतुन्नारु. तिरुवाय्मॊळि 2.3.4 लो “ऎनदावि आवियुं नी…..ऎनदावि यार्? यानार्?” अनि नम्मळ्वार्लु चॆप्पिनट्टुगा दृढ निश्चयमुतो “नीवु नी सॊत्तुने स्वीकरिंचावु; आत्म समर्पणं कूडा आत्मापहारं लांटिदि” अनि आळवंदार्लु चॆबुतू तन शरणागतिकि चिंतिस्तुन्नारु.
+
+मम नाथ! यदस्ति योऽस्म्यहं  
+सकलं तद्धि तवैव माधव।  
+नियतस्वमिति प्रबुद्दधीः  
+अथवा किंनु समर्पमामि ते॥
+
+सर्वस्वामि मरियु लक्ष्मी नाधुडवैन ओ भगवान्! ना उनिकि मरियु ना सॊंतमैनवन्निंटिकी नीवे यजमानिवि. इदि तॆलिसिन पिदप नेनु नीकु समर्पिंचगलिगिनदि इंकेमुंदि?
+</details>
+</details>
+
 <details><summary>मूलम्</summary>
 
 मम नाथ यदस्ति योऽस्म्यहं सकलं तद्धि तवैव माधव! ।  
@@ -809,6 +1706,114 @@ Alavandar does not wish to have any other enjoyment and specifically so prays to
 In this connection, the episode of Kuchela may be recalled. Kuchela comes home and finds opulence every where. He prays to the Lord that though the Lord had given him, unasked, extreme wealth, he should never forget his devotion to the feet of the Lord. Seeking such devotion is in order. Kulasekhara Alwar says similarly in Mukunda Mala (sloka 15): "O let me not look at those hapless creatures who do not turn their thoughts to Your feet. I will not listen to stories other than those relating to Your pastimes, which stories are worth hearing. O Lord of the universe, let me pay no attention to those who avoid thinking of You. Let me be able to serve You, birth after birth". Thus, while Kulasekhara concludes by praying that he wishes to serve the Lord, birth after birth, Yamuna concludes that he wishes to have that devotion which consists of enjoying Him alone.
 </details>
 
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः (en)</summary>
+
+Full Series
+
+**Introduction**
+
+ALavandhAr says to emperumAn “Since I am not stopping with this Athma samarpaNam which is an act of stealing the AthmA, as you revealed this SEshathvam (servitude of mine towards you) out of your unconditional grace, please bestow me the three levels of para bhakthi out of your grace so that this knowledge is used in the goal (service to you)”.
+
+Three levels of para bhakthi are explained in three SlOkams in SrI bhagavath gIthA viz 8.22 “*purushas sa para: pArtha bhakthyA labhyasthvananyayA*“, 11.54 “*bhakthyA thvananyayA Sakya:*” and 18.54 “*madhbhakthim labhathE param*“.
+
+*avabOdhithavAnimAm yathA*  
+*mayi nithyAm bhavadhIyathAm svayam \|*  
+*krupayaithadhananyabhOgyathAm*  
+*bhagavan! bhakthimapi prayachcha mE \|\|*
+
+**Word by word meaning**
+
+bhagavan – Oh my lord!  
+mayi – in me  
+imAm bhadhIyathAm – this servitude  
+yathA – as  
+avabOdhithavAn – you instructed (in the same manner)  
+svayam krupayA – by your unconditional grace  
+Ethath anya bhOgyathAm – the sweetness of which is found in nothing else  
+bhakthim api – devotion \[towards you\] as well  
+mE prayachcha – kindly bestow me.
+
+**Simple Translation**
+
+Oh my lord! as you instructed this servitude in me by your unconditional grace, kindly bestow me the sweetness of devotion \[towards you\] as well, which is found in nothing else.
+
+**vyAkyAnam (Commentary)**
+
+- *mayi nithyAm bhavadhIyathAm avabOdhithavAn imAm* – The eternal servitude in me towards you. By saying “*bhavadhIyathA*“, servitude towards others is differentiated. By saying “*mayi nithyAm*“, it is indicated that the servitude towards bhagavAn in the self is eternal. vishNu thathvam “*svathvam Athmani sanjAtham svAmithvam brahmaNi sthitham*” (The nature of the jIvAthmA is being the “belonging/possession”; the nature of brahmam/bhagavAn is being “owner/possessor”). By saying “*imAm*“, ALavandhAr celebrates the sweetness of servitude.
+- *yathA avabOdhithavAn* – I was instructed the true nature.
+- *svayam krupayA* – By his exclusive grace. svayam – kEvalam – only.
+- *Ethath ananya bhOgyathAm* – bhakthi which has sweetness, which does not allow the heart to accept anything else.
+- *bhagavan* – emperumAn who is complete in gyAnam, Sakthi etc, which makes him give anything to anyone without any hurdle.
+- *bhakthim api prayachcha* – As you gave the gyAnam (knowledge), in the same manner, please give bhakthi (devotion) as well.
+- *mE* – for me who is agya (ignorant), aSkatha (incapable) and only has ruchi (taste) \[for such devotion\].
+</details>
+
+
+<details><summary>तोताद्रि-सारथिः (en सरलम्)</summary>
+
+**SlOkam 54** – ALavandhAr says to emperumAn “Since I am not stopping with this Athma samarpaNam which is an act of stealing the AthmA, as you revealed this SEshathvam (servitude of mine towards you) out of your unconditional grace, please bestow me the three levels of para bhakthi out of your grace so that this knowledge is used in the goal (service to you)”.
+
+*avabOdhithavAnimAm yathA  
+mayi nithyAm bhavadhIyathAm svayam \|  
+krupayaithadhananyabhOgyathAm  
+bhagavan! bhakthimapi prayachcha mE \|\|*
+
+Oh my lord! As you instructed this servitude in me by your unconditional grace, kindly bestow me the sweetness of devotion \[towards you\] as well, which is found in nothing else.
+</details>
+
+
+<details><summary>तोताद्रि-सारथिः (हि)</summary>
+
+**श्लोक 54 –** आळवन्दार् एम्पेरुमान् से कहते हैं, “मैं इस आत्म समर्पण को नहीं रोक रहा हूँ जो कि आत्म अपहरण के समान है, क्योंकि तुम ही ने अपने अहैतुक कृपा से शेषत्व (तुम्हारे प्रति मेरे दासत्व) स्वभाव को प्रकाशित किया है , कृपया मुझे परमभक्ति के तीन स्तरों को भी प्रदान करो ताकि यह ज्ञान मेरे उद्देश्य (तुम्हारी सेवा) में प्रयोग हो सके।”
+
+*अवबोधितवानिमां यथा  
+मयि नित्यां भवदीयतां स्वयम् ।  
+कृपयैतदनन्यभोग्यतां  
+भगवन् ! भक्तिमपि प्रयच्छ मे ॥*
+
+हे भगवान! जैसे आपने इस दासत्व स्वभाव को अपने अहैतुक कृपा से मेरे अंदर निर्देशित किया, उसी प्रकार कृपया आपके प्रति भक्ति की मिठास को भी प्रदान करो जो किसी और में नहीं है ।
+</details>
+
+
+<details><summary>तोताद्रि-सारथिः (ता)</summary>
+
+**श्लोगम् ५४** – आळवन्दार् ऎम्बॆरुमाऩिडम् “आत्मावैत् तिरुडुवदऱ्कु सममाऩ इन्द आत्म समर्प्पणत्तै नाऩ् निऱुत्ताददाल्, उऩ्ऩुडैय निर्हेदुग क्रुबैयिऩाल् ऎऩ्ऩुडैय सेषत्वत्तै वॆळियिट्टदैप्पोले, परबक्ति, परञाऩम् मऱ्ऱुम् परमबक्ति आगियवैगळैयुम् अळित्तु, इन्द ञाऩम् उऩ्ऩुडैय कैङ्गर्यत्तुक्कु उदवुम्बडिच् चॆय्” ऎऩ्गिऱार्।
+
+*अवबोदिदवानिमाम् यदा  
+मयि नित्याम् पवदीयदाम् स्वयम् \|  
+क्रुबयैददनन्य पोक्यदाम्  
+पगवन्! पक्तिम् अबि प्रयच्च मे \|\|*
+
+ऎऩ् स्वामिये! ऎप्पडि उऩ्ऩुडैय निर्हेदुग क्रुबैयाल् ऎऩ्ऩुडैय सेषत्वत्तै ऎऩक्कु अऱिवुऱुत्तिऩायो, अदेबोल वेऱु ऎङ्गुम् किडैक्काद, उऩ्ऩिडत्तिल् पक्ति सॆय्युम् अन्द इऩिय अऩुबवत्तैयुम्, नीये अळिक्क वेण्डुम्।
+</details>
+
+
+<details><summary>तोताद्रि-सारथिः (कन्नड)</summary>
+
+श्लोक-54 – “नानु आत्मचौर्यदंद काणुव आत्मसमर्पणॆयल्लि निल्लदिदडन्नु कंडु, निम्म निर्हॆतुक करुणॆयिंद शेषत्वन्नु तोरिदहागॆ, पर भक्तिय मूरु स्तरगळन्नु, निम्म कैंकर्यदल्लि उपयोगवागुवंतॆ अनुग्रहिसि”, ऎंदु आळवंदार् ऎम्पॆरुमानिगॆ हेलुतिद्दारॆ.  
+**अवबोदितवानिमाम् यता  
+मयि नित्याम् भवदीयताम् स्वयम् ।  
+कृपयैतदनन्यभोग्यताम्  
+भगवन्! भक्तिमपि प्रयच्च मे ॥**  
+हे भगवान्! निम्म निर्हेतुक कृपॆयिंद अनुग्रहिसिद रीतियल्लॆ, बेरल्लू काणद माधुर्यवन्नु होंदिरुव (निम्म) भक्तियन्नू अनुग्र्हिसि.
+</details>
+
+
+<details><summary>तोताद्रि-सारथिः (तेलुगु)</summary>
+
+श्लोकमु 54 – आत्म अपहरण चर्यगा परिगणिंचबडे ‘आत्म समर्पणमु’ तो नेनु आगटं लेदु. काबट्टि, नी निर्हेतुक कृप तो ई शेषत्वमुनु (मी पट्ल ना दास्यं)नाकु अनुग्रहिंचितिवि, ई ज्ञानमुनु नी सेवलो उपयोगिंचडानिकि दयचेसि नाकु मूडु स्थायुल पर भक्तिनि प्रसादिंचुमु अनि आळवंदार्लु विन्नपिंचुकुंटुन्नारु.
+
+अवबोदितवा निमां यथा  
+मयि नित्यं भवधीयतां स्वयं।  
+कृपयैतदनन्यभोग्यतां  
+भगवान्! भक्तिमपि प्रयच्च मे॥
+
+ओ स्वामि! नी निष्काम कृपतो ई दासुडिकि सेवाभाग्यान्नि अनुग्रहिंचिनट्लुगा, दयतो नाकु वेरेचोट लभ्यमुकानिभक्ति माधुर्यान्नि कूडा प्रसादिंचंडि.
+</details>
+</details>
+
 <details><summary>मूलम्</summary>
 
 अवबोधितवानिमां यथा मयि नित्यां भवदीयतां स्वयम् ।  
@@ -916,6 +1921,113 @@ In the previous sloka, the prayer was only for the enjoyment of devotion to the 
 Those who render service to the Lord are "bhagavathas". To render service to those who are rendering service to the Lord is the first step in devotion (it would also be the ultimate step, because more than service to Him, the Lord prefers service to His devotees). To render service to the devotees, one has to be in that group or be born in the houses of those who are serving the Lord. How significant or insignificant such a birth is, is immaterial. That is why Alavandar says that he would prefer to be born even as a worm, an insect ('kita janma') in the houses of those who are solely devoted ('ekasanginam') to the joy of serving the Lord ('dasyasukha'). In this connection, apart from sloka (15) of Mukunda Mala to which we made a reference in the previous sloka, we would make reference also to sloka (27) in Mukunda Mala. Says Kulasekhara, "O slayer of Madhu and Kaitabha, O lord of the Universe, the fruition of my life and the most cherished mercy You could show me would be for You to consider me the servant of Your servant....." Kulasekhara prefers to be a servant, seven degrees removed. Yamuna prefers to be an insect in the house of the devotees.
 
 In sloka (2) of chapter (2) of the Srimad Bhagavatam, there is an excellent summarization of one who is not devoted to the Lord. Says Sage Saunaka: "A man has really lived, only during those moments of his life, that have been spent in the thought of the Lord. Vain are the lives of the rest, their lifespan being merely food for time to swallow through its jaws of sunrise and sunset. Do not trees live their lifespan? Do not bellows take in and set out air? Do not animals, wild and domestic, eat and mate? Alas, what is human life worth, if it fulfills only these very same functions? He who into whose ears, the Lord's name has not entered, he is a man in form, but only an animal - a dog, a pig, a camel, an ass or the like. That ear into which words dealing with the Lord's excellences have not entered is a mere cavity and nothing more... the eyes that are not 7 accustomed to see the images of the Lord and holy men, are as purposeless as the eyes in the centre of the feathers of a peacock....a man whose heart is unmoved, whose eyes shed not tears and hairs stand on end when the Lord's names are uttered - he verily is possessed of a heart of stone...." That is why Yamuna says that he does not wish to be born even as the four faced Brahma in the houses of ('avasatheshu') of persons who are not the devotees.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः (en)</summary>
+
+Full Series
+
+avathAra sthalam (birth place) of SrI rAmAnuja – SrIperumbUthUr
+
+**Introduction**
+
+ALavandhAr, after attaining abundance of bhakthi by bhagavAn‘s mercy, instead of stopping with SEshathvam (servitude) towards bhagavAn, prays for thadhIya SEshathvam (servitude towards bhagavAn’s devotees). Like nammAzhwAr enjoyed SEshathvam (servitude) towards bhagavAn in thiruvAimozhi 8.8 “*kaNgaL sivandhu*” decad, meditated upon ananyArha SEShathvam (exclusive servitude) towards bhagavAn in thiruvAimozhi 8.9 “*karu mANikka malai*“, without stopping at that, meditated upon thadhIya SEShathvam in thiruvAimozhi 8.10 “*nedumARkadimai*” and SrI SathrugnAzhwAn among SrI rAmAyaNa purushas (personalities), ALavandhAr too prays for thadhIya SEshathvam.
+
+*thava dhAsyasukhaikasanginAm*  
+*bhavanEShvasthvapi kItajanma mE \|*  
+*itharAvasathEshu mA sma bhUth*  
+*api mE janma chathurmukhAthmanA \|\|*
+
+**Word by word meaning**
+
+thava – your  
+dhAsya sukha Eka sanginAm – those who are engaged in the joy of servitude  
+bhavanEshu – in their divine palace (residence)  
+mE – for me  
+kIta janma api – even to be born as a worm  
+asthu – should occur.  
+ithara AvasathEshu – the residence of others  
+chathurmukha AthmanA janma api – even to be born as brahmA  
+mE – for me  
+mA sma bhUth – shall not occur.
+
+**Simple Translation**
+
+I should be born even as a worm in the divine palace (residence) of those who are engaged in the joy of servitude. Even to be born as brahmA in the residence of others, shall not occur for me.
+
+**vyAkyAnam (Commentary)**
+
+- *thava dhAsya sukhaika sanginAm* – When we look at the joy of aiSvarya (wealth) and kaivalya (self-enjoyment), in comparison to the joy of servitude \[to the apt person\], they look like hurdles. As said in the following pramANams, worldly pleasures and self-enjoyment are considered as hurdles for servitude \[towards bhagavAn\]. SrIvishNu purANam 2.6.41 “… *thasyAntharAyO maithrEya! dhEvEndhrathvAdhikam palam*” (Oh maithrEya! For the one whose mind is fixed on vAsudhEva while engaged in japam (chanting), hOmam (fire sacrifice), archanam (worship) etc, results such as becoming indhra etc are hurdles). SrIvishNu purANam 2.6.40 “*… svargApthis thasya vignO’numIyathE*” (One who remembers vishNu, becomes relieved from sufferings and reaches paramapadham. For such person, reaching heaven is considered as a hurdle). thiruvAimozhi 1.2.5 “*aRRathu paRRu enil uRRathu vIdu uyir seRRathu*” (When attachments towards aspects outside bhagavath vishayam are given up, AthmA is fit to attain (kaivalya) mOksham (being free from samsAram and enjoying oneself)). thiruvAimozhi 4.1.10 “*iRugal iRappu*” (mOksha which ends in AthmA exclusively as the goal).
+- *Eka sanginAm* – Joy acquired from eradication of material bondage and joy acquired from attaining paramapadham, both are dangerous for the servitude as said in jithanthE sthOthram 1.4 “*nistharanthi manIshiNa:*” (they cross over the ocean of material realm) and katOpanishath 1.3.9 “*sOdhvana: pAramApnOthi thadhvishNO: paramam padham*” (One who has true knowledge as the driver and mind as the restraint, he reaches vishNu’s divine abode which is on the other shore of material realm). When one likes the taste of servitude, one will say as in vishNu dharmam 90 “*thasya yagya varAhasya vishNOr amithathEjasa: \| praNAmam yE’pi kurvanthi thEshAmapi namO nama:*” (I salute many times those who salute vishNu who is having unlimited radiance and is in the form of yagya varAha); “*vAsudhEvasya yE bhakthA: SAnthAs thadhgathamAnasA: \| thEshAm dhAsasya dhAsOham bhavEjjanmani janmani \|\|*” (For those devotees of vAsudhEva who are peaceful and are focussed on bhagavAn, let this AthmA be their servitor birth after birth); thiruvAimozhi 8.10.10 “*adiyAr adiyAr adiyAr em kOkkaL avarkkE kudigaLAych chellum nalla kOtpAdE – vAykka*” (Let me along with my clan be the servitors for those who are the ultimate devotees of the devotees of emperumAn).
+- *thEshAm bhavanEshu kIta janma mE’pyasthu* – I need serve their divine feet; but at least, I should be born as a worm in their divine palace (residence). “*api*” is also explained as “exclusively/only”, meaning “I must only be born as a worm in their divine palace”. ALavandhAr did not desire for human birth due to such human birth having the ability to move away and not having the situation of being born and residing in the same place \[unlike a worm, which will take birth, reside and likely die in the same place\]. When asked “Everyone is desiring for high births, why are you desiring to be born as a worm?”, ALavandhAr says “Whatever one \[a purusha, person\] desires that is the purushArtham (goal)”. So, this is what I want to achieve.
+- *itharA vasathEShu* – At the residence of those who do not have taste for servitude and think \[always\] “me, mine”.
+- *chathur mukhAthmanA janmApi mA sma bhUth* – Even if I am to be born as chathur mukha (four headed) brahmA, I don’t want that. ALavandhAr says “Though being born as brahmA is very desirable for worldly people, for me who is engaged in servitude, there is no desire for that”. ALavandhAr says that he can remain highlighting both the affirmative \[that he should be born in a devotee’s residence\] and negative \[that he does not want to be born in a worldly person’s residence\] aspects.
+</details>
+
+
+<details><summary>तोताद्रि-सारथिः (en सरलम्)</summary>
+
+**SlOkam 55** – ALavandhAr, after attaining abundance of bhakthi by bhagavAn‘s mercy, instead of stopping with SEshathvam (servitude) towards bhagavAn, prays for thadhIya SEshathvam (servitude towards bhagavAn’s devotees).
+
+*thava dhAsyasukhaikasanginAm  
+bhavanEShvasthvapi kItajanma mE \|  
+itharAvasathEshu mA sma bhUth  
+api mE janma chathurmukhAthmanA \|\|*
+
+I should be born even as a worm in the divine palace (residence) of those who are engaged in the joy of servitude. Even to be born as brahmA in the residence of others, shall not occur for me.
+</details>
+
+
+<details><summary>तोताद्रि-सारथिः (हि)</summary>
+
+**श्लोक 55 –** भगवान की कृपा से अत्यधिक भक्ति पाने के बाद , भगवान के प्रति शेषत्व तक रोकने के बदले, आळवन्दार् , भगवान से तदीय शेषत्व (भागवतों के प्रति शेषत्व ) का भी प्रार्तना करते हैं ।
+
+*तव दास्यसुखैकसङगिनां  
+भावनेष्वस्त्वपि कीटजन्म मे ।  
+इतरावसथेषु मा स्म भूत्  
+अपि मे जन्म चतुर्मुखात्मना ॥*
+
+जो कैंकर्य के आनंद में व्यस्त हैं , उनके दिव्य महलों (घरों) में , मैं एक कीड़े का जन्म लेना चाहता हूँ । दूसरों के घरों में ब्रह्मा का जन्म भी मुझे नहीं चाहिए ।
+</details>
+
+
+<details><summary>तोताद्रि-सारथिः (ता)</summary>
+
+**श्लोगम् ५५** – आळवन्दार् पगवाऩिडत्तिल् अदिगमाऩ पक्तियैप् पॆऱ्ऱबिऩ्, पगवाऩिडत्तिल् अडिमैत्तऩत्तुडऩ् निऱुत्तामल्, अवऩुडैय अडियार्गळुक्कु अडिमैयाग इरुप्पदै प्रार्त्तिक्किऱार्।
+
+*तव तास्य सुगैग सङ्गिनाम्  
+पवनेष्वस् त्वबि कीडजन्म मे \|  
+इदरावसदेषु मा स्म पूत्  
+अबि मे जन्म सदुर् मुगात्मना \|\|*
+
+ऎम्बॆरुमाऩुक्कुत् तॊण्डु सॆय्वदिल् मूऴ्गियिरुप्पवर्गळिऩ् तिरुमाळिगैगळिल् ऒरु पुऴुवागवावदु पिऱक्क वेण्डुम्। मऱ्ऱ क्रुहङ्गळिल् प्रह्मावागप् पिऱप्पदुम् ऎऩक्कु वेण्डाम्।
+</details>
+
+
+<details><summary>तोताद्रि-सारथिः (कन्नड)</summary>
+
+श्लोक-55 – आळवंदार् भगवदनुग्रहदिंद लभिसिद भगवद् शेषत्वदल्लि निल्लदॆ, तदीय (भगवद् भक्तरिगॆ) शेषत्वक्कागि प्रार्थिसुतिद्दारॆ.  
+**तव दास्यसुखैकसंगिनाम्  
+भवनेष्वस्त्वपि कीटजन्म मे ।  
+इतरावसतेशु मा स्म भूत्  
+अपि मे जन्म चतुर्मुखात्मना ॥**  
+कैंकर्यसुखवन्नु अनुभविसुववर दिव्य भवनदल्लि कीटनागि जनिसुवॆ (जनिसुवुदू मेलु). बेरॆयारो निवासदल्लि ब्रह्मनागियू जनिसुवुदिल्ल.
+</details>
+
+
+<details><summary>तोताद्रि-सारथिः (तेलुगु)</summary>
+
+श्लोकमु 55 – भगवत्कृपतो समृद्दिगा भक्तिनि पॊंदिन आळवंदार्ल पिदप, भगवत् शेषत्वंतो आगकुंडा तदीय शेषत्वं (भगवत् भक्तुलकु दासुनुगा) अनुग्रहिंचमनि प्रार्थिस्तुन्नारु.
+
+तव दास्यसुखैक संगिनां  
+भवनेष्वस्त्वपि कीटजन्म मे।  
+इतरावसथेषु मास्मभूत्  
+अपि मे जन्म चतुर्मुखात्मना॥
+
+निन्नु सेविंचे दासुल दिव्य भवनमुलो (इळ्ळलो) ऒक पुरुगुलानैन जन्मिंचालि. इतरुल इंड्लल्लो ब्रह्मला पुट्टिना नाकु स्फुरिंचदु.
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1226,6 +2338,118 @@ Why should separation from such devotees be unendurable to the Lord (yad virahah
 81 There is a difference between the previous sloka and this sloka. In the previous sloka, the prayer was that he should be born in the house of the devotees whereas in this sloka the hymnologist only seeks that such great souls should glance ('avalokyatam') at him.
 </details>
 
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः (en)</summary>
+
+Full Series
+
+**Introduction**
+
+ALavandhAr says “Do I need all the glories of being born in a vaishNava’s residence? You should make me qualified such that when they see me, instead of pushing me aside, they should bestow their special mercy unto me, considering me as ‘He is mine'”.
+
+*sakruth thvadhAkAravilOkanASayA*  
+*thruNIkruthAnuththamabhukthimukthibhi: \|*  
+*mahAthmabhir mAmavalOkyathAm naya*  
+*kshaNEpi thE yadhvirahO’thidhussaha: \|\|*
+
+**Word by word meaning**
+
+yadh viraha: – the separation of those great vaishNavas  
+thE – for you  
+kshaNE api – even for a moment  
+athi dhussaha: – very intolerable  
+sakruth – once  
+thvath AkAra vilOkana ASayA – to the desire of seeing your divine form  
+thruNIkrutha anuththama bhukthi mukthibhi: – those who have great pleasures and liberation and consider themselves to be as good as a blade of grass  
+(thai:) mahAthmabhi: – (by those) great vaishNavas  
+avalOkyathAm – to be mercifully glanced by them  
+mAm naya – make me qualified
+
+**Simple Translation**
+
+Make me qualified to be mercifully glanced by those great vaishNavas, whose separation is very intolerable for you, those who have great pleasures and liberation and yet consider themselves to be as good as a blade of grass in comparison to just seeing your divine form once,
+
+**vyAkyAnam (Commentary)**
+
+- *sakruth thvadhAkAra vilOkanASayA* – While one should be constantly having dharSan as said in yajur vEdham (mAdhyAhnika manthram) “*paSyEma SaradhaSSatham*” (let us see you for 100 years) and vishNu sUktham “*sadhA paSyanthi sUraya:*” (nithyasUris are always seeing emperumAn), ALavandhAr is saying “*sakruth*” (once) to indicate that to sustain oneself, just seeing once is all that is required. Also to indicate that to discard worldly enjoyment and liberation, just seeing emperumAn once is sufficient. nammAzhwAr \[who was grieving in separation\] said in thiruvAimozhi 8.5.1 “*oru nAL kANa vArAy*” (Just come and see me once). periya thirumozhi 4.9.1 “*nammai orukAl kAtti nadandhAl nAngaL uyyOmE?*” (Will we not survive if you present yourself to us once?).
+- *thvadhAkAra vilOkana* – Not stopping with enjoying emperumAn‘s svarUpam (true nature) and guNams (auspicious qualities), but those who are fully engrossed in the divine form which reveals both his nature and qualities \[From this explanation, we can understand the importance given by our Azhwars/AchAryas for archAvathAra emperumAn\].
+- *vilOkana* – Just seeing once is sufficient; we don’t need to go to the extent of embracing him etc as said in SrIvishNu purANam 5.18.2 “… *sugAdam parishasvajE*” (krishNa pulled akrUra with his divine hands and embraced him with great love).
+- *ASayA thruNIkruthAnuththama bhukthi mukthibhi:* – Need not even see; just the desire to see itself will make everything else look like a blade of grass. *anuththama bhukthi:* – the enjoyment of brahmA et al; *anuththama mukthi:* – paramapurushArtha lakshaNa mOksham (the eternal servitude to bhagavAn in paramapadham). As said in SrI rAmAyaNam ayOdhyA kANdam 17.10 “*asmadhya hi bhukththair na: paramArthairalancha na: \| yathA paSyAma niryAntham rAmam rAjyE prathishtitham*” (We don’t want worldly pleasures like eating etc; we don’t want higher pleasures such as mOksham etc. For us, there is nothing better than seeing SrI rAma who is crowned and is coming in a procession”. vishNu dharmam 2.14 “… *thvayApi prApthamaiSvaryam …*” (Oh indhra! While it is true that you are a dhEva, I only worship the one who bestowed you such wealth). mahAbhAratham SAnthi parvam 195.6 “*EthE vai nirayAsthAtha sthAnasya paramAthmana:*” (Oh child! When you compare this heaven with the divine abode of paramAthmA, this heaven appears like hell).
+- *mahAthmabhi:* – By those who are praised by ISvara himself as in SrI bhagavath gIthA 9.13 “*mahAthmanas thu mAm …*” (but the great souls who are pure, know me and worship me without placing their mind in anything else) and in SrI bhagavath gIthA 7.19 “*sa mahAthmA sa dhurlabha:*” (Such large-hearted souls are rare to attain) and praised by AzhwArs as in periya thirumozhi 7.4.4 “*pErALan pErOdhum periyOrai*” (the great souls who recite the names of the great lord).
+- *mAm* – Me who is having the taste for the ultimate goal.
+- *avalOkyathAm* – to be the target of their glance.
+- *naya* – Your highness who is omnipotent should make this happen.
+
+emperumAn asks “Why are you greatly attached to and praying to be born as a worm in the residence and for the glance of my devotees instead of me?”, ALavandhAr replies “I, who am sApEksha (praying for something), can explain the reason for my attachment towards them. \[But before that\] Your highness who is complete in all manners naturally, should explain why separation from them is unbearable for you?”.
+
+- *thE* … – For you who is svatha:pUrNa (naturally complete) and avAptha samasktha kAma (one who has no unfulfilled desires). Even for a moment, not just intolerable but very intolerable. \[pramANams are referred to highlight emperumAn’s attachment towards his devotees\] SrI rAmAyaNam sundhara kANdam 66.10 SrI rAma tells hanumAn “*chiram jIvathi vaidhEhI yadhi mAsam dharishyathi \| na jIvEyam kshaNamapi vinA thAm asithEkshaNAm” (*If sIthA can survive my separation for a month, she can survive for ever. Even for a moment I cannot bear the separation of sIthA who has black eyes); SrI rAmAyaNam ayOdhyA kANdam 97.8 “*yadhvinA bharatham thvAm cha SathrugnanchApi mAnadha \| bhavEnmama sukham kinchith bhasmasAth kuruthAm SikI*” (Oh one who brings glories \[lakshmaNa\]! If there is any joy for me in the absence of bharatha, yourself and Sathrugna, let that joy be burnt into ashes); SrI rAmAyaNam AraNya kANdam 16.39 “*samsmarAmyasya vAkyAni …*” (I am reminded with those pleasing, sweet, heart-felt, nectar-like words of bharatha); SrI bhagavath gIthA 7.18 “… *gyAnIthvAthmaiva mE matham*” (All \[four\] of them are generous, but the gyAni is the one who sustains (me) – this is my principle); mahAbhAratham udhyOga parvam 74.27 “*mama prANA hi pANdavA:*” (pANdavas are my life); SrI rAmAyaNam yudhdha kANdam 41.4 “… *kim kAryam sIthayA mama …*” (What is the use of getting back sIthA, if something happens to you (sugrIva)?).
+</details>
+
+
+<details><summary>तोताद्रि-सारथिः (en सरलम्)</summary>
+
+**SlOkam 56** – ALavandhAr says “Do I need all the glories of being born in a vaishNava’s residence? You should make me qualified such that when they see me, instead of pushing me aside, they should bestow their special mercy unto me, considering me as ‘He is mine’”.
+
+*sakruth thvadhAkAravilOkanASayA  
+thruNIkruthAnuththamabhukthibhi: \|  
+mahAthmabhir mAmavalOkyathAm naya  
+kshaNEpi thE yadhvirahO’thidhussaha: \|\|*
+
+Make me qualified to be mercifully glanced by those great vaishNavas, whose separation is very intolerable for you, those who have great pleasures and liberation and yet consider these aspects to be as good as a blade of grass in comparison to just seeing your divine form once.
+</details>
+
+
+<details><summary>तोताद्रि-सारथिः (हि)</summary>
+
+**श्लोक 56 –** आळवन्दार् कहते हैं, “क्या मुझे एक वैष्णव के घर में जन्म लेने का गौरव भी आवश्यक है? आप मुझे ऐसे योग्य बनाइये कि जब वे मुझे देखें तो मेरी उपेक्षा करने के बदले, वे मेरी तरफ विशेष रूप से कृपा करें, यह समझकर कि ‘वह मेरा है’।”
+
+*सकृत् त्वदाकारविलोकनाशया  
+तृणीकृतानुत्तमभुक्तिभिः ।  
+महात्मभिर्मामवलोक्यतां नय  
+क्षणेऽपि ते यद्विरहोऽतिदु-सह- ॥*
+
+मुझे ऐसे योग्य बनाइये कि वे महान श्रीवैष्णव मुझे दया से देखें, जिनका विरह आपको असहनीय है, जो सभी आनंद और स्वतंत्रता होते हुए भी, अपके दिव्य रूप को एक बार देखे तो उन सभी को घास के पत्ती के समान मानते हैं।
+</details>
+
+
+<details><summary>तोताद्रि-सारथिः (ता)</summary>
+
+**श्लोगम् ५६** – आळवन्दार् “ऎऩक्कु ऒरु वैष्णवरिऩ् तिरुमाळिगैयिल् पिऱक्कुम् पॆरुमैदाऩ् वेण्डुमो? अवर्गळ् ऎऩ्ऩैक् कण्डाल्, ऎऩ्ऩैत् तळ्ळिविडामल्, “इवऩ् नम्मवऩ्” ऎऩ्ऱु करुदित् तङ्गळ् विसेषमाऩ करुणैयै ऎऩक्कु अळिक्क वेण्डुम्बडि नी सॆय्य वेण्डुम्” ऎऩ्गिऱार्।
+
+*सक्रुत् त्वदागार विलोगनाशया  
+त्रुणी क्रुदान् उत्तम पुक्ति मुक्तिबि: \|  
+महात्मबिर् माम् अवलोक्यदाम् नय  
+क्षणे’पि ते यत्विरहो’तिदुस्सह: \|\|*
+
+उऩ्ऩुडैय पिरिवैत् ताङ्ग मुडियादवर्गळाऩ, ऎत्तऩै इऩ्बङ्गळुम् मोक्षमुम् पॆऱ्ऱिरुन्दालुम् उऩ्ऩुडैय तिरुमेऩियै ऒरु मुऱै पार्प्पदैक् करुदिऩाल्, अवऱ्ऱैप् पुल्लैप्पोल मदिप्पवर्गळाऩ सिऱन्द वैष्णवर्गळिऩ् करुणैप् पार्वैक्कु नाऩ् इलक्कागुम् तगुदियै ऎऩक्कुक् कॊडु।
+</details>
+
+
+<details><summary>तोताद्रि-सारथिः (कन्नड)</summary>
+
+श्लोक- 56 – आळवंदार् “वैष्णवर निवासदल्लि वासद कीर्तिबेकॆ? अवरु नन्नन्नु कंडल्लि नन्नन्नु पक्कक्कॆ तळ्ळुवुदल्लदॆ, तम्म विशेषवागि कटाक्षिसि हागु, इवनु नम्मवनॆंदु हेळुवंतॆ नन्नन्नु माडि”, ऎंदु हेळुतिद्दारॆ.  
+**सकृत् त्वदाकारविलोकनाशया  
+तृणीकृतानुत्तमभुक्तिमुक्तिभिः ।  
+महात्मभिर् मामवलोक्यताम् नय  
+क्षणेपि ते यद्विरहो\$तिदुस्सहः ॥**  
+ऒम्मॆ निम्म दिव्यरूपवन्नु नोडुवुदक्कॆ होलिसिदरॆ, महा भोगगळन्नु हागु मोक्षवन्नु नोडुववरु हागु यार विरहवु निम्मिंद अति दुस्सहवागिरुव उत्कृष्ठ वैष्णवर कटाक्षक्क पात्रनागि माडि.
+</details>
+
+
+<details><summary>तोताद्रि-सारथिः (तेलुगु)</summary>
+
+श्लोकमु 56 – “वैष्णव निवासंलो जन्मिंचिनंदुकु अंत कीर्ति नाकु अवसरमा? आ इंटिवारु नन्नु वेरुगा काकुंडा, वाळ्ळल्लो ऒकरिगा ‘ना वारु’ गा भविंचि तम प्रत्येक कृपनु नापै कुरिपिंचे विधंगा उंडालि”, अनि आळवंदार्लु अडुगुतुन्नारु.
+
+सकृत्त्वदाकारविलोकनाशया  
+तृणीकृतानुत्तम भुक्तिमुक्तिभिः।  
+महात्मभिर् मामवलोक्यतां नय  
+क्षणेपि ते यद्विरहोऽतिदुस्सहः॥
+
+गॊप्प सुखालु मरियु मुक्तिनि अनुभविंचे वारु, अयिना ऒक्कसारि नी दिव्य स्वरूप दर्शनमुतो पोलिस्ते आ सुखालन्नी ऒक गड्डि परकला भाविंचेवारु, ऎवरि ऎडबाटैते नीवु भरिंचलेवो, अटुवंटि गॊप्प वैष्णवुलु चूपु नापै पडेला नाकु अर्हतनिव्वु.
+</details>
+</details>
+
 <details><summary>मूलम्</summary>
 
 सकृत्त्वदाकारविलोकनाशया तृणीकृतानुत्तमभुक्तिमुक्तिभिः ।  
@@ -1428,6 +2652,125 @@ The Lord has been described as "Madhu mathana". Just as the asura was killed, so
 We had earlier quoted sloka (15) of Mukunda Mala. It has relevance here also. Says Kulasekhara: "O Madhava, I cannot look at those who do not have even for a moment devotion to your feet. I will not listen to stories other than those relating to your pastimes, which are worth listening. O Lord of the Universe, let me pay no attention to those who avoid thinking of you. Let me be able to serve you, birth after birth." 
 </details>
 
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः (en)</summary>
+
+Full Series
+
+**Introduction**
+
+In the previous pAsuram, ALavandhAr meditated upon the ultimate state of SEshathvam (servitude) which is thadhIya SEshathvam (servitude towards bhagavAn‘s devotees). Here, he highlights his aversion towards those which are outside SEshathvam and prays to emperumAn “Kindly eliminate them”.
+
+*na dhEham na prANAnna cha sukhamaSEShbhilashitham*  
+*na chAthmAnam nAnyath kimapi thava SEshathvavibhavAth \|*  
+*bahirbhUtham nAtham! kshaNamapi sahE yAthu SathadhA*  
+*vinASam thathsathyam madhumadhana! vigyApanamidham \|\|*
+
+**Word by word meaning**
+
+nAtha! – Oh my lord!  
+thava SEshathva vibhavAth bahirbhUtham – outside the wealth of being surrendered to you  
+dhEham – body  
+kshaNam api na sahE – will not tolerate even for a moment;  
+prANAn – (in the same manner) vital airs  
+na sahE – will not tolerate even for a moment;  
+aSEsha abhilashitham sukham cha na sahE – will not tolerate those pleasures which are desired by everyone;  
+AthmAnam cha na sahE – will not tolerate even my own AthmA (self) which is devoid of servitude;  
+SathadhA vinASAm yAthu – let (all these aspects which are devoid of servitude) disappear.  
+madhumadhana! – Oh my lord who killed madhu (the demon)!  
+thath sathyam – this is the truth;  
+idham vigyApanam – this is (my) request.
+
+**Simple Translation**
+
+Oh my lord! Anything outside the wealth of being surrendered to you, I will not tolerate even for a moment my body, vital airs, those pleasures which are desired by everyone and my own AthmA (self) which are devoid of servitude; let (all these aspects which are devoid of servitude) disappear. Oh my lord who killed madhu (the demon)! this is the truth; this is (my) request.
+
+**vyAkyAnam (Commentary)**
+
+- *na dhEham* – If my body which instigates ego, is outside the servitude towards your highness, I do not need it.
+- *na prANAn* – The vital airs which sustain the body etc, if they are outside the servitude, I do not need them.
+- *na cha sukham* – We pamper our body and the vital airs, in seeking happiness. Even that happiness is not needed. sukha can also indicate mOksha sukha (joy of liberation) \[which is acquired by forcing emperumAn to bestow the same\].
+- *aSEshAbhilashitham sukham* – The happiness which is desired by all. All entities starting with dhEvas (celestial beings) desire for happiness.
+
+When “*sukham*” is explained separately, subsequently, it is read as “*aSEshAbhilashitham nAnyath kimapi*“.
+
+- *nAnyath kimapi* – Whatever other aspects such as children, friends, wife etc.
+- *na chAthmAnam* – AthmA which is the ASraya (substratum) for all of the aforementioned aspects. That which has gyAthruthva (knowledge), karthruthva (ability to carry out a deed) and bhOkthruthva (ability to enjoy).
+- *thava SEshathva vibhavAth bahirbhUtham* – Those which are outside the greatness of servitude towards the apt lord. This implies that, when all of these are used in service of lord, all of these are acceptable.
+- *nAtha* – The inevitable relationship (master/servant – bhagavAn/AthmA) which highlights that everything outside the servitude towards bhagavAn is undesirable.
+- *kshaNamapi na sahE* – I cannot tolerate it even for a moment just as sandalwood paste, flowers etc are undesirable for a loving wife who is in separation from her husband; thiruvAimozhi 4.8 decad – “*mARALan kavarAdha maNimAmai kuRaivilamE*” (the beautiful bodily complexion which is not accepted by emperumAn is not useful), “*uyirinAl kuRaivalamE*” (no use of this AthmA). SrI rAmAyaNam ayOdhyA kANdam 31.5 lakhsmaNa says “*na dhEvalOkAkramaNam …*” (When in separation from you (SrI rAma), I will not desire for the life of nithyasUris in paramapadham, kaivalyam (self-enjoyment) and all worldly pleasures) – this is said to be iLaiya perumAL’s (lakshmaNa) “*ERALum iRaiyOn*” (thiruvAimozhi 4.8 where nammAzhwAr highlights the same principle explained in this SlOkam).
+- *yAthu sathadhA vinASam* – They should completely disappear. Even though these, which are outside the servitude, are undesirable, ridding of these is the duty of ISvara. \[Similarly\] Though those which are useful to serve are desirable, bestowing them is the duty of ISvara \[there shall be no self-effort in any of these\].
+- *thath sathyam* – When emperumAn says “I have not heard anything like this from any one in this material realm; can this be true?”, ALavandhAr says “It is not just spoken from my mouth without the involvement of my heart; it is the truth”.
+- *madhumadhana* – If I speak lies in your august presence, let me also suffer the fate of madhu who was untruthful towards you. Also explained as, ALavandhAr saying “Just as you destroyed madhu, you have to kindly eliminate those aspects which are outside the servitude towards you”.
+- *idham vigyApanam that sathyam* – Even though there may be some shortcomings in my desire for the ultimate goal, there is no falsity in the aversion for the hurdles.
+</details>
+
+
+<details><summary>तोताद्रि-सारथिः (en सरलम्)</summary>
+
+**SlOkam 57** – In the previous pAsuram, ALavandhAr meditated upon the ultimate state of SEshathvam (servitude) which is thadhIya SEshathvam (servitude towards bhagavAn‘s devotees). Here, he highlights his aversion towards those which are outside SEshathvam and prays to emperumAn “Kindly eliminate them”.
+
+*na dhEham na prANAnna cha sukhamaSEShbhilashitham  
+na chAthmAnam nAnyath kimapi thava SEshathvavibhavAth \|  
+bahirbhUtham nAtham! kshaNamapi sahE yAthu SathadhA  
+vinASam thathsathyam madhumadhana! vigyApanamidham \|\|*
+
+Oh my lord! Anything outside the wealth of being surrendered to you, I will not tolerate even for a moment my body, vital airs, those pleasures which are desired by everyone and my own AthmA (self) which are devoid of servitude; let (all these aspects which are devoid of servitude) disappear. Oh my lord who killed madhu (the demon)! This is the truth; this is (my) request.
+</details>
+
+
+<details><summary>तोताद्रि-सारथिः (हि)</summary>
+
+**श्लोक 57 –** पिछले पाशुर में स्वामी आळवन्दार् शेषत्व (दासत्व) की परम अवस्था पर ध्यान कर रहे थे, जो की तदीय शेषत्व (भागवतों के प्रति दासत्व) है। इस श्लोक में वे उन चीजों के प्रति अपनी घृणा को प्रकट करते हैं जो शेषत्व से बाहर हैं और एम्पेरुमान् से प्रार्थना करते हैं, “कृपया उनको हटाओ।”
+
+*न देहं न प्राणान् न च सुखमशेषाभिलषितं  
+न चात्मानं नान्यत् किमपि तव शेषत्वविभवात् ।  
+बहिर्भूतं नाथं क्षणमपि सहे यातु शतधा  
+विनाशं तत् सत्यं मधुमथन ! विज्ञापनमिदम् ॥*
+
+हे मेरे भगवान्! वे सारी चीजें जो आपके कैंङ्कर्य संपत्ति में समर्पित न हो, मैं एक क्षण के लिए भी उनको सहन नहीं करूँगा- मेरा देह, प्राणवायु, वे सारे सुख जिनकी सामान्यतः सारे लोगों को अभिलाषा है और मेरी आत्मा जो शेषत्व से रहित है; (ये सारी वस्तुएँ जो शेषत्व रहित हैं) मिट जाएँ। हे मेरे भगवान् जिसने मधु (राक्षस) का वध किया! यही सत्य है; यही मेरा निवेदन है।
+</details>
+
+
+<details><summary>तोताद्रि-सारथिः (ता)</summary>
+
+**श्लोगम् ५७** – मुऩ् श्लोगत्तिल्, आळवन्दार् शेषत्वत्तिऩ् उयर्न्द निलैयाऩ अडियार्गळुक्कु अडिमैप्पट्टिरुप्पदै अऩुबवित्तार्। इङ्गे शेषत्वत्तुक्कु वॆळिप्पट्टिरुक्कुम् विषयङ्गळिल् तऩक्कु इरुक्कुम् वॆऱुप्पैच् चॊल्लि, ऎम्बॆरुमाऩिडत्तिल् “अवऱ्ऱै नीक्क वेण्डुम्” ऎऩ्ऱु प्रार्त्तिक्किऱार्।
+
+*न तेहम् न प्राणान्न स सुगम् अशेषाबिलषिदम्  
+न सात्मानम् नान्यत् किमबि तव शेषत्व विबवात् \|  
+पहिर्बूदम् नाद! क्षणमबि सहे यादु शददा  
+विनाशम् तत्सत्यम् मदुमदन! विज्ञाबऩम् इदम् \|\|*
+
+स्वामिये! उऩ् विषयमाऩ कैङ्गर्यच् चॆल्वत्तुक्कु वॆळिप्पट्टिरुक्कुम् ऎऩ्ऩुडैय तेहम्, प्राणऩ्, ऎल्लोरालुम् विरुम्बप्पडुम् सुगङ्गळ्, ऎऩ्ऩुडैय आत्मा आगिय ऎदुवाग इरुन्दालुम् अवऱ्ऱै ऎऩ्ऩाल् पॊऱुत्तुक्कॊळ्ळ मुडियादु; इवै ऎल्लाम् ऒऴियट्टुम्। मदु ऎऩ्ऩुम् अरक्कऩैक् कॊऩ्ऱ ऎऩ् स्वामिये! इदु उण्मै; इदुवे ऎऩ् प्रार्त्तऩै।
+</details>
+
+
+<details><summary>तोताद्रि-सारथिः (कन्नड)</summary>
+
+श्लोक-57 – हिंदिन श्लोकदल्लि शेषत्वद चरमपर्ववागिरुव तदीय शेषत्वद बग्गॆ चिंतिसिदरु. ई श्लोकदल्लि शेषत्वक्कॆ हॊरगिरुव ऎल्लावुदक्कॆ तमगिरुव अरुचियन्नु तोरि, “दयविट्टु अवन्नु दूरमाडि” ऎंदु ऎम्पॆरुमानन्नु प्रार्तिसुतिद्दारॆ.  
+**न देहम् न प्राणान्न च सुखमशेषभिलषितम्  
+न चात्मानम् नान्यत् किमपि तव सेषत्वविभवात् ।  
+बहिर्भूतम् नाथम्! क्षणमपि सहे यातु शतदा  
+विनाशम् तत्सत्यम् मधुमथन! विज्ञापनमिदम्**
+
+हे भगवान्! प्रपन्ननागिरुव निधिगॆ हॊरगिरुवुदु यावुदॆयागलि, शरीरवागलि, मुख्य प्राणवागलि, ऎल्लरिंद अर्थिसल्पडुव भॊगगळागलि, नन्न आत्मवे आगलि शेषत्व रहितवागिदल्लि, नानु ऒंदु क्षणवु नानु (अवन्नु) सहिसलारॆ, अवन्नु दूर माडु. इदु सत्यवु, इदु नन्न विज्ञापनॆ.
+</details>
+
+
+<details><summary>तोताद्रि-सारथिः (तेलुगु)</summary>
+
+श्लोकमु 57 – शेषत्वमु यॊक्क अत्युन्नत स्थिति अयिन तदीय शेषत्वमुपै (भगवत्भक्तुल दासुलु) आळवंदार्लु ध्यानिस्तुन्नारु. शेषत्वपु आवल उन्नवारि पट्ल विरक्ति नॊंदुतू” दयचेसि वाटिनि तॊलगिंचंडि (ना जीवितमु नुंडि)” अनि भगवानुडिनि प्रार्थिस्तुन्नारु.
+
+न देहं न प्राणान्न च सुखमशेषाभिलषितं  
+न चात्मानं नान्यत् किमपि तव शेषत्वविभवात्।  
+बहिर्भूतं नाथ! क्षणमपि सहे यातु शतधा  
+विनाशं तत्सत्यं मधुमथन! विज्ञापन मिदं॥
+
+ओ ना स्वामि! नी शेषत्व संपद रहितमैनदेदैना – ना आत्म अयिना, ना शरीरमैना, प्राण वायुवैना, अंदरू कोरुकुने आ भोगभाग्यालैना ऒक्क क्षणं कूडा नेनु सहिंचनु; अटुवंटि (शेषत्व रहितमैन) अंशालन्नी कनुमरुगैपोनी. मधु अने राक्षसुडिनि वधिंचिन ओ ना स्वामी! इदिये सत्यमु, इदे ना विन्नपमु.
+</details>
+</details>
+
 <details><summary>मूलम्</summary>
 
 न देहं न प्राणान्न च सुखमशेषाभिलषितं  
@@ -1495,6 +2838,125 @@ I am a beast, without any standard of conduct. I have all the vices and am cruel
 We may recall sloka 47. In that sloka it had been said that though he is not holy, though he is sinful, merciless and shameless, he is seeking to attain the Lord. Lest the Lord ask, as to how he, who was so ineligible was aspiring to attain him, the reply is given in this sloka. The hymn says that he is a vile beast ('nihinaachaarah nripashuh'), that he is of sinful conduct but yet he is not afraid, as he is remembering again and again ('smaram smaram') the endless ocean of auspicious traits ("niravadhika vaatsalya jaladhe").
 
 There are two adjectives used to address the Lord - "dayasindho" and "vatsalya jaladhe". They are to specially signify that the listed demerits would be drowned in the ocean that is the Lord. Kulasekhara, in one sloka, calls the Lord as83 "kripajalanidhe" (as compared to the word "dayasindho" used here).
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः (en)</summary>
+
+Full Series
+
+**Introduction**
+
+emperumAn wonders “In this samsAram where there are many inauspicious aspects such as bhagavath apachAram (offense towards bhagavAn) etc which cause anger \[in me\], to be freed from hurdles for kainkaryam, having acquired aversion for them, you are praying for elimination of the same, which is difficult to attain even for yOgis!” and ALavandhAr says “I desire for that thinking about the unlimited auspicious qualities of your highness which can remove endless inauspicious aspects”.
+
+*dhuranthasyAnAdhErapariharaNIyasya mahathO*  
+*nihInAchArO’ham nrupaSuraSubhasyAspadhamapi \|*  
+*dhayAsindhO! bandhO! niravadhikavAthsalyajaladhE*  
+*thava smAram smAram guNagaNamidhIchchAmi gathabhI: \|\|*
+
+**Word by word meaning**
+
+dhayAsindhO! – Oh my lord who is an ocean of mercy!  
+bandhO! – Oh one who is all types of relationships to me!  
+niravadhika vAthsalya jaladhE! – Oh one who is like an ocean for boundless motherly love!  
+dhuranthasya – endless  
+anAdhE: – beginningless  
+apari haraNIyasya – impossible to eliminate  
+mahatha: aSubhasya – great sin  
+Aspadham api – though being the abode  
+thava – your  
+guNa gaNam – groups of auspicious qualities  
+smAram smAram – remembering again and again  
+gatha bhI: – being fearless  
+ithi ichchAmi – I am desiring in this way
+
+**Simple Translation**
+
+Oh my lord who is an ocean of mercy! Oh one who is all types of relationships to me! Oh one who is like an ocean for boundless motherly love! Though I am the abode of great sins which are without a beginning, endless and impossible to eliminate, I am desiring in this way, being fearless due to remembering again and again your groups of auspicious qualities.
+
+**vyAkyAnam (Commentary)**
+
+- *dhuranthasya* – Inauspicious aspects for which the end is not seen. Neither by atonement nor by experiencing the results, can these be exhausted. Also explained as – difficult to be analysed. In future, these sins will lead to hell and rebirth.
+- *anAdhE:* – It is said in thiruvAimozhi 1.4.2 “*mun seydha muzhuvinai*” (sins that were done since time immemorial).
+- *apariharaNIyasya* – Even for your highness, who is omnipotent, these would be difficult to pursue.
+- *mahatha:* – Innumerable. Even if the results are experienced forever, there is no end to them and for such inauspicious aspects, there is no count; SrIvaikuNta sthavam 60 “*yadhbrahmakalpaniyuthAnubhavE’pyanASyam*” (sins committed by this jIvAthmA in half a moment cannot be atoned even over a period of 1000s of days of brahmA, such amount of sins are committed by this). It amazes one thinking “How can this miniscule AthmA commit so many sins?”; thiruvAimozhi 4.7.1 “*seelamillAch chiRiyan*” (lowly person with no good qualities).
+- *nihInAchArO’ham* – The AthmA which is identified as having consciousness, is now being identified by its adharmAchAra (practice of adharmam \[immoral or unrighteousness\]). AchAram means the acts such as sandhyAvandhana etc which qualify one to engage in distinguished acts. Here, ALavandhAr is saying that he is qualified to engage in sinful acts.
+- *nrupaSu:* – Only difference between him and animals is, he has two legs and animals have four legs. narasimha purANam 16.13 “*gyAnEna hIna: paSubhis samAna:*” (When there is no gyAna, he is as good as an animal only). Since I am born as a human who is bound by SAsthram, I cannot be classified as animal. Since I don’t follow any regulation in “*AhAra nidhrA bhaya maithuna*” (Same SlOkam, where it is explained that, animals do not follow any regulation in eating, sleeping, defending and mating), I cannot be classified as a human. So, I do not qualify for either of the categories.
+- *aSubhasyAspadham* – aSubha (inauspicious) means that which is a hurdle for Subha (auspicious). Here, Subham is purushArtham (the real goal). I am the abode of all hurdles for such goal. Being the substratum of everything bad starting from akruthya karaNam (doing what is forbidden in SAsthram) to asahya apAchAram (unnecessary offenses) \[bhagavath apachAram (offenses towards bhagavAn), bhAgavatha apachAram (offenses towards bhAgavathas are usually listed in between them). Just as you are the substratum for all auspicious qualities, I am the abode of all inauspicious aspects.
+- *api* – Though I am as explained here, I have a means to think as said in previous pAsuram “*kshaNam api sahE yAthu sathadhA vinASam*” (cannot tolerate even for a moment, let these be destroyed).
+
+What is that “means” \[which make you say that\]?
+
+- *dhaya sindhO* – This ocean of my inauspicious aspects is like a small pit In the ocean of your mercy – such is your mercy. SrI rAmAyaNa sundhara kANdam 38.34 “*vadhArham api* *kAkuthstha: krupayA parya pAlayath:*” (Though kAkAsura deserved to be killed, SrI rAma protected him out of compassion). SrI rAmAyaNam ayOdhyA kANtam 2.42 “*vyasanEshu cha manushyANAm bruSam bhavathi dhu:khitha:*” (when his subjects suffered, SrI rAma felt more agony than they). SrI rAmAyaNam yudhdha kANdam 18.34 “*yadhi vA rAvaNa svayam*” (Even if rAvaNa had come \[bring him along, he too is given refuge\]). SrI rAmAyaNam yudhdha kANdam 59.144 “*gachchAnujAnAmi*” (SrI rAma tells rAvaNa – Leave now and return tomorrow).
+- *bandhO* – The natural relationship \[between emperumAn and jIvAthmA\] which makes emperumAn consider the gain/loss of his devotees as his own, is highlighted. SrIvishNu purANam 5.3.12 “*aham vO bAndhavO jAtha:*” (krishNa – I consider myself as your (cowherds) relative). SrI rAmAyaNam bAla kANdam 1.85 “*kruthakruthyasthathA*” (After crowning vibhIshaNa in lankA, SrI rAma felt as one who accomplished his own task, and became happy, being relieved from grief). mahAbhAratham udhyOga parvam 47.22 “… *ruNam pravruththamiva mE hrudhayAnnApasarpathi \|\|*” (dhraupathi called out to me saying “*gOvindha!*” from far and I am unable to shed that cry like a debt (which grew manifolds due to interest build up)). mahAbhAratham “*urasA dhArayAmAsa pArtham sanjAdhya mAdhava:*” (mAdhava (krishNa) hid arjuna behind himself and took the arrow on his own chest). mahAbhAratham udhyOga parvam 74.27 “*mama prANA hi pANdavA:*” (pANdavas are my life).
+- *niravadhika vAthsalya jaladhE* – vAthsalyam (motherly love) means as a mother cow would enjoy the dirt on a new born calf, emperumAn enjoying the defects of his devotees. Even if the shore of the ocean of compassion can be seen, the shore of the ocean of vAthsalyam cannot be seen. SrI rAmAyaNam sundhara kANdam 21.20 “*SaraNAgatha vathsala:*” (sIthA says – SrI rAma shows motherly love towards those who surrender unto him). SrI rAmAyaNam yudhdha kANdam 18.3 “*… dhOshO yadhyapi thasya syAth sathAmEthadhagarhitham \|\|*” (I will never abandon this vibhIshaNa who approached me in a friendly manner. Whether he has faults or not, virtuous people will not condemn acceptance of him). SrI rAmAyaNam yudhdha kANdam 41.4 “*thvayi kinchith samApannE kim kAryam sIthayA mama*” (even if you were insulted a little bit, what is the use of my getting back sIthA?). SrI rAmAyaNam AraNya kANdam 10.19 “*abyaham jIvitham jahyAm …*” (I may give up my own life, yours (sIthA) and lakshmaNa’s, but will never fail my vow that too the commitment given for the brAhmaNas).
+- *thava guNa gaNam smAram smAram* – I meditate upon your qualities again and again. Thinking about the groups of auspicious qualities of your highness with aforementioned qualities. SrI rAmAyaNam kishkinthA kANdam 15.21 thArA’s words “*guNAnAm AkarO mahAn*” (SrI rAma is a great abode for auspicious qualities). mAthsya purANam, varAha purANam 74.40 “*yathA rathnAni jaladhEr*” (As there are countless precious stones in the ocean). varAha purANam 73.94 “*chathurmukhAyu: …*” (If an imaginary person with the life span of many brahmAs, with purest of minds, exists, he may or may not be able to speak 1/10000th of your qualities. Oh best among the dhEvas! bless us).
+- *idhichchAmi gathabhI:* – Instead of looking at myself who is the abode of all inauspiciousness and fearing, I thought about the groups of qualities of your highness and prayed “*na dhEham na prANAn*“.
+</details>
+
+
+<details><summary>तोताद्रि-सारथिः (en सरलम्)</summary>
+
+**SlOkam 58** – emperumAn wonders “In this samsAram where there are many inauspicious aspects such as bhagavath apachAram (offense towards bhagavAn) etc which cause anger \[in me\], to be freed from hurdles for kainkaryam, having acquired aversion for them, you are praying for elimination of the same, which is difficult to attain even for yOgis!” and ALavandhAr says “I desire for that thinking about the unlimited auspicious qualities of your highness which can remove endless inauspicious aspects”.
+
+*dhuranthasyAnAthErapariharaNIyasya mahathO  
+nihInAchArO’ham nrupaSuraSubhasyApadhamapi \|  
+dhayAsindhO! bandhO! niravadhikavAthsalyajaladhE  
+thava smAram smAram guNagaNamidhIchchAmi gathabhI: \|\|*
+
+Oh my lord who is an ocean of mercy! Oh one who is all types of relationships to me! Oh one who is like an ocean of boundless motherly love! Though I am the abode of great sins which are without a beginning or end and are impossible to eliminate, I am desiring in this way, being fearless due to remembering again and again your auspicious qualities.
+</details>
+
+
+<details><summary>तोताद्रि-सारथिः (हि)</summary>
+
+**श्लोक 58 –** एम्पेरुमान् जानने के लिए उत्सुक हो जाते हैं, “इस संसार में जहाँ कई अशुभ पहलू हैं जैसे भगवद अपचार (भगवान के प्रति अपराध) इत्यादि जो मुझे क्रोधित करते हैं, कैंङ्कर्य के लिए बाधाओं से मुक्त होना, उनके प्रति विरुचि प्राप्त करना, तुम उन अशुभ पहलू के विनाश की प्रार्थना कर रहे हो, जो कि योगियों के लिए भी प्राप्त होना कठिन है!” आळवन्दार् कहते हैं, “मैं, आपके असीमित दिव्य गुण जो असीमित अमंगल पहलू का नाश कर सकते हैं, उन पर ध्यान देकर उसके बारे में सोचता हूँ ।”
+
+*दुरन्तस्यानादेरपरिहरणीयस्य महतो  
+निहीनाचारोऽहं नृपशुरशुभ स्यास्पदमपि ।  
+दयासिन्धो ! बन्धो ! निरवधिकवात्सलयजलधे  
+तव स्मारं स्मारं गुणगणमितीच्छामि गतभी- ॥*
+
+हे मेरे भगवान, जो दया के सागर हो! जो मेरे सभी प्रकार के संबंध हो! जो अनंत मातृ वात्सल्य के सागर हो! मैं, महा पापों जिनका न कोई आरम्भ है न अंत और जिनको हटाना असंभव है, उनका निवास स्थान होते हुए भी मैं, तुम्हारे दिव्य गुणों को बार बार याद करने के कारण, बिना कोई भय के, इस प्रकार अभिलाषा रखता हूँ।
+</details>
+
+
+<details><summary>तोताद्रि-सारथिः (ता)</summary>
+
+**श्लोगम् ५८** – ऎम्बॆरुमाऩ् “इन्द संसारत्तिल् ऎऩ्ऩुडैय कोबत्तुक् कारणमाऩ पगवत् अबसारम् मुदलिय ऎत्तऩैयो विषयङ्गळ् इरुक्क, कैङ्गर्यत्तुक्कु विरोदियाऩ इवऱ्ऱिल् वॆऱुप्पु एऱ्पट्टु, योगिगळुक्कुम् अरिदाऩ इन्निलैयै प्रार्त्तिप्पवरुम् उळरे!” ऎऩ्ऱु आच्चर्यप्पड, आळवन्दार् “इन्द तोषङ्गळै नीक्कक्कूडिय तेवरीरिऩ् ऎल्लैयिल्लाद तिरुक्कल्याण कुणङ्गळै निऩैत्तु इदै आसैप्पट्टेऩ्” ऎऩ्गिऱार्।
+
+*तुरन्दस्याऩादेर् अबरिहरणीयस्य महदो  
+निहीनासारो’हम् न्रुबशुरशुबस्यास् पदम् अबि \|  
+तयासिन्दो! पन्दो! निरवदिग वात्सल्यजलदे  
+तव स्मारम् स्मारम् कुणगणम् इदीच्चामि कदबी: \|\|*
+
+करुणैक् कडलाऩ स्वामिये! ऎऩ्ऩुडऩ् ऎल्ला उऱवुगळैयुम् उडैयवऩे! वात्सल्यक् कडलाग इरुप्पवऩे! नाऩ् मिगप् पॆरिय, अनादि काल, मुडिविल्लाद, पोक्क मुडियाद पाबङ्गळै उडैयवऩाग इरुन्दालुम्, मीण्डुम् मीण्डुम् उऩ्ऩुडैय तिरुक्कल्याण कुणङ्गळै निऩैप्पदाल्, पयमिल्लामल् इदै आसैप्पडुगिऱेऩ्।
+</details>
+
+
+<details><summary>तोताद्रि-सारथिः (कन्नड)</summary>
+
+श्लोकम्-58 – “ई संसारदल्लि ननगॆ कोपगोलिसुव भगव्दपचारादिगळंतह हलवारु अशुभगळु कैंकर्य विरोदिगळागि निवर्त्यगळागिवॆ, अवुगळल्लि अरुचियन्नु होंदि, योगिगळिगू कठिनवागिरुव अवुगळ निवर्तनॆयन्नु प्रार्तिसुतिद्दीरॆ!” ऎंदु ऎम्पॆरुमान् चिंतिसलु, “अनवादिक अशुभगळन्नु दूरमाडुव निम्म अनवदिक कल्याणगुणगळन्नु चिंतिसि नानु इच्चिसुतिद्देनॆ.” ऎंदु आळवांदार् हेळुतिद्दारॆ.  
+**दुरन्तस्यानातेरपरिहरणीयस्य महतो  
+निहीनाचारो\$हम् नृपशुरशुभस्यापदमपि ।  
+दयासिंधो! बंधो ! निरवदिकवात्सल्यजलदे  
+तव स्मारम् स्मारम् गुणगणमिदीच्चामिगतभीः**  
+हे करुणा सागरने! सनगॆ ऎल्ला रीतियल्लु बंधुवादवनॆ! वात्सल्य सागरने! दुर्निवार्यवाद आदि-अंतगळिल्लद महापापगळिगॆ निवासनागिरुव नानु निम्म कल्याणगुणगळअनुस्मरणॆयिंद यावुदॆ भीतियिल्लदॆ हीगॆ इच्छिसुतिद्देनॆ.
+</details>
+
+
+<details><summary>तोताद्रि-सारथिः (तेलुगु)</summary>
+
+श्लोकमु 58 – “नाकु क्रोधमु कलिगिंचे भगवत् अपचारमु मॊदलैन ऎनेक अमंगळमैन अंशालुन्न ई संसारमुलो, वाटि पट्ल विरक्ति चूपिस्तू कैंकर्य मार्गमुलो अड्डंकुलु तॊलगिंचालनि, पॆद्द पॆद्द योगुलकु कूडा साध्यमुकानिदि कोरुतुन्नावु” अनि ऎंबॆरुमान् आश्चर्यपोतुंडगा, “अनेक अमंगळ गुणालनु निर्मूलिंचे, नीलो उन्न अनंतमैन मंगळ गुणालनु ध्यानिस्तू उंडालनेदे ना कोरिक” अनि आळवंदार्लु बदुलिस्तुन्नारु.
+
+दुरंतस्यानाथेरपरिहरणीयस्य महतो  
+निहीनाचारोऽहं नृपशुरशुभस्यास्पदमपि।  
+दयासिंधो! बंधो! निरवधिकवात्सल्यजलधे!  
+तव स्मारं स्मारं गुणगणमिदीच्चामि गतभीः॥
+
+कृपा सागरुडिवैन ओ ना स्वामी! नातो सर्वविध संबंधमुलन्नी उन्न ओ ना स्वामी! तल्लि चूपिंचे वात्सल्य कृपा सागरुडिवैन ओ ना स्वामी! तॊलगिंचुटकु असाध्यमैन, आद्यंतमुलुलेनि घोर पापालकु निलयुडैन नेनु, नी यॊक्क कल्याण गुणमुलनु पदे पदे ध्यानिस्तू निर्भयमुतो निन्नु ई विधमुगा कोरुतुन्नानु.
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1572,6 +3034,120 @@ Two points are spelt out in this sloka. One is that if the Lord is worshipped by
 The Lord is addressed as "Dharanidhara". He is the Sustainer of the Earth. He absorbs all the sins and absolves the true seeker. One should recall the episode in the Srimad Bhagavatam. Mother Earth complains to the Lord that she is unable to bear the weight of the sinners, as they have increased greatly in numbers. The Lord assures her that He will manifest Himself to rid the earth of the sinners. The Lord bears all this weight. One should also recall the Varaha Avatara. The Lord playfully held up the earth, as if it was a ball to be played with by Him.
 </details>
 
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः (en)</summary>
+
+Full Series
+
+**Introduction**
+
+emperumAn asks “Are your truly desirous \[of me\] as said in ‘*ichchAmi*‘ \[in the previous SlOkam\]?” and ALavandhAr replies “I who am dull-minded cannot express in your divine presence that I have the desire which matches your greatness. You should reform my mind by accepting the words expressed by me highlighting my desire and make that truly occur in me”.
+
+*anichchannapyEvam yadhi punaridhIchchanniva rajas-*  
+*thamaSchannaSchadhmasthuthivachanabhangImarachayam \|*  
+*thathA’pIththamrUpam vachanavalambyA’pi krupayA*  
+*thvamEvaivambhUtham dharaNidhara! mE Sikshaya mana: \|\|*
+
+**Word by word meaning**
+
+dharaNidhara! – Oh emperumAn who lifted up the earth (in your varAha avathAram, from rasAthala)  
+rajas thamaS channa: (aham) – this servitor who is covered by rajO guNam (passion) and thamO guNam (ignorance)  
+Evam anichchan api – though I don’t have the desire  
+ithi ichchan iva – like the one who who has true desire  
+chathma sthuthi vachana bhangIm – deceitful praises  
+yadhi puna: arachayam thathA api – even if I engaged in  
+iththam rUpam – this type of  
+vachanam – words  
+avalambya api – considering as the reason  
+krupayA – out of mercy  
+thvam Eva – you only  
+Evam bhUtham mE mana: Sikshaya – you should mercifully reform such mind of mine.
+
+**Simple Translation**
+
+Oh emperumAn who lifted up the earth! Though this servitor (I) is covered by rajO guNam (passion) and thamO guNam (ignorance) and doesn’t have the desire, like the one who who has true desire, even if I engaged in deceitful praises using this type of words, considering that as the reason, out of your mercy, you only should mercifully reform such mind of mine.
+
+**vyAkyAnam (Commentary)**
+
+- *Evam anichchan api* – Though ALavandhAr does not have the desire that matches up to the greatness of empeurmAn which was explained previously, since he is not a nAsthika (atheist/disbeliever), he would not say that he does not have the desire. Since his desire does not match up to the greatness of the benefit, he would not say that he has the desire.
+- *punar ithi ichchan iva* – Like those who have true desire.
+- *chadhma sthuthi vachana bhangI marachayam* – I performed deceitful praises in such a way that it was believable. Looking at the way I praised, even your highness who is omniscient will believe my words. As said in thiruvAimozhi 5.1.1 “*poyyE kaimmai solli*” (Telling lies only).
+
+What is the reason for that?
+
+- *rajas thamaS channa:* – Being covered with rajas (passion) and thamas (ignorance which lead to anyathA gyAna (misunderstanding the attribute of a particular entity incorrectly) and viparItha gyAna (misunderstanding the entity itself incorrectly). Since time immemorial, that body covered the nature of self and the nature of god, through this rajas and thamas.
+- *thathApi* – Though I engaged in activities which are to be given up. I must be given up \[by you\] as I should have survived by speaking the truth as said in “*yAthA thathyEna varNitham*” (expressed as it is) in front of you, the omniscient, but I ended up speaking falsity in front of you.
+- *iththam rUpam vachanam avalambya* – Only considering the words such as “*na dhEham na prANAn*” (don’t want my body and life), “*dhayA sindhO bandhO*” (Oh ocean of mercy! Oh you who is related to me!”). emperumAn is of the nature that he will protect just for the words spoken \[without even checking the heart\] as said in thiruvAimozhi 2.7.3 “*mAdhavan enRadhE koNdu*” (Just for reciting his name, mAdhava), thiruvAimozhi 10.8.1 “*thirumAlirunchOlai malai enREn ennath thirumAl vandhu en nenju niRaiyap pugundhAn*” (I just said thirumAlirunchOlai malai, and SrIman nArAyaNan entered my heart and filled his presence there fully).
+- *krupayA* – Due to emperumAn’s subservience to his own mercy, as said in SrI rAmAyaNa SlOkam sundhara kANdam 38.34 “*vadhArham*” (deserve to be killed), with respect to the defects \[of the devotees\], he remains “*avigyAthA*” (ignorant) \[i.e., emperumAn ignores the defects of his devotees\].
+- *Evam bhUtham mE manas thvamEva Sikshaya* – The manas (mind) which was the tool for deceitful praises, should be reformed by your highness to become the tool for truthful service. You have to bestow me a mind which is favourable for kainkaryam (service) instead of the mind that is focussed on worldly aspects as said in thiruvAimozhi 2.7.8 “*thImanam keduththAy*” (you reformed my evil mind), thiruvAimozhi 2.7.7 “*maruvith thozhum manamE thandhAy*” (you bestowed the mind that made me fit well (without any other expectation) at your enjoyable lotus feet). As said in thiruvAimozhi 1.3.8 “*mananaga malamaRak kazhuvi*” (purifying the heart, eliminating the dirt), the purity of mind happens by (gyAna) yOga for upAsaka (bhakthi/gyAna yOga practitioner). For these adhikAris (prapannas, SaraNAgathas – surrendered souls), bhagavAn’s mercy takes up the position of such yOga,
+- dharaNidhara – Your highness is the one who lifted up bhUmi (mother earth) who had sunk to the level of rasAthala (one of the lower regions). As said in thiruvAimozhi 5.7.6 “*EnamAy nilam kINda ennappanE!*” (Oh my father who lifted up the earth as a pig!) and in periya thirumozhi 1.1.4 “*panRiyAy anRu pAragam kINda pAzhiyAn*” (The majestic varAha emperumAn who lifted up the earth), you have both the relationship (as the lord) and the power respectively. So, all he \[the AthmA\] needs is the desire \[for such emperumAn\]. ALavandhAr says emperumAn should create such desire \[which matches emperumAn’s greatness\] in him and protect him.
+</details>
+
+
+<details><summary>तोताद्रि-सारथिः (en सरलम्)</summary>
+
+**SlOkam 59** – emperumAn asks “Are you truly desirous \[of me\] as said in ‘*ichchAmi*‘ \[in the previous SlOkam\]?” and ALavandhAr replies “I who am dull-minded cannot express in your divine presence that I have the desire which matches your greatness. You should reform my mind by accepting the words expressed by me highlighting my desire and make that truly occur in me”.
+
+*anichchannapyEvam yadhi punaridhIchchanniva rajas-  
+thamaSchannaSchadhmasthuthivachanabhangImarachayam \|  
+thathA’pIththamrUpam vachanavalambyA’pi krupayA  
+thvamEvaivambhUtham dharaNidhara! mE Sikshaya mana: \|\|*
+
+Oh emperumAn who lifted up the earth! Though this servitor (I) is covered by rajO guNam (passion) and thamO guNam (ignorance) and doesn’t have the desire, like the one who has true desire, even if I engaged in deceitful praises using this type of words, considering that as the reason, out of your mercy, you only should mercifully reform such mind of mine.
+</details>
+
+
+<details><summary>तोताद्रि-सारथिः (हि)</summary>
+
+**श्लोक 59 –** एम्पेरुमान् पूछते हैं, “क्या तुम सच में मेरी अभिलाषा करते हो, जैसे तुमने पहले श्लोक में कहा \[इच्छामि\]?” आळवन्दार् उत्तर देते हैं, “मैं जो मंदबुद्धि हूँ , आपके दिव्य उपस्थिति में यह अभिव्यक्त नहीं कर सकूँगा कि मेरी अभिलाषा, आपकी गरिमा के बराबर है। आप ही मेरे मन को सुधारें, मेरी अभिलाषाओं को स्पष्ट करनेवाले शब्दों को स्वीकार करें, और ऐसा करें कि वास्तव में मुझमें ऐसी अभिलाषाएँ उत्पन्न हो।”
+
+*अनिच्छन्नप्येवं यदि पुनरितीच्छन्निव रजस् –  
+तमश्छन्नस्छद्मस्तुतिवचन भङगीमरचयम् ।  
+तथाऽपीत्थंरूपं वचनवलम्ब्यापि कृपया  
+त्वमेवैवंभूतं धरणीधर मे शिक्षय मन- ॥*
+
+हे भगवान! जिसने धरती को उठाया! यह सेवक (मैं) रजो गुण (वासना) और तमो गुण (अज्ञानता) से ढँककर जिसे कोई अभिलाषा न होते हुए भी, अगर मैं कपटपूर्ण ढंग से भी ऐसे शब्दों का प्रयोग करके, जिनमें वास्तव में अभिलाषा है उन लोगों की तरह आपकी प्रशंसा करूँ, फिर भी इसे ही एक कारण मानकर, आपकी कृपा से, आप ही मेरे हृदय को सुधारिए।
+</details>
+
+
+<details><summary>तोताद्रि-सारथिः (ता)</summary>
+
+**श्लोगम् ५९** – ऎम्बॆरुमाऩ् “नीर् इच्चामि ऎऩ्ऱु मुऩ् च्लोगत्तिल् कूऱियबडि उण्मैयिले ऎऩ् विषयत्तिल् आसै कॊण्डुळ्ळीरा?” ऎऩ्ऱु केट्क “नाऩ् मन्द मऩदै उडैयवऩ् आगैयाल् तेवरीरुडैय तिरुमुऩ्बे, तेवरीरिऩ् पॆरुमैक्कुत् तगुन्द ऎऩ् आसैयै वॆळियिड मुडियविल्लै। ऎऩ्ऩुडैय आसैयैक् काट्टुम् वार्त्तैगळैक् कॊण्डु मऩदैत् तिरुत्ति, इन्निलै ऎऩक्कु उण्मैयिल् एऱ्पडुम्बडिच् चॆय्य वेण्डुम्” ऎऩ्गिऱार्।
+
+*अनिच्चन्नप्येवम् यदि पुनरिदीच्चन्निव रजस्-  
+तमश् सऩ्ऩश्सत्मस्तुदि वसऩ पङ्गीमरसयम् \|  
+तदा’पीत्तम् रूबम् वसऩम् अवलम्ब्या’पि क्रुबया  
+त्वमेवैवम् पूदम् तरणिदर! मे शिक्षय मन: \|\|*
+
+पूमियै ऎडुत्त ऎम्बॆरुमाऩे! इन्द अडियवऩ् रजो मऱ्ऱुम् तमो कुणङ्गळाल् मूडप्पट्टिरुन्दालुम्, ऎऩ्ऩिडत्तिल् उण्मैयाऩ आसै इल्लामल् इरुन्दालुम्, उण्मैयाऩ आसै उडैयवर्गळैप्पोले उऩ्ऩै मयक्कुम् वार्त्तैगळै नाऩ् सॊऩ्ऩालुम्, अदैये कारणमागक्कॊण्डु, उऩ्ऩुडैय करुणैयाल् ऎऩ्ऩुडैय मऩदैत् तिरुत्तियरुळ वेण्डुम्।
+</details>
+
+
+<details><summary>तोताद्रि-सारथिः (कन्नड)</summary>
+
+श्लोक-59 – “(हिंदिन श्लोकदल्लि) “इच्चामि” ऎंदु हेळिदंतॆ निमगॆ निजवागलू आसॆ इदये ?” ऎंदु ऎम्पॆरुमान् केळिदाग आळवंदार्, “मंद-मतियाद नानु निम्म सान्निध्यदल्लि निम्म महिमॆगॆ तक्क आसॆयु नन्नल्लिदॆ ऎंदु हेळलरॆ. आसॆयन्नु तोरुव मातन्नॆ स्वीकरिसि, नन्न मनसन्नु तिद्दि, आ आसॆयनु निजवागलु नन्नल्लि उंटुमाडि.”  
+***अनिच्छन्नप्येवम् यदि पुनरिदीच्छन्निव रजस्तमश्चन्नश्चद्मस्तुतिवचनभन्गीमरच्अयम् ।  
+तथा\$पीत्थम्रूपम् वचनवलम्ब्या\$पि कृपया  
+त्वमेवैवम्भूतम् दरणिदर! मे शिक्षयमन- ॥***
+
+भूमियन्नु उद्धरिसिद धरनिदरने! निजवागलू इच्छिसुववनंतॆ आसॆयिल्लदिद्दरू, रजोगुण तमोगुणगळिंद छादितनागि ई रीतियल्लि कपट स्तुतिगळिंद स्तुतिसिदरु, इदन्नॆ व्याजवागि हिडिदु नीवे नन्न ई रीतिय मनवन्नु तिद्दबेकु.
+</details>
+
+
+<details><summary>तोताद्रि-सारथिः (तेलुगु)</summary>
+
+श्लोकमु 59 – मुंदुटि श्लोकमुलो ‘इच्छामि’ अनि चॆप्पिनट्टुगा, नीवु निजंगा (नन्नु) कोरुतुन्नावा?” अनि भगवानुडु प्रश्निस्तुन्नारु. “मी गॊप्पतनानिकि सरितूगे कोरिक नालो उन्न संगति मी दिव्य सन्निधिलो व्यक्तपरचलेनि मंद बुद्दिनि नेनु. ना कोरिकनु विशद परचिन माटलनु स्वीकरिंचि ना बुद्दिनि संस्करिंचि नाकदि साध्यमैय्येला चेयि स्वामि” अनि आळवंदार्लु बदुलिस्तुन्नारु.
+
+अनिच्चन्नप्येवं यदि पुनरितीच्चन्निव रजः  
+तमश्चन्नश्छद्मस्तुति वचनभंगीमरचयं।  
+तथाऽपीर्थं रूपं वचनमवलंब्यापि कृपया  
+त्वमे वैवं भूतं धरणिधर! मे शिक्षय मनः॥
+
+भूमिनि उद्धरिंचिन ओ भगवान्! रजो तमो गुणालतो कप्पबडि उन्न ई दासुडिकि अटुवंटि कोरिक अंतगा लेकुन्ना, निजमैन कोरिक उन्नवारिला नीकु कपटपु प्रशंसलु अंदिस्तू, अटुवंटि प्रशंसल कारणमुगा गैकॊन्न नीवु आ कारणमुगा नी अनन्य कृपतो ना बुद्दिनि संस्करिंचवलॆनु.
+</details>
+</details>
+
 <details><summary>मूलम्</summary>
 
 अनिच्छन्नप्येवं यदि पुनरितीच्छन्निव रजस्तमश्छन्नश्छद्मस्तुतिवचनभङ्गीमरचयम् ।  
@@ -1631,6 +3207,135 @@ For all the worlds, You alone are the father, mother, the beloved son, the dear 
 In the previous sloka, Alavandar had said that he had composed the text which was "chadma stuti", that is, it had not come from the heart. That being the case, the Lord may well ask why he should take to heart the pleadings of Alavandar which had not come from his heart. Alavandar replies in this sloka that the relationship between the two of them cannot be pushed aside. The Lord is the father, the mother, the son, the friend, the confidant and the sole refuge. He (the hymnologist) is the servant, the attendant and the "prapanna" who has sought the Lord as the sole refuge. Hence the Lord has to save him ("bharah asmi hi".) In this connection, one may recall sloka (5). While paying obeisance to the effulgent feet of Nammalwar, Alavandar had said that the feet constitute to all Vaishnavites at all times "..the aggregate of all worldly relations, such as mother, father, wife, sons, daughters and wealth in general".
 
 In the sloka, two words are used which apparently look similar - "priya suhrut" and "mitram". We have translated them as confidant and a friend. There is a subtle difference between the two. A friend is one where the relationship is on a reciprocal basis while a confidant is one in whom we confide, a person who works for and helps one, without expecting any thing in return.
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः (en)</summary>
+
+Full Series
+
+**Introduction**
+
+When emperumAn asks “You don’t even have the desire, you want me to mercifully protect you after creating the desire in you – why should I do that?”, ALavandhAr explains the inevitable relationship \[between himself and emperumAn\].
+
+*pithA thvam mAthA thvam dhayitha thanaysthvam priya suhruth*  
+*thvamEva thvam mithram gururasi gathiSchAsi jagathAm \|*  
+*thvadhIyas thvadhbhruthyas thava parijanas thvadhgathiraham*  
+*prapannaSchaivam sathyahamapi thavaivAsmi hi bhara: \|\|*
+
+**Word by word meaning**
+
+jagathAm – for the worlds  
+pithA thvam – you are the father;  
+mAthA thvam – you are the mother;  
+dhayitha thanaya: thvam – you are the beloved son;  
+priya suhruth thvam Eva – you are the beloved well-wisher;  
+thvam mithram – you are the dependable friend (with whom confidential matters can be shared);  
+guru: asi – you are the AchArya (teacher);  
+gathiScha asi – you are the upAyam (means) (and upEyam (goal));  
+aham – and, I am  
+thvadhIya: – yours;  
+thvath bruthya: – your slave;  
+thava parijana: – your servitor;  
+thvath gathi: – one who has you alone as the ultimate goal;  
+prapanna: cha – one who has you as the means;  
+Evam sathi – this being the case  
+thava Eva – by you only  
+bhara: asmi hi – am I not to be protected?
+
+**Simple Translation**
+
+For the worlds, you are the father; you are the mother; you are the beloved son; you are the good hearted friend; you are the dependable friend (with whom confidential matters can be shared); you are the AchArya (teacher); you are the upAyam (means) (and upEyam (goal)); and I am yours; your slave; your servitor; one who has you alone as the ultimate goal and means; this being the case am I not to be protected by you only?
+
+**vyAkyAnam (Commentary)**
+
+- *pithA thvam* – Your highness who is the creator and who always seeks the well-being;
+- *mAthA thvam* – Your highness is like the caring mother who carries the child in her womb, goes through the pains of pregnancy and ignores the contamination etc during/after child birth. “*pithAmahasya jagatha:*” (I am the grandfather for the universe); SrIvishNu sahasranAmam “*bhUthAnAm yO’avyaya: pithA*” (He who is the imperishable father of all creatures); thiruvAimozhi 3.6.9 “*thanjamAgiya thandhai thAy*” (the father and mother, who is the refuge).
+- *dhayitha thanayasthvam* – your highness will help like a very dear son who delivers one from hell. thiruvAimozhi 5.1.8 “*nan makkaLum mElAth thAy thandhaiyum avarE*” (emperumAn is the dear children, and respectable parents).
+- *priya suhruth thvamEva* – Your highness is being dear and having the divine heart to always do good \[for everyone\]. emperumAn is so dear to us that even if he causes disaster, we cannot give him up. Even if he is not being dear towards us, he cannot be given up due to his well-wishing nature. avadhAraNam (exclusivity) \[i.e. the usage of “Eva”\] is applicable for all words \[i.e., he is the only father, only mother and so on\].
+- *thvam mithram* – Your highness who is very trustworthy that you can be informed of all secrets confidently as arjuna won over subadhrA in marriage by informing you ahead of time \[arjuna and subadhrA (sister of balarAma and krishNa) wanted to marry each other. balarAma was not favourable towards that idea. arjuna discusses with krishNa, assumes the form of an ascetic and arrives in the town of subadhrA. krishNa tricks balarAma to trust the ascetic, brings the ascetic to their residence and eventually gets him married to subadhrA\].
+- *gururasi* – Your highness taught by taking up the position of an AchArya as seen in SrI bhagavath gIthA 18.65 “*man manA bhava madhbhaktha:*” (Place your mind on me, become my devotee) and in SrI bhagavath gIthA 18.66 “*mAmEkam SaraNam vraja*” (Surrender unto me only).
+- *gathiSchAsi* – Your highness is the goal and means; Also explained as – your highness is the ultimate goal as explained in “*ganthavyathvAth gathi:*” (that which is to be attained is called gathi (goal)).
+- *jagathAm* – These relationships are common for all species of entities such as dhEva (celestial), manushya (human), thiryak (animal) and sthAvara (plant). Also explained as – common for both spiritual and material realms.
+- *thvadhIya:* – ALavandhAr mercifully explains his special attachment over and above the common relationship with emperumAn. As said in yajur brAhmaNam 3.7 “*yasyAsmi na thamantharEmi*” (For whomever I am a servitor, I will not leave him and go to anyone else), I am a servitor of your highness.
+- *thvath bhruthya:* – I am having the relationship with your highness such that I bring about glories for you and sustain myself by doing that. Implies “I am your dependent”.
+- *thava parijana:* – As said in vishNu thathvam “*Athma dhAsyam*” (the nature of AthmA being the servitor), I am a natural servitor for you. As said in hArItha smruthi, ISvara samhitha – Siva’s words “*dhAsabhUthAs svathas sarvE*” (Aren’t all AthmAs naturally servants of paramAthmA?) and SrI rAmAyaNam ayOdhyA kANdam 31.25 lakshmaNa says “*aham sarvam karishyAmi*” (I will carry out all kainkaryams), I am qualified to do all types of kainkaryams (services) for you.
+- *thvath gathi:* – I believe that you are the attainable goal.
+- *aham prapannaScha* – I firmly believe that your highness is the means to attain the goal.
+- *Evam sathi* – After you being all types of relationships, and I have no other refuge.
+- *ahamapi* – Even if I spoke/praise without my heart’s involvement.
+- *thavaiva bharO’smi* – I am fully dependent on your highness only. It means, due to my gyAnam and Sakthi \[lack of them\] and prApthi \[you being the apt attainable goal\], my success is your responsibility. That means – you are my controller at all places, at all times, in all situations and states.
+</details>
+
+
+<details><summary>तोताद्रि-सारथिः (en सरलम्)</summary>
+
+**SlOkam 60** – When emperumAn asks “You don’t even have the desire, you want me to mercifully protect you after creating the desire in you – why should I do that?”, ALavandhAr explains the inevitable relationship \[between himself and emperumAn\].
+
+*pithA thvam mAthA thvam dhayitha thanaysthvam priya suhruth  
+thvamEva thvam mithram gururasi gathiSchAsi jagathAm \|  
+thvadhIyas thvadhbhruthyas thava parijanas thvadhgathiraham  
+prapannaSchaivam sathyahamapi thavaivAsmi hi bhara: \|\|*
+
+For the worlds, you are the father; you are the mother; you are the beloved son; you are the good hearted friend; you are the dependable friend (with whom confidential matters can be shared); you are the AchArya (teacher); you are the upAyam (means) (and upEyam (goal)); and I am yours; your slave; your servitor; one who has you alone as the ultimate goal and means; this being the case am I not to be protected by you only?
+</details>
+
+
+<details><summary>तोताद्रि-सारथिः (हि)</summary>
+
+**श्लोक 60 –** जब एम्पेरुमान् पूछते हैं, “तुम्हें अभिलाषा भी नहीं है, और तुम यह चाहते हो कि मैं तुम्हें अभिलाषा  
+दिलवाकर दयापूर्वक रक्षा करूँ- मैं ऐसा क्यों करूँ?” स्वामी आळवन्दार् अपरिहार्य संबंध को समझाते हैं \[उनके और एम्पेरुमान् के बीच\]।
+
+*पिता त्वं माता त्वं दयिततनयस्त्वं प्रियसुहृत्  
+त्वमेव त्वं मित्रं गुरुरसि गतिश्चासि जगताम् ।  
+त्वदीयस्त्वद्भृत्यस्तव परिजनस्त्वद्गतिरहं  
+प्रपन्नश्चैव सत्यहमपि तवैवास्मि हि भर- ॥*
+
+सारे संसार के लिए आप पिता हैं, आप माता हैं, आप प्रिय पुत्र हैं; दयालु मित्र हैं, विश्वसनीय मित्र हैं (जिनके साथ गुप्त विचार भी साझा जा सकता है), आप ही आचार्य हैं; आप उपाय (साधन) हैं और उद्देश्य (उपेय) भी आप हैं; मैं आपका हूँ; आपका सेवक; आपका दास; जिसे केवल आप ही एकमात्र उपाय और उपेय हैं; ऐसे होते हुए क्या मैं केवल आपकी संरक्षण का पात्र नहीं हूँ?
+</details>
+
+
+<details><summary>तोताद्रि-सारथिः (ता)</summary>
+
+**श्लोगम् ६०** – ऎम्बॆरुमाऩ् “उम्मिडत्तिल् आसैयुम् इल्लादबोदुम्, नाऩे उम्मिडत्तिल् आसैयै उण्डाक्कि उम्मैक् काक्कवुम् सॆय्य वेण्डुम् ऎऩ्गिऱीरे – इवऱ्ऱै नाऩ् एऩ् सॆय्य वेण्डुम्” ऎऩ्ऱु केट्क आळवन्दार् तऩक्कुम् अवऩुक्कुम् उळ्ळ ऒऴिक्क ऒऴियाद उऱवैक् काट्टुगिऱार्।
+
+*पिदा त्वम् मादा त्वम् तयिद तनयस्त्वम् प्रिय सुह्रुत्  
+त्वमेव त्वम् मित्रम् कुरुरसि कदिश्सासि जगदाम् \|  
+त्वदीयस् त्वत्प्रुत्यस् तव परिजनस् त्वत्कदिरहम्  
+प्रबन्नश् सैवम् सत्यहमबि तवैवास्मि  हि पर: \|\|*
+
+इव्वुलगङ्गळुक्कु नीये तन्दै; नीये ताय्; नीये विरुम्बत्तक्क पिळ्ळै; नीये नल्ल उळ्ळम् कॊण्ड नण्बऩ्; नीये नम्बिक्कैक्कुप् पात्तिरमाऩ नण्बऩ्; नीये कुरु; नीये उबायम् (वऴि) मऱ्ऱुम् उबेयम् (कुऱिक्कोळ्); नाऩ् उऩ्ऩुडैयवऩ्; उऩ्ऩुडैय अडिमै; उऩ्ऩुडैय तॊण्डऩ्; उऩ्ऩैये सिऱन्द उबेयमागवुम्, उबायमागवुम् कॊण्डुळ्ळवऩ्; आगैयाल् नाऩ् एऩ् उऩ्ऩाल् रक्षिक्कप्पडक् कूडादु?
+
+आदारम् –
+</details>
+
+
+<details><summary>तोताद्रि-सारथिः (कन्नड)</summary>
+
+स्लोक-60 – ” निमगॆ आसॆयू इल्ला, अदन्नु निम्मल्लि जनिसि करुणॆयिंद रक्षिसु ऎंदु इच्छिसुतिद्दीरि- इदन्नु नानु एकॆ माडबेकु ?” ऎंदु ऎम्पॆरुमान् केळिदल्लि, आळवंदार् (तम्म हागु ऎम्पॆरुमानिन नडुवॆ इरुव) अव्याज बंधवन्नु विवरिसुतिद्दारॆ.
+
+**पिता त्वम् माता त्वम् दयित तनयस्त्वं प्रिय सुहृत्त्वमेव त्वम् मित्रम् गुरुरसि गतिश्चासि जगताम् ।  
+त्वदीयस् त्वद्भृत्यस् तव परिजनस् त्वद्गतिरहं  
+प्रपन्नश्चैवम् सत्यहमपि तवैवास्मि हि भरः ॥**
+
+ई जगत्तिगॆ नीवु तंदॆ, नीने तायि, नीने प्रिय पुत्रनु, नीने हितैशियाद सुहृद्, नीने (रहस्य/ गुह्य विषयगळन्नु हेळतक्क) आलम्बिसल्तक्क मित्रनु, नीनॆ आचार्यनु, नीनॆ उपायवु, नीने उपेयवु, हागु नानु निन्नवनु निन्न दासनु, निन्न शेषभूतनु, निन्नन्ने परमप्राप्यप्रापकवागि इरुववनु; हीगिदल्लि निन्निन्नंदलॆ रक्षितव्यनल्लवॆ?
+</details>
+
+
+<details><summary>तोताद्रि-सारथिः (तेलुगु)</summary>
+
+श्लोकमु 60 – “नीवु कोरिक कूडा लेनिवाडिवि. नीलो कोरिकनु सृष्टिंचिन, तर्वात निन्नु रक्षिंचालनि नीवु कोरुकुंटुन्नावु – अला नेनु ऎंदुकु चेयालि?” अनि भगवानुडु प्रश्निस्तुन्नारु. भगवानुडु मरियु तन मध्य उन्न अनिवार्यमैन संबंधान्नि गुरिंचि आळवंदार्लु विवरिस्तुन्नारु.
+
+पिता त्वं माता त्वं दयित तनस्त्वं प्रिय सुहृत्  
+त्वमेव त्वं मित्रं गुरुरसि गतिश्चासि जगतां।  
+त्वदीय स्त्वद्भृत्यस्तव परिजन स्त्वद्गति रहं  
+प्रपन्नश्चैवं सत्यहमपि तवैवास्मि हि भरः॥
+
+अन्नि लोकालकु नीवु तल्लिवि, तंड्रिवि; प्रियमैन पुत्रुडिवि; नम्मदगिन मित्रुडिवि (मनसुलोनि माटलु पंचुकोगल); आचर्युडिवि; नीवे उपायमु मरियु नीने उपेयमु; नेनु नी वाडनु; नी दासुडनु; नीवे एकैक उपायोपेयमुलुगा उन्न वाडिनि; इटुवंटि परिस्थितिलो नन्नु नीवे रक्षिंचालि कदा?
+
+अडियॆन् श्रीदेवि रामानुज दासि
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1703,6 +3408,131 @@ Thinking that the Lord may say that Alavandar is born in a good family, with a g
 Three descriptive phrases have been used to describe the worth of the lineage - those who are unable to bear separation from the Lord, those who know the difference between matter and spirit, and those who are devoted to the feet of the Lord. Alavandar thereby is referring to the Karma, Jnana and Bhakti Yoga knowledge of his ancestors.
 
 This prayer of Alavandar to save him from sinking into the abyss of ignorance (samsara) is similar to sloka (34) in Mukunda Mala. Says Kulasekhara: "O Supreme Lord, Bhagavan, You are the most compassionate. So, please show me Your favour and bestow Your mercy upon 87 this helpless soul. You alone can lift me from the ocean of samsara into which I am sinking. O Lord Hari, You are verily the Purushottama, the Supreme Person! (Sloka 34) 
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः (en)</summary>
+
+Full Series
+
+ALavandhAr and nAthamunigaL – kAttu mannAr kOyil
+
+**Introduction**
+
+emperumAnasks “Are you not born in a great family? Why are you talking like a helpless person?”,ALavandhArsays “Though I am born in this great family, due to my overwhelming sins, I am drowning in this samsAram (material realm); kindly uplift me”.
+
+*janithvA’ham vamSE mahathi jagathi khyAthayaSasAm*  
+*SuchInAm yukthAnAm guNa purusha thathvasthi thividhAm \|*  
+*nisargA dhEva thvachcharaNa kamalaikAntha manasAm*  
+*adhO’dha: pApAthmA SaraNadha! nimajjAmi thamasi \|\|*
+
+**Word by word meaning**
+
+SaraNadha – Oh my lord who bestows refuge!  
+aham – I  
+jagathi – in this world  
+kyAtha yaSasAm – well known to be famous  
+suchInAm – pure  
+yukthAnAm – who desire to be together with you  
+guNa purusha thathva sthithi vidhAm – who are well aware of the nature and characteristics of achith (insentient entities) and chith (sentient entities)  
+nisargAth Eva – naturally  
+thvath charaNa kamala EkAntha manasAm – great personalities whose minds are exclusively engaged in your divine feet  
+mahathi vamSE – great family lineage  
+janithvA – though being born  
+pApAthmA – being sins personified  
+thamasi – in material nature  
+adha: adha; – deep down  
+nimajjAmi – drowning
+
+**Simple Translation**
+
+Oh my lord who bestows refuge! Though I am born in a great family lineage with great personalities who are well known to be famous in this world, who are pure, who desire to be together with you, who are well aware of the nature and characteristics of achith (insentient entities) and chith (sentient entities), who are great personalities whose minds are naturally and exclusively engaged in your divine feet, since I am sins personified, I am drowning deep down in the material nature.
+
+**vyAkyAnam (Commentary)**
+
+- *mahathi vamSE aham janithvA*– Greatness for vamSam (family/clan) is having great personalities appearing in there.ALavandhAris saying, I have been a disaster even after being born in a great family lineage as said inSrI bhagavath gIthA 6.42“*Ethadhdhi dhurlabhatharam lOkE janma yadhIdhruSam*” (Aren’t these births difficult to attain \[for people\] in this world?).
+- *jagathi kyAtha yaSasAm*– One who has well known fame across the world. This fame is due to being accepted bybhagavAnas said in thiruvAimozhi 8.7.5 “*thigazhu than thiruvaruL seydhulagaththAr pugazhum pugazh*” (By bestowing his mercy and hence being glorified by the people of this world).
+- *suchInAm*– Being completely devoid of any attachment towards matters other thanbhagavAn. It can also indicate both internal and external purity.
+
+When asked “Would you claim to be the abode of inauspiciousness having been born in such lineage?”,
+
+- *yukthAnAm*– Those who are very desirous to be together withbhagavAnalways as said in ithihAsa samuchchayam 7.38 “*kruthakruthyA prathIkshanthE …*” (Having fulfilled all responsibilities waiting for the arrival of death considering it to be like a dear guest \[to ascend to paramapadham\]). To be as said in thiruvAimozhi 9.3.7 “*mAga vaikuntham kANbadhaRku en manam EkameNNum*” (My heart is desirous of seeing the supreme abode, paramapadham). Also explaining it as some one like iLaiya perumAL (lakshmaNa) who can never be separated from your highness.
+
+When asked “Having been born in such lineage would you say ‘I don’t have sufficient desire’?”,
+
+- *guNa pursha thathvasthithi vidhAm*– Those who are well aware of the nature, characteristics and relationships amongchith,[achith](http://ponnadi.blogspot.in/2013/03/thathva-thrayam-achith-what-is-matter.html)andISvara. guNam (qualities) indicates prakruthi (matter), which is the abode of guNam. sthithi indicates svarUpa (nature), svabhAva (character) etc.
+- *nisargA dhEva*… – Like a calf would naturally seek out mother cow’s udder as soon as it is born, those who are having their mind attached to your divine lotus feet as a natural quality from birth. Implies that all the aspects explained previously are natural for those belonging to this lineage.
+- *pApAthmA*– Me who appears like embodiment of sins. I am (AthmA) not identified with gyAnam (knowledge) and Anandham (bliss) but by pApa (sins).
+- *SaraNadha*– Your highness would provide refuge to even persons like me as said in nAnmugan thiruvanthAdhi 60 “*AL pArththu uzhi tharuvAy*” (emperumAnwould seek out for servitors).
+- *thamasi adhA’dhO nimajjAmi*– In this material nature, I am deeply drowned to be unreachable even for your highness.ALavandhAris saying – I have not yet hit the bottom of this ocean of material nature as said inthiruvAimozhi 3.2.2“*panmA mAyap piRaviyil padiginRa yAn*” (I am living in a well fitting manner assuming many different forms (such as dhEva, manushya etc) in prakruthi (material realm) which is amazing, that is variegated (due to the qualities and resulting forms)). By this, ALavandhAr is saying “I am deeply drowned in this material nature as sAnthAnikar \[residents of sAnthAnika lOka who are great devotees of emperumAn\] was deeply drowned in your highness”. This is lineage I am born in; your highness is the refuge; \[yet\] this is my suffering. Abundance of my sins is such that, I am like asamanjas who did not live up to his family lineage and compassion of your highness is also not helping me.
+</details>
+
+
+<details><summary>तोताद्रि-सारथिः (en सरलम्)</summary>
+
+**SlOkam 61** – emperumAn asks “Are you not born in a great family? Why are you talking like a helpless person?”, ALavandhAr says “Though I am born in this great family, due to my overwhelming sins, I am drowning in this samsAram (material realm); kindly uplift me”.
+
+*janithvA’ham vamSE mahathi jagathi khyAthayaSasAm  
+SuchInAm yukthAnAm guNa purusha thathvasthi thividhAm \|  
+nisargA dhEva thvachcharaNa kamalaikAntha manasAm  
+adhO’dha: pApAthmA SaraNadha! nimajjAmi thamasi \|\|*
+
+Oh my lord who bestows refuge! Though I am born in a great family lineage with great personalities who are well known to be famous in this world, who are pure, who desire to be together with you, who are well aware of the nature and characteristics of achith (insentient entities) and chith (sentient entities), who are great personalities whose minds are naturally and exclusively engaged in your divine feet, since I am sins personified, I am drowning deep down in the material nature.
+</details>
+
+
+<details><summary>तोताद्रि-सारथिः (हि)</summary>
+
+**श्लोक 61 –** एम्पेरुमान् पूछते हैं, “क्या तुम ने एक महान परिवार में जन्म नहीं लिए हो? एक असहाय व्यक्ति के जैसे क्यों बात कर रहे हो ?” आळवन्दार् उत्तर देते हैं, “मैं एक महान परिवार में पैदा होकर भी मेरे अत्यधिक तीव्र पापों के कारण, इस संसार में डूब रहा हूँ, कृपया मेरा उत्थान करो ।”
+
+*जनित्वाऽहं वंशे महति जगति ख्यातयशसां  
+शुचीनां युक्तानां गुणपुरुषतत्त्वस्थिति विदाम् ।  
+निसर्गादेव त्वच्चरणकमलैकान्तमनसाम्  
+अधोऽध- पापात्मा शरणद निमज्जामि तमसि ॥*
+
+हे मेरे भगवान जो आश्रय प्रदान करते हो! मैंने एक महान वंश में जन्म लिया है, जिसमें महान व्यक्तित्वों ने भी जन्म लिए  
+हैं जो विश्व प्रसिद्द हैं, जो शुद्ध हैं, जो आपके संग रहने में उत्सुक हैं, जो चित और अचित के गुण और विशेषता के बारे में अच्छी तरह से जानते हैं, वे महान व्यक्तित्व हैं जिनके मन स्वभाविक और अनन्य रूप से आपके दिव्य चरणों में आकर्षित हैं, फिर भी मैं पापों का प्रतीक होने के कारण, इस भौतिक प्रकृति की गहराई में डूब रहा हूँ ।
+</details>
+
+
+<details><summary>तोताद्रि-सारथिः (ता)</summary>
+
+**श्लोगम् ६१** – ऎम्बॆरुमाऩ् आळवन्दारिडम् “नीर् उयर्न्द वंसत्तिल् पिऱन्दुळ्ळीरे। एऩ् ऎप्पडि उदवियऱ्ऱवरैप्पोल् पेसुगिऱीर्?” ऎऩ्ऱु केट्क, आळवन्दार् “नाऩ् उयर्न्द वंसत्तिल् पिऱन्दिरुन्दालुम्, ऎऩ्ऩुडैय पॆरिय पाबङ्गळिऩाले, संसारत्तिल् मूऴ्गिक् कॊण्डिरुक्किऱेऩ्; ऎऩ्ऩै नीये इदिलिरुन्दु ऎडुत्तरुळ वेण्डुम्” ऎऩ्गिऱार्।
+
+*जनित्वा’हम् वम्शे महदि जगदि क्यादयशसाम्  
+शुसीनाम् युक्तानाम् कुणबुरुष तत्त्व स्तिदि विदाम् \|  
+निसर्गा तेव त्वच्चरण कमलैगान्द मनसाम्  
+अदो’त: पाबात्मा शरणद! निमज्जामि तमसि \|\|*
+
+पुगलिडम् कॊडुक्कुम् स्वामिये! नाऩ् परिसुत्तमाऩ, उऩ्ऩुडऩ् ऎप्पॊऴुदुम् इरुक्क विरुम्बुबवर्गळाऩ, सित् मऱ्ऱुम् असित् आगियवऱ्ऱिऩ् स्वरूबत्तैयुम् तऩ्मैगळैयुम् नऩ्गु उणर्न्दवर्गळाऩ, उऩ् तिरुवडिगळिलेये ऎप्पॊऴुदुम् तऩ्गळ् मऩदै वैत्तिरुक्कुम् सिऱन्दवर्गळाऩ, प्रसित्तमाऩ पुगऴै उडैय पॆरियोर्गळ् अवदरित्त, उयर्न्द वंसत्तिल् पिऱन्दिरुन्दालुम्, पाबमे वडिवॆडुत्तवऩागैयाले, इन्द प्रक्रुदियिल् आऴमाग मूऴ्गिक् कॊण्डिरुक्किऱेऩ्।
+</details>
+
+
+<details><summary>तोताद्रि-सारथिः (कन्नड)</summary>
+
+श्लोक-61 – ” नीवु श्रेष्ट कुलदल्लि जननद आभिजात्यवन्नु होंदिदववरल्लवे कृपणनागॆ एकॆ मातनाडुतिद्दीरि ?”, ऎंदु ऎम्पॆरुमान् केळलु, ” श्रेष्ट कुलदल्लिजनिसिदरु नन्न निरतिशय पापदिंद संसारदल्लि मुळुगुत्तिरुव नन्नन्नु दयविट्टु उद्धरिसु. “, ऎंदु आळवंदार् हॆळुतिद्दारॆ.
+
+**जनित्वाSहम् वम्शे महति जगति ख्यातयशसाम्शुचीनाम्  
+युक्तानाम् गुण पुरुष तत्वस्ति तिविदाम् ।  
+निसर्गादेव त्वच्चरण कमलैकान्त मनसां  
+अदो£द-ःपापात्मा शरणद! निमज्जामि तमसि ॥**
+
+शरणवन्नु प्रसादिसुव भगवंतने! लोकदल्लि प्रख्यातरादवरु, शुद्धरू, निम्मोंदिगॆ इरलु इच्छिसुववरू, चित्-अचित्गळन्नु तत्त्वतः अरितवरू, सहजवागिये निम्म दिव्यपादगळल्लॆ मनस्करादराद महनीयर, श्रेष्ठ वंशदल्लि जनिसिदरु पापगळ रूपवेयागिरुव नानु संसारदल्लॆ कॆळकॆळगॆ मुळुगुतिद्देनॆ.
+</details>
+
+
+<details><summary>तोताद्रि-सारथिः (तेलुगु)</summary>
+
+श्लोकमु 61 – “नीवु महा गॊप्प वंशमुलो पुट्टावु? निस्सहाय व्यक्तिला ऎंदुकु माट्लाडुतुन्नावु?” अनि भगवानुडु प्रश्निस्तुन्नारु. “नेनु गॊप्प वंशमुलो पुट्टिना, नेनु चेसिन लॆक्कलेनि पापकर्मल कारणंगा ई संसारमुलो कूरुकुपोतुन्नानु; दयचेसि नन्नु उद्धरिंचु” अनि आळवंदार्लु प्रार्थिस्तुन्नारु.
+
+*जनित्वाऽहं वंशे महति जगति ख्यातयशसां*  
+*शुचीनां मुक्तानां गुणपुरुष तत्वस्थितिविदां।*  
+*निसर्गा देव त्वच्चरण कमलैकांत मनसां*  
+*अदोऽधः पापात्मा शरणद! निमज्जामि तमसि॥*
+
+आश्रितुलकु अभयमिच्चु ओ ना स्वामि! ई प्रपंचमुलो अति प्रसिद्दुलु, परिशुद्दुलु, नीतो कलिसि उंडालनि आशिंचेवारु, चित् मरियु अचित्तुल परिभाष ऎरिगिनवारु, नी दिव्य चरण कमलमुल यंदे नित्यमु ध्यानिंचु गॊप्प व्यक्तित्वमुगल वंशपरंपरलो नॆनु पुट्टानुकानी, नेनॊक पापाल पुट्टनि, आ कारणंगा ई संसार लोतुल्लोकि नेनु कूरुकुपोतुन्नानु.
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1780,6 +3610,126 @@ In the previous sloka, the word "paapaatma" had been used. Alavandar now elabora
 Self-deprecation while worshipping the Lord is a common device used by the great Vaishnavite hymnographers. We had, in this work, quoted several such slokas from the works of Sri Vedanta Desika. We will quote two more. Says Desika in Saranagati Dipika: "Though I am more sinful than a hundred Ravanas put together, I have understood the declarations made by You on the seashore and on Arjuna's chariot, that You would offer refuge to all beings. So I realize that You have offered protection to me, for Your own sake."(Sloka 53).
 
 "After making me say these unique and unvolitional words "I am yours, I have to be protected by you", You should not, like others, stand helplessly before Your queens, with Your virtues, overcome by my sins...."(Sloka 54).
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः (en)</summary>
+
+Full Series
+
+**Introduction**
+
+emperumAn asks “What sins do you have which make your birth in this great family lineage also worthless?” and ALavandhAr elaborates further “*pApAthmA*” \[which he said in previous pAsuram\].
+
+*amaryAdha: kshudhraS chalamathirasUyAprasavabhU:*  
+*kruthagnO dhurmAnI smaraparavaSO vanchanapara: \|*  
+*nruSamsa: pApishta: kathamahamithO dhu:khajaladhE:*  
+*apArAdhuththIrNas thava paricharEyam charaNayO: \|\|*
+
+**Word by word meaning**
+
+amaryAdha: – one who crossed the boundaries of vEdham  
+kshudhra: – desirous of lowly matters  
+chala mathi; – having a wavering mind  
+asUyA prasava bhU: – the origin of jealousy (which sees the good qualities of others as faults)  
+kruthagna: – doing bad to even the one who does good to me \[i.e., being ungrateful\]  
+dhurmAnI – having pride/ego which must be given up  
+smara para vaSa: – addicted to lust  
+vanchanapara: – deceiving  
+nruSamsa: – engaged in cruel acts  
+pApishta: – engrossed in sins  
+aham – I  
+itha: – this  
+apArAth – endless  
+dhu:kha jaladhE: – ocean of sorrows  
+uththIrNa: – reaching the shore  
+thava charaNayO: – at your divine feet  
+katham paricharEyam – How am I going to serve?
+
+**Simple Translation**
+
+I am theone who crossed the boundaries of vEdham, desirous of lowly matters, having a wavering mind, the origin of jealousy,doing bad to even the one who does good to me,having pride/ego which must be given up,addicted to lust, deceiving, engaged in cruel acts and engrossed in sins. How am I going to reach the shore of this endless ocean of sorrows and serve at your divine feet?
+
+**vyAkyAnam (Commentary)**
+
+- *amaryAdha:* – I am outside the regulations of vEdham.
+- *kshudhra:* – being greatly desirous of lowly matters; disregarding the regulations of vEdham and on top of that being greatly desirous of lowly matters which lead to destruction of oneself.
+- *chala mathi:* – I do not have a firm mind to listen and follow the instructions of a learned person, when he advises “engaging in lowly matters leads to destruction; that which is explained in vEdham should only be pursued”.
+- *asUyA prasavabhU:* – I am the originating abode for causing defects even in good qualities of others. Not only am I having faults, I can also cause faults even in good qualities of others.
+- *kruthagna:* – Causing difficulty to the one who helped. That is, engaging in activities which are forbidden in SAsthram which is 100 times more caring than one’s own mother and father as said in SrI rAmAyaNam kishkinthA kANdam 34.12 “*gOghnE chaiva surApE cha chOrE bhagnavrathE thathA \| nishkruthir vihithA sadhbhi: kruthagnE nAsthi nishkruthi: \|\|*” (Elders have identified atonement for killing cow, consuming alcohol and breaking a vratham. But there is no atonement for being ungrateful).
+- *dhurmAnI* – Even though being lowly as explained here, considering oneself to be comparable to the most noble persons and treating oneself as said in SrI bhagavath gIthA 16.14 “*ISvarO’ham*” (I am the lord).
+- *smara para vaSa:* – ALavandhAr is saying – I have caused my own disaster by considering those who are attached to bhagavAn to be lowly, on top of considering myself to be greater than noble souls and being addicted to lust.
+- *vanchana para:* – Due to being addicted to lust, engaging in worldly pleasures and even in those situations stealing/cheating others. As said in thirumAlai 16 “*sUdhanAyk kaLvanAgi*” (saying that there is no ISwaran (emperumAn), dharmam (virtuous ways) and adharmam (evil ways) and claiming that AthmA (soul) is mine and not ISwaran’s), periya thirumozhi 1.6.3 “*sUdhinaip perukkik kaLavinaith thuNindhu*” (nurturing deception and boldly engaging in stealing).
+- *nruSamsa:* – Not only deceiving to steal the things of liking, but also being cruel towards those who trust him.
+- *pApishta:* – The cause for all of this is due to the taste in committing sins, and thus being fixed in such sinful activities. periya thirumozhi 1.9.9 “*pAvamE seydhu pAvi AnEn*” (became a sinner by committing sins only), thiruvAimozhi 7.9.4 “*oppilAth thIvinaiyEn*” (incomparable sinner), periya thirumozhi 1.9.2 “*nAnE nAnAvidha naragam pugum pAvam seydhEn*” (I myself have committed sins which will lead me to many different hellish regions), ahirbudhnya samhithA 37.30 and 37.31 “*aham asmi aparAdhAnAm Alaya: …*” (“I am the abode of all faults; I have no means \[to protect myself\]. I have no refuge other than you. Let you be my means” – the thought with this prayer is called SaraNAgathi. Let this be done towards bhagavAn), SrI rAmAyaNam yudhdha kANdam 17.12 “*rAvaNO nAma dhurvruththa:*” (Person named rAvaNa who has evil conduct), thiruvAimozhi 3.3.4 “*nIsanEn niRai onRumilEn*” (I am very lowly and have no good qualities) – I am engaged in such sinful conduct which is explained by greatly wise souls as mentioned here.
+- *apArAth dhu:kha jaladhE katham uththIrNa:* – Instead of considering it to be agony which started on a particular day, and for which an end to the agony cannot be found on a particular day, like visible poison, it is an ocean of sorrow which is fearful to be seen.
+- *katham uththIrNa:* – Is there anything like reaching the shore for me who is drowned in this ocean? As said in thiruchchandha viruththam 115 “*muththanAr*” (one who is devoid of any attachment in worldly matters), your highness who is devoid of any attachment in worldly matters, should only bring me to the shore.
+- *thava charaNayO: katham paricharEyam* – As I can’t even eliminate my sorrows, how can I render the service rendered by nithyasUris at the divine feet of your highness? Both removing of my sorrows and engaging me in service are your responsibilities.
+</details>
+
+
+<details><summary>तोताद्रि-सारथिः (en सरलम्)</summary>
+
+**SlOkam 62** – emperumAn asks “What sins do you have which make your birth in this great family lineage also worthless?” and ALavandhAr elaborates further “*pApAthmA*” \[which he said in previous pAsuram\].
+
+*amaryAdha: kshudhraS chalamathirasUyAprasavabhU:  
+kruthagnO dhurmAnI smaraparavaSO vanchanapara: \|  
+nruSamsa: pApishta: kathamahamithO dhu:khajaladhE:  
+apArAdhuththIrNas thava paricharEyam charaNayO: \|\|*
+
+I am the one who crossed the boundaries of vEdham, desirous of lowly matters, having a wavering mind, the origin of jealousy, doing bad to even the one who does good to me, having pride/ego which must be given up, addicted to lust, deceiving, engaged in cruel acts and engrossed in sins. How am I going to reach the shore of this endless ocean of sorrows and serve at your divine feet?
+</details>
+
+
+<details><summary>तोताद्रि-सारथिः (हि)</summary>
+
+**श्लोक 62 –** एम्पेरुमान् पूछते हैं, “तुम्हारे पास ऐसे क्या पाप हैं जो तुम्हारे ऐसे महान कुल की जन्म को भी निरर्थक बना दे ?” आळवन्दार् विस्तार से “पापात्मा” \[जिसे पहले श्लोक में कहा था\] के बारे में कह रहे हैं ।
+
+*अमर्याद- क्षुद्र- चलमति- असूयाप्रसवभू-  
+कृतघ्नो दुर्मानि स्मरपरवशो वञ्चनपर- ।  
+नृशंस- पापिष्ठ- कथमहमितो दु-खजलधे-  
+अपारादुत्तीर्णस्तव परिचरेयं चरणयो- ॥*
+
+मैं वह हूँ जिसने वेदों के नियमों को पार कर दिया है, नीच वस्तुओं में इच्छुक, जिसका मन डगमगाता है, जो ईर्ष्या की मूल है, हित करने वालों का भी बुरा करनेवाला, घमंड और अहंकार के साथ है जो त्यागने योग्य, लालच से वशीभूत, छल कपट, क्रूर कार्यों में लगे हुए और पापों में डूबा हुआ हूँ । मैं कैसे इस दुःख की अनंत सागर के किनारे तक पहुँचकर आपके दिव्य चरणों में सेवा करूँगा?
+</details>
+
+
+<details><summary>तोताद्रि-सारथिः (ता)</summary>
+
+**श्लोगम् ६२** – ऎम्बॆरुमाऩ् “उयर्न्द वंसत्तिल् पिऱन्दुम् अदु प्रयोजऩप्पडामल् पोगुम् अळविऱ्कु उम्मिडत्तिले ऎऩ्ऩ पाबङ्गळ् उळ्ळऩ?” ऎऩ्ऱु केट्क, आळवन्दार् सॆऩ्ऱ च्लोगत्तिल् पाबात्मा ऎऩ्ऱु सॊऩ्ऩदै विळक्कि अरुळुगिऱार्।
+
+*अमर्याद: क्षुत्रश् सलमदिर् असूया प्रसवबू:  
+क्रुदक्नो तुर्मानी स्मरबरवशो वञ्जनबर: \|  
+न्रुशंस: पाबिष्ट: कदम् अहमिदो तु:क्क जलदे:  
+अबारादुत्तीर्णस्  तव परिसरेयम् सरणयो: \|\|*
+
+नाऩ् सास्त्र मर्यादैगळै मदिक्कामल् कडन्दवऩ्, ताऴ्न्द विषयङ्गळिल् आसै उळ्ळवऩ्, निलै इल्लाद मऩदै उडैयवऩ्, पॊऱामैयिऩ् पिऱप्पिडम्, ऎऩक्कु नऩ्मै सॆय्बवर्गळुक्कुम् तीङ्गिऴैप्पवऩ्, कैविडवेण्डिय कर्वत्तै उडैयवऩ्, कामत्तुक्कु वसप्पट्टवऩ्, एमाऱ्ऱुबवऩ्, क्रूरमाऩ सॆयल्गळिल् ईडुबट्टवऩ् मऱ्ऱुम् पाबङ्गळिल् मूऴ्गियुळ्ळवऩ्। नाऩ् ऎप्पडि इन्द ऎल्लैयिल्लाद पाबक्कडलिऩ् करैयै अडैन्दु उऩ्ऩुडैय तिरुवडिगळुक्कुत् तॊण्डु सॆय्वेऩ्?
+</details>
+
+
+<details><summary>तोताद्रि-सारथिः (कन्नड)</summary>
+
+श्लोक-62 – “इंतह श्रेष्ठ कुलदल्लि जन्मवन्नु व्यर्तवन्नागि माडुवंतह निम्म पापगळावु?”, ऎंदु ऎम्पॆरुमान् केळलु, आळवंदर् (हिंदिन श्लोकदल्लि ) हेळिद “पापात्मा”वन्ने विवरिसुतिद्दारॆ.  
+**अमर्यादः क्षुद्रश् चलमतिरसूयाप्रसवभूः  
+क्रुतGनो दुर्मानी स्मरपरवशो वन्चनपरः ।  
+नृशम्सः पापिश्टः कथमहमितो धुःखजलदेः  
+अपारादुत्तीर्णस् तव परिचरेयम् चरणयोः ॥**  
+वेददमितिअयन्नु दाटिदवनु, क्षुद्रविषयगआळन्नु इच्छिसुववनु, चंचल मनस्कनु, असूयॆय मूलवादवनु (अदक्के सश्रयनादवनु), ननगॆ श्रेयसन्नु माडुववरिगू कॆट्टदन्ने माडुववनु, त्याज्यवाद दुरभिमानवुळ्ळवनु, कामासक्तनु, वंचकनु, क्रूरकर्मगळल्लि पापकर्मगळल्लि मग्ननादवनाद नानु ई अपारवाद धुःखसागरवन्नु हेगॆ दाटि निम्म पादगळल्लि कैंकर्यवन्नु माडुवॆ.
+</details>
+
+
+<details><summary>तोताद्रि-सारथिः (तेलुगु)</summary>
+
+श्लोकमु 62 – “इंतटि गॊप्प वंश परंपरलो नी पुट्टुक निरर्थकमय्येटंतटि पापालु नुव्वेंचेशावु?” अनि भगवान् प्रश्निस्तुन्नारु. “पापात्मा” (मुनुपटि पाशुरमुलो तॆलिपिनट्टुगा) अनि आळवंदार्लु विशदीकरिंस्तुन्नारु.
+
+*अमर्यादः क्षुद्र श्चलमतिरसूयाप्रसवभूः*  
+*कृतघ्नो दुर्मानी स्मरपरवशो वंचनपरः।*  
+*नृशंसः पापुष्थः कथमहमितो दुःखजलधेः*  
+*अपारादुत्तीर्णस्तव परिचरेयं चरणयोः॥*
+
+अल्पमैन विषयालनु कोरुतू वेदाल परिधि दाटिन वाडिनि नेनु, चंचलमैन मनस्सुतो, असूय मूलंगा, नाकु मंचि चेसिन वारिकि कूडा हानि तलपॆडुतू, अहंकारमु/अहंभावमुतो, काम व्यसनुडिगा, मोसालु चेस्तू, कॄरमैन पनुललो पाल्पडुतू ऎन्नो पापकर्मललो मुनिगि उन्नानु, ई अनंत दुःख सागरमुलो ईदुतू नेनु ऒड्डुकि चेरेदि ऎप्पुडो, नी दिव्य पादलनु सेविंचेदि ऎप्पुडो?
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -2126,6 +4076,124 @@ Meaning according to Sri V. Madhavakkannan: Oh the zenith of Raghu vamsa! The va
 The episode of Sisupala is well known. It is chronicled in the Srimad Bhagavatham. Jaya and Vijaya, the attendants of the Lord, at Vaikuntha, had prevented the Kumaras from having an audience with Lord Vishnu. The sages cursed them that they should eternally be asuras, after being born in the world. On the intervention of the Lord, the curse was modified. They were to be born as asuras, but thrice and in all the births they were to meet their death at the hands of the Lord. Though they were in constant conflict with the Lord, in each birth, their thoughts were always centred on the Lord. In succession they were born as Hiranyakasipu and Hiranyaksha, Ravana and Kumbhakarna, Sisupala and Dantavaktra. In all the cases, they were killed by the Lord. The manner of death of Sisupala was as follows. In a Rajasuya Yaga conducted by Yudhishthira, all the kings including Krishna, from Dwaraka, had been invited. A question arose, as to whom 'agrapuja' was to be done. Sahadeva suggested that it should be done to Krishna, who had stood by the Pandavas and was a respected elder statesman. Sisupala opposed this and made contemptuous remarks against Krishna, both because of past enmity and because of jealousy. When, in addition to the abusive speech, Sisupala sought to attack Krishna, the Lord beheaded Sisupala with his disc. Says the Bhagavatham (Skanda X Chapter 74) "while all the world looked on, a centre of brilliance, coming out of the dead body of Sisupala, was found to reach Krishna and get absorbed in him, like a meteor falling on the earth. Continously communing in confrontation with the Lord as his enemy, during three births, he attained to his being. For, continuous contemplation turns one into the nature of one contemplated upon....." It is to these two episodes that Alavandar makes a reference and states that there is no transgression that the Lord will not forgive - one has to turn to Him with concentration. He then becomes the refuge.
 </details>
 
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः (en)</summary>
+
+Full Series
+
+**Introduction**
+
+emperumAn asks “Can I eliminate the mistakes committed by you intentionally?” and ALavandhAr replies “Can your highness who forgave the offense committed by kAkAsura (indhra’s son jayantha, who appeared as a crow) and sisupAla, not forgive my offenses too?”.
+
+*raghuvara! yadhabhUsthvam thAdhruSO vAyasasya*  
+*praNatha ithi dhayALUr yachcha chaidhyasya krishNa! \|*  
+*prathibhavam aparAdhdhur mugdha! sAyujyadhO’bhU:*  
+*vadha kimapadhamAgasthasya thE’sthi kshamAyA: \|\|*
+
+**Word by word meaning**
+
+raghuvara! – Oh one who appeared as SrI rAma, the best among the raghu kula kings!  
+thAdhruSa: vAyasasya – with respect to kAkAsura who committed such (big) offense  
+praNatha: ithi – considering him to be a SaraNAgatha (one who surrendered)  
+thvam – you  
+dhayALu: abhU: yath – did you not show him your mercy?  
+mugdha! krishNa! – Oh krishNa who doesn’t know \[care for\] any defects!  
+prathibhavam – birth after birth  
+apArAdhdhu: – one who committed offenses  
+chaidhyasya – sisupAla who belongs to chEdhi kula (clan)  
+sAyujyadha: abhU; cha yath – you blessed him liberation;  
+thasya thE – such \[compassionate\] your,  
+kshamAyA: – patience  
+apadham – undeserving  
+Aga: – pApam (sin)  
+kim asthi – what is there?  
+vadha – (you yourself) should mercifully explain.
+
+**Simple Translation**
+
+Oh one who appeared as SrI rAma, the best among the raghu kula kings! With respect to kAkAsura who committed such (big) offense, considering him to be a SaraNAgatha (one who surrendered), did you not show him your mercy? – Oh krishNa who doesn’t know \[care for\] any defects! sisupAla who belongs to chEdhi kula (clan) and who committed offenses birth after birth, you blessed him liberation; what sin is not deserving to be the target of the patience of your highness? Please explain
+
+**vyAkyAnam (Commentary)**
+
+- *raghuvara* – SrI rAma is most munificient when it comes to protecting those who are surrendered to him that, other earlier magnanimous kings of his dynasty such as raghu et al appear to be murderers in comparison with SrI rAma. Unlike those who protected during raghu – rAkshasa samvAdha (discussion between raghu and the demoniac persons), SrI rAma’s stature is explained as in SrI rAmAyaNam kishkinthA kANdam 4.19 “… *sugrIvam SaraNam gatha:*” (Such great SrI rAma took shelter of sugrIva) and in SrI rAmAyaNam yudhdha kANdam 41.4 “*thvayi kinchith samApannE kim kAryam sIthayA mama*” (even if you were insulted a little bit, what is the use of my getting back sIthA?).
+- *thAdhruSa:* – kAkAsura can only be said as “such cruel person” and his very lowly act cannot even be expressed in words.
+- *vAyasasya* – To commit such ghastly offense, he gave up his dhEva (celestial) body which is apt and instead assumed a lowly bird body.
+- *praNatha ithi* – As said in SrI rAmAyaNam sundhara kaNdam 38.33 “*sa pithrA cha parithyaktha:*” (given-up by his father too), everyone gave up on him thinking “If we accept him, it will lead to our own disaster”, without any other refuge, SrI rAma considered kAkAsura to be surrendered unto him as he fell down on the earth as said in SrI rAmAyaNa SlOkam sundhara kANdam 38.34 “*sa tham nipathitham bhUmau*” (he who fell down on the earth). SrI vAlmIki rishi also used the word “*SaraNAgatham*” to indicate kAkAsura, based on SrI rAma’s opinion.
+- *thvam dhayALUrabhU:* – While he deserved to be targeted by brahmAsthram, as said in SrI rAmAyaNa SlOkam sundhara kANdam 38.34 “*krupayA paryapAlayath*” (protected out of his mercy), you became a merciful person. Instead of your vows such as SrI bhagavath gIthA 16.19 “*kshipAmi*” (I am pushing those evil persons into demoniac births) and in SrI varAha purANam “*nakshamAmi*” (I will never forgive) becoming true, your mercy only became true, due to the presence of pirAtti with you at that time.
+- *yachcha* – With the word “cha”, ALavandhAr is indicating, “is it just forgiving kAkAsura?” and adding another example.
+- *chaidhyasya* – One who was prideful thinking that his chEdhi dynasty is greater than yadhu dynasty (where krishNa was born).
+- *prathi bhavam aparAdhdhu:* – Unlike kAkAsura who only committed the offense once, sisupAla have been committing offenses for multiple births.
+- *sAyujyadhO’bhU:* – He bestowed the benefit that is attained by those who worshipped him for births together as said in SrI bhagavath gIthA 7.19 “*bahUnAm janmanAm anthE gyAnavAn*” (after many births one becomes a gyAni), and in SrI bhagavath gIthA 6.45 “*anEka janma samsidhdha:*” (attained the perfection after many births). sAyujyam means having \[certain\] qualities which are equal to bhagavAn’s. parama samhithA “*sAyujyam prathipannA yE thIvrabhakthAs thapasvina: \| kinkarA mama thE nithyam bhavanthi nirupadhravA: \|\|*” (Those who have great devotion towards me, those who have performed the penance of surrender, they will attain sAyujyam with me, being relieved of material bondage, will forever engage in services to me).
+- *mugdha:* – As said in thiruvAimozhi 7.6.10 “*Ayar kulaththIRRiLam piLLai*” (Very young child born in the cowherd clan), he is ignorant of the offenses committed by others. Beyond that, while giving the ultimate benefit \[of paramapadham\], before killing sisupAla, kaNNan emperumAn manifested his divine form to sisupAla \[which completely purified him and helped him reach paramapadham even though he had committed so many sins before\] – such was emperumAn’s greatness.
+- *thasya thE kshamAyA: apadhamAga: kimasthi* – Due to the difference in time, your highness is not a different person. Is there any pApam (sins) which cannot be eradicated by the mercy of your highness? No, there is not.
+- *vadha* – Your highness who is omniscient don’t have a different opinion; to fulfil your compassion, you will accept me.
+</details>
+
+
+<details><summary>तोताद्रि-सारथिः (en सरलम्)</summary>
+
+**SlOkam 63** – emperumAn asks “Can I eliminate the mistakes committed by you intentionally?” and ALavandhAr replies “Can your highness who forgave the offense committed by kAkAsura (indhra’s son jayantha, who appeared as a crow) and sisupAla, not forgive my offenses too?”.
+
+*raghuvara! yadhabhUsthvam thAdhruSO vAyasasya  
+praNatha ithi dhayALUr yachcha chaidhyasya krishNa! \|  
+prathibhavam aparAdhdhur mugdha! sAyujyadhO’bhU:  
+vadha kimapadhamAgasthasya thE’sthi kshamAyA: \|\|*
+
+Oh one who appeared as SrI rAma, the best among the raghu kula kings! With respect to kAkAsura who committed such (big) offense, considering him to be a SaraNAgatha (one who surrendered), did you not show him your mercy? Oh krishNa who doesn’t know \[care for\] any defects! Did you not bless with liberation sisupAla who belongs to chEdhi kula (clan) and who committed offenses birth after birth? What sin is not deserving to be the target of the patience of your highness? Please explain
+</details>
+
+
+<details><summary>तोताद्रि-सारथिः (हि)</summary>
+
+**श्लोक 63 –** एम्पेरुमान् पूछते हैं, “क्या मैं तुम्हारे संकल्पपूर्वक किये गए गलतियों को हटा दूँ? आळवन्दार् उत्तर देते हैं, “क्या आप, जिन्होंने काकासुर और शिशुपाल के अपराधों को क्षमा किया था, मेरे अपराधों को भी क्षमा नहीं करेंगे?”
+
+*रघुवर ! यदभूस्त्वं तादृशो वायसस्य  
+प्रणत इति दयालुर्यच्च चैद्यस्य कृष्ण- ।  
+प्रतिभवम् अपराद्धुर्मुग्ध सायुज्यदोऽभू-  
+वद किमपदमागस्तस्य तेऽस्ति क्षमाया- ॥*
+
+हे भगवान जो श्री राम के रूप में प्रकट हुए, रघु कुल नरेशों में श्रेष्ठ! काकासुर जिसने इतना घोर अपचार किया था, उसे भी शरणागत (जिसने समर्पण कर दिया) मानकर क्या आपने उस पर दया नहीं दिखाया? हे कृष्ण! जिसको दोष के बारे में ज्ञान ( दायित्व) भी नहीं है! शिशुपाल, जो चेदि कुल का था और जन्म-जन्मान्तर अपराध ही करता आया, क्या आपने उसको दयापूर्वक मोक्ष प्रदान नहीं किया? ऐसा क्या पाप है जो आपके संयम का लक्ष्य बनने का अयोग्य है? कृपया स्पष्ट करें।
+</details>
+
+
+<details><summary>तोताद्रि-सारथिः (ता)</summary>
+
+**श्लोगम् ६३** – ऎम्बॆरुमाऩ् “नीर् तॆरिन्दे सॆय्द तवऱुगळै नाऩ् ऎप्पडिप् पोक्क मुडियुम्?” ऎऩ्ऱु केट्क, आळवन्दार् “कागासुरऩ् मऱ्ऱु सिसुबालऩ् आगियोर् सॆय्द अबरादङ्गळैप् पॊऱुत्त तेवरीराल्, ऎऩ्ऩुडैय तवऱुगळैप् पॊऱुक्क मुडियादो?” ऎऩ्गिऱार्।
+
+*रगुवर! यदबूस्त्वम् तात्रुशो वायसस्य  
+प्रणद इदि तयाळुर् यच्च सैत्यस्य क्रुष्ण! \|  
+प्रदिबवम् अबरात्तुर् मुक्त! सायुज्यदो’पू:  
+वद किमबदमागस्तस्य ते’स्ति क्षमाया: \|\|*
+
+रगुगुल तिलगमाऩ श्रीरामराग अवदरित्तवऩे! पॆरिय तवऱैच् चॆय्द कागासुरऩ् विषत्तिल्, अवऩै ऒरु सरणागदऩागक् कॊण्डु, उऩ् करुणैयैक् काट्टविल्लैयो? ऎन्दत् तवऱुगळैयुम् पॊरुट्पडुत्ताद कण्णऩे! सेदि कुलत्तैच् चेर्न्द, पिऱविदोऱुम् उऩ्ऩिडत्तिल् अबरादम् सॆय्द सिसुबालऩुक्कु नी मोक्षत्तैये अळित्ताये। ऎन्द पाबम् तेवरीरुडैय पॊऱुमैक्कु विषयमागादु? ऎऩक्कु तेवरीर् विळक्कियरुळ वेण्डुम्।
+</details>
+
+
+<details><summary>तोताद्रि-सारथिः (कन्नड)</summary>
+
+श्लोक-63 – “तिळिदे माडिद आपरादगळान्नु हेगॆ दूरमाडलि” ऎंदु ऎम्पॆरुमान् केळलु आळवंदार्, “काकासुरनु (कागॆयरूपदल्लि बंद इंद्रनमग जयंतनु) हागु शिशुपालनु माडिद अपचारगळन्नु क्षमिसिद नीनु नन्न अपरादगळन्नु क्षमिसुवुदिल्लवे”.  
+**रघुवर! यदभूस्त्वम् ताद्रुशो वायसस्य  
+प्रणत इति दयाळूर् यच्च चैद्यस्य क्रिश्ण! ।  
+प्रतिभवम् अपराद्दुर् मुग्द! सायुज्यदो\$भूः  
+वद किमपदमागस्तस्य ते\$स्ति क्शमायाः ॥**  
+रघुकुलोतम्मनागि अवतरिसिद श्रीरामने! शरणागतनॆंदु महत् अपचारवन्नु माडिद काकासुरनिगॆ करुणॆ तॊरविल्लवॆ? दोशगळन्नॆ अरियद कृष्णनॆ! जन्मजन्मगळिंद अपरादगळन्नॆ माडुतिद्द चेदिकुलद शिशुपालनिगॆ मोक्षवन्नु अनुग्रहिसुदिल्लवे? निम्म क्षमॆगॆ पात्रवल्लद पापवु यावुदॆंदु दयविट्टु हेळि.
+</details>
+
+
+<details><summary>तोताद्रि-सारथिः (तेलुगु)</summary>
+
+श्लोकमु 63 – “नीवु उद्देशपूर्वकंगा चेसिन तप्पुलनु नेनु तॊलगिंचना?” अनि भगवानुडु प्रश्निस्तुन्नारु. “काकासुरुडु (काकि रूपान्नि धरिंचिन इंद्र पुत्रुडु) मरियु शिशुपालुडु चेसिन अपकारमुलनु क्षमिंचिन विधमुगा ओ राजाधिराजा, ना तप्पुलनु कूडा क्षमिंचलेवा?” अनि आळवंदार्लु बदुलिस्तुन्नारु.
+
+*रघुवर! यदभूस्त्वं तादृशो वायसस्य*  
+*प्रणत इति दयाळुर् यच्च चैद्यस्य कृष्णा!।*  
+*प्रतिभवं अपराद्धु मुग्ध! सायुज्यदोऽभूः*  
+*वद किमपदमागस्तस्य तेऽस्ति क्षमायाः॥*
+
+रघुकुल श्रेष्ठुडु श्री रामुनिगा अवतरिंचिन ओ ना स्वामी! काकासुरुडु महापापमु चेसिना, अतनु शरणागतुडनि नीवु अतनिपै दय चूपलेदा? ओ कृष्णा! अनेक जन्मललो अनेकानेक पापमुलु चेसि चेडिकुलमुलो पुट्टिन शिशुपालुडिकि मोक्षान्नि प्रसादिंचावु कदा? नी ओरिमि औन्नत्यानिकि ए पापमु लक्ष्यमु काक उंडुनु. दयचेसि विवरिंपुमु.
+</details>
+</details>
+
 <details><summary>मूलम्</summary>
 
 रघुवर! यदभूस्त्वं तादृशो वायसस्य प्रणत इति दयालुर्यच्च चैद्यस्य कृष्णः ।  
@@ -2229,6 +4297,109 @@ The hymnologist has this episode in mind and therefore says that if a person sur
 We have quoted several slokas of Desika on the subject of 'Prapatti', 'Saranagati', during the course of this work. We will quote two more slokas from Saranagati Dipika. Says Desika: "O Lord, long ago you yourself truly said that compassion to those who seek refuge is the highest virtue. Because You are the one who gives refuge, You are now being reminded by me. Indeed, these undertakings of Yours are meant for people like me, is it not? (Sloka 45) "O Lord, Your forgiveness which was established as true in the case of Kakasura, Siva and others and which always devours the sins of those who try to say 'protect me' should not exclude me among beings" (Sloka 46) 
 </details>
 
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः (en)</summary>
+
+Full Series
+
+**Introduction**
+
+emperumAn asks “If I who am independent, uplift some persons \[as special cases\], can that be considered as my standard conduct?” and ALavAndhAr replies “At the seashore, when you vowed \[to protect all who surrender unto you\] in the assembly of your devotees, did that vow exclude me?”.
+
+*nanu prapannas sakrudhEva nAtha!*  
+*thavAhasmIthi cha yAchamAna: \|*  
+*thavAnakampya: smaratha: prathigyAm*  
+*madhEkavarjam kimitham vratham thE \|\|*
+
+**Word by word meaning**
+
+nAtha! – Oh my lord!  
+sakruth Eva prapanna: – saying “I have surrendered unto you once”  
+aham thava asmi ithi cha – and saying “I should exclusively serve you”  
+yAchamAna: (aham) – I who am praying  
+prathigyAm smaratha: thava – to you who are thinking about the vow (which you declared towards vibhIshaNa at the seashore \[before the rAma – rAvaNa battle\])  
+nanu anukampya: – deserve to receive your mercy;  
+thE itham vratham – this vow of your highness’  
+math Eka varjam kim – does it exclude just me?
+
+**Simple Translation**
+
+Oh my lord! I who am saying “I have surrendered unto you once” and “I should exclusively serve you” and prayingto you, who are thinking about the vow (you declared to vibhIshaNa at the seashore \[before the rAma – rAvaNa battle\]), deserve to receive your mercy; does this vow of your highness’ exclude just me?
+
+**vyAkyAnam (Commentary)**
+
+- *nanu prapanna:* – ALavAndhAr recollects SrI rAma‘s words as in SrI rAmAyaNam yudhdha kANdam 18.33 “*sakrudhEva prapannAya*” (even if one surrenders once, I will never abandon him). kUraththAzhwAn explains *sakrudhEva* as *sahasaiva* (immediately, at once). embAr explains “This AthmA who is in samsAram since time immemorial, even if he mediates upon prapaththi ([dhvaya mahA manthram](http://ponnadi.blogspot.in/2015/12/rahasya-thrayam.html)), will that match \[the greatness of emperumAn\] saying “sakruth” (even once)?”. bhattar explains “If we look at the greatness of emperumAn, performing SaraNAgathi more than once is superfluous. \[But\] the prApya ruchi \[i.e., taste in reciting dhvaya mahA manthram requesting for eternal kainkaryam\] will go on until one reaches the final destination \[of paramapadham\]”.
+- *nAtha* – Surrendering just once is sufficient since emperumAn is the apt/natural lord. Just Abhimukhyam (friendly gesture) is required – \[that is due to emperumAn having\] eternal \[motherly\] relationship where he considers the loss/gain of AthmA as his own. In the case of a person who is not an apt refuge, even Artha prapaththi (desperate surrender) is doubtful in procuring the result. But in the case of emperumAn who is the apt refuge, even dhruptha prapaththi (surrender with patience to achieve the result) will lead to the ultimate result.
+- *thavAsmIthi cha yAchamAna:* – (*aham thavAmsi)* – AthmA is pleading with the thought that it should engage in minimal services to establish its own nature; praying for kainkaryam following the method in the latter half of [dhvayam](http://ponnadi.blogspot.in/2015/12/rahasya-thrayam.html). Highlighting my empty-handedness I surrendered unto you saying “*thvath pAdha mUlam SaraNam prapadhyE*” (I firmly accept your divine lotus feet as the means). I also prayed for the goal saying “*aikAnthika nithyakinkara: praharshayishyAmi*” (when I will please you only as a confidential eternal servitor). Some explain that, with these two words \[aham thavAsmi\], the two types of qualified persons in bhakthi \[bhakthi yOga\] and prapaththi \[SaraNAgathi\] are spoken about.
+- *prathigyAm smarathas thava anukampya:* – I recollect your vow at the seashore as said in SrI rAmAyaNam yudhdha kANdam 18.33 “*Ethath vratham mama*” (This is my vow), remain a recipient of the mercy of your highness.
+- *thE vratham idham madhEka varjam kim* – Will this distinguished vow of your highness who is common to all, exclude me? Implies – it will not. I will only miss out if you specifically vowed “I will protect all except this one person”. Since your highness is a sathya sankalpa (one with fulfilled vows), you should mercifully protect me.
+</details>
+
+
+<details><summary>तोताद्रि-सारथिः (en सरलम्)</summary>
+
+**SlOkam 64** – emperumAn asks “If I who am independent, uplift some persons \[as special cases\], can that be considered as my standard conduct?” and ALavAndhAr replies “At the seashore, when you vowed \[to protect all who surrender unto you\] in the assembly of your devotees, did that vow exclude me?”.
+
+*nanu prapannas sakrudhEva nAtha!  
+thavAhasmIthi cha yAchamAna: \|  
+thavAnakampya: smaratha: prathigyAm  
+madhEkavarjam kimitham vratham thE \|\|*
+
+Oh my lord! I who am saying “I have surrendered unto you once” and “I should exclusively serve you” and praying to you, who am thinking about the vow (you declared to vibhIshaNa at the seashore \[before the rAma – rAvaNa battle\]), deserve to receive your mercy; does this vow of your highness’ exclude just me?
+</details>
+
+
+<details><summary>तोताद्रि-सारथिः (हि)</summary>
+
+**श्लोक 64 –** एम्पेरुमान् आळवन्दार् से पूछते हैं, “अगर मैं जो स्वतंत्र हूँ, कुछ व्यक्तियों का उत्थान करूँ (विशेष रूप में) तो क्या इसे मेरा मानक आचरण माना जा सकता है?” और आळवन्दार् उत्तर देते हैं, “समुद्र के किनारे जब आपने प्रतिज्ञा ली थी (उन सब की रक्षा करने जो आपके प्रति समर्पित हो) आपके भक्तों की सभा में , क्या मैं उस प्रतिज्ञा से वर्जित हूँ?”
+
+*ननु प्रपन्न- सकृदेव नाथ  
+तवाहमस्मीति च याचमन- ।  
+तवानुकमप्य- स्मरत- प्रतिज्ञां  
+मदेकवर्जं किमिदं व्रतं ते ॥*
+
+हे मेरे भगवान! मैं जो कह रहा हूँ कि “मैं एक बार आपके प्रति समर्पण कर चुका हूँ” और “मुझे विशेष रूप से आपकी सेवा करनी चाहिए” और आपसे प्रार्थना करता हूँ, आपकी प्रतिज्ञा के बारे में सोचता हूँ (जो आपने समुद्र तट पर विभीषण के प्रति घोषित किया \[राम – रावण युद्ध के पहले\]), आपके दया पात्र होने का योग्य हूँ; क्या आपकी इस प्रतिज्ञा से केवल मैं वर्जित हूँ?
+</details>
+
+
+<details><summary>तोताद्रि-सारथिः (ता)</summary>
+
+**श्लोगम् ६४** – ऎम्बॆरुमाऩ् “स्वदन्द्रऩाऩ नाऩ् सिलरुक्कु सिल विसेष कारणङ्गळुक्काग उज्जीवऩत्तैच् चॆय्दु कॊडुत्ताल्, अदुवे ऎऩ्ऩुडैय पॊदुवाऩ नडत्तैयागक् करुदमुडियुमो?” ऎऩ्ऱु केट्क, आळवन्दार् “कडऱ्करैयिल्, नी उऩ्ऩिडत्तिल् सरणडैवर्गळै रक्षिप्पेऩ् ऎऩ्ऱु सबदम् ऎडुत्तबोदु, अदिल् ऎऩ्ऩैत् तविर ऎऩ्ऱु सबदम् सॆय्दायो?” ऎऩ्गिऱार्।
+
+*ननु प्रबन्नस् सक्रुदेव नाद!  
+तवाहम् अस्मीदि स यासमान: \|  
+तवानुगम्ब्य: स्मरद: प्रदिज्ञाम्  
+मदेगवर्जम् किमिदम् व्रदम् ते \|\|*
+
+स्वामि! “नाऩ् उऩ्ऩिडत्तिल् ऒरुमुऱै सरणडैन्दुळ्ळेऩ्” ऎऩ्ऱुम् “उऩक्के नाऩ् तॊण्डु सॆय्य वेण्डुम्” ऎऩ्ऱुम् सॊल्लि, नी कडऱ्करैयिल् विबीषणऩ् सरणडैय वन्द समयत्तिल् सॆय्द सबदत्तै निऩैक्कुम् नाऩ्, उऩ्ऩुडैय करुणैयैप् पॆऱत् तगुन्दवऩ्; तेवरीरुडैय सबदम् ऎऩ् ऒरुवऩैत् तविर्त्तो?
+</details>
+
+
+<details><summary>तोताद्रि-सारथिः (कन्नड)</summary>
+
+श्लोक-64 – “स्वतंत्रनाद नानु विशेषवाद संदर्बदल्लि कॆलवरन्नु उद्धरिसुवॆ, अदुवॆ नन्न सामान्य प्रवृत्तियॆंदु हेळबहुदे ”, ऎंदु ऎम्पॆरुमान् केळलु, समुद्रतरदल्लि नीनु (शरणागतरॆल्लरन्नु रक्षिसुवॆनॆंब) व्रतदल्लि निन्न भक्तसभॆयल्लि दीक्षितनादागॆ, आ व्रतवु नन्नन्नु वर्जिसितो ?”, ऎंदु आळवंदार् हेळिदरु.  
+**ननु प्रपन्नस् सक्रुदेव नात!  
+तवाहस्मीति च याचमानः ।  
+तवानुकंप्य- स्मरतः प्रतिज्ञाम्  
+मदेकवर्जम् किमिदम् व्रतम् ते ॥**  
+हे भगवंतने! “निनल्लि ऒम्मॆ शरणागिद्देनॆ” हागु “निन्नन्नॆ सेविसबेकु” ऎंदु हेळिद नानु, (\[राम-रावण युद्धक्कॆ पूर्व\] विभीशणनिगे माडिद) प्रतिज्ञेयन्नु चिंतिसुत्तिरुव नानु निम्म दयॆगॆ पात्रनु; निम्म (ई) व्रतवन्नु नन्नन्नु मात्र वर्जिसि माडिदॆयो.
+</details>
+
+
+<details><summary>तोताद्रि-सारथिः (तेलुगु)</summary>
+
+श्लोकमु 64 – “नेनु स्वतंत्रुडने, कॊंदरिनि नेनु क्षमिंचि उन्नतगतिकि चेरुकुनेला चेशानु. कानी अदे प्रमाणमु अवुतुंदा?” अनि भगवानुडु प्रश्निस्तुन्नारु. “सारग ऒड्डुपैन उंडि अंदरि समक्षमुलो वाग्दानमु (शरणागतुलनु रक्षिस्ताननि) चेसितिवि, शरणागतुललो नेनु लेना, नेनु चेसिनदि शरणागति कादा?” अनि आळवंदार्लु बदुलिस्तुन्नारु.
+
+*ननु प्रपन्नस्सकृदेव नाथ!*  
+*तवाहस्मीति च याचमानः!*  
+*तवानुकंप्यः स्मरतः प्रतिज्ञां*  
+*मदेकवर्जं किमिदं व्रतं ते॥*
+
+ओ ना स्वामी! “नन्नु नेनु नीकु समर्पिंचुकॊंटिनि”, “नेनु मीकु प्रत्येक सेव चेयालि” नेनु प्रार्थिस्तुन्नानु, नी वाग्दानमुनि (राम रावण युद्धानिकि मुंदु (समुद्र ऒड्डुन विभीषनुडिकि तॆलियजेशिन)) ध्यानिंचुचू; नी ई वाग्दानमु नाकु मात्रमे वर्तिंचदा?
+</details>
+</details>
+
 <details><summary>मूलम्</summary>
 
 ननु प्रपन्नस्सकृदेव नाथ! तवाहमस्मीति च याचमानः ।  
@@ -2311,6 +4482,133 @@ In the first three slokas, obeisance had been offered to Nathamuni. In the last 
 
 This sloka underscores the fact that service to the feet of the Acharya is a sure pathway to liberation.
 
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः (en)</summary>
+
+Full Series
+
+**Introduction**
+
+ALavandhAr says “Even if you give up on your vow which is highlighted in SrI rAmAyaNam ayOdhyA kANdam 18.30 ‘*rAmO dhvir nAbhibhAshathE*‘ (SrI rAma will not speak in two different ways), mercifully seeing my relationship with periya mudhaliyAr (SrIman nAthamunigaL) in context with acquiring knowledge and birth \[being born as his grandson\], and disregarding my own virtues and vices, you should accept me” and ISvara replies “Since there is no shortcoming in that approach, I oblige to do that” and bestows that boon to ALavandhAr. Being satisfied, ALavandhAr concludes the sthOthram \[prabandham\].
+
+*akruthrima thvachcharaNAravindha*  
+*prEma prakarshAvadhim Athmavantham \|*  
+*pithAmaham nAthamunim vilOkya*  
+*prasIdha mathvruththam achinthayithvA \|\|*
+
+**Word by word meaning**
+
+math vruththam – my conduct  
+achinthayithvA – without considering  
+akruthrima thvath charaNa aravindha prEma prakasha avadhim – one who is the epitome of natural love towards your divine lotus feet  
+Athmavantham – one who is self realised  
+pithAmaham – one who is my grand father  
+nAthamunim – nAthamunigaL  
+vilOkya – seeing him  
+prasIdha – mercifully pardon (me)
+
+**Simple Translation**
+
+\[Oh emperumAn!\] Without considering my conduct, you should mercifully pardon me seeing nAthamunigaL who is the epitome of natural love towards your divine lotus feet, who is self realised and who is my grand father.
+
+**vyAkyAnam (Commentary)**
+
+- *akruthrima* – “*kriyayA nirvruththa: kruthrima:, thadhrahitha: akruthrima:, svAbhAvika ithyartha:*” (kruthrima (artificial) means something which occurred due to another action; akruthrima means the opposite; that is, something which is natural \[not an effect of another action\]”. Since ALavandhAr belongs to yOgikulam (clan of those who are experts in yOga), this \[love towards emperumAn’s divine feet\] is in-born for him. Also explained as “true love towards emperumAn”.
+- *thvath* – You who are the apt lord; your.
+- *charaNa aravindha* – the enjoyable divine feet which are naturally approachable by devotees.
+- *prEma prakarsha avadhim* – Ultimate state of great love for bhagavAn. Whatever attachment we have in worldly matters, he has that in bhagavAn, who is the natural/apt recipient \[of our love\].
+- *Athmavantham* – As bhagavath SEshathvam (being a servitor of bhagavAn) is the svarUpam, nAthamunigaL is the one who has the knowledge about the ultimate nature of the self \[which is being a servitor of bhagavAn’s devotees\]. As said in “*dhanavantham*” (wealthy) \[nAthamunigaL is very knowledgeable about the self\].
+- *pithAmaham nAthamunim* – Having the physical relationship \[as my grandfather\], one who is the wealth of bhagavath gyAnam (knowledge about bhagavAn).
+- *vilOkya* – mercifully seeing (glancing) him.
+- *prasIdha* – Pardon my aparAdhams (faults/mistakes).
+- *math vruththam achinthayithvA* – ALavandhAr saying “Please disregard my vices” \[this is general explanation\]. \[specific explanation now\] “*math vruththam*” (my conduct) indicates virtuous activities. When we say some one as *vruththAvAn*, that means we only talk about his good activities. ALavandhAr requests emperumAn to disregard his own good qualities, and requests him to consider his relationship with periya mudhaliyAr (nAthamunigaL) as the refuge and concludes the sthOthram.
+
+*yath padhAmbhOruhadhyAna vidhvasthAsEsha kalmasha:*  
+*vasthuthAmupayAthOham yAmunEyam namAmitham*
+
+I worship yAmunAchAryar by whose mercy my defects have been removed and I have become an identifiable object, i.e., previously I was like asath (matter) and now I have realized that I am sath (soul) after meditating upon the lotus feet of yAmunAcharya.
+
+—- by SrI rAmAnuja in glorification of yAmunAchArya
+
+Thus ends the English translation for periyavAchchAn piLLai’s divine commentary for sthOthra rathnam.
+
+AzhwAr thiruvadigaLE SaraNam  
+ALavandhAr thiruvadigaLE SaraNam  
+emperumAnAr thiruvadigaLE SaraNam  
+periyavAchchAn piLLai thiruvadigaLE SaraNam  
+jIyar thiruvadigaLE SaraNam
+</details>
+
+
+<details><summary>तोताद्रि-सारथिः (en सरलम्)</summary>
+
+**SlOkam 65** – ALavandhAr says “Even if you give up on your vow which is highlighted in SrI rAmAyaNam ayOdhyA kANdam 18.30 ‘*rAmO dhvir nAbhibhAshathE*‘ (SrI rAma will not speak in two different ways), mercifully seeing my relationship with periya mudhaliyAr (SrIman nAthamunigaL) in context with acquiring knowledge and birth \[being born as his grandson\], and disregarding my own virtues and vices, you should accept me” ISvara replies “Since there is no shortcoming in that approach, I oblige to do that” and bestows that boon to ALavandhAr. Being satisfied, ALavandhAr concludes the sthOthram \[prabandham\].
+
+*akruthrima thvachcharaNAravindha  
+prEma prakarshAvadhim Athmavantham \|  
+pithAmaham nAthamunim vilOkya  
+prasIdha mathvruththam achinthayithvA \|\|*
+
+\[Oh emperumAn!\] Without considering my conduct, you should mercifully pardon me seeing nAthamunigaL who is the epitome of natural love towards your divine lotus feet, who is self realised and who is my grandfather.
+</details>
+
+
+<details><summary>तोताद्रि-सारथिः (हि)</summary>
+
+**श्लोक 65 –** आळवन्दार् कहते हैं, “अगर आप अपने प्रतिज्ञा को छोड़ दें, वह प्रतिज्ञा जो श्री रामायण के अयोध्या काण्ड १८.३० में विशिष्ट रूप से दर्शाया गया है, *‘रामो द्विर्नाभिभाषते’* (श्रीराम दो अलग प्रकार से बात नहीं करेंगे), पेरिय मुदलियार् (श्रीमन् नाथमुनिगळ्) के साथ मेरे सम्बन्ध को दया पूर्वक देखकर, ज्ञान प्राप्ति और जन्म के संदर्भ में \[उनके पोते के रूप में जन्म लेकर\] और मेरे गुणों और अवगुणों की उपेक्षा करके, आप मुझे स्वीकार करें ।” ईश्वर उत्तर देते हैं, “चूँकि उस दृष्टिकोण में कोई कमी नहीं है, इसलिए मैं ऐसा करने के लिए बाध्य हूँ।” और आळवन्दार् को वह वरदान प्रदान करते हैं। संतुष्ट होकर, आळवन्दार् इस स्तोत्र को समाप्त करते हैं।
+
+*अकृत्रिम त्वच्चरणारविन्द  
+प्रेम प्रकर्षावधिम् आत्मवन्तम् ।  
+पितामहं नाथमुनिं विलोक्य  
+प्रसीद मद्वृत्तम् अचिन्तयित्वा ॥*
+
+\[हे एम्पेरुमान्!\] मेरे आचरण पर विचार किये बिना आप दया करके मुझे क्षमा करें, नाथमुनिगळ् को देखकर, जो आपके दिव्य चरण कमलों के प्रति प्राकृतिक प्रेम के प्रतीक हैं, जो आत्म साक्षात्कारी हैं और जो मेरे पितामह हैं ।
+</details>
+
+
+<details><summary>तोताद्रि-सारथिः (ता)</summary>
+
+**श्लोगम् ६५** –आळवन्दार् “नी श्रीरामायणम् अयोत्या काण्डम् १८.३०इल् ‘रामो त्विर् नाबिबाषदे’ (श्रीरामर् इरण्डु विदमागप् पेस माट्टार्) ऎऩ्ऱ सबदत्तैक् कैविट्टालुम्, ऎऩ्ऩुडैय पुण्य पाबङ्गळैक् करुदामल्, पॆरिय मुदलियाराऩ श्रीमन्नादमुऩिगळुडऩ् ऎऩक्कु इरुक्कुम् ञाऩत्ताल् मऱ्ऱुम् पिऱप्पाल् इरुक्कुम् सम्बन्दत्तैक् करुत्तिल् कॊण्डु, ऎऩ्ऩै एऱ्ऱुक्कॊळ्ळ वेण्डुम्” ऎऩ्ऱु केट्क, ऎम्बॆरुमाऩुम् “इन्द वऴियिल् ऎन्दक् कुऱैयुम् इल्लै; इदै नाऩ् एऱ्ऱुक्कॊळ्गिऱेऩ्” ऎऩ्ऱु सॊल्लि इन्द वरत्तै आळवन्दारुक्कु अळित्ताऩ्। आळवन्दारुम्, त्रुप्तियडैन्दवराय्, स्तोत्रत्तै मुडिक्किऱार्।
+
+*अक्रुत्रिम त्वच्चरणारविन्द  
+प्रेम प्रगर्षावदिम् आत्मवन्दम् \|  
+पिदामहम् नादमुनिम् विलोक्य  
+प्रसीद मत्व्रुत्तम् असिन्दयित्वा \|\|*
+
+ऎम्बॆरुमाऩे! ऎऩ्ऩुडैय नडत्तैयैक् करुदामल्, उऩ् तिरुवडिगळिल् इयऱ्कैयाऩ अऩ्बिल् सिऱन्दवराऩ, तऩ् स्वरूबत्तै उणर्न्दवराऩ, ऎऩ्ऩुडैय पाट्टऩाराऩ श्रीमन्नादमुऩिगळैप् पार्त्तु ऎऩ्ऩै मऩ्ऩित्तरुळवेण्डुम्।
+
+आदारम् –
+</details>
+
+
+<details><summary>तोताद्रि-सारथिः (कन्नड)</summary>
+
+श्लोक-65 – “ रामो द्विर् नाभिभाशते”( श्री रामायणम्  
+अयोद्या काण्डम् 18.30 रामनु ऎरडु विददल्लि नुडियनु) यल्लि हेळल्पट्ट प्रतिज्ञेयन्नु बिट्टरु, नन्न गुण दोहगळॆरडन्नु उपेक्शिसि, ज्ञानग्रहणादरूपदल्लि हागु (पौत्रराद रूपवाद) जन्मदल्लिरुव पॆरिय मुदलियारोंदिगॆ (श्रीमान् नाथमुनिगळु) इरुव संबंदवने करुणॆयिंद अंगीकरिसबेकु.” ऎंदु आळवंदार् हेळलु, “ई आश्रयणदल्लि याव कॊरॆयु इल्ल. नानु अंगीकरिसुवॆ.” ऎंदु ईश्वरनु हेळि वरवन्नु आळवंदारिगॆ नीडिदनु, संत्रुप्तरागि आलवंदार् स्तोत्रवन्नु \[प्रबंदवन्नु\] पूर्णगोळिसिदरु.  
+**अकृत्रिम त्वच्चरणारविंद  
+प्रेम प्रकर्षावदिम् आत्मवन्तम् ।  
+पितामहम् नातमुनिम् विलोक्य  
+प्रसीद मत्वृत्तम् अचिंतयित्वा ॥**  
+\[हे भगवाने!\] नन्न कृत्यवन्नु उपेक्षिसि निम्म दिव्य पाद पंकजगळल्लि सहजभक्तिय काष्ठॆयादवरु, आत्मज्ञ्नरादरु नन्न पितामहरराद नाथमुनिगळन्नु नोडि नन्नन्नु करुणॆयिंद क्षमिसि.
+</details>
+
+
+<details><summary>तोताद्रि-सारथिः (तेलुगु)</summary>
+
+श्लोकमु 65 – आळवंदार्लु श्रीरामायणमु अयोध्य कांडमु 18.30लो चॆप्पिनट्टुगा ‘रामो द्विर्नाभिभाषते’ (रॆंडु तीरुलुगा श्री रामुडु माट्लाडडु) अन्न माटनु नीवु मरचिना, पॆरिय मुदलियार्लतो (श्री नाथमुनुलतो) ना यॊक्क संबंधमु (वारि मनुमडिगा जन्मिंचुट), वारि नुंडि संक्रमिंचिन ज्ञानमुनि दृष्ठिलो पॆट्टुकॊनि ना दोषालनु पट्टिंचुकोक नन्नु स्वीकरिंचालि”, भगवान् बदुलिस्तू “नीवु वच्चिन पद्दतिलो ए दोषमु लेदु कनक, अला चेयुटकु नाके अभ्यंतरमु लेदु” अनि आळवंदार्लकु आ वरान्नि अनुग्रहिस्तारु. संतृप्तिपडि आळवंदार्लु स्तोत्ररत्न प्रबंधमुनि मुगिस्तारु.
+
+*अकृत्रिम त्वच्चरणारविंद*  
+*प्रेम प्रकर्षावधिं आत्मवंतं।*  
+*पितामहं नथमुनिं विलोक्य*  
+*प्रसीद मद्वृत्त मचिंतयित्वा॥*
+
+ओ भगवानुडा! ना प्रवर्तननु निग्रहिंचि, नी पादाल यंदु सहज भक्ति प्रपूर्णुलैन मा तातगारु नाथमुनुलनु दृष्थिलो पॆट्टुकॊनि दयतो नीवु नन्नु क्षमिंचालि.
+
+अडियॆन् श्रीदेवि रामानुज दासि
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
