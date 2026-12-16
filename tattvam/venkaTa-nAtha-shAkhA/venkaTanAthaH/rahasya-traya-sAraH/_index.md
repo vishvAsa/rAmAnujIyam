@@ -65,3 +65,7 @@ unicode_script = "devanagari"
 - CM-विजय-राघवः - आचार्यहृदयान्वेषिणी [TW](रहस्यत्रयसारः - कन्नडे - https://archive.org/search?query=creator%3A%22C.M.Vijayaraghavacharya%22)
 
 - सरगूरु-माडभूषि-श्रीनिवास-वरदः - सारचन्द्रिका [१](https://archive.org/details/2015.382277.SrimadraHasya/page/n45/mode/1up) [२](https://archive.org/details/svs.srimadrahasyatrabhaga2.0000unse/mode/1up)
+
+> **TODO: Pending details** — paid-LLM proofreading pending for:
+> - `tUpul-venkaTaH_te_2.md` — paid/human Telugu-script Maṇipravāḷa+Sanskrit proofread + adhikāra splitting pending; see file top.
+> Remove when the pending pass is completed; details in each file.
