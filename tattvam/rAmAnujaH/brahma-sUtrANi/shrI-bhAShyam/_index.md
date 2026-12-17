@@ -82,4 +82,5 @@ while remaining a mode, the liberated self can attain similarity to the Supreme 
 > **TODO: Pending details** — paid-LLM proofreading pending for:
 > - `durgAcharaNa-sharmA.md`, `rAmanAtha-tarkaratna_1888.md` — paid/human Sanskrit proofread, hyphenation, and headings pending; see each file top.
 > - `av-gopAlAchAryaH_vedAnta-raxA-maNi-vimarshaH_3.md` — paid/human Sanskrit proofread + hyphenation + headings pending; see file top.
+> - `tattva-ratnAvalI_te.md` — paid/human Telugu-script Sanskrit proofread, Devanāgarī alignment & adhikaraṇa headings pending; see file top.
 > Remove when the pending pass is completed; details in each file.
