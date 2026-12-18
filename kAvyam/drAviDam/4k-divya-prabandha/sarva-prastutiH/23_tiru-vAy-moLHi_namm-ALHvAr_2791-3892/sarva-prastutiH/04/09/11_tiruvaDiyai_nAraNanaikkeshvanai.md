@@ -244,7 +244,7 @@ To those very feet; steadfast unto those feet do therefore remain.
 </details>
 </details>
 
-<details><summary>मधुसूदनाचार्यः - हिन्दी - ११ (यान्त्रिक-पाठः)</summary>
+<details><summary>मधुसूदनाचार्यः - हिन्दी - ११</summary>
 
 भावार्थ — उपसंहार में, इस दशक के अभ्यास करने वालों को, यह दशक ही भगवच्चरणार- विन्द में पहुंचा देगा, यह विषय, प्रतिपादित किया जा रहा है ।
 

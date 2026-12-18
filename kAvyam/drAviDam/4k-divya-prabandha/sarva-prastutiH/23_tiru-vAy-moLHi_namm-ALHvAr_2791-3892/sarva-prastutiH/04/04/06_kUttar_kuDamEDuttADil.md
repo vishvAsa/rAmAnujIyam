@@ -164,7 +164,7 @@ In love with Him that sucked (unto death) the breast of the demoness.
 </details>
 </details>
 
-<details><summary>मधुसूदनाचार्यः - हिन्दी - ६ (यान्त्रिक-पाठः)</summary>
+<details><summary>मधुसूदनाचार्यः - हिन्दी - ६</summary>
 
 भावार्थ — इस गाथा में माताश्री, अपनी पुत्री के उन्माद का हेतु और उस से जन्य उन्माद
 का वर्णन कर रही हैं; यह, इस गाथा से वर्णन किया जा रहा है ।

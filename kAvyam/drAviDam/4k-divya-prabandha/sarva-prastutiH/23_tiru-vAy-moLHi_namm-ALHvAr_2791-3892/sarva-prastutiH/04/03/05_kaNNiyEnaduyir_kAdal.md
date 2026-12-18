@@ -146,7 +146,7 @@ And the praises the three worlds heap on Him, their aggregate.
 </details>
 </details>
 
-<details><summary>मधुसूदनाचार्यः - हिन्दी - ५ (यान्त्रिक-पाठः)</summary>
+<details><summary>मधुसूदनाचार्यः - हिन्दी - ५</summary>
 
 भावार्थ — मेरे स्नेह, प्राण और वस्त्रादियों में एक-एक ही श्रीप्रभु के आभरण वस्त्रादि हो. गये; यह भाव, इस गाथा से व्यक्त किया जा रहा है ।
 

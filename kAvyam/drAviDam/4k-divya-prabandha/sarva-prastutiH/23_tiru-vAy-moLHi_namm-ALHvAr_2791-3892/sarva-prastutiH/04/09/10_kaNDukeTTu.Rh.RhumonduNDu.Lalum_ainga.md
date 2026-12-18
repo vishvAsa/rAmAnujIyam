@@ -151,7 +151,7 @@ Of bliss limitless, yet inferior and attained your feet.
 </details>
 </details>
 
-<details><summary>मधुसूदनाचार्यः - हिन्दी - १० (यान्त्रिक-पाठः)</summary>
+<details><summary>मधुसूदनाचार्यः - हिन्दी - १०</summary>
 
 भावार्थ — पूर्व गाथा में प्रस्तुत फल को 'मैंने विषयानन्द को छोड़कर प्राप्तव्य श्रीचरणों को पा लिया' इस प्रकार स्पष्ट रूप से इस गाथा में वर्णन कर रहे हैं ।
 

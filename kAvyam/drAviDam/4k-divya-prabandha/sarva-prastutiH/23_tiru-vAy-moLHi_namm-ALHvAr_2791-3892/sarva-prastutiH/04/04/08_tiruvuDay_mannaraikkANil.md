@@ -155,7 +155,7 @@ Kaṇṇaṉ’s feet, be she amorous or in a state of fear.
 </details>
 </details>
 
-<details><summary>मधुसूदनाचार्यः - हिन्दी - ८ (यान्त्रिक-पाठः)</summary>
+<details><summary>मधुसूदनाचार्यः - हिन्दी - ८</summary>
 
 भावार्थ — अत्यन्त दुर्दशा की स्थिति में भी यह पुत्री, भगवत्परायण ही रहती है; यह बिषय, इस गाथा से वर्णन किया जा रहा है ।
 

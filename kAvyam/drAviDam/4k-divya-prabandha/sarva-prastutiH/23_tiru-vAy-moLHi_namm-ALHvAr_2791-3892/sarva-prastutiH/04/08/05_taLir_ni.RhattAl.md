@@ -158,7 +158,7 @@ And exquisite complexion from her captivity unique.
 </details>
 </details>
 
-<details><summary>मधुसूदनाचार्यः - हिन्दी - ५ (यान्त्रिक-पाठः)</summary>
+<details><summary>मधुसूदनाचार्यः - हिन्दी - ५</summary>
 
 भावार्थ — परम प्रेमी सर्वरक्षक दशरथनन्दन श्रीराम जी के द्वारा उपेक्षित इस ज्ञान से मेरा क्या प्रयोजन है; यह भाव, इस गाथा से व्यक्त किया जा रहा है ।
 

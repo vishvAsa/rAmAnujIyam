@@ -136,7 +136,7 @@ The glory of the Lord of oceanic hue, like unto water-laden cloud.
 </details>
 </details>
 
-<details><summary>मधुसूदनाचार्यः - हिन्दी - ३ (यान्त्रिक-पाठः)</summary>
+<details><summary>मधुसूदनाचार्यः - हिन्दी - ३</summary>
 
 भावार्थ — नित्यसूरियों के द्वारा भी आकर कैंकर्य करने योग्य यह संसार भी, श्रीवैष्णवमय हो गया; यह बिषय, इस गाथा से वर्णन किया जा रहा है ।
 
