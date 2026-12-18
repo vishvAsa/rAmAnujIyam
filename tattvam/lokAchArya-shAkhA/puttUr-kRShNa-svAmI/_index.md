@@ -10,4 +10,5 @@ title = "+पुत्तूर्-कृष्ण-स्वामी"
 > - `viShNuchitta-vijayaH_1-1.md` — paid/human Tamil+Maṇipravāḷa+Sanskrit proofread & pāda 1–2 headings pending; see file top.
 > - `viShNuchitta-vijayaH_2-1.md` — paid/human Tamil+Maṇipravāḷa+Sanskrit proofread & pāda-1 headings pending; see file top.
 > - `viShNuchitta-vijayaH_2-2.md` — paid/human Tamil+Maṇipravāḷa+Sanskrit proofread & pāda-2 headings pending; see file top.
+> - `ta_shankaranum_vaiShNavamum.md` — paid/human Tamil+Sanskrit proofread pending; see file top.
 > Remove when the pending pass is completed; details in each file.
