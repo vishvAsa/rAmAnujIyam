@@ -148,7 +148,7 @@ Those that recite these ten songs with intense love, as if they are drinking nec
 </details>
 </details>
 
-<details><summary>मधुसूदनाचार्यः - हिन्दी - ११ (यान्त्रिक-पाठः)</summary>
+<details><summary>मधुसूदनाचार्यः - हिन्दी - ११</summary>
 
 भावार्थ — उपसंहार में, इस दशक के अभ्यास करने में समर्थ प्रेमीजन, इस लोक में दीर्घकाल तक भगवत्कैंकर्य करते हुए, अन्त में भगवच्चरणारविन्द की छाया में प्रवेश करेंगे; यह विषय, वर्णन किया जा रहा है ।
 

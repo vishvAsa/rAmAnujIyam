@@ -132,7 +132,7 @@ And yours in me; how can I express this blending unique indeed?
 </details>
 </details>
 
-<details><summary>मधुसूदनाचार्यः - हिन्दी - ८ (यान्त्रिक-पाठः)</summary>
+<details><summary>मधुसूदनाचार्यः - हिन्दी - ८</summary>
 
 भावार्थ — भगवान् और हमारे बीच इस प्रकार का संश्लेष हो गया है कि- एक को छोड़कर
 दूसरे का रहना ही दुष्कर है; यह भाव, इस गाथा से व्यक्त किया जा रहा है ।

@@ -125,7 +125,7 @@ With a mind duly reconditioned by the Lord, purged of all its erstwhile grossnes
 </details>
 </details>
 
-<details><summary>मधुसूदनाचार्यः - हिन्दी - ३ (यान्त्रिक-पाठः)</summary>
+<details><summary>मधुसूदनाचार्यः - हिन्दी - ३</summary>
 
 भावार्थ — पूर्व दो गाथाओं में वर्णित वार्ता का विस्तार करते हुए, वाचिक कर्म से ही आप को प्राप्त करने वाला मैं, आप के अतिरिक्त कुछ नहीं चाहता; यह भाव, इस गाथा से व्यक्त किया जा रहा है ।
 

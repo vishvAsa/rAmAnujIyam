@@ -152,7 +152,7 @@ Run she would, hoping to meet her Lord, the Cow-herd divine.
 </details>
 </details>
 
-<details><summary>मधुसूदनाचार्यः - हिन्दी - ९ (यान्त्रिक-पाठः)</summary>
+<details><summary>मधुसूदनाचार्यः - हिन्दी - ९</summary>
 
 भावार्थ — भगवान् ने मेरी दुर्लभ पुत्री को, केवल अपने विषय में प्रलाप कर मोहित होने लायक उन्मत्त बना दिया है; यह भाव प्रस्तुत गाथा से व्यक्त किया जा रहा है ।
 

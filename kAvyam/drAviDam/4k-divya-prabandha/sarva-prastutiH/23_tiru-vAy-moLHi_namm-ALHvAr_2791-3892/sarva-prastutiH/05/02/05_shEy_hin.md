@@ -132,7 +132,7 @@ The Lord’s devotees will not merely vanquish these quislings but also redeem t
 </details>
 </details>
 
-<details><summary>मधुसूदनाचार्यः - हिन्दी - ५ (यान्त्रिक-पाठः)</summary>
+<details><summary>मधुसूदनाचार्यः - हिन्दी - ५</summary>
 
 भावार्थ — श्रीवैष्णव जन, असुर राक्षस तुल्य आप लोगों का निरास कर के युग भी बदल देगे; यह विषय, इस गाथा से वर्णन किया जा रहा है ।
 

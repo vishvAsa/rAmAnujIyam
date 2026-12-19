@@ -154,7 +154,7 @@ In her languishing eyes, the word Nāraṇaṉ, she always utters.
 </details>
 </details>
 
-<details><summary>मधुसूदनाचार्यः - हिन्दी - २ (यान्त्रिक-पाठः)</summary>
+<details><summary>मधुसूदनाचार्यः - हिन्दी - २</summary>
 
 भावार्थ — अलौकिक रूपवाली इस पुत्री के द्वारा की गई चेष्टाओं में, एक भी मुझे समझ नहीं
 आ रही है; यह भाव प्रस्तुत गाथा से व्यक्त किया जा रहा है।

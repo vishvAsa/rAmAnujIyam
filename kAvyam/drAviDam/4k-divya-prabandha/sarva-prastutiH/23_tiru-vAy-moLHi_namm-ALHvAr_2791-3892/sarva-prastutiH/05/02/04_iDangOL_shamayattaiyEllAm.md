@@ -125,7 +125,7 @@ Like those out to uproot the heretical religions rampant in the world.
 </details>
 </details>
 
-<details><summary>मधुसूदनाचार्यः - हिन्दी - ४ (यान्त्रिक-पाठः)</summary>
+<details><summary>मधुसूदनाचार्यः - हिन्दी - ४</summary>
 
 भावार्थ — प्रबल नास्तिक मत मतान्तरों को समूल उच्छेद करते हुए से, सर्वत्र वैष्णव ही वैष्णव, भगवद्गुणों का अनुसन्धान से उत्पन्न हर्ष से उन्मत्त होते हुए विचरण कर रहे हैं ।
 
