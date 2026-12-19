@@ -160,7 +160,7 @@ To do with her, I, the incurable sinner, know nothing.
 </details>
 </details>
 
-<details><summary>मधुसूदनाचार्यः - हिन्दी - ५ (यान्त्रिक-पाठः)</summary>
+<details><summary>मधुसूदनाचार्यः - हिन्दी - ५</summary>
 
 भावार्थ — इस पुत्री का यह विषाद, किस रूप में परिणत होगा - यह में नहीं जान सकती; यह भाव, इस गाथा से व्यक्त किया जा रहा है ।
 

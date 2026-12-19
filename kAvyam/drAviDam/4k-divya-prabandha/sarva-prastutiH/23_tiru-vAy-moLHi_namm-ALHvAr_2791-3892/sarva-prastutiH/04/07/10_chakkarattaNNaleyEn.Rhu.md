@@ -148,7 +148,7 @@ The One who is supreme knowledge personified, by Vedas illumined.
 </details>
 </details>
 
-<details><summary>मधुसूदनाचार्यः - हिन्दी - १० (यान्त्रिक-पाठः)</summary>
+<details><summary>मधुसूदनाचार्यः - हिन्दी - १०</summary>
 
 भावार्थ — दर्शनका लाभ न होने पर विस्मरण युक्त होकर रहनेके विरुद्ध, अब मेरी ज्ञानदृष्टि कैसे हो गई; यह भाव, इस गाथा से व्यक्त किया जा रहा है ।
 

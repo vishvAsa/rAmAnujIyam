@@ -139,7 +139,7 @@ Better worship Vedic scholars, the holy men of the wondrous Lord.
 </details>
 </details>
 
-<details><summary>मधुसूदनाचार्यः - हिन्दी - ७ (यान्त्रिक-पाठः)</summary>
+<details><summary>मधुसूदनाचार्यः - हिन्दी - ७</summary>
 
 भावार्थ — आप लोग, अन्य देवों का आश्रय लेंगी तो इस नायिका का विनाश अवश्यम्भावी है, अतः इस के जीवन रक्षा के वास्ते भागवतों का आश्रयण करिये; यह भाव, इस गाथा से व्यक्त किया जा रहा है ।
 

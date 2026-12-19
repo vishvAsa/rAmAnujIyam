@@ -146,7 +146,7 @@ Singing and dancing with delight immense?
 </details>
 </details>
 
-<details><summary>मधुसूदनाचार्यः - हिन्दी - ८ (यान्त्रिक-पाठः)</summary>
+<details><summary>मधुसूदनाचार्यः - हिन्दी - ८</summary>
 
 भावार्थ — श्रीसूरि ने अपने लिए प्राप्त बिषय की चर्चा पूर्व गाथा में की, अप्राप्त विषय का उल्लेख, इस गाथा में कर रहे हैं ।
 

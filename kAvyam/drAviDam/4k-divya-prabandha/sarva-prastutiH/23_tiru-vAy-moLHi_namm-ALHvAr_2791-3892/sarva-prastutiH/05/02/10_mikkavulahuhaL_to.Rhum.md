@@ -121,7 +121,7 @@ Here is the certain recipe for counteracting the trend of Kaliyuga, which detrac
 </details>
 </details>
 
-<details><summary>मधुसूदनाचार्यः - हिन्दी - १० (यान्त्रिक-पाठः)</summary>
+<details><summary>मधुसूदनाचार्यः - हिन्दी - १०</summary>
 
 भावार्थ — यदि आप लोगों के आराध्य देवताओं के द्वारा किये जाने वाले कैंकर्य को, आप लोग भी करोगे तो कलियुग के सम्बन्ध से आने वाले समस्त दोष निवृत्त हो जायेंगे; यह विषय: इस गाथा से वर्णन किया जा रहा है ।
 

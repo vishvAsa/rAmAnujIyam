@@ -277,7 +277,7 @@ Are assured of the eternal Kingdom in Heaven.
 </details>
 </details>
 
-<details><summary>मधुसूदनाचार्यः - हिन्दी - ११ (यान्त्रिक-पाठः)</summary>
+<details><summary>मधुसूदनाचार्यः - हिन्दी - ११</summary>
 
 भावार्थ — उपसंहार में, इस दशक के अभ्यास करने वाले सज्जनों को, परमपद सुलभ हो जाता है; यह विषय, वर्णन किया जा रहा है ।
 

@@ -227,7 +227,7 @@ And rule as well, right from here, the heavenly abode.
 </details>
 </details>
 
-<details><summary>मधुसूदनाचार्यः - हिन्दी - ११ (यान्त्रिक-पाठः)</summary>
+<details><summary>मधुसूदनाचार्यः - हिन्दी - ११</summary>
 
 भावार्थ — उपसंहार में, इस दशक के अभ्यास करने में समर्थजनों को, ईश्वरकी उभयविभूति भो अधीन हो जायेगी । यह विषय, इस गाथा से प्रतिपादित किया जा रहा है ।
 

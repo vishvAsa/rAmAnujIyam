@@ -149,7 +149,7 @@ Singing sweet songs in His praise, all over the land.
 </details>
 </details>
 
-<details><summary>मधुसूदनाचार्यः - हिन्दी - १ (यान्त्रिक-पाठः)</summary>
+<details><summary>मधुसूदनाचार्यः - हिन्दी - १</summary>
 
 भावार्थ — इस प्रथम गाथा में श्रीसूरि, श्रीवैष्णवों की समृद्धि को देखकर उसका मंगलाशासन कर रहे हैं ।
 

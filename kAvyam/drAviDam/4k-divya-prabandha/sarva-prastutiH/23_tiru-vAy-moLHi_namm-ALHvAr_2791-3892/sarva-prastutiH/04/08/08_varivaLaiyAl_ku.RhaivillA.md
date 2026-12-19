@@ -164,7 +164,7 @@ Adored by Civaṉ, Piramaṉ, Amararkōṉ and other Celestials.
 </details>
 </details>
 
-<details><summary>मधुसूदनाचार्यः - हिन्दी - ८ (यान्त्रिक-पाठः)</summary>
+<details><summary>मधुसूदनाचार्यः - हिन्दी - ८</summary>
 
 भावार्थ — जगत् के उपकारी प्रभु, अपनी अनन्य भक्ता मेरी उपेक्षा करेंगे तो मुझे इस पीताम्बर से क्या काम है ? यह विषय, इस गाथा से वर्णन किया जा रहा है ।
 

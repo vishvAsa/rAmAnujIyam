@@ -129,7 +129,7 @@ The Lord’s devotees are here in this abode to quell all evils, just as His dis
 </details>
 </details>
 
-<details><summary>मधुसूदनाचार्यः - हिन्दी - ६ (यान्त्रिक-पाठः)</summary>
+<details><summary>मधुसूदनाचार्यः - हिन्दी - ६</summary>
 
 भावार्थ — श्रीवैष्णव लोग, समस्त दुखों को दूर करने के लिये सर्वत्र व्याप्त हैं, उन के साथ आप लोग भी श्रीप्रभु का आश्रय लेकर अपना उद्धार करो; यह विषय इस गाथा से प्रतिपादित किया जा रहा है ।
 

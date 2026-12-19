@@ -119,7 +119,7 @@ But full of dirt within and in blinding ignorance rendered weak.
 </details>
 </details>
 
-<details><summary>मधुसूदनाचार्यः - हिन्दी - ५ (यान्त्रिक-पाठः)</summary>
+<details><summary>मधुसूदनाचार्यः - हिन्दी - ५</summary>
 
 भावार्थ — हे सूरे ! आप यह क्या कह रहे हो ? भगवान् के यह पूछने पर, श्रीसूरि, अपने अभिप्राय को इस गाथा से व्यक्त कर रहे हैं ।
 

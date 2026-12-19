@@ -121,7 +121,7 @@ The Āḻvār gratefully acknowledges the supreme grace of the Lord in dispellin
 </details>
 </details>
 
-<details><summary>मधुसूदनाचार्यः - हिन्दी - ९ (यान्त्रिक-पाठः)</summary>
+<details><summary>मधुसूदनाचार्यः - हिन्दी - ९</summary>
 
 भावार्थ — विशेष क्या कहूं? मेरे द्वारा संसार में अनुभूत समस्त दुःखों की निवृत्ति के लिये, निर्हेतुक कृपा करके श्रीप्रभु, दिव्यरूप से पधार कर मेरे साथ मिल गये हैं; यह विषय, इस गाथा से वर्णन किया जा रहा है ।
 

@@ -113,7 +113,7 @@ Ye, pious men, revere them we shall and revel to our heart’s fill.
 </details>
 </details>
 
-<details><summary>मधुसूदनाचार्यः - हिन्दी - २ (यान्त्रिक-पाठः)</summary>
+<details><summary>मधुसूदनाचार्यः - हिन्दी - २</summary>
 
 भावार्थ — हे भगवद्भक्तजन ! आप लोग सभी इस श्रीवैष्णव समृद्धि को देखने के लिये आ जाओ; यह विषय प्रस्तुत गाथा से वर्णन किया जा रहा है ।
 
