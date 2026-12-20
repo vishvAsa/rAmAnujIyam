@@ -6,12 +6,16 @@ proofreader = ["Muse Ember 1.1"]
 
 > **Source**: `vv-pdfs:AgamaH/vaiShNavaH/shrIvaiShNavaH/ke-devanAthan/khyAti-svarUpa-nirUpaNam.pdf`
 
-> **TODO: Pending details** — paid-LLM proofreading pending (do not treat as fully proofread).
->
-> - Done: free-model deterministic cleanup + Sanskrit-only hyphenation; audit ok (headings clean).
-> - Pending (paid/human): exhaustive contextual proofread of doubtful title/front-matter spans.
-> - Pending (paid/human): full Sanskrit hyphenation spot-check beyond sampled veto cases.
-> Remove this block only when the pending pass is completed.
+<details><summary>TODO: Pending</summary>
+
+Paid-LLM proofreading pending (do not treat as fully proofread).
+
+- Done: free-model deterministic cleanup + Sanskrit-only hyphenation; audit ok (headings clean).
+- Pending (paid/human): exhaustive contextual proofread of doubtful title/front-matter spans.
+- Pending (paid/human): full Sanskrit hyphenation spot-check beyond sampled veto cases.
+
+Remove this block only when the pending pass is completed.
+</details>
 
 
 राष्ट्रियसंस्कृतविद्यापीठग्रन्थमाला- ९० विशिष्टाद्वैत-सिद्धान्तानुसारेण ख्यातिस्वरूप-निरूपणम् का. इ. देव-नाथः मा fuca राष्ट्रिय-संस्कृत-विद्या-पीठम्, तिरुपतिः (मानित–विश्व-विद्या-लय) राष्ट्रिय-संस्कृत-विद्या-पीठम् मानित–विश्व-विद्या-लयः तिरुपति: (आ.प्र.)

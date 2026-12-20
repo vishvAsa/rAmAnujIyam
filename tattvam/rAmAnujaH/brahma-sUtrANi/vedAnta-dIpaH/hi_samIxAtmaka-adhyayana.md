@@ -5,12 +5,16 @@ unicode_script = "devanagari"
 
 > **Source**: `vv-pdfs:AgamaH/vaiShNavaH/shrIvaiShNavaH/vedAnta_dIpa_kA_samIxAtmaka_adhyayana.pdf`
 
-> **TODO: Pending details** — paid-LLM proofreading pending (do not treat as fully proofread).
->
-> - Done: Google Drive OCR + deterministic cleanup only (unhyphenated; no proofreader stamp).
-> - Pending (paid/human): contextual Hindi proofread (fix scan typos); Sanskrit quotes hyphenated only.
-> - Pending: chapter headings.
-> Remove this block only when the pending pass is completed.
+<details><summary>TODO: Pending</summary>
+
+Paid-LLM proofreading pending (do not treat as fully proofread).
+
+- Done: Google Drive OCR + deterministic cleanup only (unhyphenated; no proofreader stamp).
+- Pending (paid/human): contextual Hindi proofread (fix scan typos); Sanskrit quotes hyphenated only.
+- Pending: chapter headings.
+
+Remove this block only when the pending pass is completed.
+</details>
 
 वेदान्त - दीप
 

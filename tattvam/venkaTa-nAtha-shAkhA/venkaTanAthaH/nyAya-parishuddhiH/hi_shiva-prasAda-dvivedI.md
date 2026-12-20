@@ -5,12 +5,16 @@ unicode_script = "devanagari"
 
 > **Source**: `vv-pdfs:AgamaH/vaiShNavaH/shrIvaiShNavaH/venkaTanAthaH/nyAya-parishuddhiH/nyAya-parishuddhiH_hi.pdf`
 
-> **TODO: Pending details** — paid-LLM proofreading pending (do not treat as fully proofread).
->
-> - Done: Google Drive OCR + deterministic cleanup only (unhyphenated; no proofreader stamp).
-> - Pending (paid/human): full Sanskrit+Hindi proofread; Sanskrit hyphenated only, Hindi prose left unhyphenated.
-> - Pending: adhyāya/āhnika headings.
-> Remove this block only when the pending pass is completed.
+<details><summary>TODO: Pending</summary>
+
+Paid-LLM proofreading pending (do not treat as fully proofread).
+
+- Done: Google Drive OCR + deterministic cleanup only (unhyphenated; no proofreader stamp).
+- Pending (paid/human): full Sanskrit+Hindi proofread; Sanskrit hyphenated only, Hindi prose left unhyphenated.
+- Pending: adhyāya/āhnika headings.
+
+Remove this block only when the pending pass is completed.
+</details>
 
 श्रीवेंकटनाथविरचिता
 

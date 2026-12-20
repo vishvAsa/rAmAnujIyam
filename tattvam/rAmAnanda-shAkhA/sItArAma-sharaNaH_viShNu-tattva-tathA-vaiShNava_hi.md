@@ -5,12 +5,16 @@ unicode_script = "devanagari"
 
 > **Source**: `vv-pdfs:AgamaH/vaiShNavaH/shrIvaiShNavaH/sItArAma-sharaNaH/viShNu-tattva-tathA-vaiShNava_hi.pdf`
 
-> **TODO: Pending details** — paid-LLM proofreading pending (do not treat as fully proofread).
->
-> - Done: Google Drive OCR + deterministic cleanup only (unhyphenated; no proofreader stamp).
-> - Pending (paid/human): contextual proofread (devanagari); hyphenate only Sanskrit quotes/ślokas, keep vernacular/English prose unhyphenated.
-> - Pending: section/article headings structure.
-> Remove this block only when the pending pass is completed.
+<details><summary>TODO: Pending</summary>
+
+Paid-LLM proofreading pending (do not treat as fully proofread).
+
+- Done: Google Drive OCR + deterministic cleanup only (unhyphenated; no proofreader stamp).
+- Pending (paid/human): contextual proofread (devanagari); hyphenate only Sanskrit quotes/ślokas, keep vernacular/English prose unhyphenated.
+- Pending: section/article headings structure.
+
+Remove this block only when the pending pass is completed.
+</details>
 
 ५००
  बन्दे विष्णुं भवभयहरं सर्वलोकैकनाथम्

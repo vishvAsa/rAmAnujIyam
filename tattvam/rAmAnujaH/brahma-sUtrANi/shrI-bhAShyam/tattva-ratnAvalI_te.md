@@ -5,11 +5,15 @@ unicode_script = "telugu"
 
 > **Source**: `vv-pdfs:AgamaH/vaiShNavaH/shrIvaiShNavaH/tattva-ratnAvalI.pdf`
 
-> **TODO: Pending details** — paid-LLM proofreading pending (do not treat as fully proofread).
->
-> - Done: Google Drive OCR + deterministic cleanup only (unhyphenated; no proofreader stamp).
-> - Pending (paid/human): Telugu-script Sanskrit proofread, Devanāgarī transliteration/alignment, and adhikaraṇa headings.
-> Remove this block only when the pending pass is completed.
+<details><summary>TODO: Pending</summary>
+
+Paid-LLM proofreading pending (do not treat as fully proofread).
+
+- Done: Google Drive OCR + deterministic cleanup only (unhyphenated; no proofreader stamp).
+- Pending (paid/human): Telugu-script Sanskrit proofread, Devanāgarī transliteration/alignment, and adhikaraṇa headings.
+
+Remove this block only when the pending pass is completed.
+</details>
 
 Fitn
 1696

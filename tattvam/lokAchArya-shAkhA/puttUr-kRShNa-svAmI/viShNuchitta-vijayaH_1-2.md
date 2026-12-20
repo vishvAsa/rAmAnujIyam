@@ -6,12 +6,16 @@ proofreader = ["Muse Ember 1.1"]
 
 > **Source**: `vv-pdfs:AgamaH/vaiShNavaH/shrIvaiShNavaH/lokAchAryAdi/puttUr/viShNuchitta-vijayaH_1-2.pdf`
 
-> **TODO: Pending details** — paid-LLM proofreading pending (do not treat as fully proofread).
->
-> - Done: free-model deterministic cleanup only; Tamil prose left completely unhyphenated; audit ok.
-> - Pending (paid, Tamil): native-level contextual proofread of the Tamil text.
-> - Pending (paid/human): pāda-4 subsections beyond the pāda heading; column-scrambled fragments.
-> Remove this block only when the pending pass is completed.
+<details><summary>TODO: Pending</summary>
+
+Paid-LLM proofreading pending (do not treat as fully proofread).
+
+- Done: free-model deterministic cleanup only; Tamil prose left completely unhyphenated; audit ok.
+- Pending (paid, Tamil): native-level contextual proofread of the Tamil text.
+- Pending (paid/human): pāda-4 subsections beyond the pāda heading; column-scrambled fragments.
+
+Remove this block only when the pending pass is completed.
+</details>
 
 
 ஸ்ரீ விஷ்ணுசித்த விஜயம் வே. கிருஷ்ணஸ்வாமி அய்யங்கார் இயற்றியது (முதல் அத்தியாயம் - இரண்டாம் பாகம்) பதிப்பாசிரியர்: ஸ்ரீ.  
