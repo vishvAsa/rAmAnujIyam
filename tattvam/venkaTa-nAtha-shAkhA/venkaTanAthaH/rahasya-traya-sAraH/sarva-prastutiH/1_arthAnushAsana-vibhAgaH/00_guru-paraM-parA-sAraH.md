@@ -7959,7 +7959,7 @@ Como regla general o Vidhi, se ha establecido que, cada vez que un hombre medita
 अह।
 </details>
 
-<details><summary>विजय-राघवः (क) </summary>
+<details><summary>विजय-राघवः (क) - तात्पर्यम् </summary>
 
 [[P105]]
 
