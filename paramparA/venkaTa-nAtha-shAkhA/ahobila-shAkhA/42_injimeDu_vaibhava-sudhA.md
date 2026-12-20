@@ -5,12 +5,16 @@ unicode_script = "tamil"
 
 > **Source**: `vv-pdfs:AgamaH/vaiShNavaH/shrIvaiShNavaH/Vaibhava_Sudha_by_Shridharacharya_1999_Chennai_Tamil_Shri_Nrusimha.pdf`
 
-> **TODO: Pending details** — paid-LLM proofreading pending (do not treat as fully proofread).
->
-> - Done: Google Drive OCR + deterministic cleanup only (no proofreader stamp; Tamil prose unhyphenated).
-> - Pending (paid, Tamil+Sanskrit): native-level proofread of Tamil commentary and Sanskrit ślokas (hyphenate Sanskrit only).
-> - Pending: sarga/section headings.
-> Remove this block only when the pending pass is completed.
+<details><summary>TODO: Pending</summary>
+
+Paid-LLM proofreading pending (do not treat as fully proofread).
+
+- Done: Google Drive OCR + deterministic cleanup only (no proofreader stamp; Tamil prose unhyphenated).
+- Pending (paid, Tamil+Sanskrit): native-level proofread of Tamil commentary and Sanskrit ślokas (hyphenate Sanskrit only).
+- Pending: sarga/section headings.
+
+Remove this block only when the pending pass is completed.
+</details>
 
 https://archive.org/details/@muthulakshmi_academy
 11 sit: 11

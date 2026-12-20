@@ -6,11 +6,15 @@ proofreader = ["Muse Ember 1.1"]
 
 > **Source**: `vv-pdfs:AgamaH/vaiShNavaH/rAmAnandinaH/vedArtha-chandrikA.pdf`
 
-> **TODO: Pending details** — paid-LLM proofreading pending (do not treat as fully proofread).
->
-> - Done: free-model deterministic cleanup; Hindi prose left unhyphenated, Sanskrit hyphenated.
-> - Pending (paid/human): exhaustive contextual proofread (Sanskrit + Hindi mixed prose).
-> Remove this block only when the pending pass is completed.
+<details><summary>TODO: Pending</summary>
+
+Paid-LLM proofreading pending (do not treat as fully proofread).
+
+- Done: free-model deterministic cleanup; Hindi prose left unhyphenated, Sanskrit hyphenated.
+- Pending (paid/human): exhaustive contextual proofread (Sanskrit + Hindi mixed prose).
+
+Remove this block only when the pending pass is completed.
+</details>
 
 
 श्रीरामानन्ददर्शनशोधसंस्थानग्रन्थमाला का ९४ वां पुष्प

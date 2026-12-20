@@ -15,6 +15,11 @@ title = "+ ४००० दिव्यप्रबन्धम्"
 अन्यत्र सर्वत्र भगवद्-अनुभव-परीवाह एव दृश्यते।  
 </details>
 
-> **TODO: Pending details** — paid-LLM proofreading pending for:
-> - `kr-kRShNasvAmI_mudalAyiram_v4.md` — paid English/Kannada/Tamil proofread pending; see file top.
-> Remove when the pending pass is completed; details in each file.
+<details><summary>TODO: Pending</summary>
+
+Paid-LLM proofreading pending for:
+
+- `kr-kRShNasvAmI_mudalAyiram_v4.md` — paid English/Kannada/Tamil proofread pending; see file top.
+
+Remove when the pending pass is completed; details in each file.
+</details>

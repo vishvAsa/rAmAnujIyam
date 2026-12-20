@@ -17,6 +17,11 @@ title = "+अहोबिल-परम्परा"
 एवं प्रथमाहोबिलाचार्यात् पूर्वं तत्-पूर्वज-द्वारा लोकाचार्य-पितरं वडक्कु-तिरुवीदि-पिळ्ळै-महाशयम् प्राप्नोति।  
 
 
-> **TODO: Pending details** — paid-LLM proofreading pending for:
-> - `42_injimeDu_vaibhava-sudhA.md` — paid Tamil+Sanskrit proofread, Sanskrit hyphenation, and sarga headings pending; see file top.
-> Remove when the pending pass is completed; details in each file.
+<details><summary>TODO: Pending</summary>
+
+Paid-LLM proofreading pending for:
+
+- `42_injimeDu_vaibhava-sudhA.md` — paid Tamil+Sanskrit proofread, Sanskrit hyphenation, and sarga headings pending; see file top.
+
+Remove when the pending pass is completed; details in each file.
+</details>

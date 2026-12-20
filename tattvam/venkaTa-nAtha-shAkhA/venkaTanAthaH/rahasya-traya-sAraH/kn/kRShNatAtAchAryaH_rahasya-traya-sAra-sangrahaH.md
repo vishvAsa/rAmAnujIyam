@@ -6,12 +6,16 @@ proofreader = ["Muse Ember 1.1"]
 
 > **Source**: `vv-pdfs:AgamaH/vaiShNavaH/shrIvaiShNavaH/venkaTanAthaH/rts/rahasya-traya-sAra-sangrahaH_kRShNatAtAchAryaH.pdf`
 
-> **TODO: Pending details** — paid-LLM proofreading pending (do not treat as fully proofread).
->
-> - Done: free-model deterministic cleanup only; Kannada prose left completely unhyphenated; audit ok.
-> - Pending (paid, Kannada): native-level contextual proofread of the Kannada text.
-> - Pending (paid/human): doubtful spans; minority of prose paragraphs possibly blockquoted as verse.
-> Remove this block only when the pending pass is completed.
+<details><summary>TODO: Pending</summary>
+
+Paid-LLM proofreading pending (do not treat as fully proofread).
+
+- Done: free-model deterministic cleanup only; Kannada prose left completely unhyphenated; audit ok.
+- Pending (paid, Kannada): native-level contextual proofread of the Kannada text.
+- Pending (paid/human): doubtful spans; minority of prose paragraphs possibly blockquoted as verse.
+
+Remove this block only when the pending pass is completed.
+</details>
 
 
 ಶ್ರೀ ಲಕ್ಷ್ಮೀಹಯಗ್ರೀವ ಸೇವಾ ಟ್ರಸ್ಟ್ ಗ್ರಂಥ ಮಾಲಾ [[ಶ್ರೀಮಗಮಾಂತ|ಶ್ರೀಮನ್ನಿಗಮಾಂತ]] ಮಹಾದೇಶಿಕರ [[ಶ್ರೀಮಹಸ್ಯತ್ರಯಸಾರ|ಶ್ರೀಮದ್ರಹಸ್ಯತ್ರಯಸಾರ]] ಸಂಗ್ರಹ ವೇದಾಂತ ವಿರ್ದ್ವಾ, ವೇದಾಂತ ಸಾರಥ್ಯ ಕೆ. ಎಸ್.  

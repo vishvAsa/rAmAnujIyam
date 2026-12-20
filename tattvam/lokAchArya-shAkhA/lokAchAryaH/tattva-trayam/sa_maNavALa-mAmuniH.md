@@ -5,12 +5,16 @@ unicode_script = "devanagari"
 
 > **Source**: `vv-pdfs:AgamaH/vaiShNavaH/shrIvaiShNavaH/Tattvatraya_MM_bhashya_sanskrit.pdf`
 
-> **TODO: Pending details** — paid-LLM proofreading pending (do not treat as fully proofread).
->
-> - Done: OCR + deterministic cleanup only (preserved `[[Pn]]` markers; no proofreader stamp).
-> - Pending (paid/human): full Sanskrit proofread, [[OLD|NEW]] fixes, and Sanskrit hyphenation.
-> - Pending: prakaraṇa headings (cit/acit/īśvara) and alignment with `tattva-trayam/mUlam.md`.
-> Remove this block only when the pending pass is completed.
+<details><summary>TODO: Pending</summary>
+
+Paid-LLM proofreading pending (do not treat as fully proofread).
+
+- Done: OCR + deterministic cleanup only (preserved `[[Pn]]` markers; no proofreader stamp).
+- Pending (paid/human): full Sanskrit proofread, [[OLD|NEW]] fixes, and Sanskrit hyphenation.
+- Pending: prakaraṇa headings (cit/acit/īśvara) and alignment with `tattva-trayam/mUlam.md`.
+
+Remove this block only when the pending pass is completed.
+</details>
 
 [[P1]]
 

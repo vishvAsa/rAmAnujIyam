@@ -5,11 +5,15 @@ unicode_script = "devanagari"
 
 > **Source**: `vv-pdfs:AgamaH/vaiShNavaH/rAmAnandinaH/rAmabhadraH/sandhyopAsanA.pdf`
 
-> **TODO: Pending details** — paid-LLM proofreading pending (do not treat as fully proofread).
->
-> - Done: Google Drive OCR + deterministic cleanup only (no proofreader stamp).
-> - Pending (paid/human): Hindi/Sanskrit proofread and Sanskrit-only mantra hyphenation.
-> Remove this block only when the pending pass is completed.
+<details><summary>TODO: Pending</summary>
+
+Paid-LLM proofreading pending (do not treat as fully proofread).
+
+- Done: Google Drive OCR + deterministic cleanup only (no proofreader stamp).
+- Pending (paid/human): Hindi/Sanskrit proofread and Sanskrit-only mantra hyphenation.
+
+Remove this block only when the pending pass is completed.
+</details>
 
 श्रीः
 सन्ध्योपासना

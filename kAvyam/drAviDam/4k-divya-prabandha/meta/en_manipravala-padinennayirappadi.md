@@ -5,12 +5,16 @@ unicode_script = "latin"
 
 > **Source**: `vv-pdfs:AgamaH/vaiShNavaH/shrIvaiShNavaH/Manipravala_Literature_With_Special_Reference_To_The_Padinennayirappadi.pdf`
 
-> **TODO: Pending details** — paid-LLM proofreading pending (do not treat as fully proofread).
->
-> - Done: OCR + deterministic cleanup only (unhyphenated; no proofreader stamp).
-> - Pending (paid/human): contextual proofread (latin, IAST diacritics/Sanskrit quotes); hyphenate Sanskrit quotes only.
-> - Pending: chapter/adhyāya headings structure.
-> Remove this block only when the pending pass is completed.
+<details><summary>TODO: Pending</summary>
+
+Paid-LLM proofreading pending (do not treat as fully proofread).
+
+- Done: OCR + deterministic cleanup only (unhyphenated; no proofreader stamp).
+- Pending (paid/human): contextual proofread (latin, IAST diacritics/Sanskrit quotes); hyphenate Sanskrit quotes only.
+- Pending: chapter/adhyāya headings structure.
+
+Remove this block only when the pending pass is completed.
+</details>
 
 [[P1]]
 

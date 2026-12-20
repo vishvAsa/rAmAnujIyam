@@ -5,12 +5,16 @@ unicode_script = "devanagari"
 
 > **Source**: `vv-pdfs:AgamaH/vaiShNavaH/shrIvaiShNavaH/rAmAnujaH/shrI-bhAShyam/shrI-bhAShyam_durgAcharaNa-sharmA.pdf`
 
-> **TODO: Pending details** — paid-LLM proofreading pending (do not treat as fully proofread).
->
-> - Done: Google Drive OCR + deterministic cleanup only (no proofreader stamp).
-> - Pending (paid/human): full Sanskrit proofread, [[OLD|NEW]] fixes, and Sanskrit hyphenation.
-> - Pending: adhyāya/pāda/adhikaraṇa headings.
-> Remove this block only when the pending pass is completed.
+<details><summary>TODO: Pending</summary>
+
+Paid-LLM proofreading pending (do not treat as fully proofread).
+
+- Done: Google Drive OCR + deterministic cleanup only (no proofreader stamp).
+- Pending (paid/human): full Sanskrit proofread, [[OLD|NEW]] fixes, and Sanskrit hyphenation.
+- Pending: adhyāya/pāda/adhikaraṇa headings.
+
+Remove this block only when the pending pass is completed.
+</details>
 
 17. ५६
 CC-0. In Public Domain. Digitization by eGangotri. Funding: MIDF

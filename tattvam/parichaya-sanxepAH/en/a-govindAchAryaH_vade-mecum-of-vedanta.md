@@ -5,11 +5,15 @@ unicode_script = "latin"
 
 > **Source**: `vv-pdfs:AgamaH/vaiShNavaH/shrIvaiShNavaH/a-govindAchAryaH_vade-mecum-of-vedanta.pdf`
 
-> **TODO: Pending details** — paid-LLM proofreading pending (do not treat as fully proofread).
->
-> - Done: Google Drive OCR + deterministic cleanup only (no proofreader stamp).
-> - Pending (paid/human): English proofread (early-print OCR noise) and section headings.
-> Remove this block only when the pending pass is completed.
+<details><summary>TODO: Pending</summary>
+
+Paid-LLM proofreading pending (do not treat as fully proofread).
+
+- Done: Google Drive OCR + deterministic cleanup only (no proofreader stamp).
+- Pending (paid/human): English proofread (early-print OCR noise) and section headings.
+
+Remove this block only when the pending pass is completed.
+</details>
 
 1 P\&gt; HS ---- -
 lie --- Jnunln ------------------ Series. No. I, ' A mi- Ih(5 Vade Mecum of Vedanta

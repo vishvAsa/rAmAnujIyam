@@ -7,7 +7,7 @@ title = "+स्तोत्ररत्नम्"
 
 - संस्कृतम्
   - पॆरियवाच्चन्-टीका तॆलुगु-लिप्या - [TW](https://archive.org/details/in.ernet.dli.2015.496350/page/n3/mode/2up)
-  - वेदान्त-देशिकः - Source: [TW](https://archive.org/details/in.ernet.dli.2015.383367/page/n639/mode/2up)
+  - वेदान्त-देशिकः (रहस्यरक्षा) - [स्तोत्ररत्न-भाष्यम्](/rAmAnujIyam/kriyA/venkaTa-nAtha-shAkhA/venkaTanAthaH/rahasya-raxA/chatushlokI-stotraratna-gadyatraya-bhAShyam/03_stotra-ratna-bhAShyam/) · [श्रीवत्साङ्काचार्य-भूमिका](/rAmAnujIyam/kriyA/venkaTa-nAtha-shAkhA/venkaTanAthaH/rahasya-raxA/chatushlokI-stotraratna-gadyatraya-bhAShyam/00_shrIvatsAnkAchAryaH_bhUmikA/) · Source: [TW](https://archive.org/details/in.ernet.dli.2015.383367/page/n639/mode/2up)
 - कन्नड-टीका Source: [TW](https://archive.org/details/in.ernet.dli.2015.494756/page/n185/mode/2up)
 - आङ्ग्लिक्या 
   - राजाटीका Source: [TW](https://archive.org/details/sri-yamunacharyas-stotra-ratna-by-dr-ms-rajajee-in-english/page/28/mode/2up)
