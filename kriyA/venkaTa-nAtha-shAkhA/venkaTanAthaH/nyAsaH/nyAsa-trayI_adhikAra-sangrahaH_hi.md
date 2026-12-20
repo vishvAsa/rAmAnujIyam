@@ -6,12 +6,16 @@ proofreader = ["Muse Ember 1.1"]
 
 > **Source**: `vv-pdfs:AgamaH/vaiShNavaH/shrIvaiShNavaH/venkaTanAthaH/nyAsa-trayI_adhikAra-sangrahaH_hi.pdf`
 
-> **TODO: Pending details** — paid-LLM proofreading pending (do not treat as fully proofread).
->
-> - Done: free-model deterministic cleanup; Devanāgarī ślokas hyphenated, Hindi gloss left unhyphenated; audit ok.
-> - Pending (paid/human): exhaustive proofread of Hindi gloss and Sanskrit verses.
-> - Pending (paid/human): doubtful OCR spans and any column-scrambled verse fragments.
-> Remove this block only when the pending pass is completed.
+<details><summary>TODO: Pending</summary>
+
+Paid-LLM proofreading pending (do not treat as fully proofread).
+
+- Done: free-model deterministic cleanup; Devanāgarī ślokas hyphenated, Hindi gloss left unhyphenated; audit ok.
+- Pending (paid/human): exhaustive proofread of Hindi gloss and Sanskrit verses.
+- Pending (paid/human): doubtful OCR spans and any column-scrambled verse fragments.
+
+Remove this block only when the pending pass is completed.
+</details>
 
 
 श्री:

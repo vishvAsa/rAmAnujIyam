@@ -5,11 +5,15 @@ unicode_script = "latin"
 
 > **Source**: `vv-pdfs:AgamaH/vaiShNavaH/shrIvaiShNavaH/sm-shrInivAsAchArI_vaisnavism-philosophy-theology_en.pdf`
 
-> **TODO: Pending details** — paid-LLM proofreading pending (do not treat as fully proofread).
->
-> - Done: OCR + deterministic cleanup only (preserved `[[Pn]]` markers; no proofreader stamp).
-> - Pending (paid/human): English proofread of OCR typos/diacritics and chapter headings.
-> Remove this block only when the pending pass is completed.
+<details><summary>TODO: Pending</summary>
+
+Paid-LLM proofreading pending (do not treat as fully proofread).
+
+- Done: OCR + deterministic cleanup only (preserved `[[Pn]]` markers; no proofreader stamp).
+- Pending (paid/human): English proofread of OCR typos/diacritics and chapter headings.
+
+Remove this block only when the pending pass is completed.
+</details>
 
 [[P1]]
 

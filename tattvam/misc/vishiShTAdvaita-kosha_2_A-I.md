@@ -5,11 +5,15 @@ unicode_script = "devanagari"
 
 > **Source**: `vv-pdfs:AgamaH/vaiShNavaH/shrIvaiShNavaH/vishiShTAdvaita-kosha/2_A-I.pdf`
 
-> **TODO: Pending details** — paid-LLM proofreading pending (do not treat as fully proofread).
->
-> - Done: Google Drive OCR + deterministic cleanup only (unhyphenated; no proofreader stamp).
-> - Pending (paid/human): Sanskrit proofread, hyphenation, and headword/entry headings.
-> Remove this block only when the pending pass is completed.
+<details><summary>TODO: Pending</summary>
+
+Paid-LLM proofreading pending (do not treat as fully proofread).
+
+- Done: Google Drive OCR + deterministic cleanup only (unhyphenated; no proofreader stamp).
+- Pending (paid/human): Sanskrit proofread, hyphenation, and headword/entry headings.
+
+Remove this block only when the pending pass is completed.
+</details>
 
 विशिष्टाद्वैतकोशः
 

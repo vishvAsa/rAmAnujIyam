@@ -3,11 +3,15 @@ title = "சங்கரரும் வைணவமும் (புத்த�
 +++
 > **Source**: `vv-pdfs:AgamaH/brAhmaH/puttUr-kRShNamAchAryaH_shankaranum_vaiShNavamum.pdf`
 
-> **TODO: Pending details** — paid-LLM proofreading pending (do not treat as fully proofread).
->
-> - Done: Google Drive OCR + deterministic cleanup only (unhyphenated; no proofreader stamp).
-> - Pending (paid/human): Tamil+Sanskrit proofread and section headings.
-> Remove this block only when the pending pass is completed.
+<details><summary>TODO: Pending</summary>
+
+Paid-LLM proofreading pending (do not treat as fully proofread).
+
+- Done: Google Drive OCR + deterministic cleanup only (unhyphenated; no proofreader stamp).
+- Pending (paid/human): Tamil+Sanskrit proofread and section headings.
+
+Remove this block only when the pending pass is completed.
+</details>
 
 ________________
 

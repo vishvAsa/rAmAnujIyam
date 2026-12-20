@@ -6,11 +6,15 @@ proofreader = ["Muse Ember 1.1"]
 
 > **Source**: `vv-pdfs:AgamaH/vaiShNavaH/rAmAnandinaH/rAmabhadraH/sItA-rAma-vivAha-darshanam.pdf`
 
-> **TODO: Pending details** — paid-LLM proofreading pending (do not treat as fully proofread).
->
-> - Done: free-model deterministic cleanup; audit ok (headings clean, 0 unbracketed pipes).
-> - Pending (paid/human): exhaustive proofread of Hindi/Avadhī/Braj verse and gloss (kept unhyphenated).
-> Remove this block only when the pending pass is completed.
+<details><summary>TODO: Pending</summary>
+
+Paid-LLM proofreading pending (do not treat as fully proofread).
+
+- Done: free-model deterministic cleanup; audit ok (headings clean, 0 unbracketed pipes).
+- Pending (paid/human): exhaustive proofread of Hindi/Avadhī/Braj verse and gloss (kept unhyphenated).
+
+Remove this block only when the pending pass is completed.
+</details>
 
 
 श्रीमद्राघवो विजयते ॥  

@@ -5,11 +5,15 @@ unicode_script = "devanagari"
 
 > **Source**: `vv-pdfs:AgamaH/vaiShNavaH/shrIvaiShNavaH/uttamUr-vIrarAghavAchAryaH/taittirIya-aitareya-chAndogya-bhAShyam.pdf`
 
-> **TODO: Pending details** — paid-LLM proofreading pending (do not treat as fully proofread).
->
-> - Done: Google Drive OCR + deterministic cleanup only (unhyphenated; no proofreader stamp).
-> - Pending (paid/human): contextual proofread (devanagari); hyphenate only Sanskrit prose/ślokas; split/interleave into individual Upaniṣad/section pages where applicable.
-> Remove this block only when the pending pass is completed.
+<details><summary>TODO: Pending</summary>
+
+Paid-LLM proofreading pending (do not treat as fully proofread).
+
+- Done: Google Drive OCR + deterministic cleanup only (unhyphenated; no proofreader stamp).
+- Pending (paid/human): contextual proofread (devanagari); hyphenate only Sanskrit prose/ślokas; split/interleave into individual Upaniṣad/section pages where applicable.
+
+Remove this block only when the pending pass is completed.
+</details>
 
 श्रीः
 

@@ -5,11 +5,15 @@ unicode_script = "tamil"
 
 > **Source**: `vv-pdfs:AgamaH/vaiShNavaH/shrIvaiShNavaH/lokAchAryAdi/shrIvachana-bhUShaNam_maNavALa-mAmunigaL_ta.pdf`
 
-> **TODO: Pending details** — paid-LLM proofreading pending (do not treat as fully proofread).
->
-> - Done: Google Drive OCR + deterministic cleanup only (Tamil prose unhyphenated; no proofreader stamp).
-> - Pending (paid, Tamil): native-level contextual proofread of the Tamil commentary and prakaraṇa headings.
-> Remove this block only when the pending pass is completed.
+<details><summary>TODO: Pending</summary>
+
+Paid-LLM proofreading pending (do not treat as fully proofread).
+
+- Done: Google Drive OCR + deterministic cleanup only (Tamil prose unhyphenated; no proofreader stamp).
+- Pending (paid, Tamil): native-level contextual proofread of the Tamil commentary and prakaraṇa headings.
+
+Remove this block only when the pending pass is completed.
+</details>
 
 பிள்ளை லோகாசார்யர்
 

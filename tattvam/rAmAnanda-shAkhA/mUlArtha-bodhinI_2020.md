@@ -6,11 +6,15 @@ proofreader = ["Muse Ember 1.1"]
 
 > **Source**: `vv-pdfs:AgamaH/vaiShNavaH/rAmAnandinaH/rAmabhadraH/mUlArtha-bodhinI_2020.pdf`
 
-> **TODO: Pending details** — paid-LLM proofreading pending (do not treat as fully proofread).
->
-> - Done: free-model deterministic cleanup; audit ok (headings clean, 0 unbracketed pipes).
-> - Pending (paid/human): exhaustive proofread of Hindi/Avadhī/Braj dohā-caupāī-chappaya and gloss (kept unhyphenated).
-> Remove this block only when the pending pass is completed.
+<details><summary>TODO: Pending</summary>
+
+Paid-LLM proofreading pending (do not treat as fully proofread).
+
+- Done: free-model deterministic cleanup; audit ok (headings clean, 0 unbracketed pipes).
+- Pending (paid/human): exhaustive proofread of Hindi/Avadhī/Braj dohā-caupāī-chappaya and gloss (kept unhyphenated).
+
+Remove this block only when the pending pass is completed.
+</details>
 
 
 गोस्वामी नारायणदास नाभाजी विरचित श्रीभक्तमाल (मूलार्थबोधिनी टीका सहित) टीकाकार जगद्गुरु रामानन्दाचार्य स्वामी रामभद्राचार्य श्रीभक्तमाल - मूलार्थबोधिनी टीका सहित गोस्वामी नारायणदास नाभाजी विरचित श्रीभक्तमाल (मूलार्थबोधिनी टीका सहित) टीकाकार धर्मचक्रवर्ती महामहोपाध्याय कविकुलरत्न वाचस्पति पद्मविभूषण - विभूषित महाकवि श्रीचित्रकूटतुलसीपीठाधीश्वर जगद्गुरु रामानन्दाचार्य स्वामी रामभद्राचार्य जीवन पर्यन्त कुलाधिपति जगद्गुरु रामभद्राचार्य दिव्याङ्ग विश्वविद्यालय, चित्रकूट द्वितीय संस्करण प्रकाशक जगद्गुरु रामभद्राचार्य दिव्याङ्ग विश्वविद्यालय, चित्रकूट विक्रम संवत् २०७७ प्रकाशक जगद्गुरु रामभद्राचार्य दिव्याङ्ग विश्वविद्यालय कर्वी, चित्रकूट, उत्तरप्रदेश २१०२०४, भारत प्रथम संस्करण: चित्रकूट, विक्रम संवत् २०७० जनवरी २०१४ द्वितीय संस्करण: चित्रकूट, विक्रम संवत् २०७७ (जनवरी २०२१)

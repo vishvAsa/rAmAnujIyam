@@ -25,6 +25,11 @@ Vainavan Kural, a monthly bilingual magazine was established in the year २०�
 
 For more details mail to vainavankural  @  yahoo.com
 
-> **TODO: Pending details** — paid-LLM proofreading pending for:
-> - `udyAna-patrikA_1961-62.md` — paid Sanskrit proofread, hyphenation, and article headings pending; see file top.
-> Remove when the pending pass is completed; details in each file.
+<details><summary>TODO: Pending</summary>
+
+Paid-LLM proofreading pending for:
+
+- `udyAna-patrikA_1961-62.md` — paid Sanskrit proofread, hyphenation, and article headings pending; see file top.
+
+Remove when the pending pass is completed; details in each file.
+</details>

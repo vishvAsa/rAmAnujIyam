@@ -5,11 +5,15 @@ unicode_script = "devanagari"
 
 > **Source**: `vv-pdfs:AgamaH/vaiShNavaH/rAmAnandinaH/rAmabhadraH/ekAdashI-nirNayaH.pdf`
 
-> **TODO: Pending details** — paid-LLM proofreading pending (do not treat as fully proofread).
->
-> - Done: Google Drive OCR + deterministic cleanup only (unhyphenated; no proofreader stamp).
-> - Pending (paid/human): Hindi proofread; Sanskrit quotes hyphenated only.
-> Remove this block only when the pending pass is completed.
+<details><summary>TODO: Pending</summary>
+
+Paid-LLM proofreading pending (do not treat as fully proofread).
+
+- Done: Google Drive OCR + deterministic cleanup only (unhyphenated; no proofreader stamp).
+- Pending (paid/human): Hindi proofread; Sanskrit quotes hyphenated only.
+
+Remove this block only when the pending pass is completed.
+</details>
 
 एकादशीव्रतनिर्णय में जगद्गुरु आद्यरामानन्दाचार्य का अवदान
 डॉ रामाधार शर्मा भारतवर्ष धर्मप्राण देश है, स्पष्ट है कि भारतीय संस्कृति का मूलाधार भी धर्म ही है। यहाँ का एक-एक कण धर्म की भावना से ओत-प्रोत है । तैत्तिरीयारण्यक में कहा गया है – “धर्मो विश्वस्य जगतः प्रतिष्ठा लोके धर्मिष्ठं प्रजा उपसर्पन्ति, धर्मेण पापमपनुदन्ति, धर्मे सर्वं प्रतिष्ठितं तस्मात्धर्मं परमं वदन्ति । - (१०।६३)” । अर्थात्, धर्म सम्पूर्ण विश्व की प्रतिष्ठा है। धर्म में ही सब कुछ प्रतिष्ठित है। यही कारण है कि धर्म को श्रेष्ठ कहा गया है। और इस भारतीय संस्कृति

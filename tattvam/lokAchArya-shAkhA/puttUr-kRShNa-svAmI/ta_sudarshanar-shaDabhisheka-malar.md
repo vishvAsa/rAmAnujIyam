@@ -5,11 +5,15 @@ unicode_script = "tamil"
 
 > **Source**: `vv-pdfs:AgamaH/vaiShNavaH/shrIvaiShNavaH/lokAchAryAdi/puttUr/sudarshanar-shaDabhisheka-vaibhava-malar_ta.pdf`
 
-> **TODO: Pending details** — paid-LLM proofreading pending (do not treat as fully proofread).
->
-> - Done: Google Drive OCR + deterministic cleanup only (unhyphenated; no proofreader stamp).
-> - Pending (paid/human): Tamil+English proofread and article headings/splitting.
-> Remove this block only when the pending pass is completed.
+<details><summary>TODO: Pending</summary>
+
+Paid-LLM proofreading pending (do not treat as fully proofread).
+
+- Done: Google Drive OCR + deterministic cleanup only (unhyphenated; no proofreader stamp).
+- Pending (paid/human): Tamil+English proofread and article headings/splitting.
+
+Remove this block only when the pending pass is completed.
+</details>
 
 ஸ்ரீமதே ராமாநுஜாய நம: ஸ்ரீ விஷ்ணுசித்த குரளேம: ஸ்ரீமத் வரவரிமுறயே நமா
 
