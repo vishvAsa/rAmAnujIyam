@@ -5,11 +5,15 @@ unicode_script = "latin"
 
 > **Source**: `vv-pdfs:AgamaH/vaiShNavaH/shrIvaiShNavaH/venkaTanAthaH/rts/Teacher_Student_Relationship_A_Study_Based_On_Srimad_Rahasyatrayasara.pdf`
 
-> **TODO: Pending details** — paid-LLM proofreading pending (do not treat as fully proofread).
->
-> - Done: Google Drive OCR + deterministic cleanup only (unhyphenated; no proofreader stamp).
-> - Pending (paid/human): English proofread, IAST/Tamil diacritic cleanup, and chapter headings.
-> Remove this block only when the pending pass is completed.
+<details><summary>TODO: Pending</summary>
+
+Paid-LLM proofreading pending (do not treat as fully proofread).
+
+- Done: Google Drive OCR + deterministic cleanup only (unhyphenated; no proofreader stamp).
+- Pending (paid/human): English proofread, IAST/Tamil diacritic cleanup, and chapter headings.
+
+Remove this block only when the pending pass is completed.
+</details>
 
 COMPUTERISED
 

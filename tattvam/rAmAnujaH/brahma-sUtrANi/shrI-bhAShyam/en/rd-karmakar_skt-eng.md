@@ -5,11 +5,15 @@ unicode_script = "devanagari"
 
 > **Source**: `vv-pdfs:AgamaH/vaiShNavaH/shrIvaiShNavaH/rAmAnujaH/shrI-bhAShyam/Sri-Bhashya_RD_Karmakar_SKT-ENG.pdf`
 
-> **TODO: Pending details** — paid-LLM proofreading pending (do not treat as fully proofread).
->
-> - Done: Google Drive OCR + deterministic cleanup only (unhyphenated; no proofreader stamp).
-> - Pending (paid/human): Sanskrit+English proofread, Sanskrit hyphenation, volume/adhikaraṇa splitting & interleaving.
-> Remove this block only when the pending pass is completed.
+<details><summary>TODO: Pending</summary>
+
+Paid-LLM proofreading pending (do not treat as fully proofread).
+
+- Done: Google Drive OCR + deterministic cleanup only (unhyphenated; no proofreader stamp).
+- Pending (paid/human): Sanskrit+English proofread, Sanskrit hyphenation, volume/adhikaraṇa splitting & interleaving.
+
+Remove this block only when the pending pass is completed.
+</details>
 
 6
 University of Poona Sanskrit and Prakrit Series

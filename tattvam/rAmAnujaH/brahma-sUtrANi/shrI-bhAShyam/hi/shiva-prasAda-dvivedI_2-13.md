@@ -5,11 +5,15 @@ unicode_script = "devanagari"
 
 > **Source**: `vv-pdfs:AgamaH/vaiShNavaH/shrIvaiShNavaH/rAmAnujaH/shrI-bhAShyam/Sri_Bhashya_Hindi_Found_Parts_Best_Scans.pdf`
 
-> **TODO: Pending details** — paid-LLM proofreading pending (do not treat as fully proofread).
->
-> - Done: Google Drive OCR + deterministic cleanup only (unhyphenated; no proofreader stamp).
-> - Pending (paid/human): Sanskrit+Hindi proofread, Sanskrit hyphenation, and part (2–13) / adhikaraṇa splitting.
-> Remove this block only when the pending pass is completed.
+<details><summary>TODO: Pending</summary>
+
+Paid-LLM proofreading pending (do not treat as fully proofread).
+
+- Done: Google Drive OCR + deterministic cleanup only (unhyphenated; no proofreader stamp).
+- Pending (paid/human): Sanskrit+Hindi proofread, Sanskrit hyphenation, and part (2–13) / adhikaraṇa splitting.
+
+Remove this block only when the pending pass is completed.
+</details>
 
 ta
 

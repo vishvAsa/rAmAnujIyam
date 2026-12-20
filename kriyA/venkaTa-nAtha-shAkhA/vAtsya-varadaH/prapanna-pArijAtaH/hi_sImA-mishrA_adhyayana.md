@@ -5,12 +5,16 @@ unicode_script = "devanagari"
 
 > **Source**: `vv-pdfs:AgamaH/vaiShNavaH/shrIvaiShNavaH/vAtsyavaradAchArya_virachita_prapanna_pArijAta_eka_adhyayana.pdf`
 
-> **TODO: Pending details** — paid-LLM proofreading pending (do not treat as fully proofread).
->
-> - Done: Google Drive OCR + deterministic cleanup only (unhyphenated; no proofreader stamp).
-> - Pending (paid/human): contextual proofread (devanagari); hyphenate only Sanskrit quotes/ślokas, keep English/Hindi prose unhyphenated.
-> - Pending: section/chapter headings structure.
-> Remove this block only when the pending pass is completed.
+<details><summary>TODO: Pending</summary>
+
+Paid-LLM proofreading pending (do not treat as fully proofread).
+
+- Done: Google Drive OCR + deterministic cleanup only (unhyphenated; no proofreader stamp).
+- Pending (paid/human): contextual proofread (devanagari); hyphenate only Sanskrit quotes/ślokas, keep English/Hindi prose unhyphenated.
+- Pending: section/chapter headings structure.
+
+Remove this block only when the pending pass is completed.
+</details>
 
 DATA BASE COMPLETED
 
