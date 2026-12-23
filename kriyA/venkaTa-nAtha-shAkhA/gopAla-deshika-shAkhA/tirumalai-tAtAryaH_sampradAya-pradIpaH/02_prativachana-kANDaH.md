@@ -223,7 +223,7 @@ title = "०२ प्रतिवचन-काण्डः"
 
 <details><summary>विश्वास-टिप्पनी</summary>
 
-वस्तुतस् तु १६४९ इति वर्षं समीचीनम्। विस्तारो [ऽन्यत्र](/purANam_vaiShNavam/history/yadu-giriH_melukoTe/records/)। 
+वस्तुतस् तु १६४९ इति वर्षं समीचीनम्। विस्तारो [ऽन्यत्र](/purANam_vaiShNavam/history/mahiSha-pura-maNDalam/yadu-giriH_melukoTe/cheluva-nArAyaNaH/records/)। 
 </details>
 
 
