@@ -9,7 +9,7 @@ text_extraction_tools = ["drive 20261223"]
 
 <details><summary>TODO: Pending</summary>
 
-Paid-LLM proofreading pending (do not treat as fully proofread). Centums 1–5 ingested via Google Drive OCR (`drive 20261223`, `--detext`).
+Paid-LLM proofreading pending (do not treat as fully proofread). All 11 Centums (`01..11`) ingested via Google Drive OCR (`drive 20261223`, `--detext`).
 </details>
 
-திருமங்கையாழ்வார் அருளிச்செய்த பெரியதிருமொழிக்குப் பெரியவாச்சான்பிள்ளை அருளிச்செய்த வ்யாக்யானம் (நஞ்சீயர்படி / அப்பு அரும்பதத்துடன்).
+திருமங்கையாழ்வார் அருளிச்செய்த பெரியதிருமொழிக்குப் பெரியவாச்சான்பிள்ளை அருளிச்செய்த வ்யாக்யானம் (நஞ்சீயர்படி / அப்பு அரும்பதத்துடன், 11 பத்துக்கள்).
