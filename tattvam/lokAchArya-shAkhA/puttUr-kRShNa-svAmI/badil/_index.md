@@ -1,6 +1,6 @@
 +++
-title = "+ஸுதர்சனர் பதில்"
-unicode_script = "tamil"
+title = "+सुदर्सऩर् पदिल्"
+unicode_script = "devanagari"
 +++
 
 <details><summary>TODO: Pending</summary>
@@ -8,7 +8,7 @@ unicode_script = "tamil"
 Paid-LLM proofreading pending for:
 
 - `01.md`..`04.md` — paid/human Tamil+Sanskrit proofread & Q&A headings pending; see each file top.
-- `05.md`, `06.md`, `07.md`, `09.md` — paid/human Tamil+Sanskrit proofread & Q&A headings pending; see each file top.
+- `05.md`, `06.md`, `09.md` — paid/human Tamil+Sanskrit proofread & Q&A headings pending; see each file top.
 - `11.md`, `12.md`, `13.md` — paid/human Tamil+Sanskrit proofread & Q&A headings pending; see each file top.
 - `14.md` — paid/human Tamil+Sanskrit proofread & Q&A 1–100 headings pending; see file top.
 

@@ -215,7 +215,7 @@ What is mainly sought to be established herein is that from the time this group 
 
 <details><summary>विश्वास-टिप्पनी</summary>
 
-The story presented here does not make chronological sense. periya parakAla-yati reign - 1677-1738(C.E.) is after the edict mentioned here. Source: [TW](/purANam_vaiShNavam/history/yadu-giriH_melukoTe/records)
+The story presented here does not make chronological sense. periya parakAla-yati reign - 1677-1738(C.E.) is after the edict mentioned here. Source: [TW](/purANam_vaiShNavam/history/mahiSha-pura-maNDalam/yadu-giriH_melukoTe/cheluva-nArAyaNaH/records/)
 
 It is said that he did prapatti under the thiruvaDi of Abhinava Ranganatha Parakala Yati. This doesn't seem credible given that he portrays periya-parakAla yati as a cunning manipulative fraud. So, likely to be some self-consolation by some. Others say - There is a Telugu work of his detailing his experiences with svAmI.
 </details>
