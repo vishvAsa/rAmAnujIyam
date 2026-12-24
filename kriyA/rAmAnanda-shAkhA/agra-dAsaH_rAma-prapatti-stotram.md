@@ -7,6 +7,12 @@ TODO: परिष्कार्यम्
 
 Source: [TW](https://archive.org/details/sri-ram-prapatti-stotram-by-svami-agradasa/page/n1/mode/2up?view=theater)
 
+<details><summary>श्रीवास-विस्तारः (द्रष्टुं नोद्यम्)</summary>
+
+Only agradasa's branch has with 5 angas- which they got from us most likely - shaili seems similar to nyasa dasaka. I am not sure how many even use it today. Others do something in 5S similar to tks. either they repeat some verses of sharanagati in sanskrit or they tell repeating their version of dvaya mantra is enuf.
+</details>
+
+
 
 ॥ श्रीसीतारामाभ्यां नमः ॥ 
 

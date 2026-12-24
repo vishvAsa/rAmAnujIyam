@@ -7,9 +7,9 @@ This Azhagiyasingar belonging to VeeravalliyAr vamSam was born at Tiruvallur on 
 
 This Azhagiyasingar went on sancAram from Thirupputkkuzhi to Kanchipuram and performed his MangaLASAsanam to PeraruLALan and Perumdevi tAyar. From there, he proceeded to Srirangam and on the way, performed MangaLASAsanams to many divya deSa EmperumAns. On arrival at Srirangam after his bath in the River Cauvery and completing his rituals went to the Srirangam temple and performed his MangaLASAsanams for the divya dampatis. 
 
-Then he went to the daSAvatAra sannidhi. He stayed permanently at daSAvatAra sannidhi and was doing his daily ArAdhanam. There, he was performing kAlakshepams on SrI Bhashyam and other granthams. Koyil Kandatai ANNan SvAmi sought the refuge of SrI Azhagiyasingar and was undergoing kAlakshepams of Azhagiyasingar. During this time, one day Azhagiyasingar said that this daSAvatAra sannidhi is quite comfortable and fit to live (vAsayogyam). 
+Then he went to the daSAvatAra sannidhi. He stayed permanently at daSAvatAra sannidhi and was doing his daily ArAdhanam. There, he was performing kAlakshepams on SrI Bhashyam and other granthams. Koyil Kandadai ANNan SvAmi sought the refuge of SrI Azhagiyasingar and was undergoing kAlakshepams of Azhagiyasingar. During this time, one day Azhagiyasingar said that this daSAvatAra sannidhi is quite comfortable and fit to live (vAsayogyam). 
 
-On hearing this, Kandatai SvAmi said, "The daSAvatAra sannidhi was entrusted to our ancestors by Adi vaN SaThakopa yatIndra mahAdeSikan for ArAdhanam and administration. Our family took good care of the sannidhi until now. [[243]] This sannidhi truly belongs to Ahobila maTham. SrImad Azhagiyasingar should take possession of this sannidhi from here on". 
+On hearing this, Kandadai SvAmi said, "The daSAvatAra sannidhi was entrusted to our ancestors by Adi vaN SaThakopa yatIndra mahAdeSikan for ArAdhanam and administration. Our family took good care of the sannidhi until now. [[243]] This sannidhi truly belongs to Ahobila maTham. SrImad Azhagiyasingar should take possession of this sannidhi from here on". 
 
 ANNan SvAmi presented the deeds (mAnyam) for the sannidhi and the Nandavanam linked to the property. He handed over the property to SrImad Azhagiyasingar.
 

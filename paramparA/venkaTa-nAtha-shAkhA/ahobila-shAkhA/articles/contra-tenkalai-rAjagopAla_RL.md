@@ -990,7 +990,7 @@ Sannads from the 17th century prove categorically that the Vadakalai sect of Sri
 Following sannads from Annual report of Mysore Archaeological Department (1938) prove conclusively that Rajagopalan is lying brazenly:
 
 
-A sanad from 1649 (erroneously written as 1709 – the 1709 kaNThIravanarasarAja was a deaf and dumb king under the influence of a melukoTe tenkalai Tirumalai Iyengar who would not have issued an order exclusively favoring the vaDakalai side) mentions that Ramanuja dayapatram alone was being recited in all sannidhis of Melkote Tirunarayanaswamy temple during prabandham recitation from the times of Raja Wodeyar and that the same shall continue henceforth as well. Details at: [TW](/purANam_vaiShNavam/history/mahiSha-pura-maNDalam/yadu-giriH_melukoTe/records)
+A sanad from 1649 (erroneously written as 1709 – the 1709 kaNThIravanarasarAja was a deaf and dumb king under the influence of a melukoTe tenkalai Tirumalai Iyengar who would not have issued an order exclusively favoring the vaDakalai side) mentions that Ramanuja dayapatram alone was being recited in all sannidhis of Melkote Tirunarayanaswamy temple during prabandham recitation from the times of Raja Wodeyar and that the same shall continue henceforth as well. Details at: [TW](/purANam_vaiShNavam/history/mahiSha-pura-maNDalam/yadu-giriH_melukoTe/cheluva-nArAyaNaH/records/)
 
 ![](https://vansatakopadaya.wordpress.com/wp-content/uploads/2026/03/image-10.png?w=968)
 
