@@ -137,6 +137,7 @@ Unto Tirumāl’s votaries, for their due propitiation.
 
 [^6_11_4_2]: घटीयन्त्रवत् ।
 
+[[P330]]
 </details>
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी - शिष्टांशः (यान्त्रिक-पाठः)</summary>
