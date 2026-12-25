@@ -24,7 +24,7 @@ Tracking imports from `/media/vvasuki/vData/text/granthasangrahaH/AgamaH/vaiShNa
 - `Kaivalya_Satadusani_English_Translation.md` (`GPT 6 Sol.`) → `tattvam/misc/bhUta-purI-shrInivAsaH/kaivalya-shata-dUShaNI/{1,2,3}.md`
 - `Rahasya_Traya_Jivatu_Complete_English_Translation.md` / `_Updated_` / `_Revised_Indexed_` (`GPT 6 Sol.`) → `tattvam/venkaTa-nAtha-shAkhA/ahobila-shAkhA/02-ahobila-nArAyaNa-muniH/rahasya-traya-jIvAtuH/`
 - `Aradhana_Karika_2nd_Ahobila_Matha_Yati_English_Translation.md` (`GPT 5.6 Sol.`) → `kriyA/venkaTa-nAtha-shAkhA/ahobila-shAkhA/02-ahobila-nArAyaNa-nitya-granthArAdhana-kArikAH.md`
-- `Nyasa_Vimsati_Narayanamuni_Complete_English_Translation.md` (`GPT 5.6 Sol.`) → `tattvam/pramANa-sankalanam/desika-stotra_nyasavimsati/sarva-prastutiH/01.md`
+- `Nyasa_Vimsati_Narayanamuni_Complete_English_Translation.md` (`GPT 5.6 Sol.`) → `kriyA/venkaTa-nAtha-shAkhA/venkaTanAthaH/nyAsaH/nyAsa-viMshatiH/sarva-prastutiH.md`
 - `Prapanna_Parijata_Source_Checked_Revision_1_to_10.md` (`GPT 6 Sol.`) → `tattvam/pramANa-sankalanam/purvacarya_prapannaparijata/sarva-prastutiH/01.md`
 - `Sudarsana_Suradruma_Complete_English_Translation.md` (`GPT 5.6 Sol.`) → `tattvam/pramANa-sankalanam/siddhanta-samgraha_sudarsanasuradruma/sarva-prastutiH/{01,02,03}.md`
 - `Vijayindra_Parajaya_English_Translation.md` (`GPT 5.6 Sol.`) → `tattvam/pramANa-sankalanam/later-vadakalai_vijayindraparajaya/sarva-prastutiH/{01,02}.md`
