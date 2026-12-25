@@ -9,7 +9,7 @@ text_extraction_tools = ["drive 20261225"]
 
 <details><summary>TODO: Pending</summary>
 
-Paid-LLM proofreading pending (do not treat as fully proofread). Centums 1–4 ingested via Google Drive OCR (`drive 20261225`, `--detext`).
+Paid-LLM proofreading pending (do not treat as fully proofread). All 11 Centums (`01..11`) ingested via Google Drive OCR (`--detext`).
 </details>
 
-திருமங்கையாழ்வார் அருளிச்செய்த பெரியதிருமொழிக்கு ஸ்ரீ காஞ்சீ பிரதிவாதிபயங்கரம் அண்ணங்கராசாரியர் இயற்றிய திவ்யார்த்த தீபிகை உரை.
+திருமங்கையாழ்வார் அருளிச்செய்த பெரியதிருமொழிக்கு ஸ்ரீ காஞ்சீ பிரதிவாதிபயங்கரம் அண்ணங்கராசாரியர் இயற்றிய திவ்யார்த்த தீபிகை உரை (11 பத்துக்கள்).
