@@ -9,7 +9,7 @@ text_extraction_tools = ["drive 20261223"]
 
 <details><summary>TODO: Pending</summary>
 
-Paid-LLM proofreading pending (do not treat as fully proofread). Centums 1–5 ingested via Google Drive OCR (`drive 20261223`, `--detext`).
+Paid-LLM proofreading pending (do not treat as fully proofread). Centums 1–8 ingested via Google Drive OCR (`drive 20261223`, `--detext`).
 </details>
 
 நம்மாழ்வார் அருளிச்செய்த திருவாய்மொழிக்கு ஸ்ரீ காஞ்சீ பிரதிவாதிபயங்கரம் அண்ணங்கராசாரியர் இயற்றிய திவ்யார்த்த தீபிகை உரை.
