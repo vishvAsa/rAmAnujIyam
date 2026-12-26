@@ -6907,7 +6907,7 @@ So also with the Jīva  .
 (सा।सं।) सहकारीकृत्य नेर्प्पट्टु, उपदेशयोग्य लाभवन्तः।
 </details>
 
-<details><summary>विजय-राघवः (क) </summary>
+<details><summary>विजय-राघवः (क) [यान्त्रिकम्] </summary>
 
 [[P170]]
 
