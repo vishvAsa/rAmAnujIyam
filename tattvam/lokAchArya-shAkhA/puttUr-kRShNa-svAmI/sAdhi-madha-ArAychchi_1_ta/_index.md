@@ -1,5 +1,5 @@
 +++
-title = "+சாதிமத ஆராய்ச்சி (முதல் பாகம்)"
+title = "+सादिमद आराय्च्चि (मुदल् भागम्)"
 author = "पुत्तूर् कृष्णस्वामि-अय्यङ्गार्"
 unicode_script = "devanagari"
 text_extraction_tools = ["drive 20261223"]
@@ -18,4 +18,4 @@ Paid-LLM proofreading pending (do not treat as fully proofread).
 Remove this block only when the pending pass is completed.
 </details>
 
-புத்தூர் ஸ்ரீ உ.வே. S. கிருஷ்ணஸ்வாமி அய்யங்கார் அருளிய **சாதிமத ஆராய்ச்சி (முதல் பாகம்)** (2ம் பதிப்பு, 1977).
+पुत्तूर् श्री उ।वे. S. कृष्णस्वामि अय्यङ्गार् अरुळिय **सादिमद आराय्च्चि (मुदल् भागम्)** (2म् पदिप्पु, 1977).

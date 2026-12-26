@@ -4,7 +4,7 @@ unicode_script = "devanagari"
 text_extraction_tools = ["drive 20261222"]
 +++
 
-> **Source**: `vv-pdfs:itihAsaH/india/vaiShNava/shrIvaiShNavam/vedAnta-deshika/vedAnta-deshika_700-centenary-souvenir_1968.pdf` (ஸ்ரீ வேதாந்த தேசிகர் ஏழாவது நூற்றாண்டு நிறைவு மலர், Central Committee, Mylapore, Madras, 2-10-1968; 832 pages).
+> **Source**: `vv-pdfs:itihAsaH/india/vaiShNava/shrIvaiShNavam/vedAnta-deshika/vedAnta-deshika_700-centenary-souvenir_1968.pdf` (श्री वेदान्त देशिकर् एऴावदु नूऱ्ऱाण्डु निऱैवु मलर्, Central Committee, Mylapore, Madras, 2-10-1968; 832 pages).
 
 <details><summary>TODO: Pending</summary>
 

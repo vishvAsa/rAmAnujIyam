@@ -1,5 +1,5 @@
 +++
-title = "+ஆர்த்திப் பிரபந்தம் (Ārthi Prabandham)"
-author = "மணவாளமாமுனிகள்"
+title = "+आर्त्तिप् पिरबन्दम् (Ārthi Prabandham)"
+author = "मणवाळमामुऩिगळ्"
 unicode_script = "devanagari"
 +++
