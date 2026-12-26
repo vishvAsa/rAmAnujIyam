@@ -1752,7 +1752,7 @@ Be sure! He is waiting in the sun readily for this call of ours to help us.
 
 ### A Temple Satisfying Devotees!!
 
-[[பூத்ம|ஆத்ம]] திருப்திக்கு ஒரு கோயில்!
+[[पूत्म|आत्म]] तिरुप्तिक्कु ऒरु कोयिल्!
 
 When I read about the discrimination between the poor and rich by the Temple Pujari, I immediately remembered Chilkur Balaji Venkateswara Swamy Temple. Here you get to hear small anecdotes being narrated by the Archaka when you stand in the Darshan Queue. There is total ban on putting money in Harthi Plates or Hundi. "God is very rich, He does not need your money," says the Pujari here.
 

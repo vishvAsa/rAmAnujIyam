@@ -9,11 +9,6 @@ title = "० मङ्गलम्, प्रतिज्ञा"
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>GPT 6 Sol.</summary>
-
-I take refuge in that radiance
-</details>
-
 <details><summary>मूलम्</summary>
 
 ॥ श्रीमते रामानुजाय नमः॥
@@ -27,11 +22,6 @@ I take refuge in that radiance
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>GPT 6 Sol.</summary>
-
-which is the root-source of the joy of the universe,
-</details>
 
 <details><summary>मूलम्</summary>
 
@@ -52,7 +42,7 @@ which is the root-source of the joy of the universe,
 
 <details><summary>GPT 6 Sol.</summary>
 
-dark as the blue lotus, the abode of Indirā, and worthy of reverence by the blameless.
+I take refuge in that radiance which is the root-source of the joy of the universe, dark as the blue lotus, the abode of Indirā, and worthy of reverence by the blameless.
 </details>
 
 <details><summary>मूलम्</summary>
