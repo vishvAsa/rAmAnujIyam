@@ -18,6 +18,14 @@ Paid-LLM proofreading pending (do not treat as fully proofread).
 Remove this block only when the pending pass is completed.
 </details>
 
+
+<details><summary>Ahobila-maTha inclusion</summary>
+
+> Arguments apart, AM list is given by PTA because back then TKS might have wanted to show off that AM is also their lineage (since AM was prestigious back then with royal patronage as well as spread). PM was kottankuchi jiyar which was only keen on kalakshepams and aradhana with some library jeeting. - RL
+
+> AM list is given coz Major TKs did kalakshepam with AVS. Like doddayyachar's grandpa. - SM
+</details>
+
 श्री:
 श्रीमते रामानुजाय नम:
 मामुऩिगळ् सिषयराऩ कोयिल् कन्दाडैयण्णऩ् तिरुक्कुमारराऩ कन्दाडै नायऩ् अरुळिय
