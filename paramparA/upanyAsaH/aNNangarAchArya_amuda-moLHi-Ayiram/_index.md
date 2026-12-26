@@ -1,6 +1,6 @@
 +++
-title = "+அண்ணாஸ்வாமியின் அமுதமொழியாயிரம் (1–1000)"
-author = "பிரதிவாதிபயங்கரம் அண்ணங்கராசாரியர்"
+title = "+अण्णास्वामियिऩ् अमुदमॊऴियायिरम् (1–1000)"
+author = "प्रतिवादिबयङ्गरम् अण्णङ्गरासारियर्"
 unicode_script = "devanagari"
 text_extraction_tools = ["drive 20261225"]
 +++
@@ -18,4 +18,4 @@ Paid-LLM proofreading pending (do not treat as fully proofread).
 Remove this block only when the pending pass is completed.
 </details>
 
-ஸ்ரீ காஞ்சீ பிரதிவாதிபயங்கரம் அண்ணங்கராசாரியர் ஸ்வாமியின் அமுதமொழியாயிரம் (1–1000, இரு பாகங்கள்).
+श्री काञ्जी प्रतिवादिबयङ्गरम् अण्णङ्गरासारियर् स्वामियिऩ् अमुदमॊऴियायिरम् (1–1000, इरु भागङ्गळ्).

@@ -20,19 +20,19 @@ Remove this block only when the pending pass is completed.
 
 CANTO - III - FIRST DECAD
 
-அம்மம் தர அஞ்சுவன் - Weaning the Child
+अम्मम् तर अञ्जुवऩ् - Weaning the Child
 
-தன்னே ராயிரம் பிள்ளைகளோடு தளர் நடை இட்டு வருவான் பொன்னேய்நெய் யொடு பால் அமுது உண்டு ஒரு புள்ளுவன் பொய்யே
+तऩ्ऩे रायिरम् पिळ्ळैगळोडु तळर् नडै इट्टु वरुवाऩ् पॊऩ्ऩेय्नॆय् यॊडु पाल् अमुदु उण्डु ऒरु पुळ्ळुवऩ् पॊय्ये
 
-தவழும்
+तवऴुम्
 
-மின்னேர் நுண்ணிடை வஞ்ச மகள் கொங்கை துஞ்ச வாய் வைத்த
+मिऩ्ऩेर् नुण्णिडै वञ्ज मगळ् कॊङ्गै तुञ्ज वाय् वैत्त
 
-பிரானே!
+पिराऩे!
 
-அன்னே! உன்னை அறிந்து கொண்டேன், உனக்கு அஞ்சுவன் அம்மம்
+अऩ्ऩे! उऩ्ऩै अऱिन्दु कॊण्डेऩ्, उऩक्कु अञ्जुवऩ् अम्मम्
 
-தரவே!
+तरवे!
 
 Tannérayiram pillaigalódu talar nadai yittu varuván Ponnéy neiyodu palamuḍu undu orupulluvan poiyé tavazhum Min nér nunnidai vanja magal kongai tunja vái veitta piráné! Anne! unnai arindu kondën, unakku anjuvan ammam taravá!
 
@@ -45,13 +45,13 @@ Toddling, in faltering steps; gulping, golden ghee, and Tasty milk, he crawls sl
 [3:1:1] [223]
 
 166
-பெரியாழ்வார் திருமொழி
+पॆरियाऴ्वार् तिरुमॊऴि
 
-பொன் போல் மஞ்சனம் ஆட்டி அமுது ஊட்டிப் போனேன் வருமளவு
-இப்பால்
-வன்பாரச் சகடம் இறச் சாடி வடக்கில் அகம் புக்கு இருந்து
-மின் போல் நுண்ணிடையாள் ஒரு கன்னியை வேற்றுருவம் செய்து வைத்த அன்பா! உன்னை அறிந்து கொண்டேன், உனக்கு அஞ்சுவன் அம்மம்
-தரவே!
+पॊऩ् पोल् मञ्जऩम् आट्टि अमुदु ऊट्टिप् पोऩेऩ् वरुमळवु
+इप्पाल्
+वऩ्बारच् चगडम् इऱच् चाडि वडक्किल् अगम् पुक्कु इरुन्दु
+मिऩ् पोल् नुण्णिडैयाळ् ऒरु कऩ्ऩियै वेऱ्ऱुरुवम् सॆय्दु वैत्त अऩ्बा! उऩ्ऩै अऱिन्दु कॊण्डेऩ्, उऩक्कु अञ्जुवऩ् अम्मम्
+तरवे!
 
 Pon pól majanam, átti amudu ootti pónén varumalavu yippal Vanbára 'saktam' yira chadi vadakkil agam pukku yirundu Min pól nunnidaiyal oru kanniyai vérruruvam saidu vaitta, Anbá! unnai arindu kondén, unakku anjuvan ammam țaravé!
 [3:1:2] [224]
@@ -60,7 +60,7 @@ Before I went, I bathed you, look like lucent gold, And fed you; On retern, I fi
 (224)
 
 [3:1:2] [224]
-கும்மாயத்தொடு வெண்ணெய் விழுங்கி, குடத் தயிர் சாய்த்துப் பருகி பொய்ம் மாய மருது ஆன அசுரரை பொன்றுவித்து இன்று நீ வந்தாய் இம் மாயம் வல்ல பிள்ளை நம்பீ ! உன்னை என் மகனே என்பர் நின்றார் அம்மா உன்னை அறிந்து கொண்டேன் உனக்கு அஞ்சுவன் அம்மம் தரவே!
+कुम्मायत्तॊडु वॆण्णॆय् विऴुङ्गि, कुडत् तयिर् साय्त्तुप् परुगि पॊय्म् माय मरुदु आऩ असुररै पॊऩ्ऱुवित्तु इऩ्ऱु नी वन्दाय् इम् मायम् वल्ल पिळ्ळै नम्बी ! उऩ्ऩै ऎऩ् मगऩे ऎऩ्बर् निऩ्ऱार् अम्मा उऩ्ऩै अऱिन्दु कॊण्डेऩ् उऩक्कु अञ्जुवऩ् अम्मम् तरवे!
 [3:1:3] [225]
 Kummayaṭṭódu vennai vizhungi, kuda tayir sáittu parugi Poim-máya marudu ana asurarei ponruvittu yinru nee vandái Yimmayam valla pillai nambi! unnai yen magane yenbar ninrár Amma! unnai arindu konden, unakku anjuvan ammam tarave ! Devouring butter and pulses cooked, slanting the pot, Gulp the curd full; and annihilate the demon beguiled, In guise, twain maruda trees, you have come today Adept in ways mysterious, young virtuous child you are! Those ignoramus calling you my son, now refrain from it 0! mom! I know you, being the “Supreme Lord” And I dread to feed you with my breast!
 (225)
@@ -69,7 +69,7 @@ Kummayaṭṭódu vennai vizhungi, kuda tayir sáittu parugi Poim-máya marudu a
 
 167
 
-மையார் கண் மட ஆய்ச்சியர் மக்களை மையன்மைசெய்து அவர்பின்போய் கொய்யார் பூந்துகில் பற்றித் தனி நின்று குற்றம் பல பல செய்தாய் பொய்யா! உன்னைப் புறம் பல பேசுவ புத்தகத்துக்கு உள கேட்டேன் ! ஐயா! உன்னை அறிந்து கொண்டேன் உனக்கு அஞ்சுவன் அம்மம் தரவே!
+मैयार् कण् मड आय्च्चियर् मक्कळै मैयऩ्मैसॆय्दु अवर्बिऩ्बोय् कॊय्यार् पून्दुगिल् पऱ्ऱित् तऩि निऩ्ऱु कुऱ्ऱम् पल पल सॆय्दाय् पॊय्या! उऩ्ऩैप् पुऱम् पल पेसुव पुत्तगत्तुक्कु उळ केट्टेऩ् ! ऐया! उऩ्ऩै अऱिन्दु कॊण्डेऩ् उऩक्कु अञ्जुवऩ् अम्मम् तरवे!
 
 [3:1:4] [226]
 
@@ -83,7 +83,7 @@ you went behind them holding their soft, excellent, Plaited saris, all alone, pe
 
 [3:1:4] [226]
 
-முப்போதும் கடைந்து ஈண்டிய வெண்ணெயினோடு தயிரும் விழுங்கி கப்பால் ஆயர்கள் காவிற் கொணர்ந்த கலத்தோடு சாய்த்துப் பருகி மெய்ப்பால் உண்டு அழு பிள்ளைகள் போல நீ விம்மி விம்மி அழுகின்ற அப்பா! உன்னை அறிந்து கொண்டேன் உனக்கு அஞ்சுவன் அம்மம் தரவே!
+मुप्पोदुम् कडैन्दु ईण्डिय वॆण्णॆयिऩोडु तयिरुम् विऴुङ्गि कप्पाल् आयर्गळ् काविऱ् कॊणर्न्द कलत्तोडु साय्त्तुप् परुगि मॆय्प्पाल् उण्डु अऴु पिळ्ळैगळ् पोल नी विम्मि विम्मि अऴुगिऩ्ऱ अप्पा! उऩ्ऩै अऱिन्दु कॊण्डेऩ् उऩक्कु अञ्जुवऩ् अम्मम् तरवे!
 [3:1:5] [227]
 
 Muppódum kadaindu eendiya vennaiyinódu tayirum vizhungi Kappal áyargal kávir konarnda kalaṭṭódu sáittu parugi Maippál undu azhu pillaigal pola nee, vimmi, vimmi, azhuginra Appa unnai arindu kondén, unakku anjuvan ammaam taravé! All the three times a day, swallowed curd, and butter That duly churned, and in the meanwhile, the milk Brought by cowherds, in staves carried on shoulders, Drank it full slanting the vessel; and being a darling dear Didn't get rebuke, though weep and sob for a suck, like cry-babies O! dad! leave me alone, I know you, being 'Supreme Lord', And I dread to feed you with my breast!
@@ -93,11 +93,11 @@ Muppódum kadaindu eendiya vennaiyinódu tayirum vizhungi Kappal áyargal kávir
 [3:1:5] [227]
 
 168
-பெரியாழ்வார் திருமொழி
+पॆरियाऴ्वार् तिरुमॊऴि
 
-கரும்பார் நீள் வயற்காய் கதிர்ச் செந்நெலைக் கற்றா நிரை மண்டிதின்ன விரும்பாக் கன்று ஒன்று கொண்டு விளங்கனி விழ எறிந்த பிரானே ! கரும்பார் மென் குழற்கன்னி ஒருத்திக்குச் சூழ் வலை வைத்துத்திரியும் அரம்பா! உன்னை அறிந்து கொண்டேன் உனக்கு அஞ்சுவன் அம்மம்
+करुम्बार् नीळ् वयऱ्काय् गतिर्च् चॆन्नॆलैक् कऱ्ऱा निरै मण्डिदिऩ्ऩ विरुम्बाक् कऩ्ऱु ऒऩ्ऱु कॊण्डु विळङ्गऩि विऴ ऎऱिन्द पिराऩे ! करुम्बार् मॆऩ् कुऴऱ्कऩ्ऩि ऒरुत्तिक्कुच् चूऴ् वलै वैत्तुत्तिरियुम् अरम्बा! उऩ्ऩै अऱिन्दु कॊण्डेऩ् उऩक्कु अञ्जुवऩ् अम्मम्
 
-தரவே! [3:1:6] [228]
+तरवे! [3:1:6] [228]
 
 Karumbár neel vayarkai kadir sen-nelai karrá nirai mandi tinna Virumbák kanru onru kondu vilankani veezha yerinda piráné! Surumbár men kuzhar kanni oruttikku súzh valai veittu tiriyum Arambá! unnai arindu kondén, unakku anjuvan ammam țaravé!
 
@@ -106,19 +106,19 @@ Plump down; as bees drone around soft tresses of young girl, You fascinate her w
 Oh! wandering, mischievous child, I know you,
 Being 'Supreme Lord', I dread to feed you with my breast!
 
-மருட்டார் மென் குழல் கொண்டு பொழில் புக்கு வாய் வைத்து
-அவ்வாயர்தம் பாடி
+मरुट्टार् मॆऩ् कुऴल् कॊण्डु पॊऴिल् पुक्कु वाय् वैत्तु
+अव्वायर्दम् पाडि
 
 [[P228]]
 
 [3:1:6] [228]
 
-சுருட்டார் மென் குழல் கன்னியர் வந்து உன்னைச் சுற்றும் தொழநின்ற
-சோதி
-பொருள் தாயம் இலேன் எம் பெருமான் ! உன்னைப் பெற்ற குற்றம் அல்லால்;
-மற்றிங்கு
-அரட்டா! உன்னை அறிந்து கொண்டேன் உனக்கு அஞ்சுவன் அம்மம்
-தரவே!
+सुरुट्टार् मॆऩ् कुऴल् कऩ्ऩियर् वन्दु उऩ्ऩैच् चुऱ्ऱुम् तॊऴनिऩ्ऱ
+सोदि
+पॊरुळ् तायम् इलेऩ् ऎम् पॆरुमाऩ् ! उऩ्ऩैप् पॆऱ्ऱ कुऱ्ऱम् अल्लाल्;
+मऱ्ऱिङ्गु
+अरट्टा! उऩ्ऩै अऱिन्दु कॊण्डेऩ् उऩक्कु अञ्जुवऩ् अम्मम्
+तरवे!
 [3:1:7] [229]
 Maruttár menkuzhal kondu pozhil pukku vái veittu avváyartam pádi Suruttár men kuzhal kanniyar vandu unnai surrum tozha rinra jyoti Porul dayam yilen, yemperuman! unnai perra kurram allal; marringu Aratta, unnai arindu kondén, unakku anjuvan ammam taravé!
 
@@ -135,8 +135,8 @@ Oh! My Lord I haven't wronged any, except begetting you, As my son; I didn't inh
 
 [3:1:7] [229]
 
-வாளா வாகிலும் காணகில்லார் பிறர் மக்களை மையன்மை செய்து தோளால் இட்டு அவரோடு திளைத்து நீ சொல்லப்படாதென செய்தாய்; கேளார் ஆயர் குலத்தவர் இப்பழி கெட்டேன் ! வாழ்வில்லை நந்தன் காளாய்! உன்னை அறிந்து கொண்டேன், உனக்கு அஞ்சுவன் அம்மம்
-தரவே!
+वाळा वागिलुम् काणगिल्लार् पिऱर् मक्कळै मैयऩ्मै सॆय्दु तोळाल् इट्टु अवरोडु तिळैत्तु नी सॊल्लप्पडादॆऩ सॆय्दाय्; केळार् आयर् कुलत्तवर् इप्पऴि कॆट्टेऩ् ! वाऴ्विल्लै नन्दऩ् काळाय्! उऩ्ऩै अऱिन्दु कॊण्डेऩ्, उऩक्कु अञ्जुवऩ् अम्मम्
+तरवे!
 
 Válávagilum kánakillar; pirár makkalai meianmai saidu; Télal yittu avaródu tilaittu nee solla padadana saidai; Kélar ayar kulattavar yippazhi ketten! vazhvillai Nandan Kálai! unnai arindu konden, unakku anjuvan ammam taravé!
 [3:1:8] [230]
@@ -147,7 +147,7 @@ Even as you are quiet, fascinate the girls of those Who dislike you, hug them wi
 
 [3:1:8] [230]
 
-நீ ஆய்ப்பாடி இளங்கன்னிமார்களை நேர்படவே கொண்டு போதி தாய்மார் மோர் விற்கப் போவர், தகப்பன்மார் கற்றா நிரைப் பின்பு போவர் காய்வார்க்கு என்றும் உகப்பனவே செய்து கண்டார் கழறத் திரியும் ஆயா! உன்னை அறிந்து கொண்டேன் உனக்கு அஞ்சுவன் அம்மம் தரவே!
+नी आय्प्पाडि इळङ्गऩ्ऩिमार्गळै नेर्बडवे कॊण्डु पोदि ताय्मार् मोर् विऱ्कप् पोवर्, तगप्पऩ्मार् कऱ्ऱा निरैप् पिऩ्बु पोवर् काय्वार्क्कु ऎऩ्ऱुम् उगप्पऩवे सॆय्दु कण्डार् कऴऱत् तिरियुम् आया! उऩ्ऩै अऱिन्दु कॊण्डेऩ् उऩक्कु अञ्जुवऩ् अम्मम् तरवे!
 
 Táimár mór virka póvar, tagappanmár karra nirai pinbu póvar Nee aaipadi yilankannimargalai nér padave kondu pódi Kaivárkku yenrum ugappanave saidu kandár kazhara tiriyum Aaya! unnai arindukondén, unakku anjuvan ammam taravé!
 [3:1:9] [231]
@@ -157,7 +157,7 @@ Táimár mór virka póvar, tagappanmár karra nirai pinbu póvar Nee aaipadi yi
 acharva.org
 
 170
-பெரியாழ்வார் திருமொழி
+पॆरियाऴ्वार् तिरुमॊऴि
 
 Mothers go to villages to sell buttermilk, while fathers Go after herds of cows, lead them to pasture!
 
@@ -165,8 +165,8 @@ During such time, as the young girls stay alone at home, You take them to places
 A wanderer, I know you now, being the Supreme Lord, I dread to feed you with my breast!
 [3:1:9] [231]
 
-தொத்தார் பூங்குழல் கன்னி ஒருத்தியைச் சோலை தடம் கொண்டு புக்கு, முத்தார் கொங்கை புணர்ந்து இரா நாழிகை மூவேழு சென்றபின் வந்தாய்! ஒத்தார்க்கு ஒத்தன பேசுவர் உன்னை உரப்பவே நான் ஒன்றும் மாட்டேன் அத்தா! உன்னை அறிந்து கொண்டேன் உனக்கு அஞ்சுவன் அம்மம்
-தரவே!
+तॊत्तार् पूङ्गुऴल् कऩ्ऩि ऒरुत्तियैच् चोलै तडम् कॊण्डु पुक्कु, मुत्तार् कॊङ्गै पुणर्न्दु इरा नाऴिगै मूवेऴु सॆऩ्ऱबिऩ् वन्दाय्! ऒत्तार्क्कु ऒत्तऩ पेसुवर् उऩ्ऩै उरप्पवे नाऩ् ऒऩ्ऱुम् माट्टेऩ् अत्ता! उऩ्ऩै अऱिन्दु कॊण्डेऩ् उऩक्कु अञ्जुवऩ् अम्मम्
+तरवे!
 [3:1:10] [232]
 
 Tottár púnkuzhal kanni orittiyai sólai tadam kondu pukku, Muttár kongai punarndu yira nazhigai muvezhu senra pin vandái Ottárkku ottana pésuvar unnai urappavé nan onrum máttén Atta! unnai arindu kondën, unakku anjuvan ammam tarave!
@@ -178,11 +178,11 @@ Superbly eminent, I know you now, being “Supreme Lord” I dread to feed you w
 
 [3:1:10] [232]
 
-காரார் மேனி நிறத்து எம்பிரானைக் கடிகமழ் பூங்குழல் ஆய்ச்சி ஆரா இன்னமுது உண்ணைத் தருவன் நான் அம்மம் தாரேன் என்ற
+कारार् मेऩि निऱत्तु ऎम्बिराऩैक् कडिगमऴ् पूङ्गुऴल् आय्च्चि आरा इऩ्ऩमुदु उण्णैत् तरुवऩ् नाऩ् अम्मम् तारेऩ् ऎऩ्ऱ
 
-மாற்றம்
+माऱ्ऱम्
 
-பாரார் தொல் புகழான் மதுவை மன்னன் பட்டர்பிரான் சொன்ன பாடல் ஏரார் இன்னிசை மாலை வல்லார் இரு டீ கேசன் அடியாரே! [3:1:11][233]
+पारार् तॊल् पुगऴाऩ् मदुवै मऩ्ऩऩ् पट्टर्बिराऩ् सॊऩ्ऩ पाडल् एरार् इऩ्ऩिसै मालै वल्लार् इरु टी केसऩ् अडियारे! [3:1:11][233]
 
 'Nazhigai' is 24 minutes of Indian time; Three x seven nazhigai.
 
@@ -199,18 +199,18 @@ Will serve Hrisheekesa as servitors!
 [3:1:11] [233]
 
 淡 172
-பெரியாழ்வார் திருமொழி
+पॆरियाऴ्वार् तिरुमॊऴि
 
-மூன்றாம் பத்து - இரண்டாம் திருமொழி
+मूऩ्ऱाम् पत्तु - इरण्डाम् तिरुमॊऴि
 
 CANTO - III - SECOND DECAD
 
-கன்றின் பின் போக்கினது - Taking Calves for Grazing
+कऩ्ऱिऩ् पिऩ् पोक्किऩदु - Taking Calves for Grazing
 
-அஞ்சன வண்ணனை ஆயர் கோலக் கொழுந்தினை
-மஞ்சன மாட்டி மனைகள் தோறும் திரியாமே
-கஞ்சனைக் காய்ந்த கழலடி நோவக் கன்றின் பின்
-என் செயப் பிள்ளையைப் போக்கினேன்; எல்லே பாவமே! [3:2:1] [234]
+अञ्जऩ वण्णऩै आयर् कोलक् कॊऴुन्दिऩै
+मञ्जऩ माट्टि मऩैगळ् तोऱुम् तिरियामे
+कञ्जऩैक् काय्न्द कऴलडि नोवक् कऩ्ऱिऩ् पिऩ्
+ऎऩ् सॆयप् पिळ्ळैयैप् पोक्किऩेऩ्; ऎल्ले पावमे! [3:2:1] [234]
 
 Anjana vannanai áyar kola kozhundinai Manjana mátti manaigal torum tiriyámé Kanjanai káinda kazhaladi nóva kanrinpin Yen seya pillaiyai pókkinén! yellé pávamé!
 
@@ -218,15 +218,15 @@ The Scion of cowherd, my son, in hue like collyrium, Not to wander hither, thith
 I bathed him, sent him behind the calves for grazing; Lo! the legs that ruined Kamsa, suffer pains !
 For what avail I sent him ? Oh! what a sin it is !
 
-பற்று மஞ்சள் பூசிப் பாவைமாரொடு பாடியில்
+पऱ्ऱु मञ्जळ् पूसिप् पावैमारॊडु पाडियिल्
 
 [[P234]]
 
 [3:2:1] [234]
 
-சிற்றில் சிதைந்து எங்கும் தீமை செய்து திரியாமே
-கற்றுத் துளியுடை வேடர் கானிடைக் கன்றின் பின்
-எற்றுக்கு என் பிள்ளையைப் போக்கினே எல்லே பாவமே!
+सिऱ्ऱिल् सिदैन्दु ऎङ्गुम् तीमै सॆय्दु तिरियामे
+कऱ्ऱुत् तुळियुडै वेडर् काऩिडैक् कऩ्ऱिऩ् पिऩ्
+ऎऱ्ऱुक्कु ऎऩ् पिळ्ळैयैप् पोक्किऩे ऎल्ले पावमे!
 
 Parru manjal púsi pávaimárodu pádiyil, Sirril sidaindu yengum teemai saidu țiriyámé
 [3:2:2] [235]
@@ -243,13 +243,13 @@ I sent him behind the calves that raise dense cloud of dust Spread around woodla
 
 echarya.org
 
-நன்மணி மேகலை நங்கைமா ரொடு நாள் தொறும்
+नऩ्मणि मेगलै नङ्गैमा रॊडु नाळ् तॊऱुम्
 
-பொன் மணி மேனி புழுதியாடித் திரியாமே
+पॊऩ् मणि मेऩि पुऴुदियाडित् तिरियामे
 
-கன்மணி நின்று அதிர்கான் - அதரிடைக் கன்றின் பின்
+कऩ्मणि निऩ्ऱु अदिर्गाऩ् - अदरिडैक् कऩ्ऱिऩ् पिऩ्
 
-என் மணிவண்ணனைப் போக்கினேன் எல்லே பாவமே!
+ऎऩ् मणिवण्णऩैप् पोक्किऩेऩ् ऎल्ले पावमे!
 
 Nanmani mégalai nangaimárodu nál torum Pon mani méni puzhudiyadi tiriyámé
 
@@ -260,7 +260,7 @@ Kan mani ninru adir kan - adaridai kanrin pin Yen mani vannanai pókkinén; yell
 
 My darling in sapphire hue, not to wander daily, with maids Virtuous, adorn 'd in golden girdle of seven strings; and Also not to get sprinkled with dust, all over body', that Shines gemmed with gold; I sent him behind the calves! And in the forest, where he had gone, as he calls the calves, His sonorous voice reverberates, hit against tall mountain! For what avail I sent him ? Oh ! what a sin it is !
 
-வண்ணக் கருங்குழல் மாதர் வந்து அலர் தூற்றிட பண்ணிப் பல செய்து இப்பாடி எங்கும் திரியாமே கண்ணுக்கு இனியானைக் கான்-அதரிடைக்கன்றின் பின் எண்ணற்கு அரியானைப் போக்கினேன்; எல்லே பாவமே! Vanna karunkuzhal madár vandu alar túrrida Panni pala saidu yippádi yengum țiriyáme Kannuku yiniyanai kan - adaridai kanrin pin Yennarkku ariyánai pokkinén; yellé pávamé!
+वण्णक् करुङ्गुऴल् मादर् वन्दु अलर् तूऱ्ऱिड पण्णिप् पल सॆय्दु इप्पाडि ऎङ्गुम् तिरियामे कण्णुक्कु इऩियाऩैक् काऩ्-अदरिडैक्कऩ्ऱिऩ् पिऩ् ऎण्णऱ्कु अरियाऩैप् पोक्किऩेऩ्; ऎल्ले पावमे! Vanna karunkuzhal madár vandu alar túrrida Panni pala saidu yippádi yengum țiriyáme Kannuku yiniyanai kan - adaridai kanrin pin Yennarkku ariyánai pokkinén; yellé pávamé!
 
 [[P236]]
 
@@ -272,13 +272,13 @@ My darling in sapphire hue, not to wander daily, with maids Virtuous, adorn 'd i
 
 Amazingly delightsome., rarely knowable to the eye of faith; To avoid women with black curly tresses who utter slanderous
 Words, and not to do mischievous deeds;
-Yet more, not to roam about this cowherd hamlet, I sent him behind the calves to the forest - land! For what avail I sent him? Oh! what a sin it is! அவ்வவ்விடம் புக்கு அவ்வாயர் பெண்டிர்க்கு அணுக்கனாய் கொவ்வைக் கனிவாய் கொடுத்து கூழைமை செய்யாமே எவ்வும் சிலை உடை வேடர் கானிடை கன்றின் பின் தெய்வத் தலைவனைப் போக்கினேன்; எல்லே பாவமே!
+Yet more, not to roam about this cowherd hamlet, I sent him behind the calves to the forest - land! For what avail I sent him? Oh! what a sin it is! अव्वव्विडम् पुक्कु अव्वायर् पॆण्डिर्क्कु अणुक्कऩाय् कॊव्वैक् कऩिवाय् कॊडुत्तु कूऴैमै सॆय्यामे ऎव्वुम् सिलै उडै वेडर् काऩिडै कऩ्ऱिऩ् पिऩ् तॆय्वत् तलैवऩैप् पोक्किऩेऩ्; ऎल्ले पावमे!
 [3:2:4] [237]
 
 [3:2:5] [238]
 
 174
-பெரியாழ்வார் திருமொழி
+पॆरियाऴ्वार् तिरुमॊऴि
 
 Avvav-vidam-pukku av-váyar pendirkku anukknái. Kovvai kani vái koduttu kuzhaimai seiyámé
 
@@ -293,9 +293,9 @@ Restraining him the Lord of celestials - Krishna, going places, And entering suc
 Live hunters, wield the bow, that inflicit painful affliction! For what avail I sent him? Oh what a sin it is!
 [3:2:5] [238]
 
-மிடறு மெழு மெழுத்து ஓட வெண்ணெய் விழுங்கிப் போய்ப் படிறு பல செய்து இப்படி எங்கும் திரியாமே
-கடிறு பல திரி கான்-அதரிடைக் கன்றின் பின்
-இடற என் பிள்ளையைப் போக்கினேன் எல்லே பாவமே!
+मिडऱु मॆऴु मॆऴुत्तु ओड वॆण्णॆय् विऴुङ्गिप् पोय्प् पडिऱु पल सॆय्दु इप्पडि ऎङ्गुम् तिरियामे
+कडिऱु पल तिरि काऩ्-अदरिडैक् कऩ्ऱिऩ् पिऩ्
+इडऱ ऎऩ् पिळ्ळैयैप् पोक्किऩेऩ् ऎल्ले पावमे!
 [3:2:6] [239]
 
 Midaru mezhu mezhutțu óda vennai vizhungi pói Padiru pala saidu yip-padi yengum tiriyámé
@@ -314,10 +314,10 @@ Where the wild elephant roams at will!
 For what avail I sent him ? Oh ! what a sin it is !
 [3:2:6] [239]
 
-வள்ளி நுடங்கிடை மாதர் வந்து அலர் தூற்றிடத்
-துள்ளி விளையாடித் தோழரோடு திரியாமே
-கள்ளியுணங்கு வெங்கான்- அதரிடை கன்றின் பின்
-புள்ளின் தலைவனைப் போக்கினேன் எல்லே பாவமே !
+वळ्ळि नुडङ्गिडै मादर् वन्दु अलर् तूऱ्ऱिडत्
+तुळ्ळि विळैयाडित् तोऴरोडु तिरियामे
+कळ्ळियुणङ्गु वॆङ्गाऩ्- अदरिडै कऩ्ऱिऩ् पिऩ्
+पुळ्ळिऩ् तलैवऩैप् पोक्किऩेऩ् ऎल्ले पावमे !
 [3:2:7] [240]
 
 acharva.org
@@ -331,7 +331,7 @@ Kalli yunangu ven kan-adaridai kanrin pin Pullin talaivanai pókkinén, yellé p
 
 With slender waist pliable like creeper, the damsels, Make controvertible scandal about him, Chief of The bird ‘Suparna', he with a large circle of Friends boyantly play and wander everywhere; To restrain I sent him behind the calves to forest-land, Where even the spurge and cactus plants go dry In the craggy woodland way in the hot climate For what avail I sent him; Oh! what a sin it is!
 
-பன்னிரு திங்கள் வயிற்றில் கொண்ட அப்பாங்கினால் என் இளங் கொங்கை அமுதம் ஊட்டி எடுத்து யான் பொன்னடி நோவப் புலரியே கானிற் கன்றின் பின் என் இளஞ்சிங்கத்தைப் போக்கினேன் எல்லே பாவமே!
+पऩ्ऩिरु तिङ्गळ् वयिऱ्ऱिल् कॊण्ड अप्पाङ्गिऩाल् ऎऩ् इळङ् गॊङ्गै अमुदम् ऊट्टि ऎडुत्तु याऩ् पॊऩ्ऩडि नोवप् पुलरिये काऩिऱ् कऩ्ऱिऩ् पिऩ् ऎऩ् इळञ्जिङ्गत्तैप् पोक्किऩेऩ् ऎल्ले पावमे!
 
 Panniru tingal vayirril konda appánginal Yen yilan kongai amudam útti yeduttu yan Ponnadi nova pulariye kánil kanrin pin Yen yilam singattai pokkinen; yelle pavame!
 
@@ -343,17 +343,17 @@ Panniru tingal vayirril konda appánginal Yen yilan kongai amudam útti yeduttu 
 
 Held in belly, enduring for twelve months and with such Endearment fed him with my tender swollen breasts Hugging, carry him in my waist, Krishna, my young lion-cub; And now, causing his tender golden feet to suffer pains, At early dawn, sent him behind the calves to forest! For what avail I sent him? Oh, what a sin it is!
 
-குடையும் செருப்பும் கொடாதே தாமேதரனை நான் உடையும் கடியன ஊன்று வெம் பரற்கள் உடை
-கடிய வெங்கானிடைக் காலடி நோவக் கன்றின் பின்
+कुडैयुम् सॆरुप्पुम् कॊडादे तामेदरऩै नाऩ् उडैयुम् कडियऩ ऊऩ्ऱु वॆम् परऱ्कळ् उडै
+कडिय वॆङ्गाऩिडैक् कालडि नोवक् कऩ्ऱिऩ् पिऩ्
 
 [[P241]]
 
 [3:2:8] [241]
 
-கொடியேன் என் பிள்ளையைப் போக்கினேன் எல்லே பாவமே![3:2:9] [242]
+कॊडियेऩ् ऎऩ् पिळ्ळैयैप् पोक्किऩेऩ् ऎल्ले पावमे![3:2:9] [242]
 
 176
-பெரியாழ்வார் திருமொழி
+पॆरियाऴ्वार् तिरुमॊऴि
 
 Kudaiyum, seruppum kodádé Damodaranai nán Udaiyum kadiyana únru vempararkal udai Kadiya venkanidai káladi nóva kanrin pin;
 Kodiyén, yen pillaiyai pókkinen: yellé pávamé!
@@ -370,7 +370,7 @@ Heated by severe blaze of scorching sun!
 
 I sent him, my son, behind the calves to unseemly forest Where the hot air and craggy path hurt his legs For what avail I sent him! Oh, what a sin it is!
 
-6T 60T MJUD 6T 607 & 60flшur 60607 67 68т L0600f1 61600T 6001 607607 கன்றின் பின் போக்கினே என்று யசோதை கழறிய பொன் திகழ் மாடப் புதுவையார் கோன் பட்டன் சொல் இன் தமிழ் மாலைகள் வல்லவர்க்கு இடர் இல்லையே!
+6T 60T MJUD 6T 607 & 60flшur 60607 67 68т L0600f1 61600T 6001 607607 कऩ्ऱिऩ् पिऩ् पोक्किऩे ऎऩ्ऱु यसोदै कऴऱिय पॊऩ् तिगऴ् माडप् पुदुवैयार् कोऩ् पट्टऩ् सॊल् इऩ् तमिऴ् मालैगळ् वल्लवर्क्कु इडर् इल्लैये!
 
 Yenrum yenakku yiniyánai yen mani vannanai Kanrin pin pókkinén yenru yasodai kazhariya Pon tigazh mada puduvaiyar kón battan sol In tamizh malaigal vallavarkku yidar yillaiye!
 
@@ -390,13 +390,13 @@ Shall have no distressing affliction in life!
 
 177
 
-மூன்றாம் பத்து - மூன்றாம் திருமொழி
+मूऩ्ऱाम् पत्तु - मूऩ्ऱाम् तिरुमॊऴि
 
 CANTO - III - THIRD DECAD
 
-திரும்பிவரும் கோலம் கண்டு களித்தல் Lad's Return from Pasture -- Celebrated!
+तिरुम्बिवरुम् कोलम् कण्डु कळित्तल् Lad's Return from Pasture -- Celebrated!
 
-சீலைக் குதம்பை ஒரு காது ஒரு காது செந்நிற மேல் தோன்றிப் பூ கோலப்பனைக் கச்சும் கூறை உடையும் குளிர் முத்தின் கோடாலமும் காலிப் பின்னே வருகின்ற கடல் வண்ணன் வேடத்தை வந்து காணீர் ஞாலத்துப் புத்திரனைப் பெற்றார் நங்கைமீர்! நானே மற்று ஆரும் இல்லை!
+शीलैक् कुदम्बै ऒरु कादु ऒरु कादु सॆन्निऱ मेल् तोऩ्ऱिप् पू कोलप्पऩैक् कच्चुम् कूऱै उडैयुम् कुळिर् मुत्तिऩ् कोडालमुम् कालिप् पिऩ्ऩे वरुगिऩ्ऱ कडल् वण्णऩ् वेडत्तै वन्दु काणीर् ञालत्तुप् पुत्तिरऩैप् पॆऱ्ऱार् नङ्गैमीर्! नाऩे मऱ्ऱु आरुम् इल्लै!
 [3:3:1] [244]
 
 Seelai kudambai oru kadu, oru kadu sennira mél tónri pú Kólappanai kacchum kurai udaiyum kulir muttin kódálamum Kali pinne varuginra kadal vannan védaṭṭai vandu káneer; Jnalattu puttiranai perrár nangaimeer! náné marru árum yillai!
@@ -408,7 +408,7 @@ In this world among parents, O! darling dona! fortunate am I To have blest with 
 
 [3:3:1] [244]
 
-கன்னி நன் மாமதிள் சூழ் தரு பூம் பொழில் காவிரித் தென்னரங்கம் மன்னிய சீர் மது சூதுனா ! கேசவா! பாவியேன் வாழ்வு உகந்து உன்னை இளங்கன்று மேய்க்கச் சிறு காலே ஊட்டி ஒருப்படுத்தேன் என்னின் மனம் வலியாள் ஒரு பெண் இல்லை; என் குட்டனே ! முத்தம் தா!
+कऩ्ऩि नऩ् मामदिळ् सूऴ् तरु पूम् पॊऴिल् काविरित् तॆऩ्ऩरङ्गम् मऩ्ऩिय सीर् मदु सूदुऩा ! केसवा! पावियेऩ् वाऴ्वु उगन्दु उऩ्ऩै इळङ्गऩ्ऱु मेय्क्कच् चिऱु काले ऊट्टि ऒरुप्पडुत्तेऩ् ऎऩ्ऩिऩ् मऩम् वलियाळ् ऒरु पॆण् इल्लै; ऎऩ् कुट्टऩे ! मुत्तम् ता!
 
 Kanni nan mamadil súzh taru púm pozhil kaviri tennarangam Manniya seer madhusudana! kesava! paviyén vázhvu ugandu Unnai yilankanru meikka sirukale útti oruppadutten; Yennin manam valiyal oru pen yillai; yen kuttané, muttam tá!
 [3:3:2] [245]
@@ -418,12 +418,12 @@ Kanni nan mamadil súzh taru púm pozhil kaviri tennarangam Manniya seer madhusu
 acharya.olg
 
 178
-பெரியாழ்வார் திருமொழி
+पॆरियाऴ्वार् तिरुमॊऴि
 
 Circumjacent by indestructible, beauteous fortification Along side river cauvery in south Thiruvarangam, In the midst of fragrant flowery parks aplenty, Stay eminently O! Madhusudana; Kesava, desiring To make a living, I fed you in early dawn, Consented to send you behind calves for grazing; Is there any, other than me, a hard-heartened, Pitiless woman? O! my child, give me a kiss!
 [3:3:2] [245]
 
-காடுகள் ஊடு போய்க் கன்றுகள் மேய்த்து மறி யோடிக் கார்க் கோடற் பூச் சூடி வருகின்ற தாமோதரா ! கற்றுத் துளி காண் உன் உடம்பு பேடை மயிற் சாயற் பின்னை மணாளா! நீராட்டு அமைத்து வைத்தேன் ஆடி அமுது செய், அப்பனும் உண்டிலன் உன்னோடு உடனே உண்பான்!
+काडुगळ् ऊडु पोय्क् कऩ्ऱुगळ् मेय्त्तु मऱि योडिक् कार्क् कोडऱ् पूच् चूडि वरुगिऩ्ऱ तामोदरा ! कऱ्ऱुत् तुळि काण् उऩ् उडम्बु पेडै मयिऱ् सायऱ् पिऩ्ऩै मणाळा! नीराट्टु अमैत्तु वैत्तेऩ् आडि अमुदु सॆय्, अप्पऩुम् उण्डिलऩ् उऩ्ऩोडु उडऩे उण्बाऩ्!
 
 Kádugal údu pói kanrugal méittu mariyódi kárkódal pú Chúdi varuginra Damodara, karru tuli kan un udambu Pédai mayir sayar pinnai manála! neerattu amaittu veitten; Adi amudu sai, appanum undilan, unnodu udané unbán!
 [3:3:3] [246]
@@ -436,7 +436,7 @@ After bathing, come to eat rice; your father
 Awaits your coming to have the food with you!
 [3:3:3] [246]
 
-கடியார் பொழிலணி வேங்கடவா! கரும் பேரேறே! நீ உகக்கும் குடையும் செருப்பும் குழலும் தருவிக்கக் கொள்ளாதே போனாய், மாலே! கடிய வெங்கானிடைக் கன்றின் பின் போன சிறுகுட்டச் செங்கமல அடியும் வெதும்பி உன் கண்கள் சிவந்தாய் அசைந்திட்டாய் நீ எம்பிரான்!
+कडियार् पॊऴिलणि वेङ्गडवा! करुम् पेरेऱे! नी उगक्कुम् कुडैयुम् सॆरुप्पुम् कुऴलुम् तरुविक्कक् कॊळ्ळादे पोऩाय्, माले! कडिय वॆङ्गाऩिडैक् कऩ्ऱिऩ् पिऩ् पोऩ सिऱुगुट्टच् चॆङ्गमल अडियुम् वॆदुम्बि उऩ् कण्गळ् सिवन्दाय् असैन्दिट्टाय् नी ऎम्बिराऩ्!
 
 Scharwalo
 [3:3:4] [247]
@@ -445,7 +445,7 @@ Scharwalo
 
 [[P247]]
 
-Kadiyár pozhilani vénkatavá! karum péreré! nee ugakkum Kudaiyum seruppum kuzhalum taruvikka kolláde pónái, málé! Kadiya venkánidai kanrin pin póna siru kutta senkamala Adiyum vedumbi un kangal sivandái, asaindittái, nee yempirán! The fragrance of flowers waft around in beauteous groves Scattered in the hills Venkata, where you stay! 0! endearing Lord, like belligerent bull, had gone away Sans umbrella, sandals and flute, wanted by you, Though given; O! my Lord, being little child, Your red lotus feet wearied, eyes reddened, and You look extremely tired, due to wandering in forest Going behind the calves, tending them for grazing! [3:3:4] [247) பற்றார் நடுங்கமுன் பாஞ்ச சன்னியத்தை வாய் வைத்த பேரேறே! என் சிற்றாயர் சிங்கமே! சீதை மண வாளா ! சிறுக்குட்டன் செங்கண் மாலே! சிற்றாடையும் சிறுப்பத்திரமும் இவை கட்டிலின் மேல் வைத்துப் போய் கற்றாயரோடு நீ கன்றுகள் மேய்த்துக் கலந்து உடன் வந்தாய் போலும்!
+Kadiyár pozhilani vénkatavá! karum péreré! nee ugakkum Kudaiyum seruppum kuzhalum taruvikka kolláde pónái, málé! Kadiya venkánidai kanrin pin póna siru kutta senkamala Adiyum vedumbi un kangal sivandái, asaindittái, nee yempirán! The fragrance of flowers waft around in beauteous groves Scattered in the hills Venkata, where you stay! 0! endearing Lord, like belligerent bull, had gone away Sans umbrella, sandals and flute, wanted by you, Though given; O! my Lord, being little child, Your red lotus feet wearied, eyes reddened, and You look extremely tired, due to wandering in forest Going behind the calves, tending them for grazing! [3:3:4] [247) पऱ्ऱार् नडुङ्गमुऩ् पाञ्ज सऩ्ऩियत्तै वाय् वैत्त पेरेऱे! ऎऩ् सिऱ्ऱायर् सिङ्गमे! सीदै मण वाळा ! सिऱुक्कुट्टऩ् सॆङ्गण् माले! सिऱ्ऱाडैयुम् सिऱुप्पत्तिरमुम् इवै कट्टिलिऩ् मेल् वैत्तुप् पोय् कऱ्ऱायरोडु नी कऩ्ऱुगळ् मेय्त्तुक् कलन्दु उडऩ् वन्दाय् पोलुम्!
 [3:3:5] [248]
 
 Parrár nadungamun pánja janniyattai vái vaitta péréré! yen Sirrayar singam! seethai manaválá! sirukuttan senkan málé Sirradaiyum sirupattiramum yivai kattilin mél vaittu pói; Karrayáródu nee kanrugal meittu kalandu udan vandái pólum ! As You blow your conch, Panchajanya, the boom of which ; Shakes, the loveless and make adversaries, tremble, 0! belligerent bull! my young lion-cub of Ayar race; Bridegroom of Sita; charming tiny tot; red-eyed Lord; The love incarnate, you left your lovely garment and Pretty scimitar on the cot; hurried to join your Group of friends; to tend the calves for grazing, Mingling with them, returned home along with them!
@@ -454,14 +454,14 @@ Parrár nadungamun pánja janniyattai vái vaitta péréré! yen Sirrayar singam
 
 [3:3:5] [248]
 
-அஞ்சுடர் ஆழி உன் கையகத்து ஏந்தும் அழகா ! நீ பொய்கை புக்கு நஞ்சு உமிழ் நாகத்தினோடு பிணங்கவும் நான் உயிர் வாழ்ந்திருந்தேன் என் செய்ய என்னை வயிறு மறுக்கினாய் ? ஏதும் ஓர் அச்சம் இல்லை; கஞ்சன் மனத்துக்கு உகப்பனவே செய்தாய், காயாம் பூ வண்ணம்
-கொண்டாய்!
+अञ्जुडर् आऴि उऩ् कैयगत्तु एन्दुम् अऴगा ! नी पॊय्गै पुक्कु नञ्जु उमिऴ् नागत्तिऩोडु पिणङ्गवुम् नाऩ् उयिर् वाऴ्न्दिरुन्देऩ् ऎऩ् सॆय्य ऎऩ्ऩै वयिऱु मऱुक्किऩाय् ? एदुम् ओर् अच्चम् इल्लै; कञ्जऩ् मऩत्तुक्कु उगप्पऩवे सॆय्दाय्, कायाम् पू वण्णम्
+कॊण्डाय्!
 [3:3:6] [249]
 
 acharydiom
 
 180
-பெரியாழ்வார் திருமொழி
+पॆरियाऴ्वार् तिरुमॊऴि
 
 Anchudar ázhiun keiyagattu yéndum azhaga! nee poigai pukku Nanju umizh nágatținódu pinangavum, nán uyir vazhndirundén Yen seiya yennai vayiru marukkinai? yedum or accham yillai Kanjan manattukku ugappanave saidai, káyámpú vannam kondái! (249)
 
@@ -470,7 +470,7 @@ But you're not afraid! O! Lord in cerulean hue
 Like “Kayampu” flower, you do all that pleases Kamsa!
 [3:3:6] [249]
 
-பன்றியும் ஆமையும் மீனமும் ஆகிய பாற்கடல் வண்ணா! உன் மேல் கன்றின் உருவாகி மேய்ப்புலத்தே வந்த கள்ள அசுரர் தம்மைச் சென்று பிடித்துச் சிறுக்கைகளாலே விளங்காய் எறிந்தாய் போலும்; என்றும் என் பிள்ளைக்குத் தீமைகள் செய்வார்கள் அங்ஙனம் ஆவர்களே!
+पऩ्ऱियुम् आमैयुम् मीऩमुम् आगिय पाऱ्कडल् वण्णा! उऩ् मेल् कऩ्ऱिऩ् उरुवागि मेय्प्पुलत्ते वन्द कळ्ळ असुरर् तम्मैच् चॆऩ्ऱु पिडित्तुच् चिऱुक्कैगळाले विळङ्गाय् ऎऱिन्दाय् पोलुम्; ऎऩ्ऱुम् ऎऩ् पिळ्ळैक्कुत् तीमैगळ् सॆय्वार्गळ् अङ्ङऩम् आवर्गळे!
 
 Panriyum ámaiyum meenamum ágiya párkadal vanna! un mél Kanrin uruvagi méipulatte vanda kalla asurar tammai Senru pidittu sirukkaigalálé vilankai yerindái pólum Yenrum yen pillaikku teemaigal seivargal anganam ávargalé!
 0! Lord in hue like milky ocean, incarnate,
@@ -481,7 +481,7 @@ My son-they themselves be wholely destroyed!
 [[P250]]
 
 [3:3:7] [250]
-கேட்டு அறியாதன கேட்கின்றேன் கேசவா! கோவலர் இந்திரற்கு காட்டிய சோறும் கறியும் தயிரும் கலந்துடன் உண்டாய் போலும் ஊட்ட முதலிலேன் உன் தன்னைக் கொண்டு ஒரு போதும் எனக்கு அரிது வாட்டமிலாப் புகழ் வாசுதேவா! உன்னை அஞ்சுவன் இன்று தொட்டும்!
+केट्टु अऱियादऩ केट्किऩ्ऱेऩ् केसवा! कोवलर् इन्दिरऱ्कु काट्टिय सोऱुम् कऱियुम् तयिरुम् कलन्दुडऩ् उण्डाय् पोलुम् ऊट्ट मुदलिलेऩ् उऩ् तऩ्ऩैक् कॊण्डु ऒरु पोदुम् ऎऩक्कु अरिदु वाट्टमिलाप् पुगऴ् वासुदेवा! उऩ्ऩै अञ्जुवऩ् इऩ्ऱु तॊट्टुम्!
 [3:3:8] [251]
 
 acherva.org
@@ -494,20 +494,20 @@ Kéttu ariyadana kétkinrén, Kesava! kóvalar Indirarku Káttiya sórum kariyum
 
 0! Vasudeva of Amarathine glory, I fear you from this day
 
-[3:3:8] [251] திண்ணார் வெண் சங்குடையாய்! திரு நாள் திரு வோண மின்றேழு
-நான் முன்
+[3:3:8] [251] तिण्णार् वॆण् सङ्गुडैयाय्! तिरु नाळ् तिरु वोण मिऩ्ऱेऴु
+नाऩ् मुऩ्
 
-பண்ணேர் மொழியாரைக் கூவி முளை அட்டிப் பல்லாண்டு கூறுவித்தேன் கண்ணாலம் செய்யக் கறியும் கலத்தது அரிசியும் ஆக்கி வைத்தேன் கண்ணா! நீ நாளைத் தொட்டுக் கன்றின் பின் போகேல் கோலம் செய்து
-இங்கே இரு !
+पण्णेर् मॊऴियारैक् कूवि मुळै अट्टिप् पल्लाण्डु कूऱुवित्तेऩ् कण्णालम् सॆय्यक् कऱियुम् कलत्तदु अरिसियुम् आक्कि वैत्तेऩ् कण्णा! नी नाळैत् तॊट्टुक् कऩ्ऱिऩ् पिऩ् पोगेल् कोलम् सॆय्दु
+इङ्गे इरु !
 [3:3:9] [252]
 
 [[P252]]
 
-Tinnár ven sangudaiyái! tiru nál tiruvónam yinru yezhunal mun Panner mozhiyarai kuvi mulai atti pallándu kúruvittén Kannalam saiya kariyum kalattadu arisiyum ákki veittén Kanna! nee nálai tottu kanrin pin pogél, kólam saidu yingé yiru! 0! darling dear wielding classic conch-white; The esteemed grandeur asterism; 'Shravan' falls on Seventh day from today; in advance, I have sown the seeds In earthen pots to sprout; called the maids who sing Sweet melodies, to sing the song benedictory, for Magnificent celebration I kept readied the vessals brimful With rice and vegetables; from morrow you need not go Behind the calves to forest; stay here well adorned. [3:3:9] [252] புற்றுரவு அல்குல் அசோதை நல்லாய்ச்சி தன் புத்திரன் கோவிந்தனை கற்றினம் மேய்த்து வரக் கண்டு உகந்து அவள் கற்பித்த மாற்ற மெல்லாம் செற்ற மிலாதவர் வாழ் தரு தென் புதுவை விட்டு சித்தன் சொல் கற்று இவை பாட வல்லார் கடல் வண்ணன் கழலினை காண்பர்களே!
+Tinnár ven sangudaiyái! tiru nál tiruvónam yinru yezhunal mun Panner mozhiyarai kuvi mulai atti pallándu kúruvittén Kannalam saiya kariyum kalattadu arisiyum ákki veittén Kanna! nee nálai tottu kanrin pin pogél, kólam saidu yingé yiru! 0! darling dear wielding classic conch-white; The esteemed grandeur asterism; 'Shravan' falls on Seventh day from today; in advance, I have sown the seeds In earthen pots to sprout; called the maids who sing Sweet melodies, to sing the song benedictory, for Magnificent celebration I kept readied the vessals brimful With rice and vegetables; from morrow you need not go Behind the calves to forest; stay here well adorned. [3:3:9] [252] पुऱ्ऱुरवु अल्गुल् असोदै नल्लाय्च्चि तऩ् पुत्तिरऩ् गोविन्दऩै कऱ्ऱिऩम् मेय्त्तु वरक् कण्डु उगन्दु अवळ् कऱ्पित्त माऱ्ऱ मॆल्लाम् सॆऱ्ऱ मिलादवर् वाऴ् तरु तॆऩ् पुदुवै विट्टु चित्तऩ् सॊल् कऱ्ऱु इवै पाड वल्लार् कडल् वण्णऩ् कऴलिऩै काण्बर्गळे!
 [3:3:10] [253]
 
 acharva.org 182
-பெரியாழ்வார் திருமொழி
+पॆरियाऴ्वार् तिरुमॊऴि
 
 Purraravu algul asódai nal áicchi tan puttiran govindanai Karrinam méittu vara kandu ugandu aval karpitta márramellám Serramiladavar vázhtaru ten puduvai vittuchittan sol Karru yivai páda vallár kadal vannan kazhalinai kánbargalé!
 
@@ -518,20 +518,20 @@ With hip liken to serpent's hood, noble Yasoda, seeing her son, Govinda returnin
 
 acharya,prg
 
-மூன்றாம் பத்து - நான்காம் திருமொழி
+मूऩ्ऱाम् पत्तु - नाऩ्गाम् तिरुमॊऴि
 
 CANTO - III - FOURTH DECAD
 
-கன்னிமார் காமுற்றது - Maiden's Infatuation
+कऩ्ऩिमार् कामुऱ्ऱदु - Maiden's Infatuation
 
-தழைகளும் தொங்கலும் ததும்பி எங்கும்
+तऴैगळुम् तॊङ्गलुम् तदुम्बि ऎङ्गुम्
 
-தண்ணுமை எக்கம் மத்தளி தாழ் பீலி
-குழல்களும் கீதமும் ஆகி எங்கும்
-கோவிந்தன் வருகின்ற கூட்டம் கண்டு மழை கொலோ வருகின்றது என்று சொல்லி மங்கைமார் சாலக வாசல் பற்றி
+तण्णुमै ऎक्कम् मत्तळि ताऴ् पीलि
+कुऴल्गळुम् कीदमुम् आगि ऎङ्गुम्
+गोविन्दऩ् वरुगिऩ्ऱ कूट्टम् कण्डु मऴै कॊलो वरुगिऩ्ऱदु ऎऩ्ऱु सॊल्लि मङ्गैमार् सालग वासल् पऱ्ऱि
 
-நுழைவனர் திற்பனர் ஆகி எங்கும்
-உள்ளம் விட்டு ஊண் மறந்து ஒழிந்தனரே!
+नुऴैवऩर् तिऱ्पऩर् आगि ऎङ्गुम्
+उळ्ळम् विट्टु ऊण् मऱन्दु ऒऴिन्दऩरे!
 
 Tazhaigalum tongalum tadumbi yengum
 Tannumai yekkam mattali tázh peeli
@@ -548,18 +548,18 @@ Ullam vittu ún marandu ozhindanaré!
 
 With parasols of peacock plumes, umbrellas of silken white, Abound everywhere, while blare of music from kettle-drums, Single-chord lyres, side-drums trumpets and pipes, reverberate When Govinda comes majestically surround by cow herds; All cowgirls seeing this, O! the cloud-spread comes in waves Exclaimed; peep through doorways standstill forgetting food!
 
-வல்லி நுண் இதழ் அன்ன ஆடை கொண்டு
+वल्लि नुण् इदऴ् अऩ्ऩ आडै कॊण्डु
 
-பல்லி நுண் பற்றாக உடைவாள் சாத்தி
-வசை அறத் திருவுரை விரித்து உடுத்து
+पल्लि नुण् पऱ्ऱाग उडैवाळ् सात्ति
+वसै अऱत् तिरुवुरै विरित्तु उडुत्तु
 
-பணைக் கச்சு உந்தி, பல தழை நடுவே
-முல்லை நல் நறு மலர் வேங்கை மலர்
-அணிந்து பல் ஆயர் குழாம் நடுவே
+पणैक् कच्चु उन्दि, पल तऴै नडुवे
+मुल्लै नल् नऱु मलर् वेङ्गै मलर्
+अणिन्दु पल् आयर् कुऴाम् नडुवे
 [3:4:1] [254]
 
-எல்லியம் போதாகப் பிள்ளை வரும்
-எதிர் நின்று அங்கினவளை இழவேன்மினே!
+ऎल्लियम् पोदागप् पिळ्ळै वरुम्
+ऎदिर् निऩ्ऱु अङ्गिऩवळै इऴवेऩ्मिऩे!
 [3:4:2] [255]
 
 184
@@ -579,24 +579,24 @@ anindu pal ayar kuzhám naduve
 Yelliyam pódaga pillai varum;
 
 Yedir ninru anginavalai yizhavénminé!
-பெரியாழ்வார் திருமொழி
+पॆरियाऴ्वार् तिरुमॊऴि
 
 Attired in silken cloth, like fine petal of 'kalpaka In his waist and a plaited sash as girdle that holds, Like lizard, and a scimitar tucked in, he comes, At noon, in the midst of the horde of cowherds, Beneath the peacock parasols, bedecked with Jasmine And Vengai flowers; 0! cowgirls, let you not Stand in his way, lest you lose your bangles, As you lose yourselves in his comelyness!
 
-சுரிகையும் தெறிவில்லும் செண்டு கோலும்
-மேலாடையும் தோழன் மார் கொண்டோட ஒரு கையால் ஒருவன் தன் தோளை ஊன்றி
-ஆநிரையினம் மீளக் குறித்த சங்கம்
+सुरिगैयुम् तॆऱिविल्लुम् सॆण्डु कोलुम्
+मेलाडैयुम् तोऴऩ् मार् कॊण्डोड ऒरु कैयाल् ऒरुवऩ् तऩ् तोळै ऊऩ्ऱि
+आनिरैयिऩम् मीळक् कुऱित्त सङ्गम्
 
 [[P255]]
 
 [3:4:2] [255]
 
-வருகையில் வாடிய பிள்ளை கண்ணன்
-மஞ்சளும் மேனியும் வடிவும் கண்டாள்
-அருகே நின்றாள் என் பெண் நோக்கிக் கண்டாள்
+वरुगैयिल् वाडिय पिळ्ळै कण्णऩ्
+मञ्जळुम् मेऩियुम् वडिवुम् कण्डाळ्
+अरुगे निऩ्ऱाळ् ऎऩ् पॆण् नोक्किक् कण्डाळ्
 
 [3:4:3] [256]
-அது கண்டு இவ்வூர் ஒன்று புணர்க்கின்றதே!
+अदु कण्डु इव्वूर् ऒऩ्ऱु पुणर्क्किऩ्ऱदे!
 
 Surigaiyum terivillum sendu kólum
 Méládaiyum tózhanmár kondóda,
@@ -613,20 +613,20 @@ acharva.org
 
 While returning, the comitium of tired "Krishna" took care Of his scimitar, sling, whip and upper-garment; and he Placing one hand on a fellow's shoulder and in the other Hold the conch, for calling the cows; as he comes, Hearing him, my daughter, looked at his splendid form, And lustrous complexion smeared with turmeric, And looked again; seeing this, the people of this village Speak of the harmony that is not there between them!
 
-குன்று எடுத்து ஆநிரை காத்த பிரான்
-கோவலனாய்க் குழலூதி ஊதிக்
-கன்றுகள் மேய்த்துத் தன் தோழரோடு
+कुऩ्ऱु ऎडुत्तु आनिरै कात्त पिराऩ्
+कोवलऩाय्क् कुऴलूदि ऊदिक्
+कऩ्ऱुगळ् मेय्त्तुत् तऩ् तोऴरोडु
 
-கலந்து உடன் வருவானைத் தெருவில் கண்டு
-என்றும் இவனை ஒப்பாரை, நங்காய்!
-கண்டறியேன் ஏடி! வந்து காணாய்
+कलन्दु उडऩ् वरुवाऩैत् तॆरुविल् कण्डु
+ऎऩ्ऱुम् इवऩै ऒप्पारै, नङ्गाय्!
+कण्डऱियेऩ् एडि! वन्दु काणाय्
 185
 
 [3:4:3] [256]
 
-ஒன்றும் நில்லாவளை கழன்று
+ऒऩ्ऱुम् निल्लावळै कऴऩ्ऱु
 
-துகிலேந்திளமுலையும் என் வசமல்லவே!
+तुगिलेन्दिळमुलैयुम् ऎऩ् वसमल्लवे!
 [3:4:4] [257]
 
 Kunru yeduttu ánirai káṭṭa pirán
@@ -659,16 +659,16 @@ acharya or
 
 186
 
-சுற்றி நின்று ஆயர் தழைகளிடச்
+सुऱ्ऱि निऩ्ऱु आयर् तऴैगळिडच्
 
-சுருள் பங்கி நேத்திரத்தால் அணிந்து
+सुरुळ् पङ्गि नेत्तिरत्ताल् अणिन्दु
 
-பற்றி நின்று ஆயர் கடைத் தலையே
-பெரியாழ்வார் திருமொழி
+पऱ्ऱि निऩ्ऱु आयर् कडैत् तलैये
+पॆरियाऴ्वार् तिरुमॊऴि
 
-பாடவும் ஆடக் கண்டேன் அன்றிப் பின் மற்று ஒருவர்க்கு என்னைப் பேச லொட்டேன் மாலிருஞ் சோலை என் மாயற்கல்லால் கொற்றவனுக்கு இவளா மென் றெண்ணிக்
+पाडवुम् आडक् कण्डेऩ् अऩ्ऱिप् पिऩ् मऱ्ऱु ऒरुवर्क्कु ऎऩ्ऩैप् पेस लॊट्टेऩ् मालिरुञ् जोलै ऎऩ् मायऱ्कल्लाल् कॊऱ्ऱवऩुक्कु इवळा मॆऩ् ऱॆण्णिक्
 
-கொடுமின்கள் கொடீராகில் கோழம்பமே!
+कॊडुमिऩ्गळ् कॊडीरागिल् कोऴम्बमे!
 
 Surri ninru áyar tazheigalida
 
@@ -691,22 +691,22 @@ Kodumingal; kodeerágil kózhambamé!
 The mysterious Lord of ‘Mal-irum-solai', who comes Leading the procession lovely, surround, by
 Cowherds singing, dancing, sporting beneath the umbrelia, Of peacock's plumes and looks splendid in curly locks; 0! she belongs to him and him alone, and so,
 Make her his spouse, lest there be confusion Confounded with agony and weariness!
-சிந்தூரம் இலங்கத் தன் திரு நெற்றி மேல் திருத்திய கோறம்பும் திருக்குழலும்
-அந்தரம் முழவத் தண் தழைக் காவின் கீழ்
-வரும் ஆயரோடு உடன் வளை கோல் வீச அந்தம் ஒன்று இல்லாத ஆயப் பிள்ளை
-அறிந்து அறிந்து இவ்வீதி போது மாகில்
-பந்து கொண்டான் என்று வளைத்துப்
-பவளவாய் முறுவலும் காண்போம் தோழி!
+सिन्दूरम् इलङ्गत् तऩ् तिरु नॆऱ्ऱि मेल् तिरुत्तिय कोऱम्बुम् तिरुक्कुऴलुम्
+अन्तरम् मुऴवत् तण् तऴैक् काविऩ् कीऴ्
+वरुम् आयरोडु उडऩ् वळै कोल् वीस अन्दम् ऒऩ्ऱु इल्लाद आयप् पिळ्ळै
+अऱिन्दु अऱिन्दु इव्वीदि पोदु मागिल्
+पन्दु कॊण्डाऩ् ऎऩ्ऱु वळैत्तुप्
+पवळवाय् मुऱुवलुम् काण्बोम् तोऴि!
 [3:4:5] [258]
 
 [3:4:6][259]
 
-சுற்றி நின்று ஆயர் தழைகளிடச்
-சுருள் பங்கி நேத்திரத்தால் அணிந்து
-பற்றி நின்று ஆயர் கடைத் தலையே
-பாடவும் ஆடக் கண்டேன் அன்றிப் பின் மற்று ஒருவர்க்கு என்னைப் பேச லொட்டேன்
-மாலிருஞ் சோலை என் மாயற்கல்லால் கொற்றவனுக்கு இவளா மென் றெண்ணிக்
-கொடுமின்கள் கொடீராகில் கோழம்பமே!
+सुऱ्ऱि निऩ्ऱु आयर् तऴैगळिडच्
+चुरुळ् पङ्गि नेत्तिरत्ताल् अणिन्दु
+पऱ्ऱि निऩ्ऱु आयर् कडैत् तलैये
+पाडवुम् आडक् कण्डेऩ् अऩ्ऱिप् पिऩ् मऱ्ऱु ऒरुवर्क्कु ऎऩ्ऩैप् पेस लॊट्टेऩ्
+मालिरुञ् जोलै ऎऩ् मायऱ्कल्लाल् कॊऱ्ऱवऩुक्कु इवळा मॆऩ् ऱॆण्णिक्
+कॊडुमिऩ्गळ् कॊडीरागिल् कोऴम्बमे!
 
 "I shan't be bride to any except Krishna" -I saw him,
 [3:4:5]
@@ -740,18 +740,18 @@ In the forehead, bright 'sindoor', a spear - like jewel,
 
 And with curly locks; as the whole firmament reverberate, With grandeur resonance of drums, he comes, along with Cowherd boys twiddling their curved grazing staff; Knowing pulse of my nature, as well his greatness, The blemishless cowherd, Krishna, endlessly fascinate! As he comes this street, O! dame thwarting his movement, Hold him up, on the pretext, of having snatched our ball, Just to glance his lovely lips coral, and smile divine! [3:4:6] [259]
 
-சாலப் பல் நிரைப் பின்னே தழைக் காவின் கீழ்த்
+सालप् पल् निरैप् पिऩ्ऩे तऴैक् काविऩ् कीऴ्त्
 
-தன் திருமேனி நின்று ஒளி திகழ
+तऩ् तिरुमेऩि निऩ्ऱु ऒळि तिगऴ
 
-நீல நல் நறுங்குஞ்சி நேத்திரத்தால் அணிந்து
-பல்லாயர் குழாம் நடுவே
+नील नल् नऱुङ्गुञ्जि नेत्तिरत्ताल् अणिन्दु
+पल्लायर् कुऴाम् नडुवे
 
-கோலச் செந்தாமரைக் கண் மிளிரக்
+कोलच् चॆन्दामरैक् कण् मिळिरक्
 
-குழ லூதி இசை பாடிக் குனித்து ஆயரோடு
-ஆலித்து வருகின்ற ஆயப் பிள்ளை
-அழகு கண்டு என் மகள் அயர்க்கின்றதே!
+कुऴ लूदि इसै पाडिक् कुऩित्तु आयरोडु
+आलित्तु वरुगिऩ्ऱ आयप् पिळ्ळै
+अऴगु कण्डु ऎऩ् मगळ् अयर्क्किऩ्ऱदे!
 
 Sala pal nirai pinné tazhai kávin keezh
 
@@ -773,19 +773,19 @@ azhagu kandu yen magal ayark-kinradé!
 [[P260]]
 
 188
-பெரியாழ்வார் திருமொழி
+पॆरियाऴ्वार् तिरुमॊऴि
 
 Behind varieties of cows, under fine bower, With lustrous body, and bluey, goodly, Fragrant tuft decked with peacock feathers; With sublime sparkling eyes, like red lotus, Reciting flute, singing, dancing and rejoicing merrily In the midst of large gathering of cowherd flocks Comes, Krishna, the son of Ayar, whose bewitching
 Beauty, mesmerizes my daughter, who falls in trance! [3:4:7] [260]
 
-சிந்தூரப் பொடி கொண்டு சென்னியப்பித்
-திரு நாமம் இட்டு அங்கு ஓர் இலையந்தன்னால்
-அந்தரமின்றி தன்னெறி பங்கியை
-அழகிய நேத்திரத்தா லணிந்து
-இந்திரன் போல் வருமாயப் பிள்ளை
-எதிர் நின்று அங்கினவளை இழவேல் என்னை
-சந்தியில் நின்று கண்டீர் நங்கை தன்
-துகிலொடு சரிவனை கழல்கின்றதே!
+सिन्दूरप् पॊडि कॊण्डु सॆऩ्ऩियप्पित्
+तिरु नामम् इट्टु अङ्गु ओर् इलैयन्दऩ्ऩाल्
+अन्तरमिऩ्ऱि तऩ्ऩॆऱि पङ्गियै
+अऴगिय नेत्तिरत्ता लणिन्दु
+इन्दिरऩ् पोल् वरुमायप् पिळ्ळै
+ऎदिर् निऩ्ऱु अङ्गिऩवळै इऴवेल् ऎऩ्ऩै
+सन्दियिल् निऩ्ऱु कण्डीर् नङ्गै तऩ्
+तुगिलॊडु सरिवऩै कऴल्गिऩ्ऱदे!
 
 Sindúra podi kondu senniyappi
 
@@ -816,18 +816,18 @@ She stood at cross roads, enamoured of him, and along With her garment, caused, 
 
 सीमन्त:
 
-வலங் காதின் மேல் தோன்றிப் பூ அணிந்து
+वलङ् गादिऩ् मेल् तोऩ्ऱिप् पू अणिन्दु
 
-மல்லிகை வன மாலை மௌவல் மாலை சிலிங்காரத்தால் குழல் தாழ விட்டுத்
+मल्लिगै वऩ मालै मौवल् मालै सिलिङ्गारत्ताल् कुऴल् ताऴ विट्टुत्
 
-தீங்குழல் வாய் மடுத்து ஊதி ஊதி அலங்காரத்தால் வரும் ஆயப் பிள்ளை
+तीङ्गुऴल् वाय् मडुत्तु ऊदि ऊदि अलङ्गारत्ताल् वरुम् आयप् पिळ्ळै
 189
 
-அழகு கண்டு என் மகள் ஆசைப்பட்டு
+अऴगु कण्डु ऎऩ् मगळ् आसैप्पट्टु
 
-விலங்கி நில்லாது எதிர் நின்று கண்டீர்
+विलङ्गि निल्लादु ऎदिर् निऩ्ऱु कण्डीर्
 
-வெள்வளை கழன்று மெய் மெலிகின்றதே!
+वॆळ्वळै कऴऩ्ऱु मॆय् मॆलिगिऩ्ऱदे!
 [3:4:9] [262]
 
 Valan-kádin mél "tónri pú' anindu
@@ -845,12 +845,12 @@ Vel valai kazhanru mei meliginradé!
 
 Adom'd with red 'karthigai" flower on the right ear Wearing (on chest) the garlands of jasmines - wild and Fragrant - cascading curly locks to tumble on shoulders, Placing delightful flute on lips coral and playing Sonorous music repeatedly, he comes majestically! Seeing this, my daughter, strongly desired, stood, In front of him instead stay aside, caused her bangles-white, To slip smoothly while her form and grace got emaciated!
 
-விண்ணின் மீது அமரர்கள் விரும்பித் தொழ
-மிறைத்து ஆயர் பாடியில் வீதியூடே கண்ணன் காலிப் பின்னே எழுந்தருளக் கண்டு
-இளவாய்க் கன்னிமார் காமுற்ற
-வண்ணம் வண்டமர் பொழில் புதுவையர் கோன்
-விட்டு சித்தன் சொன்ன மாலை பத்தும் பண்ணின்பம்வரப் பாடும் பத்தர் உள்ளார்
-பரமான வைகுந்தம் நண்ணுவரே!
+विण्णिऩ् मीदु अमरर्गळ् विरुम्बित् तॊऴ
+मिऱैत्तु आयर् पाडियिल् वीदियूडे कण्णऩ् कालिप् पिऩ्ऩे ऎऴुन्दरुळक् कण्डु
+इळवाय्क् कऩ्ऩिमार् कामुऱ्ऱ
+वण्णम् वण्डमर् पॊऴिल् पुदुवैयर् कोऩ्
+विट्टु चित्तऩ् सॊऩ्ऩ मालै पत्तुम् पण्णिऩ्बंवरप् पाडुम् पत्तर् उळ्ळार्
+परमाऩ वैगुन्दम् नण्णुवरे!
 
 [[P262]]
 
@@ -871,7 +871,7 @@ Vannam vandamar pozhil puduvaiyarkón
 vittu chittan sonna málai pattum Panninbam vara padum pattar ullar
 
 paramána vaikundam nannuvaré !
-பெரியாழ்வார் திருமொழி
+पॆरियाऴ्वार् तिरुमॊऴि
 
 [[P263]]
 
@@ -879,23 +879,23 @@ Though celestials in heaven, in obeisance full, waiting in order, Subdued in sil
 [3:4:10] [263]
 茶
 
-மூன்றாம் பத்து - ஐந்தாம் திருமொழி
+मूऩ्ऱाम् पत्तु - ऐन्दाम् तिरुमॊऴि
 
 CANTO - III - FIFTH DECAD
 
-கோவர்தன குடைபிடித்தது
+कोवर्दऩ कुडैबिडित्तदु
 
 Held Govardana As Umbrella
 
-அட்டுக்குவி சோற்றுப் பருப்பதமும்
+अट्टुक्कुवि सोऱ्ऱुप् परुप्पदमुम्
 
-தயிர் வாவியும் நெய்யளறும் அடங்க
+तयिर् वावियुम् नॆय्यळऱुम् अडङ्ग
 
-பொட்டத் துற்றி மாரிப் பகை புணர்த்த
+पॊट्टत् तुऱ्ऱि मारिप् पगै पुणर्त्त
 
-பொருமாகடல் வண்ணன் பொறுத்த மலை வட்டத் தடங்கண் மட மான் கன்றினை
-வலை வாய்ப் பற்றிக் கொண்டு குற மகளிர் கொட்டைத் தலைப்பால் கொடுத்து வளர்க்கும்
-கோவர்த்தன மேன்னும் கொற்றக் குடையே!
+पॊरुमागडल् वण्णऩ् पॊऱुत्त मलै वट्टत् तडङ्गण् मड माऩ् कऩ्ऱिऩै
+वलै वाय्प् पऱ्ऱिक् कॊण्डु कुऱ मगळिर् कॊट्टैत् तलैप्पाल् कॊडुत्तु वळर्क्कुम्
+कोवर्त्तऩ मेऩ्ऩुम् कॊऱ्ऱक् कुडैये!
 
 Attu kuvi sórru paruppadamum
 
@@ -913,21 +913,21 @@ Govardhana mennum korra kudaiyé !
 
 [[P264]]
 
-Swallowing heaps of cooked rice, flood of curd, And swamp of ghee, completely, and created enmity; For causing torrential rains come down like deluge; and He in hue like large heaving sea, held the hill - where The fawns with circular large eyes, despite loving mother, Due to stupidity, caught unawave in nets by nomadic girls, And they, with pericarp of lotus flower, feed them milk Such place called Govardhana, the hill, a mighty umbrella! [3:5:1] [264] வழு ஒன்றும் இல்லாச் செய்கை வானவர் கோன்
-வலிப்பட்டு முனிந்து விடுக்கப்பட்ட
-மழை வந்து எழு நாள் பெய்து மாத்தடுப்ப
-மது சூதன் எடுத்து மறித்த மலை
+Swallowing heaps of cooked rice, flood of curd, And swamp of ghee, completely, and created enmity; For causing torrential rains come down like deluge; and He in hue like large heaving sea, held the hill - where The fawns with circular large eyes, despite loving mother, Due to stupidity, caught unawave in nets by nomadic girls, And they, with pericarp of lotus flower, feed them milk Such place called Govardhana, the hill, a mighty umbrella! [3:5:1] [264] वऴु ऒऩ्ऱुम् इल्लाच् चॆय्गै वाऩवर् कोऩ्
+वलिप्पट्टु मुऩिन्दु विडुक्कप्पट्ट
+मऴै वन्दु ऎऴु नाळ् पॆय्दु मात्तडुप्प
+मदु सूदऩ् ऎडुत्तु मऱित्त मलै
 
 192
 
-இழவு தெரியாத தோர் ஈற்றுப் பிடி
+इऴवु तॆरियाद तोर् ईऱ्ऱुप् पिडि
 
-இளஞ்சீயம் தொடர்ந்து முடுகுதலும்
-பெரியாழ்வார் திருமொழி
+इळञ्जीयम् तॊडर्न्दु मुडुगुदलुम्
+पॆरियाऴ्वार् तिरुमॊऴि
 
-குழவி இடைக்கால் இட்டு எதிர்ந்து பொரும்
+कुऴवि इडैक्काल् इट्टु ऎदिर्न्दु पॊरुम्
 
-கோவர்த்தன மென்னும் கொற்றக் குடையே!
+कोवर्त्तऩ मॆऩ्ऩुम् कॊऱ्ऱक् कुडैये!
 [3:5:2] [265]
 
 Vazhu onrum yilla saigai vánavarkón
@@ -946,14 +946,14 @@ Govardhana menum korra kudaiyé !
 
 Albeit, blemishless in actions, Indra the.king of heaven Arrogantly angered, commanded the clouds to pour down Torrential rains continuously for days seven long - which Halted, movement of cows and gopas - our Lord, Madhusudana lifted the mount, held it to restrain storm! while Enduring pains of parturition, when a lion cub hasten to strike from Behind, Oh! the mother tusker securing calf between legs, fought! Such place called Govaradhana, the hill, a mighty umbrella!
 
-அம்மைத் தடங்கண் மட வாய்ச்சியரும்
-ஆனாயரும் ஆநிரையும் அலறி
-எம்மைச் சரண் என்று கொள் என்று இரப்ப
-இலங்காழிக்கை எந்தை எடுத்த மலை!
-தம்மைச் சரண் என்ற தம் பாவையரைப்
-புன மேய்கின்ற மானினம் காண்மினென்று
-கொம்மைப் புயக் குன்றச் சிலை குனிக்கும்
-கோவர்த்தன மென்னும் கொற்றக்குடையே!
+अम्मैत् तडङ्गण् मड वाय्च्चियरुम्
+आऩायरुम् आनिरैयुम् अलऱि
+ऎम्मैच् चरण् ऎऩ्ऱु कॊळ् ऎऩ्ऱु इरप्प
+इलङ्गाऴिक्कै ऎन्दै ऎडुत्त मलै!
+तम्मैच् चरण् ऎऩ्ऱ तम् पावैयरैप्
+पुऩ मेय्गिऩ्ऱ माऩिऩम् काण्मिऩॆऩ्ऱु
+कॊम्मैप् पुयक् कुऩ्ऱच् चिलै कुऩिक्कुम्
+कोवर्त्तऩ मॆऩ्ऩुम् कॊऱ्ऱक्कुडैये!
 Ammai tadankan madaváicchiyarum
 ánáyarum ániraiyum alari
 [3:5:2] [265]
@@ -978,14 +978,14 @@ The beauteous cowgirls with collyrium sheen large eyes, Gopas and the cows, all 
 
 Such place called Govardhana - the hill, a mighty umbrella!
 
-கடு வாய்ச்சின வெங்கண் களிற்றினுக்கு
-கவளம் எடுத்துக் கொடுப்பான் அவன் போல்
-அடி வாயுறக்கையிட்டு எழப் பறித்திட்டு
-அமரர் பெருமான் கொண்டு நின்ற மலை
-கடல் வாய்ச் சென்று மேகம் கவிழ்ந்து இறங்கிக்
-கதுவாய்ப் பட நீர்முகந்து ஏறி எங்கும்
-குடவாய் படநின்று மழை பொழியும்
-கோவர்த்தன மென்னும் கொற்றக் குடையே!
+कडु वाय्च्चिऩ वॆङ्गण् कळिऱ्ऱिऩुक्कु
+कवळम् ऎडुत्तुक् कॊडुप्पाऩ् अवऩ् पोल्
+अडि वायुऱक्कैयिट्टु ऎऴप् पऱित्तिट्टु
+अमरर् पॆरुमाऩ् कॊण्डु निऩ्ऱ मलै
+कडल् वाय्च् चॆऩ्ऱु मेगम् कविऴ्न्दु इऱङ्गिक्
+कदुवाय्प् पड नीर्मुगन्दु एऱि ऎङ्गुम्
+कुडवाय् पडनिऩ्ऱु मऴै पॊऴियुम्
+कोवर्त्तऩ मॆऩ्ऩुम् कॊऱ्ऱक् कुडैये!
 
 Kadu vaicina venkan kalirrinukku
 
@@ -1007,18 +1007,18 @@ Like 'mahout' who cares lovingly, take rice balls In hand and give them to pachy
 Deftly pushed the hand, as lever, beneath the mount, uproot it,
 
 194
-பெரியாழ்வார் திருமொழி
+पॆरियाऴ्वार् तिरुमॊऴि
 
 And held the hill aloft! The clouds that go unto sea, dip to Swallow the water till abyssal is seen, and rise up in the sky Track welkin free, pour rains everywhere as from large pots! Such place called Govardhana the hill - a mighty umbrella!
 
-வானத்தில் உள்ளீர்! வலியில் உள்ளீரேல்
-அறையோ வந்து வாங்குமின் என்பவன் போல் ஏனத்து உருவாகிய ஈசன் எந்தை
-இடவன் எழ வாங்கி எடுத்த மலை
-கானக் களியானைத் தன் கொம்பிழந்து
-கதுவாய் மதம் சோரத் தன் கை எடுத்துக்
+वाऩत्तिल् उळ्ळीर्! वलियिल् उळ्ळीरेल्
+अऱैयो वन्दु वाङ्गुमिऩ् ऎऩ्बवऩ् पोल् एऩत्तु उरुवागिय ईसऩ् ऎन्दै
+इडवऩ् ऎऴ वाङ्गि ऎडुत्त मलै
+काऩक् कळियाऩैत् तऩ् कॊम्बिऴन्दु
+कदुवाय् मदम् सोरत् तऩ् कै ऎडुत्तुक्
 
-கோவர்த்தன மென்னும் கொற்றக் குடையே!
-கூனல் பிறை வேண்டி அண்ணாந்து நிற்கும்
+कोवर्त्तऩ मॆऩ्ऩुम् कॊऱ्ऱक् कुडैये!
+कूऩल् पिऱै वेण्डि अण्णान्दु निऱ्कुम्
 
 Vanattil ulleer! valiyil ulleerél
 araiyo vanḍu vángumin yenbavan pól
@@ -1035,29 +1035,29 @@ mennum
 Govardhana mennum korra kudaiye!
 0! empyreal habitue ! if you arc strong enow, "come hither, "Take this hill from my hand", thus telling beat the drum; Ere long, manifest as "Boar; our lord, who now lifted, This hill like a lump of earth! the intoxicated elephant, Lost its tusk in the forest, and seeing the crescent moon Desired to obtain it as its tusk; perchance due to, Glanderous affliction; lift its trunk to sky and pray!
 Such place, called Govardhana, the hill a mighty umbrella!
-செப்பாடுடைய திருமால் அவன் தன்
-செந்தாமரைக் கைவிரலைந்தினையும்
-கப்பாக மடுத்து மணி நெடுந்தோள்
-காம்பாகக் கொடுத்துக் கவித்த மலை
+सॆप्पाडुडैय तिरुमाल् अवऩ् तऩ्
+सॆन्दामरैक् कैविरलैन्दिऩैयुम्
+कप्भाग मडुत्तु मणि नॆडुन्दोळ्
+काम्बागक् कॊडुत्तुक् कवित्त मलै
 
 [[P268]]
 
 [3:5:5] [268]
 
-வ்ருஷ்டிவ்யாகுல-கோகுலாவனரஸாதுத்த்ருத்ய கோவர்தனம் பிப்ரத்வல்லவ-வல்லாபாபிரதிகாநந்தாச்சிரம் சும்பித : 1
+व्रुष्टिव्यागुल-कोगुलावऩरसादुत्त्रुत्य कोवर्दऩम् पिप्रत्वल्लव-वल्लाबाबिरदिगानन्दाच्चिरम् सुम्बिद : 1
 
-தர்பேணைவ ததர்பிதாதர - தடீஸிந்தூர - முத்ராங்கிதோ பாஹுர்கோபதனோஸ்தநோது பவதாம்ரேயாம்ஸி கம்ஸத்விஷ : ॥
+तर्बेणैव तदर्बिदादर - तडीसिन्दूर - मुत्राङ्गिदो पाहुर्गोबदऩोस्तनोदु पवदाम्रेयांसि कंसत्विष : ॥
 
 May the raised hand of that Gopa boy, the slayer of Kamsa, supporting the Govardhana in order to protect the Gokula from their plight on account of rain and impressed with the red strain of their lips on being kissed by the myri- ads of cowherdesses with great rejoice, remaining aloft as if with pride confer on you propserity.
 
-செப்பாடுடைய திருமால் அவன் தன்
-செந்தாமரைக் கைவிரலைந்தினையும்
-கப்பாக மடுத்து மணி நெடுந்தோள்
-காம்பாகக் கொடுத்துக் கவித்த மலை
-எப்பாடும் பரந்து இழிதெள்ளருவி
-இலங்கு மணிமுத்து வடம் பிறழக்
-குப்பாயம் என நின்று காட்சி தரும்
-கோவர்த்தன மென்னும் கொற்றக் குடையே!
+सॆप्पाडुडैय तिरुमाल् अवऩ् तऩ्
+सॆन्दामरैक् कैविरलैन्दिऩैयुम्
+कप्भाग मडुत्तु मणि नॆडुन्दोळ्
+काम्बागक् कॊडुत्तुक् कवित्त मलै
+ऎप्पाडुम् परन्दु इऴिदॆळ्ळरुवि
+इलङ्गु मणिमुत्तु वडम् पिऱऴक्
+कुप्पायम् ऎऩ निऩ्ऱु काट्चि तरुम्
+कोवर्त्तऩ मॆऩ्ऩुम् कॊऱ्ऱक् कुडैये!
 - Javadeva's Gita Govindam -Tr. Dr. N. Gangadaran
 
 Benevolently candid Lord Tirumal with hand like red lotus And fingers five bloom as flowers, umbel- the cowparsley
@@ -1073,13 +1073,13 @@ Picture Courtesy : BBT - ISKCON
 
 195
 
-எப்பாடும் பரந்து இழிதெள்ளருவி
+ऎप्पाडुम् परन्दु इऴिदॆळ्ळरुवि
 
-இலங்கு மணிமுத்து வடம் பிறழக்
+इलङ्गु मणिमुत्तु वडम् पिऱऴक्
 
-குப்பாயம் என நின்று காட்சி தரும்
+कुप्पायम् ऎऩ निऩ्ऱु काट्चि तरुम्
 
-கோவர்த்தன மென்னும் கொற்றக் குடையே!
+कोवर्त्तऩ मॆऩ्ऩुम् कॊऱ्ऱक् कुडैये!
 [3:5:6] [269]
 
 Seppádudaiya țirumál avantan
@@ -1103,13 +1103,13 @@ And fingers five bloom as flowers, umbel- the cowparsley— And beauteous as pro
 The streams spread everywhere, as glittering ornament And flow like strings of pearls, shine lustrously Serve as amulet and armour that protect well-
 Such place called, Govardhana - the hill - a mighty umbrella !
 
-படங்கள் பலவும் உடைப் பாம்பரையன்
-படர் பூமியைத் தாங்கிக் கிடப்பவன் போல்
-தடங்கை விரல் ஐந்து மலர வைத்துத்
-தாமோதரன் தாங்கு தடவரைத்தான்
-அடங்கச் சென்று இலங்கையை ஈடழித்த
-அனுமன் புகழ் பாடித் தம் குட்டன்களைக் குடங்கைக் கொண்டு மந்திகள் கண் வளர்த்தும்
-கோவர்த்தன மென்னும் கொற்றக் குடையே!
+पडङ्गळ् पलवुम् उडैप् पाम्बरैयऩ्
+पडर् पूमियैत् ताङ्गिक् किडप्पवऩ् पोल्
+तडङ्गै विरल् ऐन्दु मलर वैत्तुत्
+तामोदरऩ् ताङ्गु तडवरैत्ताऩ्
+अडङ्गच् चॆऩ्ऱु इलङ्गैयै ईडऴित्त
+अऩुमऩ् पुगऴ् पाडित् तम् कुट्टऩ्गळैक् कुडङ्गैक् कॊण्डु मन्दिगळ् कण् वळर्त्तुम्
+कोवर्त्तऩ मॆऩ्ऩुम् कॊऱ्ऱक् कुडैये!
 
 Padangal palavum udai pámbaraiyan
 padar bhúmiyai tangi kidappavan pól Tadankai viral iendum malara veittu
@@ -1132,7 +1132,7 @@ Anuman pugazh pádi tam kuttangalai
 Kudangai kondu mandigal kan valarttum
 
 Govardhanamennum korrak kudaiye!
-பெரியாழ்வார் திருமொழி
+पॆरियाऴ्वार् तिरुमॊऴि
 
 [[P270]]
 
@@ -1148,17 +1148,17 @@ Singing glories of Hanuman, who crossed the sea
 
 To reach affluent Lanka and ruined its fortune full complete Such place called Govardhana - the hill- a mighty umbrella!
 
-சலமாமுகில் பல்கணப் போர்களத்துச்
-சரமாரி பொழிந்து எங்கும் பூசலிட்டு
-நலிவான் உறக் கேடகம் கோப்பவன் போல்
+सलमामुगिल् पल्गणप् पोर्गळत्तुच्
+चरमारि पॊऴिन्दु ऎङ्गुम् पूसलिट्टु
+नलिवाऩ् उऱक् केडगम् कोप्पवऩ् पोल्
 
-நாராயணன் முன் முகம் காத்த மலை
-இலை வேய் குரம்பைத் தவ மா முனிவர்
-இருந்தார் நடுவே சென்று அணார் சொறியக்
+नारायणऩ् मुऩ् मुगम् कात्त मलै
+इलै वेय् कुरम्बैत् तव मा मुऩिवर्
+इरुन्दार् नडुवे सॆऩ्ऱु अणार् सॊऱियक्
 [3:5:7] [270]
 
-கொலை வாய்ச்சின வேங்கைகள் நின்று உறங்கும்
-கோவர்த்தன மென்னும் கொற்றக் குடையே!
+कॊलै वाय्च्चिऩ वेङ्गैगळ् निऩ्ऱु उऱङ्गुम्
+कोवर्त्तऩ मॆऩ्ऩुम् कॊऱ्ऱक् कुडैये!
 [3:5:8] [271]
 
 Jala mámuhil palgana pór kalattu
@@ -1177,21 +1177,21 @@ Thunder everywhere, pour down massive hail storm And as a shield, Narayana, held
 
 Where live the eminent sages in hovels covered by leaves; Fiercely raging killer tigers, calmly enter amid group of rishis Get their necks fondly caressed by them, stand quietly! Such place called Govardhana, the hill, a mighty umbrella!
 
-வன் பேய் முலை யுண்ட தோர் வாயுடையன்
+वऩ् पेय् मुलै युण्ड तोर् वायुडैयऩ्
 
-வன் தூண் என நின்றதோர் வன் பரத்தை
-தன் பேரிட்டுக் கொண்டுதரணி தன்னில்
+वऩ् तूण् ऎऩ निऩ्ऱदोर् वऩ् परत्तै
+तऩ् पेरिट्टुक् कॊण्डुदरणि तऩ्ऩिल्
 
-தாமோதரன் தாங்கு தடவரை தான்
+तामोदरऩ् ताङ्गु तडवरै ताऩ्
 
-முன்பே வழி காட்ட முசுக் கணங்கள்
+मुऩ्बे वऴि काट्ट मुसुक् कणङ्गळ्
 197
 
 [3:5:8] [271]
 
-முதுகிற் பெய்து தம்முடைக் குட்டன்களைக்
-கொம்பு ஏற்றியிருந்து குதி பயிற்றும்
-கோவர்த்தன மென்னும் கொற்றக் குடையே!
+मुदुगिऱ् पॆय्दु तम्मुडैक् कुट्टऩ्गळैक्
+कॊम्बु एऱ्ऱियिरुन्दु कुदि पयिऱ्ऱुम्
+कोवर्त्तऩ मॆऩ्ऩुम् कॊऱ्ऱक् कुडैये!
 [3:5:9] [272]
 
 Van péy mulai undadór váyudaiyan
@@ -1212,23 +1212,23 @@ Where hordes of 'Musu' the black monkeys with babies Clinging to their back, cli
 
 Their kids, train them to jump and leap from branch to branch Such place called Govardhana, the hill a mighty umbrella!
 
-கொடியேறு செந்தாமரைக் கைவிரல்கள்
+कॊडियेऱु सॆन्दामरैक् कैविरल्गळ्
 
-வடிவு ஏறு திருவுகிர் நொந்தும் இல,
-கோலமும் அழிந்தில வாடிற்றில
+वडिवु एऱु तिरुवुगिर् नॊन्दुम् इल,
+कोलमुम् अऴिन्दिल वाडिऱ्ऱिल
 
-மணிவண்ணன் மலையும் ஓர் சம்பிரதம்
+मणिवण्णऩ् मलैयुम् ओर् सम्बिरदम्
 [3:5:9] [272]
 
 acharva org 198
 
-முடியேறிய மாமுகில் பல்கணங்கள்
+मुडियेऱिय मामुगिल् पल्गणङ्गळ्
 
-முன் நெற்றி நரைத்தன போல எங்கும்
-பெரியாழ்வார் திருமொழி
+मुऩ् नॆऱ्ऱि नरैत्तऩ पोल ऎङ्गुम्
+पॆरियाऴ्वार् तिरुमॊऴि
 
-குடியேறி யிருந்து மழை பொழியும்
-கோவர்த்தன மென்னும் கொற்றக் குடையே!
+कुडियेऱि यिरुन्दु मऴै पॊऴियुम्
+कोवर्त्तऩ मॆऩ्ऩुम् कॊऱ्ऱक् कुडैये!
 [3:5:10] [273]
 
 Kodiyeru sențámarai keiviralgal
@@ -1250,14 +1250,14 @@ Nor elegance faded; shapely nails suffer not pains!
 As the Lord in sapphire hue, appear wondrously mysterious! Whence, gathering black cloud at hill's crest, Spread out, rained abundantly, become grey, Stay at hills visage as cluster of cotton flakes:
 Such a place, called Govardhana the hill, a mighty umbrella!
 
-அரவில் பள்ளி கொண்டு அரவம் துரந்திட்டு
-அரவப் பகை ஊர்தி அவனுடைய
-குரவில் கொடி முல்லைகள் நின்றுறங்கும்
-கோவர்த்தன மென்னும் கொற்றக் குடை மேல்
-திருவில் பொலி மறை வாணர் புத்தூர்
-திகழ் பட்டர்பிரான் சொன்னமாலை பத்தும்
-பரவு மனம் நன்குடைப் பத்தருள்ளார்
-பரமான வைகுந்தம் நண்ணுவரே!
+अरविल् पळ्ळि कॊण्डु अरवम् तुरन्दिट्टु
+अरवप् पगै ऊर्दि अवऩुडैय
+कुरविल् कॊडि मुल्लैगळ् निऩ्ऱुऱङ्गुम्
+कोवर्त्तऩ मॆऩ्ऩुम् कॊऱ्ऱक् कुडै मेल्
+तिरुविल् पॊलि मऱै वाणर् पुत्तूर्
+तिगऴ् पट्टर्बिराऩ् सॊऩ्ऩमालै पत्तुम्
+परवु मऩम् नऩ्गुडैप् पत्तरुळ्ळार्
+परमाऩ वैगुन्दम् नण्णुवरे!
 Aravil palli kondu aravam turandittu
 arava pagai urdi avanudaiya
 Kuravil kodi mullaigal ninrurangum
@@ -1284,23 +1284,23 @@ He who sleeps reclining on Anantha in milky ocean Descended to drive away poison
 acharva.org
 
 200
-பெரியாழ்வார் திருமொழி
+पॆरियाऴ्वार् तिरुमॊऴि
 
-மூன்றாம் பத்து - ஆறாம் திருமொழி
+मूऩ्ऱाम् पत्तु - आऱाम् तिरुमॊऴि
 
 CANTO - III - SIXTH DECAD
 
-குழலூதற் சிறப்பு -The Call of Murali
+कुऴलूदऱ् सिऱप्पु -The Call of Murali
 
-நாவவம் பெரிய தீவினில் வாழும்
+नाववम् पॆरिय तीविऩिल् वाऴुम्
 
-நங்கைமீர்கள் இது ஓர் அற்புதம் கேளீர்
-தூவலம் புரி உடைய திருமால்
-தூய வாயில் குழலோசை வழியே
-கோவலர் சிறுமியர் இளங்கொங்கை
-குதூகலிப்ப உடல் உள் அவிழ்ந்து எங்கும்
-காவலும் கடந்து கயிறு மாலையாகி
-வந்து கவிழ்ந்து நின்றனரே!
+नङ्गैमीर्गळ् इदु ओर् अद्भुतम् केळीर्
+तूवलम् पुरि उडैय तिरुमाल्
+तूय वायिल् कुऴलोसै वऴिये
+कोवलर् सिऱुमियर् इळङ्गॊङ्गै
+कुदूगलिप्प उडल् उळ् अविऴ्न्दु ऎङ्गुम्
+कावलुम् कडन्दु कयिऱु मालैयागि
+वन्दु कविऴ्न्दु निऩ्ऱऩरे!
 
 Navalam periya teevinil vazhum
 nangaimeergal yidu ór arpudam kéleer!
@@ -1317,13 +1317,13 @@ vanḍu kavizhnḍu ninranaré!
 
 0! damsels of 'Jambudweepa' the land sacred, hearken! It was marvellous of wonders and stupendous of phenomena; When 'Krishna' wield the conch pure with spirals aright, And play the tunes placing flute on his mouth lovely, young, Cowgirls with breasts tender, in delight, body loosen'd, Hearts throbbing, escape every vigil, muster on all sides, As strings of garland, stay around blushing, bow their heads.
 
-இடவணரை இடத்தோ ளொடு சாய்த்து இருகை கூடப் புருவம் நெரிந்தேற
-குடவயிறு படவாய்க் கடை கூட
-கோவிந்தன் குழல் கொண்டு ஊதின போது
-மட மயில்களொடு மான் பிணை போலே
-மங்கைமார்கள் மலர்க்கூந்தல் அவிழ
-உடை நெகிழ ஓர் கையால் துகில் பற்றி
-ஒல்கி ஓட அரிக்கணோட நின்றனரே!
+इडवणरै इडत्तो ळॊडु साय्त्तु इरुगै कूडप् पुरुवम् नॆरिन्देऱ
+कुडवयिऱु पडवाय्क् कडै कूड
+गोविन्दऩ् कुऴल् कॊण्डु ऊदिऩ पोदु
+मड मयिल्गळॊडु माऩ् पिणै पोले
+मङ्गैमार्गळ् मलर्क्कून्दल् अविऴ
+उडै नॆगिऴ ओर् कैयाल् तुगिल् पऱ्ऱि
+ऒल्गि ओड अरिक्कणोड निऩ्ऱऩरे!
 
 [3:6:1] [275]
 
@@ -1333,21 +1333,21 @@ R
 The call of Murali
 Courtesy: The Hindu Illustrated Weekly
 
-இடவணரை இடத்தோ ளொடு சாய்த்து
+इडवणरै इडत्तो ळॊडु साय्त्तु
 
-இருகை கூடப் புருவம் நெரிந்தேற
+इरुगै कूडप् पुरुवम् नॆरिन्देऱ
 
-குடவயிறு படவாய்க் கடை கூட
+कुडवयिऱु पडवाय्क् कडै कूड
 
-கோவிந்தன் குழல் கொடு ஊதின போது
+गोविन्दऩ् कुऴल् कॊडु ऊदिऩ पोदु
 
-மட மயில்களொடு மான் பிணை போலே
+मड मयिल्गळॊडु माऩ् पिणै पोले
 
-மங்கைமார்கள் மலர்க்கூந்தல் அவிழ
+मङ्गैमार्गळ् मलर्क्कून्दल् अविऴ
 
-உடை நெகிழ ஓர் கையால் துகில் பற்றி
+उडै नॆगिऴ ओर् कैयाल् तुगिल् पऱ्ऱि
 
-ஒல்கி ஓட அரிக்கணோட நின்றனரே!
+ऒल्गि ओड अरिक्कणोड निऩ्ऱऩरे!
 
 With left chin inclined on shoulder, both hands join together Eyebrows constrict to rise, stomach becomes globular
 
@@ -1378,16 +1378,16 @@ olgi oda arikkan óda ninranare!
 With left chin inclined on shoulder, both hands join together Eyebrows constrict to rise, stomach becomes globular And lips' corner fondle the flute, as Govinda plays The dames-beauties like peacocks and doe, entranced! Fast they sped in high frolic that loosen'd locks flowery, And from heaving bosom smoothly slips saree splendid, While one hand holds it, though languid, with eyes-red, mbued with collyrium of lines black,
 And intent reverent, glance at Him, stand still!
 
-வானிளவரசு வைகுந்தக் குட்டன்
-வாசு தேவன் மதுரை மன்னன் நந்த
-கோனிளவரசு கோவலர் குட்டன்
+वाऩिळवरसु वैगुन्दक् कुट्टऩ्
+वासु तेवऩ् मदुरै मऩ्ऩऩ् नन्द
+कोऩिळवरसु कोवलर् कुट्टऩ्
 
-வானிளம் படியர் வந்து வந்து ஈண்டி
-கோவிந்தன் குழல் கொடு ஊதின போது
+वाऩिळम् पडियर् वन्दु वन्दु ईण्डि
+गोविन्दऩ् कुऴल् कॊडु ऊदिऩ पोदु
 
-மனம் உருகி மலர்க் கண்கள் பனிப்ப
-தேனளவு செறி கூந்தல் அவிழ
-சென்னி வேர்ப்பச் செவி சேர்த்து நின்றனரே!
+मऩम् उरुगि मलर्क् कण्गळ् पऩिप्प
+तेऩळवु सॆऱि कून्दल् अविऴ
+सॆऩ्ऩि वेर्प्पच् चॆवि सेर्त्तु निऩ्ऱऩरे!
 山
 [3:6:2] [276]
 
@@ -1405,20 +1405,20 @@ senri vérppa sevi sérttu ninranaré !
 [[P277]]
 
 202
-பெரியாழ்வார் திருமொழி
+पॆरियाऴ्वार् तिरुमॊऴि
 
 When He, the prince of firmament, laddie of vaikunta, Vasudeva's son, as of Nanda, cherished prince of Mathura, Dear to cowherds; Govinda, in tune mellifluously on flute, Young heavenly dames flock together, throng at Gokul, With tender hearts melting, blooming eyes mist with tears, Dense curly locks with fragrant flowers, get loosen'd Their foreheads perspire, and their ears
 Engrossed in music divine, stood bewildered !
 
-தேனுகன் பிலம்பன் காளியன் என்னும்
-தீப்பப் பூடுகள் அடங்க உழக்கிக்
-கானகம் படி உலாவி உலாவிக்
+तेऩुगऩ् पिलम्बऩ् काळियऩ् ऎऩ्ऩुम्
+तीप्पप् पूडुगळ् अडङ्ग उऴक्किक्
+काऩगम् पडि उलावि उलाविक्
 
-கருஞ் சிறுக்கன் குழலூதின போது
-மேனகை யோடு திலோத்தமை அரம்பை
-உருப்பசியர் அவர் வெள்கி மயங்கி
-வானகம் படியில் வாய் திறப்பின்றி
-ஆடல் பாடல் இவை மாறினர் தாமே!
+करुञ् जिऱुक्कऩ् कुऴलूदिऩ पोदु
+मेऩगै योडु तिलोत्तमै अरम्बै
+उरुप्पसियर् अवर् वॆळ्गि मयङ्गि
+वाऩगम् पडियिल् वाय् तिऱप्पिऩ्ऱि
+आडल् पाडल् इवै माऱिऩर् तामे!
 
 Ténugan pilamban káliyan yennum
 teeppap púdugal adanga uzhakki Kánagam padi ulávi ulávi
@@ -1442,22 +1442,22 @@ Though embarrased, entranced in His melodies divine;
 
 And that stirred their souls, lulled the sense, aswoon! [3:6:4] [278]
 
-முன்நரசிங்கமது வாகி அவுணன்
+मुऩ्नरसिङ्गमदु वागि अवुणऩ्
 
-முக்கியத்தை முடிப்பான், மூவுலகில்
+मुख्यत्तै मुडिप्पाऩ्, मूवुलगिल्
 
-மன்னரஞ்ச மது சூதனன் வாயில்
+मऩ्ऩरञ्ज मदु सूदऩऩ् वायिल्
 
-குழலோசை செவியைப் பற்றி வாங்க
+कुऴलोसै सॆवियैप् पऱ्ऱि वाङ्ग
 
-நன்னரம்புடைய தும்புருவோடு
+नऩ्ऩरम्बुडैय तुम्बुरुवोडु
 203
 
-நாரதனும் தம் வீணை மறந்து
+नारदऩुम् तम् वीणै मऱन्दु
 
-கின்னர மிதுனங்களும் தம் தம்
+किऩ्ऩर मिदुऩङ्गळुम् तम् तम्
 
-கின்னரம் தொடுகிலோம் என்றனரே!
+किऩ्ऩरम् तॊडुगिलोम् ऎऩ्ऱऩरे!
 [3:6:5] [279]
 
 Mun narasingamadu ági avunan
@@ -1477,14 +1477,14 @@ kinnaram todugilóm yenranaré!
 
 In days of yore, incarnate as Nrisimha, the man-lion, Ruined demon Hiranyakasipu, who sub-dued Fearfully, the monarchs of worlds three; Lord Madhusudana, With flute on his lips lovely, recite sublime melodies; 0! its resonance inspired the sages “with ears flapping” "Thumburu" and "Narada" become regardless of their lyres, While “Kinnaras” and “Mithunas”, the celestial musicians, Uttered avowedly, "not to touch their lutes, again.'
 
-செம் பெருந் தடங்கண்ணன் திரள் தோளன்
-தேவகி சிறுவன் தேவர்கள் சிங்கம்
-நம் பரமன் இந்நாள் குழல் ஊதக்
-கேட்டவர்கள் இடர் உற்றன கேளீர்!
-அம்பரம் திரியும் காந்தப்பர் எல்லாம்
-அமுத கீத வலையால் சுருக்குண்டு
-நம் பரம் அன்று என்று நாணி மயங்கி
-நைந்து சோர்ந்து கைம் மறித்து நின்றனரே!
+सॆम् पॆरुन् दडङ्गण्णऩ् तिरळ् तोळऩ्
+तेवगि सिऱुवऩ् तेवर्गळ् सिङ्गम्
+नम् परमऩ् इन्नाळ् कुऴल् ऊदक्
+केट्टवर्गळ् इडर् उऱ्ऱऩ केळीर्!
+अम्बरम् तिरियुम् कान्दप्पर् ऎल्लाम्
+अमुद कीद वलैयाल् सुरुक्कुण्डु
+नम् परम् अऩ्ऱु ऎऩ्ऱु नाणि मयङ्गि
+नैन्दु सोर्न्दु कैम् मऱित्तु निऩ्ऱऩरे!
 
 [[P279]]
 
@@ -1505,7 +1505,7 @@ kéttavargal yidar urrana kéleer! Ambaram tiriyum gandappar yellám.
 amuda geeta valaiyal surukkundu Nam param anru yenru nani mayangi
 
 neindu sórndu kai marittu minranaré !
-பெரியாழ்வார் திருமொழி
+पॆरियाऴ्वार् तिरुमॊऴि
 
 Devaki's son with large ruddy eyes, hefty shoulders, And a lion -of celestials, our Lord,Purusha the Supreme Krishna- play on flute this day, bestow delightful tunes; Those who listen endure with heavenly bliss and
 Wandering Celestials in skies above, Gandarva, hearing, Melodies supernal, trapped in net of nectarous music
@@ -1515,18 +1515,18 @@ Humbled, bereft of senses, blushing bashfully,
 
 Wearily, languished- and- remain with folded hands [3:6:6] [280]
 
-புவியுள் நான் கண்ட தோர் அற்புதம் கேளீர்!
-பூணி மேய்க்கும் இளங்கோவலர் கூட்டத்து
-அவையுள் நாகத் தணையான் குழலூத
-அமர லோகத்தளவும் சென்றிசைப்ப
+पुवियुळ् नाऩ् कण्ड तोर् अद्भुतम् केळीर्!
+पूणि मेय्क्कुम् इळङ्गोवलर् कूट्टत्तु
+अवैयुळ् नागत् तणैयाऩ् कुऴलूद
+अमर लोकत्तळवुम् सॆऩ्ऱिसैप्प
 
-ஆயர்பாடி நிறையப் புகுந்து ஈண்டிச்
-அவியுணா மறந்து வானவர் எல்லாம்
+आयर्बाडि निऱैयप् पुगुन्दु ईण्डिच्
+अवियुणा मऱन्दु वाऩवर् ऎल्लाम्
 
-செவியுணாவின் சுவை கொண்டு மகிழ்ந்து
+सॆवियुणाविऩ् सुवै कॊण्डु मगिऴ्न्दु
 
 Puviyul nán kandadór arpudam kéleer!
-கோவிந்தனைத் தொடர்ந்து என்றும் விடாரே!
+गोविन्दऩैत् तॊडर्न्दु ऎऩ्ऱुम् विडारे!
 
 puni méykkum yilan kovalar kuttattu
 Avaiyul nagattanaiyán kuzhalúda
@@ -1545,18 +1545,18 @@ KN
 
 Hearken, what a wondrous phenomenon I saw on earth; The Lord who recline on Anantha, in form as Krishna, Recite the flute grandear in cowherds' congregation; 0! the melodies resound the heavens entire; As all celestials forget "sacrifieal oblations", Gather at Gokul full, enter and flock together, Hearing harmonious resonance, happily blend In its fusion, followed Govinda ceaselessly!
 
-சிறு விரல்கள் தடவிப் பரிமாறச்
-செங்கண் கோடச் செய்ய வாய் கொப்பளிப்ப
+सिऱु विरल्गळ् तडविप् परिमाऱच्
+चॆङ्गण् कोडच् चॆय्य वाय् कॊप्पळिप्प
 
-குறு வெயர்ப் புருவம் கூடலிப்பக்
+कुऱु वॆयर्प् पुरुवम् कूडलिप्पक्
 
-கோவிந்தன் குழல் கொடு ஊதின போது
+गोविन्दऩ् कुऴल् कॊडु ऊदिऩ पोदु
 
-பறவையின் கணங்கள் கூடு துறந்து
-வந்து சூழ்ந்து படுகாடு கிடப்ப
-கறவையின் கணங்கள் கால் பரப்பிட்டுக்
+पऱवैयिऩ् कणङ्गळ् कूडु तुऱन्दु
+वन्दु सूऴ्न्दु पडुगाडु किडप्प
+कऱवैयिऩ् कणङ्गळ् काल् परप्पिट्टुक्
 
-கவிழ்ந் திறங்கிச் செவியாட்டகில்லாவே!
+कविऴ्न् दिऱङ्गिच् चॆवियाट्टगिल्लावे!
 
 Siru viralgal tadavi parimara
 senkan kóda saiya váy koppalippa
@@ -1580,22 +1580,22 @@ eyes red in shapely curve, bubbly cheeks in rosy face, Eye brows with tiny pearl
 
 [3:6:8] [282]
 
-திரண்டெழு தழை மழை முகில் வண்ணன்
+तिरण्डॆऴु तऴै मऴै मुगिल् वण्णऩ्
 
-செங்கமல மலர் சூழ் வண்டினம் போலே சுருண்டு இருண்ட குழல் தாழ்ந்த முகத்தான்
+सॆङ्गमल मलर् सूऴ् वण्डिऩम् पोले सुरुण्डु इरुण्ड कुऴल् ताऴ्न्द मुगत्ताऩ्
 
-ஊதுகின்ற குழலோசை வழியே மருண்டு மான் கணங்கள் மேய்கை மறந்து
+ऊदुगिऩ्ऱ कुऴलोसै वऴिये मरुण्डु माऩ् कणङ्गळ् मेय्गै मऱन्दु
 
-மேய்ந்த புல்லும் கடைவாய் வழி சோர இரண்டு பாடும் துலுங்காப் புடை பெயரா
+मेय्न्द पुल्लुम् कडैवाय् वऴि सोर इरण्डु पाडुम् तुलुङ्गाप् पुडै पॆयरा
 
-எழுது சித்திரங்கள் போல நின்றனவே!
+ऎऴुदु चित्रङ्गळ् पोल निऩ्ऱऩवे!
 
 Tirandezhu tazhai mazhai muhil vannan,
 
 Senkamala malar súzh vandinam pólé Surundu yirunda kuzhal tázhnda mugattan Udhukinra kuzhalósai vazhiye Marundu mán kanangal meigai marandu
 
 méinda pullum kadai vái vazhi sóra
-பெரியாழ்வார் திருமொழி
+पॆरियाऴ्वार् तिरुमॊऴि
 
 [3:6:9] [283]
 
@@ -1612,14 +1612,14 @@ O! the herds of dcers bewildered, heedless to grazing
 Let slip down the mouth, the herbage that' browsed
 Stood, sans motion, still, as pictures drawn on a wall! [3:6:9] [283]
 
-கருங்கண் தோகை மயில் பீலியணிந்து
-கட்டி நன்குடுத்த பீதகவாடை
-அருங்கல உருவின் ஆயர் பெருமான்
-அவனொருவன் குழல் ஊதின போது
-மரங்கள் நின்று மது தாரைகள் பாயும்
-மலர்கள் வீழும் வளர் கொம்புகள் தாழும்
-இரங்கும் கூம்பும் திருமால் நின்ற நின்ற
-பக்கம் நோக்கி அவை செய்யும் குணமே!
+करुङ्गण् तोगै मयिल् पीलियणिन्दु
+कट्टि नऩ्गुडुत्त पीदगवाडै
+अरुङ्गल उरुविऩ् आयर् पॆरुमाऩ्
+अवऩॊरुवऩ् कुऴल् ऊदिऩ पोदु
+मरङ्गळ् निऩ्ऱु मदु तारैगळ् पायुम्
+मलर्गळ् वीऴुम् वळर् कॊम्बुगळ् ताऴुम्
+इरङ्गुम् कूम्बुम् तिरुमाल् निऩ्ऱ निऩ्ऱ
+पक्कम् नोक्कि अवै सॆय्युम् कुणमे!
 [3:6:10] [284]
 
 Karunkan tógai mayil peeliyaninḍu katti nangudutta peetakavádai
@@ -1644,12 +1644,12 @@ Flowers of excellence; Lo! the sprouts and twigs
 Of trees droop to close together in reverence and face To face, Him, Tirumal as he stays and stays in places!
 [3:6:10] [284]
 
-குழல் இரண்டு சுருண்டு ஏறிய குஞ்சிக்
-கோவிந்தனுடைய கோமள வாயில்
-குழல் முழைஞ்சுகளின் ஊடு குமிழ்த்துக்
-கொழித்து இழிந்த அமுதப் புனல் தன்னைக் குழல் முழவம் விளம்பும் புதுவைக் கோன்
-விட்டு சித்தன் விரித்த தமிழ் வல்லார் சூழலை வென்ற குளிர் வாயினராகிச்
-சாது கோட்டியுள் கொள்ளப் படுவாரே! Kuzhual yirandu surundu yériya kunji
+कुऴल् इरण्डु सुरुण्डु एऱिय कुञ्जिक्
+गोविन्दऩुडैय कोमळ वायिल्
+कुऴल् मुऴैञ्जुगळिऩ् ऊडु कुमिऴ्त्तुक्
+कॊऴित्तु इऴिन्द अमुदप् पुऩल् तऩ्ऩैक् कुऴल् मुऴवम् विळम्बुम् पुदुवैक् कोऩ्
+विट्टु चित्तऩ् विरित्त तमिऴ् वल्लार् सूऴलै वॆऩ्ऱ कुळिर् वायिऩरागिच्
+चादु कोट्टियुळ् कॊळ्ळप् पडुवारे! Kuzhual yirandu surundu yériya kunji
 Govindanudaiya kómala váyil Kuzhul muzheinjugalin údu kumizhttu
 kozhittu yizhinda amuda punal tannai Kuzhal muzhavam vilambum puduvai kón
 Vittuchittan viritta tamizh vallár
@@ -1662,7 +1662,7 @@ sadu kóttiyul kollap - paduvaré!
 T
 
 208
-பெரியாழ்வார் திருமொழி
+पॆरियाऴ्वार् तिरुमॊऴि
 
 While krishna with dark unfastened curly locks, plays The flute, placing on his lips lovely, where from springs, Bubbing, gushes from holes of flute - the ambrosial river, Swirl with plenteous flow Vishnuchitta, king of villiputtúr Capturing melody eloquently speaks of this phenomena In verses ten in Tamizh and those who recite well
 
@@ -1672,20 +1672,20 @@ Besides entering, assembly of pious and learned scholars!
 
 茶
 
-மூன்றாம் பத்து - ஏழாம் திருமொழி
+मूऩ्ऱाम् पत्तु - एऴाम् तिरुमॊऴि
 
 CANTO - ॥I - SEVENTH DECAD
 
-பரவசமாதல்-Allurement
+परवसमादल्-Allurement
 209
 
-ஐயபுழுதி உடம்பு அளைந்து இவள் பேச்சும் அலந்தலையாய்ச் செய்ய நூலின் சிற்றாடை செப்பன் உடுக்கவும் வல்லள் அவள் கையினில் சிறு தூதையோடு இவள் முற்றில் பிரிந்து மிலள் பையரவனைப் பள்ளியானொடு கை வைத்து இவள் வருமே! [3:7:1][286] lyia puzhudi udambu alaindu yival pécchum alandalaiyái Seiya nulin sirrádai seppan udukkavum vallal aval Keiyinil siru tudaiyódu ival murril pirindumilal Peiyaravanai palliyanodu kai veittu yival varumé !
+ऐयबुऴुदि उडम्बु अळैन्दु इवळ् पेच्चुम् अलन्दलैयाय्च् चॆय्य नूलिऩ् सिऱ्ऱाडै सॆप्पऩ् उडुक्कवुम् वल्लळ् अवळ् कैयिऩिल् सिऱु तूदैयोडु इवळ् मुऱ्ऱिल् पिरिन्दु मिलळ् पैयरवऩैप् पळ्ळियाऩॊडु कै वैत्तु इवळ् वरुमे! [3:7:1][286] lyia puzhudi udambu alaindu yival pécchum alandalaiyái Seiya nulin sirrádai seppan udukkavum vallal aval Keiyinil siru tudaiyódu ival murril pirindumilal Peiyaravanai palliyanodu kai veittu yival varumé !
 
 [[P286]]
 
 This tiny girl smearing dust on her body, with babbling talk Incapable of wearing little sari made of red yarn, Holds still the trivials, a small pot and a winnow, for play Unable to part with them, as she is a fledgling; Sleeps on the couch, of the hooded serpent, Anantha ![3:7:1] (286) Though, she comes holding the hands of the Lord, who,
 
-சாய்விலாத குறுந்தலைச் சில பிள்ளைகளோ டிணங்கி வாயில் பல்லும் எழுந்தில மயிரும் முடி கூட டிற்றில தீயிணக்கு இணங்கு ஆடி வந்து இவள் தன் அன்ன செம்மை சொல்லி மாயன் மணி வண்ணன் மேல் இவள் மாலுறுகின்றாளே!
+साय्विलाद कुऱुन्दलैच् चिल पिळ्ळैगळो टिणङ्गि वायिल् पल्लुम् ऎऴुन्दिल मयिरुम् मुडि कूड टिऱ्ऱिल तीयिणक्कु इणङ्गु आडि वन्दु इवळ् तऩ् अऩ्ऩ सॆम्मै सॊल्लि मायऩ् मणि वण्णऩ् मेल् इवळ् मालुऱुगिऩ्ऱाळे!
 [3:7:2] [287]
 
 [[P287]]
@@ -1697,9 +1697,9 @@ She
 [3:7:2] [287]
 
 210
-பெரியாழ்வார் திருமொழி
+पॆरियाऴ्वार् तिरुमॊऴि
 
-பொங்கு வெண்மணல் கொண்டு சிற்றிலும் முற்றத்து இழைக்கலுறில் சங்கு சக்கரம் தண்டு வாள் வில்லும் அல்லது இழைக்கலுறாள் கொங்கை இன்னம் குவிந்து எழுந்தில; கோவிந்தனோடு இவளைச் சங்கையாகி என்னுள்ளம் நாள் தொறும் தட்டுளுப்பாகின்றதே!
+पॊङ्गु वॆण्मणल् कॊण्डु सिऱ्ऱिलुम् मुऱ्ऱत्तु इऴैक्कलुऱिल् सङ्गु सक्करम् तण्डु वाळ् विल्लुम् अल्लदु इऴैक्कलुऱाळ् कॊङ्गै इऩ्ऩम् कुविन्दु ऎऴुन्दिल; गोविन्दऩोडु इवळैच् चङ्गैयागि ऎऩ्ऩुळ्ळम् नाळ् तॊऱुम् तट्टुळुप्भागिऩ्ऱदे!
 
 [3:7:3] [288]
 
@@ -1711,10 +1711,10 @@ In the midst of courtyard with milk-white sand fine brought in, While building a
 
 Govinda !
 
-ஏழை பேதை ஓர் பாலகன் வந்து என் பெண் மகளை எள்கி
+एऴै पेदै ओर् पालगऩ् वन्दु ऎऩ् पॆण् मगळै ऎळ्गि
 [3:7:3] [288]
 
-தோழிமார் பலர் கொண்டு போய்ச் செய்த சூழ்ச்சியை யார்க்குரைக்கேன் ? ஆழியான் என்னும் ஆழ மோழையில் பாய்ச்சி அகப்படுத்தி மூழை உப்பு அறியாது என்னும் மூதுரையும் இவளே!
+तोऴिमार् पलर् कॊण्डु पोय्च् चॆय्द सूऴ्च्चियै यार्क्कुरैक्केऩ् ? आऴियाऩ् ऎऩ्ऩुम् आऴ मोऴैयिल् पाय्च्चि अगप्पडुत्ति मूऴै उप्पु अऱियादु ऎऩ्ऩुम् मूदुरैयुम् इवळे!
 
 Yézhei pédai ór bálakan vandu yen pen magalai yelgi
 Tózhimar palar kondu pói saida suzhcchiyai yarkkureikkén Azhiyán yennum ázha mózhaiyil páicchi agappadutti Múzhai uppu ariyádu yennum múduraiyum yivalé !
@@ -1725,7 +1725,7 @@ Tózhimar palar kondu pói saida suzhcchiyai yarkkureikkén Azhiyán yennum ázh
 Many a friend of my poor daughter, teasing, deride her, Took her with them and pushed into deep of bottomless fount Called ‘Discus Wielder', where from she can't escape ; To whom should I complain of the trick played on her? So innocence she is, she knows not the adage “The ladle does not taste the salt of the soup' !
 [3:7:4] [289]
 
-நாடும் ஊரும் அறியவே போய் நல்ல துழாய் அலங்கல் சூடி நாரணன் போமிடமெல்லாம் சோதித்து உழிதருகின்றாள் கேடு வேண்டுகின்றார் பலருளார் கேசவனோடு இவளைப் பாடு காவலிடுமின் என்று என்று பார் தடுமாறினதே!
+नाडुम् ऊरुम् अऱियवे पोय् नल्ल तुऴाय् अलङ्गल् सूडि नारणऩ् पोमिडमॆल्लाम् सोदित्तु उऴिदरुगिऩ्ऱाळ् केडु वेण्डुगिऩ्ऱार् पलरुळार् केसवऩोडु इवळैप् पाडु कावलिडुमिऩ् ऎऩ्ऱु ऎऩ्ऱु पार् तडुमाऱिऩदे!
 
 Nádum úrum ariyavé pói nalla tuzhái alangal Chúdi Naranan pomidamellám sodittu uzhi taruginrál Kédu vénduginrar palarular kesavanódu yivalai
 
@@ -1744,7 +1744,7 @@ Keep a vigil over her and Kesava so as not to meet together; And talk again and 
 
 [3:7:5] [290]
 
-பட்டம் கட்டி பொற்றோடு பெய்து இவள் பாடகமும் சிலம்பும் இட்டமாக வளர்த்தெடுத்தேனுக்கு என்னோடு இருக்கலுறாள் பொட்டப் போய்ப் புறப்பட்டு நின்று இவள் பூவைப்பூ வண்ணா! என்னும் வட்டவார் குழல் மங்கைமீர்! இவள் மாலுறுகின்றாளே!
+पट्टम् कट्टि पॊऱ्ऱोडु पॆय्दु इवळ् पाडगमुम् सिलम्बुम् इट्टमाग वळर्त्तॆडुत्तेऩुक्कु ऎऩ्ऩोडु इरुक्कलुऱाळ् पॊट्टप् पोय्प् पुऱप्पट्टु निऩ्ऱु इवळ् पूवैप्पू वण्णा! ऎऩ्ऩुम् वट्टवार् कुऴल् मङ्गैमीर्! इवळ् मालुऱुगिऩ्ऱाळे!
 
 Pattam katti porródu paidu yival pádagamum cilambum Yittamaga valarttedutténukku yennódu yirukkalurál ; Potta pói purappattu ninru yival púvai pú vanná yennum Vattavár kuzhal mangaimeer! yival maluruginralé !
 
@@ -1758,9 +1758,9 @@ Pattam katti porródu paidu yival pádagamum cilambum Yittamaga valarttedutténu
 acharva.org
 
 212
-பெரியாழ்வார் திருமொழி
+पॆरियाऴ्वार् तिरुमॊऴि
 
-பேசவும் தெரியாத பெண்மையின் பேதையேன் பேதை இவள் கூசமின்றி நின்றார்கள் தம் எதிர் கோல் கழிந்தான் மூழையாய் கேசவா! என்றும் கேடிலீ! என்றும் கிஞ்சக வாய் மொழியாள் வாச வார் குழல் மங்கைமீர் இவள் மாலுறுகின்றாளே!
+पेसवुम् तॆरियाद पॆण्मैयिऩ् पेदैयेऩ् पेदै इवळ् कूसमिऩ्ऱि निऩ्ऱार्गळ् तम् ऎदिर् कोल् कऴिन्दाऩ् मूऴैयाय् केसवा! ऎऩ्ऱुम् केडिली! ऎऩ्ऱुम् किञ्जग वाय् मॊऴियाळ् वास वार् कुऴल् मङ्गैमीर् इवळ् मालुऱुगिऩ्ऱाळे!
 
 Pésavum teriyáda penmaiyin pedaiyén peḍái yival Kúsaminri ninrargal tam yedir kol kazhindán múzhaiyai Késava yenrum, kedilee yenrum, kinjuga vai mozhiyál Vasavár kuzhal mangaimeer! yival maluruginralé !
 [3:7:7] [292]
@@ -1770,17 +1770,17 @@ Pésavum teriyáda penmaiyin pedaiyén peḍái yival Kúsaminri ninrargal tam y
 0! damsels, with fragrant, lengthy, dark curly locks, Ignorant as I am, my daughter, credulously simpleton, Like, ladle slipped from its handle and as parrot speaks, Shamelessly even in presence of strangers, she cries aloud ‘Kesava’, O! Lord Amaranthine' suchlike in delightful ecstasy!
 [3:7:7] [292]
 
-காறை பூணும் கண்ணாடி காணும் தன் கையில் வளை குலுக்கும் கூறை உடுக்கும் அயர்க்கும் தன் கொவ்வைச் செவ்வாய் திருத்தும் தேறித் தேறி நின்று ஆயிரம் பேர்த் தேவன் திறம் பிதற்றும்
-மாறில் மா மணிவண்ணன் மேல் இவள் மாலுறுகின்றாளே! [3:7:8][293]
+काऱै पूणुम् कण्णाडि काणुम् तऩ् कैयिल् वळै कुलुक्कुम् कूऱै उडुक्कुम् अयर्क्कुम् तऩ् कॊव्वैच् चॆव्वाय् तिरुत्तुम् तेऱित् तेऱि निऩ्ऱु आयिरम् पेर्त् तेवऩ् तिऱम् पितऱ्ऱुम्
+माऱिल् मा मणिवण्णऩ् मेल् इवळ् मालुऱुगिऩ्ऱाळे! [3:7:8][293]
 Kárai púnum kannadi kánum tan keiyil valai kulukkum Kúrai udukkum ayarkkum tan kovvai cevvái tiruttum Teri teri ninru áyiram pér dévan tiram pidarrum Maril ma mani vannan mél yival maluruginralé!
 
 [[P293]]
 
 Adorn'd with necklace, shakes tinkling bangles in her hand, Robed in silks, burnish the lips coral, beautified, looks in mirror, Languished though, musingly, ponder again; steadies herself,
 Only to find her suitability; utter thousand names of Lord- the incomparable Krishna in sapphire hue, Emotionally she seeks Him in delightful ecstasy!
-கைத்தலத்துள்ள மாடழியக் கண்ணலங்கள் செய்து இவளை
+कैत्तलत्तुळ्ळ माडऴियक् कण्णलङ्गळ् सॆय्दु इवळै
 [3:7:8] [293]
-வைத்து வைத்துக் கொண்டு என்ன வாணிபம் ? நம்மை வடுப்படுத்தும் செய்த்தலை எழு நாற்றுப் போல் அவன் செய்வன செய்து கொள்ள மைத்தட முகில் வண்ணன் பகல் வளர விடுமின்களே!
+वैत्तु वैत्तुक् कॊण्डु ऎऩ्ऩ वाणिबम् ? नम्मै वडुप्पडुत्तुम् सॆय्त्तलै ऎऴु नाऱ्ऱुप् पोल् अवऩ् सॆय्वऩ सॆय्दु कॊळ्ळ मैत्तड मुगिल् वण्णऩ् पगल् वळर विडुमिऩ्गळे!
 [3:7:9] [294]
 
 chorva.org
@@ -1794,7 +1794,7 @@ For what avail cui-bono, spending all wealth on her, Performing marriage and aus
 
 Like dark black cloud, and make her live with him well ![3:7:9] [294]
 
-பெருப் பெருத்த கண்ணாலங்கள் செய்து பேணிநம் இல்லத்துள்ளே இருத்துவாள் எண்ணி நாம் இருக்க இவளும் ஒன்றெண்ணுகின்றாள்; மருத்துவப் பதம் நீங்கினாள் என்னும் வார்த்தை படுவதன் முன் ஒருப்படுத்து இடுமின் இவளை உலகளந்தரான் இடைக்கே! [3:7:10] [295)
+पॆरुप् पॆरुत्त कण्णालङ्गळ् सॆय्दु पेणिनम् इल्लत्तुळ्ळे इरुत्तुवाळ् ऎण्णि नाम् इरुक्क इवळुम् ऒऩ्ऱॆण्णुगिऩ्ऱाळ्; मरुत्तुवप् पदम् नीङ्गिऩाळ् ऎऩ्ऩुम् वार्त्तै पडुवदऩ् मुऩ् ऒरुप्पडुत्तु इडुमिऩ् इवळै उलगळन्दराऩ् इडैक्के! [3:7:10] [295)
 
 Peru perutta kannalangal saidu péni nám illattullé Iruttuvál yenni nam yirukka yivalum onrennuginrál; Maruṭṭuva padam neenginal yennum varttai paduvadan mun Orup paduttu yidumin yivalai ulagalandan yidaikké!
 
@@ -1804,17 +1804,17 @@ With love, affectionately fulfilling auspicious ceremonies We planned to keep he
 
 [3:7:10] [295]
 
-ஞாலம் முற்றும் உண்டு ஆலிலைத் துயில் நராயாயணனுக்கு இவள் மாலதாகி மகிழ்ந்தனள் என்று தாயுரை செய்ததனை
-கோலமார் பொழில் சூழ் புதுவையர் கோன் விட்டு சித்தன் சொன்ன
-மா
-லை
-பத்தும் வல்லவர்கட்கு இல்லை வரு துயரே !
+ञालम् मुऱ्ऱुम् उण्डु आलिलैत् तुयिल् नरायायणऩुक्कु इवळ् मालदागि मगिऴ्न्दऩळ् ऎऩ्ऱु तायुरै सॆय्ददऩै
+कोलमार् पॊऴिल् सूऴ् पुदुवैयर् कोऩ् विट्टु चित्तऩ् सॊऩ्ऩ
+मा
+लै
+पत्तुम् वल्लवर्गट्कु इल्लै वरु तुयरे !
 [3:7:11] [296]
 
 acharva.org
 
 214
-பெரியாழ்வார் திருமொழி
+पॆरियाऴ्वार् तिरुमॊऴि
 
 Jnálam murrum undu álilai tuyil Narayananukku yival Malaḍági magizhndanal yenru táyurai saidaḍanai Kólamár pozhil súzh puduvaiyar kón vittuchittan sonna pattum vallavarkatku yillai varu tuyaré!
 
@@ -1826,13 +1826,13 @@ This young girl, in rapturous love unto Him, Narayana, Who sleeps reclining on b
 
 豬
 
-மூன்றாம் பத்து - எட்டாம் திருமொழி
+मूऩ्ऱाम् पत्तु - ऎट्टाम् तिरुमॊऴि
 
 CANTO - III- EIGHTH DECAD
 
-தாயின் வேதனை -Mothers Grief
+तायिऩ् वचेतनै -Mothers Grief
 
-நல்லதோர் தாமரைப் பொய்கை நாண் மலர் மேல் பனி சோர அல்லியும் தாதும் உதிர்ந்திட்டு அழகழிந்தாலொத்ததாலோ இல்லம் வெறியோடிற்றாலோ என் மகளை எங்கும் காணேன் மல்லரை யட்டவன் பின் போய் மதுரைப்புறம் புக்காள் கொலோ!
+नल्लदोर् तामरैप् पॊय्गै नाण् मलर् मेल् पऩि सोर अल्लियुम् तादुम् उदिर्न्दिट्टु अऴगऴिन्दालॊत्तदालो इल्लम् वॆऱियोडिऱ्ऱालो ऎऩ् मगळै ऎङ्गुम् काणेऩ् मल्लरै यट्टवऩ् पिऩ् पोय् मदुरैप्पुऱम् पुक्काळ् कॊलो!
 
 Nalladór támarai poigai nán malar mél pani sóra Alliyum tádum udirndittu azhagazhindaloṭṭadáló Illam veriyodirráló yen magalai yengum kánén Mallarai yattavan pin poi mathurai puram pukkal kolo !
 215
@@ -1845,7 +1845,7 @@ My house liken'd a pond, where blossoms the lotus afresh, Whose petals and polle
 
 [3:8:1] [297]
 
-ஒன்று மறிவொன்றில்லாத உருவறைக் கோபாலர் தங்கள் கன்று கால் மாறுமா போலே கன்னி இருந்தாளைக் கொண்டு நன்றும் கிறி செய்து போனான்; நாராயணன் செய்த தீமை என்றும் எமர்கள் குடிக்கு ஓர் ஏச்சுக்கொல் ஆயிடுங் கொலோ ? [3:8:2] [298)
+ऒऩ्ऱु मऱिवॊऩ्ऱिल्लाद उरुवऱैक् कोबालर् तङ्गळ् कऩ्ऱु काल् माऱुमा पोले कऩ्ऩि इरुन्दाळैक् कॊण्डु नऩ्ऱुम् किऱि सॆय्दु पोऩाऩ्; नारायणऩ् सॆय्द तीमै ऎऩ्ऱुम् ऎमर्गळ् कुडिक्कु ओर् एच्चुक्कॊल् आयिडुङ् गॊलो ? [3:8:2] [298)
 
 Onru marivonrilláda uruvarai gopalar tangal
 Kanru kál maruma pólé kanni yirundalai kondu
@@ -1857,15 +1857,15 @@ Yenrum yemargal kudikku ór yécchu kol áyidun-koló ?
 Even as the tribe of unschooled yadavs, utterly unintelligent Artless and in humiliating form, change places of their calves, By some strategem, Lord Narayana, took away my virgin Daughter, to His desired place; will not this betrayal Become a scar forever on my family?
 [3:8:2] [298]
 
-பெரியாழ்வார் திருமொழி
+पॆरियाऴ्वार् तिरुमॊऴि
 
-குமரி மணம் செய்து கொண்டு கோலம் செய்து இல்லத்து இருத்தி
+कुमरि मणम् सॆय्दु कॊण्डु कोलम् सॆय्दु इल्लत्तु इरुत्ति
 
-தமரும் பிறரும் அறியத் தாமோதரற்கு என்று சாற்றி
+तमरुम् पिऱरुम् अऱियत् तामोदरऱ्कु ऎऩ्ऱु साऱ्ऱि
 
-அமரர் பதியுடைத் தேவி அரசாணியை வழிபட்டு
+अमरर् पदियुडैत् तेवि अरसाणियै वऴिबट्टु
 
-துமிலமெழப் பறை கொட்டித் தோரணம் நாட்டிடுங் கொலோ! [3:8:3] [299]
+तुमिलमॆऴप् पऱै कॊट्टित् तोरणम् नाट्टिडुङ् गॊलो! [3:8:3] [299]
 
 Kumari manam saidu kondu, kólam saidu yillattu yirutti
 
@@ -1884,10 +1884,10 @@ Blend with blaring trumpet and sounding drum, she,
 my daughter,
 The Lady of the Lord, to circumambulate peepul trees' branch Make it known to all, kith and kin, “She is given to Damodara”!
 
-ஒரு மகள் தன்னையுடையேன் உலகம் நிறைந்த புகழால்
+ऒरु मगळ् तऩ्ऩैयुडैयेऩ् उलगम् निऱैन्द पुगऴाल्
 [3:8:3] [299]
 
-திருமகள் போல வளர்த்தேன் செங்கண் மால் தான் கொண்டு போனான் பெரு மகளாய்க் குடி வாழ்ந்து பெரும் பிள்ளை பெற்ற அசோதை மரு மகளைக் கண்டு உகந்து மணாட்டுப் புறம் செய்யுங் கொலோ?
+तिरुमगळ् पोल वळर्त्तेऩ् सॆङ्गण् माल् ताऩ् कॊण्डु पोऩाऩ् पॆरु मगळाय्क् कुडि वाऴ्न्दु पॆरुम् पिळ्ळै पॆऱ्ऱ असोदै मरु मगळैक् कण्डु उगन्दु मणाट्टुप् पुऱम् सॆय्युङ् गॊलो?
 
 Oru magal tannai yudaiyén, ulagam nirainda pugazhál, Tirumagal póla valarttén, senkan maltán kondu pónán; Perumagalai kudi vázhndu perum pillai perra asodai Marumagalai kandu ugandu mánáttu puram saiyun koló?
 [3:8:4] [300]
@@ -1899,7 +1899,7 @@ I had but one daughter, as the world praise all over, Brought her up with unequa
 
 achatiyeto
 
-தம் மாமன் நந்த கோபாலன் தழீஇக் கொண்டு என் மகள் தன்னை செம்மாந்திரே என்று சொல்லிச் செழுங்கயற் கண்ணும் செவ்வாயும் கொம்மை முலையும் இடையும் கொழும் பணை தோள்களும் கண்டிட்டு இம் மகளைப் பெற்ற தாயர் இனித்தரியார் என்னுங் கொலோ?
+तम् मामऩ् नन्द कोबालऩ् तऴीइक् कॊण्डु ऎऩ् मगळ् तऩ्ऩै सॆम्मान्दिरे ऎऩ्ऱु सॊल्लिच् चॆऴुङ्गयऱ् कण्णुम् सॆव्वायुम् कॊम्मै मुलैयुम् इडैयुम् कॊऴुम् पणै तोळ्गळुम् कण्डिट्टु इम् मगळैप् पॆऱ्ऱ तायर् इऩित्तरियार् ऎऩ्ऩुङ् गॊलो?
 217
 
 [3:8:5] [301]
@@ -1910,13 +1910,13 @@ My daughter's father-in-law, Nandagopa, embracing her, Would he say, look-up,”
 Full
 grown bosom, slender waist, healthy shoulders like bamboo, Would he exclaim 'this girl's' mother couldn't be living yet, Due to separation as she had come here?
 
-வேடர் மறக்குலம் போலே வேண்டிற்றுச் செய்து என் மகளைக் கூடிய கூட்டமேயாகக் கொண்டு குடி வாழுங் கொலோ ? நாடு நகரம் அறிய நல்லதோர் கண்ணாலம் செய்து
+वेडर् मऱक्कुलम् पोले वेण्डिऱ्ऱुच् चॆय्दु ऎऩ् मगळैक् कूडिय कूट्टमेयागक् कॊण्डु कुडि वाऴुङ् गॊलो ? नाडु नगरम् अऱिय नल्लदोर् कण्णालम् सॆय्दु
 
 [[P301]]
 
 [3:8:5] [301]
 
-சாடிறப்பாய்ந்த பெருமான் தக்க வாகைப் பற்றுங் கொலோ ? [3:8:6] [302]
+साडिऱप्पाय्न्द पॆरुमाऩ् तक्क वागैप् पऱ्ऱुङ् गॊलो ? [3:8:6] [302]
 
 Védar mara kulam pólé vendirru saidu yen magalai Kúdiya kúttaméyága kondu kudi vázhun koló! Nádu nagaram ariya nallador kannalam saiḍu Sadira páinda perumán takka vàgai parrum
 koló?
@@ -1928,9 +1928,9 @@ Lord krishna, who ended treacherous 'sakata' to doom, Allures my daughter to liv
 [3:8:6] [302]
 
 218
-பெரியாழ்வார் திருமொழி
+पॆरियाऴ्वार् तिरुमॊऴि
 
-அண்டத்து அமரர் பெருமான் ஆழியான் இன்று என் மகளை பண்டப் பழிப்புக்கள் சொல்லிப் பரிசு அற ஆண்டிடுங் கொலோ! கொண்டு குடி வாழ்க்கை வாழ்ந்து கோவலப்பட்டம் கவித்துப் பண்டை மணாட்டிமார் முன்னே பாதுகாவல் வைக்குங் கொலோ?
+अण्डत्तु अमरर् पॆरुमाऩ् आऴियाऩ् इऩ्ऱु ऎऩ् मगळै पण्डप् पऴिप्पुक्कळ् सॊल्लिप् परिसु अऱ आण्डिडुङ् गॊलो! कॊण्डु कुडि वाऴ्क्कै वाऴ्न्दु कोवलप्पट्टम् कवित्तुप् पण्डै मणाट्टिमार् मुऩ्ऩे पादुगावल् वैक्कुङ् गॊलो?
 
 Andattu amarar perumán ázhiyan yinru yen magalai Panda pazhippukkal solli parisu ara ándidunkoló! Kondu kudi vazhkkai vázhandu kóvala pattam kavittu Pandai manattimár munné padukával vaikkum koló!
 [3:8:7] [303]
@@ -1942,8 +1942,8 @@ In the queens appartment along with other older queens Crowning heras 'Sylvan Qu
 
 [3:8:7] [303]
 
-குடியில் பிறந்தவர் செய்யும் குணம் ஒன்றும் செய்திலன், அந்தோ! நடை ஒன்றும் செய்திலன் நங்காய்! நந்த கோபன் மகன் கண்ணன் இடை இருபாலும் வணங்க இளைத்து என் மகள் ஏங்கி
-கடை கயிறே பற்றி வாங்கிக் கை தழும்பு ஏறிடுங் கொலோ ? [3:8:8][304]
+कुडियिल् पिऱन्दवर् सॆय्युम् कुणम् ऒऩ्ऱुम् सॆय्दिलऩ्, अन्दो! नडै ऒऩ्ऱुम् सॆय्दिलऩ् नङ्गाय्! नन्द कोबऩ् मगऩ् कण्णऩ् इडै इरुबालुम् वणङ्ग इळैत्तु ऎऩ् मगळ् एङ्गि
+कडै कयिऱे पऱ्ऱि वाङ्गिक् कै तऴुम्बु एऱिडुङ् गॊलो ? [3:8:8][304]
 
 Kudiyil pirandavar saiyum gunam onrum saidilan, andó! Nadai onrum saidilan, nangái! Nandagopan magan kannan; Idai yiru palum vananga yilaittu yen magal yéngi Kadai kayiré parri vángi kei tazhumbu yéridum koló!
 
@@ -1954,7 +1954,7 @@ Hard to breathe, yet pull the rope; won't it cause a scar
 in her palm?
 [3:8:8] [304]
 
-வெண்ணிறத் தோய் தயிர் தன்னை வெள் வரைப்பின் முன் எழுந்து கண் உறங்காதே இருந்து கடையவும் தான் வல்லள் கொலோ? ஒண்ணிறத் தாமரைச் செங்கண் உலகளந்தான் என் மகளை பண்ணறையாகப் பணி கொண்டு பரிசற ஆண்டிடுங் கொலோ?
+वॆण्णिऱत् तोय् तयिर् तऩ्ऩै वॆळ् वरैप्पिऩ् मुऩ् ऎऴुन्दु कण् उऱङ्गादे इरुन्दु कडैयवुम् ताऩ् वल्लळ् कॊलो? ऒण्णिऱत् तामरैच् चॆङ्गण् उलगळन्दाऩ् ऎऩ् मगळै पण्णऱैयागप् पणि कॊण्डु परिसऱ आण्डिडुङ् गॊलो?
 
 Vennira tói tayir tannai vel varaippin mun yezhundu Kan urangade yirundu kadaiyavum tan vallal koló? Onnira tamarai senkan ulagalandan yen magalai Pannaraiyaga pani kondu parisara ándidum koló?
 219
@@ -1965,10 +1965,10 @@ Vennira tói tayir tannai vel varaippin mun yezhundu Kan urangade yirundu kadaiy
 
 Ere the east is lit, in early dawn, would my daughter Be able to wake up, leaving sleep, and be strong enough To churn the fresh white thick curds? like splendidly beauteous Lotus red eyed Lord, who measured the worlds--will He, Command my daughter to perform dishonourable work, And treating disparagingly, rule over her?
 
-மாயவன் பின் வழி சென்று வழியிடை மாற்றங்கள் கேட்டு ஆயர்கள் சேரியிலும் புக்கு அங்குத்தை மாற்றமுமெல்லாம் தாயவள் சொல்லிய சொல்லைத் தன் புதுவைப் பட்டன் சொன்ன
+मायवऩ् पिऩ् वऴि सॆऩ्ऱु वऴियिडै माऱ्ऱङ्गळ् केट्टु आयर्गळ् सेरियिलुम् पुक्कु अङ्गुत्तै माऱ्ऱमुमॆल्लाम् तायवळ् सॊल्लिय सॊल्लैत् तऩ् पुदुवैप् पट्टऩ् सॊऩ्ऩ
 [3:8:9] [305]
 
-தூய தமிழ் பத்தும் வல்லார் தூமணி வண்ணனுக்கு ஆளரே ! [3:8:10] [306]
+तूय तमिऴ् पत्तुम् वल्लार् तूमणि वण्णऩुक्कु आळरे ! [3:8:10] [306]
 
 Máyavan pin vazhi senru vazhiyidai márrangal kéttu, Ayargal chériyilum pukku anguttai márramumellám Táyaval solliya sollai tan puduvai battan sonna Túya tamizh pattum vallár tumani vannanukku álaré! The mother of the girl who was taken away by Krishna Tracing the path treked by the mysterious Lord, and In the midway, enquiring their movement, finally reached The cowherd hamlet; there what she heard from others And what she uttered, diligently, revealed by Battar the Periyazhvar of Villiputtur with salubrious climate,
 In
@@ -1979,21 +1979,21 @@ pure Tamil, in verses ten; those who learn them well, Would become servitors of 
 [3:8:10] [306]
 
 220
-பெரியாழ்வார் திருமொழி
+पॆरियाऴ्वार् तिरुमॊऴि
 
-மூன்றாம் பத்து - ஒன்பதாம் திருமொழி
+मूऩ्ऱाम् पत्तु - ऒऩ्बदाम् तिरुमॊऴि
 
 CANTO - III - NINTH DECAD
 
-உந்தி பறத்தல் -Jumping, Romping, Sing the Glories
+उन्दि पऱत्तल् -Jumping, Romping, Sing the Glories
 
-என் நாதன் தேவிக்கு அன்று இன்பப்பூ ஈயாதாள்
+ऎऩ् नादऩ् तेविक्कु अऩ्ऱु इऩ्बप्पू ईयादाळ्
 
-தன் நாதன் காணவே தன் பூ மரத்தினை வன் நாதப் புள்ளால் வலியப் பறித்திட்ட
+तऩ् नादऩ् काणवे तऩ् पू मरत्तिऩै वऩ् नादप् पुळ्ळाल् वलियप् पऱित्तिट्ट
 
-என் நாதன் வன்மையைப் பாடிப் பற
+ऎऩ् नादऩ् वऩ्मैयैप् पाडिप् पऱ
 
-எம்பிரான் வன்மையை பாடிப்பற!
+ऎम्बिराऩ् वऩ्मैयै पाडिप्पऱ!
 
 Yen náthan devikku anru yinba pú yeeyadál
 
@@ -2012,9 +2012,9 @@ Indrani refused to give her the flower of kalpatru;
 
 While Indra gazed, gazed meakly, Garuda, vehicle of Vishnu, The large bird with roaring sound uprooted the tree kalpaka, Planted it in Satyabhama's house; sing my Lord's glories and Vigour and valour of my master, jumping and romping!
 
-என் வில்வலி கண்டு போ என்று எதிர் வந்தான் தன் வில்லினோடும் தவத்தை எதிர் வாங்கி முன் வில் வலித்து முது பெண் உயிருண்டான் தன் வில்லின் பெருமையைப் பாடிப்பற!
+ऎऩ् विल्वलि कण्डु पो ऎऩ्ऱु ऎदिर् वन्दाऩ् तऩ् विल्लिऩोडुम् तवत्तै ऎदिर् वाङ्गि मुऩ् विल् वलित्तु मुदु पॆण् उयिरुण्डाऩ् तऩ् विल्लिऩ् पॆरुमैयैप् पाडिप्पऱ!
 
-தாசரதி தன்மைமயைப் பாடிப் பற!
+तासरदि तऩ्मैमयैप् पाडिप् पऱ!
 
 [[P307]]
 
@@ -2041,9 +2041,9 @@ My Lord Rama, took his bow along with his penance; Ere-long, wielding his bow, s
 
 Of Dasarathy, my master," jumping and romping! [3:9:2] [308]
 
-உருப்பிணி நங்கையை தேரேற்றிக் கொண்டு விருப்புற்று அங்கு ஏக விரைந்து எதிர் வந்து செருக்கு
-உற்றான் வீரம் சிதையத் தலையைச் சிரைத்திட்டான் வன்மையைப் பாடிப் பற!
-தேவகி சிங்கத்தைப் பாடிப் பற!
+उरुप्पिणि नङ्गैयै तेरेऱ्ऱिक् कॊण्डु विरुप्पुऱ्ऱु अङ्गु एक विरैन्दु ऎदिर् वन्दु सॆरुक्कु
+उऱ्ऱाऩ् वीरम् सिदैयत् तलैयैच् चिरैत्तिट्टाऩ् वऩ्मैयैप् पाडिप् पऱ!
+तेवगि सिङ्गत्तैप् पाडिप् पऱ!
 
 Uruppini nangaiyai térerrikkondu
 Viruppurru angu yéga viraindu yedir vandu,
@@ -2053,9 +2053,9 @@ Devaki singattai pádi para!
 
 When krishna holding the hand of noble Rukmini, Took her in his chariot, with her consent, to drive away. And when poised to start; as he hurriedly came to fight The haughty brother Rukma, only to meet His bravery destroyed, vanity wiped out; and The Lord driven him away with shaven head! Sing his glory jumping and romping; Devaki's lion-cub, Sing his vigour and valour, jumping and romping!
 
-மாற்றுத் தாய் சென்று வனம் போகே யென்றிட ஈற்றுத் தாய் பின் தொடர்ந்து எம்பிரான் ! என்று அழ கூற்றுத் தாய் சொல்லக் கொடிய வனம் போன சீற்ற மிலாதானைப் பாடிப் பற!
-சீதை
-மணாளனைப் பாடிப் பற!
+माऱ्ऱुत् ताय् सॆऩ्ऱु वऩम् पोगे यॆऩ्ऱिड ईऱ्ऱुत् ताय् पिऩ् तॊडर्न्दु ऎम्बिराऩ् ! ऎऩ्ऱु अऴ कूऱ्ऱुत् ताय् सॊल्लक् कॊडिय वऩम् पोऩ सीऱ्ऱ मिलादाऩैप् पाडिप् पऱ!
+सीदै
+मणाळऩैप् पाडिप् पऱ!
 
 [[P309]]
 
@@ -2066,7 +2066,7 @@ When krishna holding the hand of noble Rukmini, Took her in his chariot, with he
 achaiya orti
 
 222
-பெரியாழ்வார் திருமொழி
+पॆरियाऴ्वार् तिरुमॊऴि
 
 Márru tai senru vanam pógé yenrida
 
@@ -2082,12 +2082,12 @@ As the step mother ordained, go to forest, His own Mother following him cried, '
 
 Sing his vigour and valour, jumping and romping! [3:9:4][310]
 
-பஞ்சவர் தூதனாய் பாரதம் கை செய்து
-நஞ்சுமிழ் நாகம் கிடந்த நல் பொய்கை புக்கு
-அஞ்சப் பணத்தின் மேல் பாய்ந்திட்டு அருள் செய்த
+पञ्जवर् तूदऩाय् पारदम् कै सॆय्दु
+नञ्जुमिऴ् नागम् किडन्द नल् पॊय्गै पुक्कु
+अञ्जप् पणत्तिऩ् मेल् पाय्न्दिट्टु अरुळ् सॆय्द
 
-அசோதை தன் சிங்கத்தைப் பாடிப் பற!
-அஞ்சன வண்ணனைப் பாடிப் பற!
+असोदै तऩ् सिङ्गत्तैप् पाडिप् पऱ!
+अञ्जऩ वण्णऩैप् पाडिप् पऱ!
 
 Panjavar túdanái bháratam kai saidu,
 
@@ -2102,12 +2102,12 @@ Asódai tan singattai pádi para!
 
 Obliged as emissary of Pandavas and when failed Arrayed the army for Bharata war; entered the pool, Where 'kaliya' the poisonous snake lives spitting venom, And swooped on its head in hoods five, danced and Suppressed it, thence pitying blessed it: Sing the Glory of the Lord in complexion like collyrium Jumping and romping; sing the valour Of Yasoda's lion, jumping and romping!
 
-முடி ஒன்றி மூவுலகங்களும் ஆண்டு உன் அடியேற்கு அருள் என்ற அவன் பின் தொடர்ந்த படியில் குணத்துப் பரத நம்பிக்கு அன்று
+मुडि ऒऩ्ऱि मूवुलगङ्गळुम् आण्डु उऩ् अडियेऱ्कु अरुळ् ऎऩ्ऱ अवऩ् पिऩ् तॊडर्न्द पडियिल् कुणत्तुप् परद नम्बिक्कु अऩ्ऱु
 
-அடி நிலை ஈந்தாைைனப் பாடிப் பற!
+अडि निलै ईन्दाैैऩप् पाडिप् पऱ!
 !
 
-அயோத்தியர் கோமானைப் பாடிப் பற!
+अयोत्तियर् कोमाऩैप् पाडिप् पऱ!
 
 [[P311]]
 
@@ -2121,8 +2121,8 @@ Ayoddiyar Kómanai pádi para!
 
 "Adorn the crown, holding sceptre, rule the worlds three, The Earth, Heaven and nether world, and grace me too Your servant", thus vainly pleaded Bharata, following Rama to forest, where he met him at Chitrakuta! and Rama, Gave his sandals, representing him, to noble Bharata; Sing his glory, the embodiment of peerless attributes, Jumping and romping; and for the king of Ayodhya, Sing his valour, jumping and romping!
 
-காளியன் பொய்கை கலங்கப் பாய்ந்திட்டு அவன் நீள் முடி ஐந்திலும் நின்று நடம் செய்து மீள அவனுக்கு அருள் செய்த வித்தகன்
-தோள் வலி வீரமே பாடிப் பற!
+काळियऩ् पॊय्गै कलङ्गप् पाय्न्दिट्टु अवऩ् नीळ् मुडि ऐन्दिलुम् निऩ्ऱु नडम् सॆय्दु मीळ अवऩुक्कु अरुळ् सॆय्द वित्तगऩ्
+तोळ् वलि वीरमे पाडिप् पऱ!
 GIT L0600F 621600T 600T 6060TŮ UŮ UM!
 
 Káliyan poigai kalanga poindittu avan, Neel mudi lyndilum ninru natam saidu., Meela avanukku arul saida vittagan Tól vali veerame pádi para!
@@ -2143,12 +2143,12 @@ jumping and romping!'
 [3:9:7] [313]
 
 224
-பெரியாழ்வார் திருமொழி
+पॆरियाऴ्वार् तिरुमॊऴि
 
-தார்க்கு இளந் தம்பிக்கு அரசு ஈந்து தண்டகம் நூற்ற வள் சொல் கொண்டு போகி நுடங்கு இடைச் சூர்பணகாவைச் செவியோடு மூக்கு அவள்
+तार्क्कु इळन् दम्बिक्कु अरसु ईन्दु तण्डगम् नूऱ्ऱ वळ् सॊल् कॊण्डु पोगि नुडङ्गु इडैच् चूर्बणगावैच् चॆवियोडु मूक्कु अवळ्
 
-ஆர்க்க அரிந்தானைப் பாடிப் பற
-அயோத்திக்கு அரசனைப் பாடிப் பற!
+आर्क्क अरिन्दाऩैप् पाडिप् पऱ
+अयोत्तिक्कु अरसऩैप् पाडिप् पऱ!
 
 Tárkku yilán tambikku arasu eendu tandagam
 Nurraval sol kondu pogi nudangu yidai
@@ -2160,12 +2160,12 @@ Ayoddhikku arasanai pádi para!
 
 Accepting kaikeyi's words of 'banishment' in two boons Rama, gave the kingdom to younger Bharata, and Went to Dandaka forest for years fourteen; there, He mutilated the nose and ear of demon Surpanaka With flexible, thin, slender waist, as she cried aloud! Sing the glory of him, 'jumping and romping'; sing The valour of the king of Ayodhya jumping and romping!
 
-மாயச் சகடம் உதைத்து மருது இறுத்து
-ஆயர்களோடு போய் ஆநிரை காத்து அணி
-வேயின் குழலூதி வித்தகனாய் நின்ற
+मायच् चगडम् उदैत्तु मरुदु इऱुत्तु
+आयर्गळोडु पोय् आनिरै कात्तु अणि
+वेयिऩ् कुऴलूदि वित्तगऩाय् निऩ्ऱ
 
-ஆநிரை மேய்த்தானைப் பாடிப் பற!
-ஆயர்கள் ஏற்றினைப் பாடிப் பற!
+आनिरै मेय्त्ताऩैप् पाडिप् पऱ!
+आयर्गळ् एऱ्ऱिऩैप् पाडिप् पऱ!
 
 Máya chakatam udaittu marudu yiruttu
 Ayargalódu pói anirai káttu ani
@@ -2186,9 +2186,9 @@ He smote the deceptive cart in disguise a demon; Felled the twin maruda trees, t
 Sing the glory of the Lord of cowherds 'jumping and romping' Sing the valour of the herdsman 'jumping and romping!"
 [3:9:9] [315]
 
-காரார் கடலை அடைத்திட்ட இலங்கைக்கு புக்கு ஓராதான் பொன் முடி ஒன்பதோடு ஒன்றையும் நேரா அவள் தம்பிக்கே நீள் அரசு ஈந்த
-ஆரா வமுதனைப் பாடிப் பற!
-அயோத்தியர் வேந்தனைப் பாடிப் பற!
+कारार् कडलै अडैत्तिट्ट इलङ्गैक्कु पुक्कु ओरादाऩ् पॊऩ् मुडि ऒऩ्बदोडु ऒऩ्ऱैयुम् नेरा अवळ् तम्बिक्के नीळ् अरसु ईन्द
+आरा वमुदऩैप् पाडिप् पऱ!
+अयोत्तियर् वेन्दऩैप् पाडिप् पऱ!
 Kárár kadalai adaittitu yilangai pukku órádán pon mudi onbadódu onraiyum Néra avan tambikké neel arasu eenda Arávamudanai pádi para !
 
 Ayóddhiyar véndanai pádi para!
@@ -2203,10 +2203,10 @@ Sing the glory of insatiable nectar "jumping and romping"
 
 Sing-the valour of the king of Ayodhya, "jumping and romping!"
 
-நந்தன் மதலையைக் காகுத்தனை நவின்று
-உந்தி பறந்த ஒளியிழையார்கள் சொல்
-செந்தமிழ்த் தென் புதுவை விட்டு சித்தன் சொல்
-ஐந்தினோடு ஐந்தும் வல்லார்க்கு அல்லல் இல்லையே! Nandan madalaiyai káguttanai navinru Undi paranda oli yizhaiyargal sol, Sentamizh tenpuduvai Vittu Chittan sol lyndinódu lyndum vallarkku allal yillaiye! "Jumping, romping" and singing the valour of Krishna the scion of Nanda, Rama the descendant Of kakutstha dynasty, spoken by darling damsels, Adorn'd with sparkling jewels; and Vishnu Chittar Of beauteous Villiputtur uttered in five plus five Verses in pure sweet Tamil, and all those who
+नन्दऩ् मदलैयैक् कागुत्तऩै नविऩ्ऱु
+उन्दि पऱन्द ऒळियिऴैयार्गळ् सॊल्
+सॆन्दमिऴ्त् तॆऩ् पुदुवै विट्टु चित्तऩ् सॊल्
+ऐन्दिऩोडु ऐन्दुम् वल्लार्क्कु अल्लल् इल्लैये! Nandan madalaiyai káguttanai navinru Undi paranda oli yizhaiyargal sol, Sentamizh tenpuduvai Vittu Chittan sol lyndinódu lyndum vallarkku allal yillaiye! "Jumping, romping" and singing the valour of Krishna the scion of Nanda, Rama the descendant Of kakutstha dynasty, spoken by darling damsels, Adorn'd with sparkling jewels; and Vishnu Chittar Of beauteous Villiputtur uttered in five plus five Verses in pure sweet Tamil, and all those who
 [3:9:10] [316]
 
 [3:9:11] [317]
@@ -2216,15 +2216,15 @@ Sing-the valour of the king of Ayodhya, "jumping and romping!"
 Master them well, will have no painful afflictions! [3:9:11] (317)
 
 Heja ya.om 226
-பெரியாழ்வார் திருமொழி
+पॆरियाऴ्वार् तिरुमॊऴि
 
-மூன்றாம் பத்து - பத்தாம் திருமொழி
+मूऩ्ऱाम् पत्तु - पत्ताम् तिरुमॊऴि
 
 CANTO - III - TENTH DECAD
 
-சீதையின் சந்தேகங்கள் போக்கினது Hanuman Dispels Seeta's Suspicions
+सीदैयिऩ् सन्देगङ्गळ् पोक्किऩदु Hanuman Dispels Seeta's Suspicions
 
-நெறித்த கருங்குழல் மடவாய்! நின்னடியேன் விண்ணப்பம் செறிந்த மணி முடிச் சனகன் சிலையிறுத்து நினைக் கொணர்ந்தது அறிந்து அரசு களைகட்ட அருந்தவத் தோன் இடை விலங்க செறிந்த சிலை கொடு தவத்தைச் சிதைத்ததும் ஓர் அடையாளம்! [3:10:1] [318)
+नॆऱित्त करुङ्गुऴल् मडवाय्! निऩ्ऩडियेऩ् विण्णप्पम् सॆऱिन्द मणि मुडिच् चऩगऩ् सिलैयिऱुत्तु निऩैक् कॊणर्न्ददु अऱिन्दु अरसु कळैगट्ट अरुन्दवत् तोऩ् इडै विलङ्ग सॆऱिन्द सिलै कॊडु तवत्तैच् चिदैत्तदुम् ओर् अडैयाळम्! [3:10:1] [318)
 
 Neritta karunkuzhal madavái! ninnadiyén vinnappam
 
@@ -2238,10 +2238,10 @@ With densely plaited dark curly locks, O! Devi, As your humble servitor make thi
 
 d penance to Lord Rama; This a symbolism for my identity!
 
-அல்லியம் பூ மலர்க் கோதாய் அடி பணிந்தேன் விண்ணப்பம் சொல்லுகேன் கேட்டருளாய் துணை மலர்க் கண்மட மானே! எல்லியம் போது இனித்திருத்தல் இருந்த ஓர் இட வகையில்
+अल्लियम् पू मलर्क् कोदाय् अडि पणिन्देऩ् विण्णप्पम् सॊल्लुगेऩ् केट्टरुळाय् तुणै मलर्क् कण्मड माऩे! ऎल्लियम् पोदु इऩित्तिरुत्तल् इरुन्द ओर् इड वगैयिल्
 [3:10:1] [318]
 
-மல்லிகை மாலை கொண்டு அங்கு ஆர்த்ததும் ஓர் அடையாளம்!
+मल्लिगै मालै कॊण्डु अङ्गु आर्त्तदुम् ओर् अडैयाळम्!
 
 Alliyam pú malark-kódai adi panindén vinnappam Sollugen kettarulai tunai malar kan mada máné Yelliyam podu yinittiruttal yirunda ór yida vagaiyil Malligai málai kondu angu arttadum ór adaiyalam!
 [3:10:2] [319]
@@ -2255,26 +2255,26 @@ As garland strung with beauteous flowers in exuberant Inner petals, O! Devi! hea
 Jasmine garland fastend Lord Rama;
 This symbolism being genuineness of my identity! [3:10:2][319)
 
-கலக்கிய மா மனத்தனளாய்க் கைகேசி வரம் வேண்ட மலக்கிய மா மனத்தனனாய் மன்னவனும் மறவாது ஒழிய குலக்குமரா காடு உறையப் போ என்று விடை கொடுப்ப இலக்குமணன் தன்னொடும் அங்க ஏகியது ஓர் அடையாளம் [3:10:3] [320)
+कलक्किय मा मऩत्तऩळाय्क् कैगेसि वरम् वेण्ड मलक्किय मा मऩत्तऩऩाय् मऩ्ऩवऩुम् मऱवादु ऒऴिय कुलक्कुमरा काडु उऱैयप् पो ऎऩ्ऱु विडै कॊडुप्प इलक्कुमणऩ् तऩ्ऩॊडुम् अङ्ग एकियदु ओर् अडैयाळम् [3:10:3] [320)
 
 Kalakkiya má manattanalai kaikesi varam vénda, Malakkiya má manaṭṭananai mannavanum maravádu ozhiya, Kulak-kumara! "Kadu uraiya po", yenru vidai koduppa Ilakkumanan tannódum angu yegiyadu ór adaiyálam!
 
 Kaikeyi in anxiously perturbed mind, demanded, The boons promised earlier, be given now; and The illustrious king, nonplussed though, couldn't refuse; "Oh! you hail as scion of noble lineage, go to forest And live there” thus ordained sorely; and Rama, Proceeded along with Lakshmana to the forest! "This, a symbolism, being genuineness of my identity!
 
-வார்
+वार्
 
-தேர்
+तेर्
 
-கூர்
+कूर्
 
-சீர்
+सीर्
 
 [[P321]]
 
 [3:10:3] [320]
 
 [3:10:4] [321]
-அணிந்த முலை மடவாய்! வைதேவீ விண்ணப்பம் அணிந்த அயோத்தியர் கோன் பெருந்தேவி ! கேட்டருளாய் அணிந்த வேல் வலவன் குகனோடும் கங்கை தன்னில் அணிந்த தோழமை கொண்டதும் ஓர் அடையாளம்! r aninda mulai madavái! vaidévee vinnappam; aninda ayoddhiyar kón perundévee! kéttarulái raninda vél valavan guhanódum gangai tannil raninda tozhamai kondaḍum ór adaiyálam!
+अणिन्द मुलै मडवाय्! वैदेवी विण्णप्पम् अणिन्द अयोत्तियर् कोऩ् पॆरुन्देवि ! केट्टरुळाय् अणिन्द वेल् वलवऩ् कुगऩोडुम् कङ्गै तऩ्ऩिल् अणिन्द तोऴमै कॊण्डदुम् ओर् अडैयाळम्! r aninda mulai madavái! vaidévee vinnappam; aninda ayoddhiyar kón perundévee! kéttarulái raninda vél valavan guhanódum gangai tannil raninda tozhamai kondaḍum ór adaiyálam!
 Vár
 Tér
 
@@ -2285,12 +2285,12 @@ Seer
 Haryalong
 
 228
-பெரியாழ்வார் திருமொழி
+पॆरियाऴ्वार् तिरुमॊऴि
 
 Wearing cincture for bosom, 0! innocently bashful Vaidehee! Graciously harmonious, Devi of Rama, the king of Ayodhya,who Possess decorated chariots strong; here, my humble submission! Kindly listen! My Lord, Rama, on the banks of holy Ganges, Befriended Guha, who excel in wielding spear fiercely sharp! This symbolism reveal genuineness of my identity! [3:10:4] [321]
 
-மான் அமரும் மென் நோக்கி! வைதேவீ ! விண்ணப்பம் கான் அமரும் கல் அதர் போய்க் காடுறைந்த காலத்து தேன் அமரும் பொழிற் காரல் சித்திர கூடத்து இருப்ப
-பால் மொழியாய் ! பரத நம்பி பணிந்ததும் ஓர் அடையாளம்! [3:10:5][322]
+माऩ् अमरुम् मॆऩ् नोक्कि! वैदेवी ! विण्णप्पम् काऩ् अमरुम् कल् अदर् पोय्क् काडुऱैन्द कालत्तु तेऩ् अमरुम् पॊऴिऱ् कारल् चित्र कूडत्तु इरुप्प
+पाल् मॊऴियाय् ! परद नम्बि पणिन्ददुम् ओर् अडैयाळम्! [3:10:5][322]
 
 Mán amarum men nokki! videvee! vinnappam!
 Kán amarum kal adar pói kádurainda kálattu
@@ -2305,8 +2305,8 @@ Full of nectarous flowers, where bees drone around
 [[P322]]
 
 At Chitrakuta mount, beloved Bharata, prostrated reverently! This symbolim, reveal, genuineness of my identity! [3:10:5] [322]
-சித்திர கூடத்து இருப்பச் சிறு காக்கை முலை தீண்ட அத்திரமே கொண்டு எறிய அனைத் துலகும் திரிந் தோடி வித்தகனே! இராமாவோ ! நின் அபயம் என்று அழைப்ப
-அத்திரமே அதன் கண்ணை அறுத்ததும் ஓர் அடையாளம்! [3:10:6][323]
+चित्र कूडत्तु इरुप्पच् चिऱु काक्कै मुलै तीण्ड अत्तिरमे कॊण्डु ऎऱिय अऩैत् तुलगुम् तिरिन् दोडि वित्तगऩे! इरामावो ! निऩ् अबयम् ऎऩ्ऱु अऴैप्प
+अत्तिरमे अदऩ् कण्णै अऱुत्तदुम् ओर् अडैयाळम्! [3:10:6][323]
 Chittira kúdattu yiruppa siru kákkai mulai teenda Aṭṭirame kondu yeriya anaittulagum tirindódi Viṭṭagane! Iramávo! nin abhayam yenru azhaippa Attirame adan kannai aruttadum ór adaiyálam!
 
 [[P323]]
@@ -2316,15 +2316,15 @@ When you stayed at Chirtakuta mount, a demon, as mean crow, Pecking, scratched y
 
 A missile at the crow, -- a blade of grass energised with 'Mantra' And made the crow run all over the worlds, in the end Cried for sympathy, sought refuge prostrating at Rama, Wondrous Lord "The missile plucked one eye of the crow This symbolism, reveal genuineness of my identity! [3:10:6] [323]
 
-மின்னொத்த நுண் இடையாய்! மெய் அடியேன் விண்ணப்பம் பொன் னொத்த மான் ஒன்று புகுந்து இனிது விளையாட
-நின்னன்பின் வழி நின்று சிலை பிடித்து எம் பிரான் ஏக
-பின்னே அங்கு இலக்குமணன் பிரிந்ததும் ஓர் அடையாளம்! [3:10:7][324)
+मिऩ्ऩॊत्त नुण् इडैयाय्! मॆय् अडियेऩ् विण्णप्पम् पॊऩ् ऩॊत्त माऩ् ऒऩ्ऱु पुगुन्दु इऩिदु विळैयाड
+निऩ्ऩऩ्बिऩ् वऴि निऩ्ऱु सिलै पिडित्तु ऎम् पिराऩ् एक
+पिऩ्ऩे अङ्गु इलक्कुमणऩ् पिरिन्ददुम् ओर् अडैयाळम्! [3:10:7][324)
 
 Minnotta nun yidaiyái! mei adiyén vinnappam; Ponnotta mán onru pugundu yinidu vilaiyada Ninnanbin vazhi ninru silai pidittu yempiran yéga Pinné angu yillakkumanan pirindadu ór adaiyálam!
 
 [[P324]]
 
-O! Devi! with slender waist, as subtle as lightning, Your sincere servitor, I make this humble submission The mysterious deer in golden hue, drawing one's attention, Friskily, hopping and playing near hermitage at "Panchavati", Lord Rama, in order to fulfil your desire to have it, and as, He also craved for it, took his bow, and went after it; And then Lakshmana too parted, leaving you sans protection This symbolism, reveal genuineness of my identity! [3:10:7] [324] மைத்தகு மாமலர்க் குழலாய்! வைதேவீ! விண்ணப்பம் ஒத்த புகழ் வானரக் கோன் உடன் இருந்து நினைத் தேட அத்தகு சீர் அயோத்தியர் கோன் அடையாளம் இவை மொழிந்தான் இத்தகையால் அடையாளம் ஈது அவன் கைம் மோதிரமே! Meitṭagu ma malar kuzhalái! vaidevee! vinnappam; Otta pugazh vánara kón udan yirundu ninai téda
+O! Devi! with slender waist, as subtle as lightning, Your sincere servitor, I make this humble submission The mysterious deer in golden hue, drawing one's attention, Friskily, hopping and playing near hermitage at "Panchavati", Lord Rama, in order to fulfil your desire to have it, and as, He also craved for it, took his bow, and went after it; And then Lakshmana too parted, leaving you sans protection This symbolism, reveal genuineness of my identity! [3:10:7] [324] मैत्तगु मामलर्क् कुऴलाय्! वैदेवी! विण्णप्पम् ऒत्त पुगऴ् वाऩरक् कोऩ् उडऩ् इरुन्दु निऩैत् तेड अत्तगु सीर् अयोत्तियर् कोऩ् अडैयाळम् इवै मॊऴिन्दाऩ् इत्तगैयाल् अडैयाळम् ईदु अवऩ् कैम् मोदिरमे! Meitṭagu ma malar kuzhalái! vaidevee! vinnappam; Otta pugazh vánara kón udan yirundu ninai téda
 r ayoddhiyar kón adaiyalam yivai mozhindán adaiyalam yeedu avan kai modiramé!
 Ittagaiyal
 
@@ -2333,16 +2333,16 @@ Ittagaiyal
 [[P325]]
 
 230
-பெரியாழ்வார் திருமொ
+पॆरियाऴ्वार् तिरुमॊ
 
 Black as collyrium and befitting fragrant flowers,curly locks Of yours; O! Vaidehee! here my humble submission : equal to Rama in fame, the king of Vanara, Sugreeva, along with Rama, Ordained the search for you; and I saw him, the Lord
 
 Choked in torments of separation and love laden heart; though In sublime character, Rama, king of Ayodhya, told me in person These symbols; and this ring too given by him removing From his hand! This symbolism reveal my identity!
 
-திக்கு நிறை புகழாளன் தீ வேள்விச் சென்ற நாள்
+तिक्कु निऱै पुगऴाळऩ् ती वेळ्विच् चॆऩ्ऱ नाळ्
 [3:10:8] [32
 
-மிக்க பெரும் சபை நடுவே வில் இறுத்தான் மோதிரம் கண்டு ஓக்கு மால் அடையாளம் அனுமான் என்று உச்சிமேல் வைத்துக் கொண்டு உகந்தனளால் மலர்க்குழலாள் சீதையுமே!
+मिक्क पॆरुम् सबै नडुवे विल् इऱुत्ताऩ् मोदिरम् कण्डु ओक्कु माल् अडैयाळम् अऩुमाऩ् ऎऩ्ऱु उच्चिमेल् वैत्तुक् कॊण्डु उगन्दऩळाल् मलर्क्कुऴलाळ् सीदैयुमे!
 
 Dikku nirai pugazhálan tee vélvi senra nál Mikka perum sabai naduve vil yiruttán móthiram kandu Okku mál adaiyalam, anumán, yenru ucchi mél Vaittu kondu ugandanalal malar kuzhalal seethaiyumé!
 [3:10:9] [326
@@ -2352,23 +2352,23 @@ Dikku nirai pugazhálan tee vélvi senra nál Mikka perum sabai naduve vil yirut
 In all cardinal directions famed Janaka of Mithila, "Performed grandeur 'yajna' with fire, sage Viswamitra, Went with Rama, who in that large assembly, at sage's bidding, Broke ‘Rudra Dhanus', the bow, kept as prize contest! And seeing such Rama's ring, the overwhelmed Seeta With curly locks, adorned with excellent flowers Placing it on her head, in exhilaration,
 Uttered “what Hanuman said is true!”
 
-வார் ஆரும் முலை மடவாள் வைதேவிதனைக் கண்டு சீர் ஆரும் திறல் அனுமன் தெரிந்து உரைத்த அடையாளம் பார் ஆரும் புகழ்ப் பதுவைப் பட்டர் பிரான் பாடல் வல்லார் ஏர் ஆரும் வைகுத்ந்தத்து இமையவரோடு இருப்பாரே!
+वार् आरुम् मुलै मडवाळ् वैदेविदऩैक् कण्डु सीर् आरुम् तिऱल् अऩुमऩ् तॆरिन्दु उरैत्त अडैयाळम् पार् आरुम् पुगऴ्प् पदुवैप् पट्टर् पिराऩ् पाडल् वल्लार् एर् आरुम् वैगुत्न्दत्तु इमैयवरोडु इरुप्पारे!
 [3:10:9][326]
 
 [3:10:10] [327]
 
 ]
 5]
-ழி
+ऴि
 
 Lord Rama gives the ring to Hanuman (Verse - 3 - 10 - 8 & 9)
 
-ஒத்த புகழ் வானரக் கோன் உடன் இருந்து நினைத் தேட மைத்தகு மாமலர்க் குழலாய்! வைதேவீ! விண்ணப்பம் அத்தகு சீர் அயோத்தியர் கோன் அடையாளம் இவை மொழிந்தான் இத்தகையால் அடையாளம் ஈது அவன் கைம் மோதிரமே!
+ऒत्त पुगऴ् वाऩरक् कोऩ् उडऩ् इरुन्दु निऩैत् तेड मैत्तगु मामलर्क् कुऴलाय्! वैदेवी! विण्णप्पम् अत्तगु सीर् अयोत्तियर् कोऩ् अडैयाळम् इवै मॊऴिन्दाऩ् इत्तगैयाल् अडैयाळम् ईदु अवऩ् कैम् मोदिरमे!
 
 Black as collyrium and befitting fragrant flowers,curly locks of yours; O! Vaidehee! here my humble submission equal to Rama in fame, the king of Vanara Sugreeva, along with Rama, Ordained the search for you; and I saw him, the Lord
 Choked in torments of separation and love laden heart; though In sublime character, Rama, king of Ayodhya, told me in person These symbols; and this ring too given by him removing From his hand! This symbolism reveal my identity!
 
-திக்கு நிறை புகழாளன் தீ வேள்விச் சென்ற நாள் மிக்க பெரும் சபை நடுவே வில் இறுத்தான் மோதிரம் கண்டு ஒக்கு மால் அடையாளம் அனுமான் என்று உச்சிமேல் வைத்துக் கொண்டு உகந்தனளால் மலர்க்குழலாள் சீதையுமே!
+तिक्कु निऱै पुगऴाळऩ् ती वेळ्विच् चॆऩ्ऱ नाळ् मिक्क पॆरुम् सबै नडुवे विल् इऱुत्ताऩ् मोदिरम् कण्डु ऒक्कु माल् अडैयाळम् अऩुमाऩ् ऎऩ्ऱु उच्चिमेल् वैत्तुक् कॊण्डु उगन्दऩळाल् मलर्क्कुऴलाळ् सीदैयुमे!
 
 In all cardinal directions famed Janaka of Mithila.
 Performed grandeur 'yajna' with fire, sage Viswamitra. Went with Rama, who in that large assembly, at sage's bidding. Broke 'Rudra Dhanus', the bow. kept as prize contest! And seeing such Rama's ring, the overwhelmed Seeta With curly locks, adorned with excellent flowers placing it on her head. in exhilaration.
@@ -2392,7 +2392,7 @@ Will live with celestials, in virtually beneficent Vaikunta!
 [3:10:10] [327]
 
 232
-பெரியாழ்வார் திருமொழி
+पॆरियाऴ्वार् तिरुमॊऴि
 
 UTA 7.30
 
@@ -2402,22 +2402,22 @@ Temple Tower - Southern (Main) entrance, Srirangam
 
 PERIYAZHVAR TRUMOZHI (Sublime Hymns of Mystic Consciousness)
 
-நான்காம் பத்து - CANTO - IV
+नाऩ्गाम् पत्तु - CANTO - IV
 233
 
 TABLE - D
 
 Page No.
 
-1. குறியீட்டுக் கூறல்
+1. कुऱियीट्टुक् कूऱल्
 Symbolic Revelation
 235
 
-(அடையாளம் காணுதல்)
+(अडैयाळम् काणुदल्)
 
-2. பெருமை மிகு திருமாலிஞ்
+2. पॆरुमै मिगु तिरुमालिञ्
 
-சோலை
+सोलै
 Tirumalirum Solai
 
 Par-Excellence
@@ -2427,33 +2427,33 @@ Excellence of Wondrous
 
 Tirumalirumsolai
 247
-3. வியன் திருமாலிருஞ்
+3. वियऩ् तिरुमालिरुञ्
 
-சோலை
+सोलै
 
-4. திருக்கோட்டியூர்
+4. तिरुक्कोट्टियूर्
 
-பிரபாவம்
+पिरबावम्
 
-5. நாம சங்கீர்த்தன மகிமை 6. சீர் அணி நாரணன்
+5. नाम सङ्गीर्त्तऩ मगिमै 6. सीर् अणि नारणऩ्
 
-திருநாமம்
+तिरुनामम्
 
-7. திருக்கண்ட மெனும்
+7. तिरुक्कण्ड मॆऩुम्
 
-கடிநகர் புருஷோத்தமன் (தேவ ப்ராயக்)
+कडिनगर् पुरुषोत्तमऩ् (तेव प्रायक्)
 
-8. திருவாளன் திருப்பதியாகிய
+8. तिरुवाळऩ् तिरुप्पदियागिय
 
-திருவரங்கம்
+तिरुवरङ्गम्
 
-9. நாரணன் உகந்த கோயில்
+9. नारणऩ् उगन्द कोयिल्
 
-திருவரங்கம்
+तिरुवरङ्गम्
 
-10. திரு அரங்கனிடம் ஓர்
+10. तिरु अरङ्गऩिडम् ओर्
 
-விண்ணப்பம்
+विण्णप्पम्
 Eminence of Tirukkottiyur 253
 
 Glory of Reciting Hymns 259 The Efficacy of the Name Narayana
@@ -2480,7 +2480,7 @@ Earnest Appeal to Lord
 Ranganatha
 290
 
-பெரியாழ்வார் திருமொழி
+पॆरियाऴ्वार् तिरुमॊऴि
 
 接
 
@@ -2488,4 +2488,4 @@ Temple Tower - Srivilliputtur
 
 PERIYAZHVAR TRUMOZHI (Sublime Hymns of Mystic Consciousness)
 
-நான்காம் பத்து - ஒன்றாம் திருமொழி
+नाऩ्गाम् पत्तु - ऒऩ्ऱाम् तिरुमॊऴि

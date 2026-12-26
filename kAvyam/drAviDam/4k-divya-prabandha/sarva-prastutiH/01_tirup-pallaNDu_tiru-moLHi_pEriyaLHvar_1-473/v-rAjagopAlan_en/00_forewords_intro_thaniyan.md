@@ -535,7 +535,7 @@ It is the path of spiritual realisation. What is realised is the Divine presence
 Hindustan) - p.14
 
 2
-பெரியாழ்வார் திருமொழி
+पॆरियाऴ्वार् तिरुमॊऴि
 
 "This anubhava or aparokṣánubhúti", observes Dr.K.C.Varadachari, "is characterised by the overwhelming sense of reality of the Transcendent process, reducing all our sensory or other experiences to a level of maya or magical reality or illusion etc., its utter transcendence reduces the world to a level of illusion or worthlessness and also make the attainment of God or the Ultimate Being the one abiding concern of the individual at the cost of complete identification of oneself with them or loss of oneself. The mystical experience goes beyond the level of all realities of nature, soul, and God too, and arrives at that supreme oneness which is the womb of all"2.
 
@@ -564,27 +564,27 @@ Prof. M. Raghava Iyagar Azhvarlgal Kala Nilai. pp.75 & 102.
 acharya.orota
 
 4
-பெரியாழ்வார் திருமொழி
+पॆरियाऴ्वार् तिरुमॊऴि
 
 He was named by his parents [Father Mukunda Battar, Mother - Padumavalli] as Vishnu Chittar; and he was given the name as Battar Piran by Pandian king. He was born in the Veyar clan of Brahmin Community.
 
-We learn this from his Tirumozhi át 1:8:11 as "Goш புகழ் விட்டு சித்தன்" 4:10:11 as “வேயர் புகழ் வில்லிபுத்தூர் மன் விட்டு சித்தன்; 5:4:11 as "வேயர் தங்கள் குலத்துதித்த விட்டு சித்தன் மனத்தே; and his fondling daughter Andal observes in her Nacchiyar Tirumozhi, (Varanamayiram) 6:11 as "Cow чÿ வில்லிபுத்தூர்கோன்கோதை சொல்” (Véyar pugazh villiputtúr kón kodai sol). In ancient days there were certain groups of brahmin families known as 'Veyar Kudi' and "Mungir kudi", since they, when entering family life (Grihasthasrama) on completion of Brahmacharya, they used to receive bamboo staff and accept them in accordance with dharma sastras.
+We learn this from his Tirumozhi át 1:8:11 as "Goш पुगऴ् विट्टु चित्तऩ्" 4:10:11 as “वेयर् पुगऴ् विल्लिबुत्तूर् मऩ् विट्टु चित्तऩ्; 5:4:11 as "वेयर् तङ्गळ् कुलत्तुदित्त विट्टु चित्तऩ् मऩत्ते; and his fondling daughter Andal observes in her Nacchiyar Tirumozhi, (Varanamayiram) 6:11 as "Cow чÿ विल्लिबुत्तूर्गोऩ्गोदै सॊल्” (Véyar pugazh villiputtúr kón kodai sol). In ancient days there were certain groups of brahmin families known as 'Veyar Kudi' and "Mungir kudi", since they, when entering family life (Grihasthasrama) on completion of Brahmacharya, they used to receive bamboo staff and accept them in accordance with dharma sastras.
 
 Vishnu Chittar was married to one, by name 'Virajai'. Tradition says he had no issues.. He was leading a calm, quiet and pious life; he was engaged in maintaining the flower garden, making basil and flower garlands for the Lord Vata-patra Sayi in the temple at Sri Villiputtur, where he was worshipping the Lord, all the three times a day. His simple life, absolute dependence on God in the form of icon at the temple as per agama sastras, as one lives in the temple as vaishnava, are revealed in the following lines :-
 
-“ஓவாதே ‘நமோ நாராயண' என்பன்; வன்மையாவது, உன் கோயில் வாழும் வைட்டணவன் என்னும் வன்மை கண்டாயே (5;1;3)
+“ओवादे ‘नमो नारायण' ऎऩ्बऩ्; वऩ्मैयावदु, उऩ् कोयिल् वाऴुम् वैट्टणवऩ् ऎऩ्ऩुम् वऩ्मै कण्डाये (5;1;3)
 
 "I can only mutter, Namo Narayana; the pride of my strength, as you know is that, I am a proud vaishnava living in your magnificently, grandeur, abode! (435)
 
 5
 
-“தோட்டம் இல்லவள், ஆத்தொழு ஓடை, துடவையும் கிணறும் இவையெல்லாம் வாட்டமின்றி உன் பொன்னடிக் கீழே வளைப்பகம் வகுத்துக் கொண்டிருந்தேன்.. (5:1:5)
+“तोट्टम् इल्लवळ्, आत्तॊऴु ओडै, तुडवैयुम् किणऱुम् इवैयॆल्लाम् वाट्टमिऩ्ऱि उऩ् पॊऩ्ऩडिक् कीऴे वळैप्पगम् वगुत्तुक् कॊण्डिरुन्देऩ्.. (5:1:5)
 
 "Bowery orchard, and flowery garden, wife and cow, cattle stall murmuring brook that flows nearby, fields wells, and all these; I enjoyed tirelessly at your feet. making a circled region. (437)
 
 And he tells the Lord emphatically thus :-
 
-“உனக்குப் பணி செய்திருக்கும் தவமுடையேன், இனிப்போய் ஒருவன் தனக்குப் பணிந்து கடைத்தலை நிற்க நின் சாயை யழிவு
+“उऩक्कुप् पणि सॆय्दिरुक्कुम् तवमुडैयेऩ्, इऩिप्पोय् ऒरुवऩ् तऩक्कुप् पणिन्दु कडैत्तलै निऱ्क निऩ् सायै यऴिवु
 
 600TLITŮ (5:3:3)
 
@@ -597,7 +597,7 @@ While living like this as a devout servitor of Lord, in the temple services, tho
 The traditional account informs us that once Sri Bhoo Devi asked the Lord as to whom he loved most on earth; and
 
 6
-பெரியாழ்வார் திருமொழி
+पॆरियाऴ्वार् तिरुमॊऴि
 
 got the reply that "He loved the one who was desireless but constantly thought of God, sans selfishness and sought no benefit for his/her work done". And Sri Bhoo Devi prayed to Lord Narayana that she should be born on earth to serve Him, to sing His praise and later to merge with Him. Granting her boon, the Lord ordained that she become a child in a pit below the Tulasi (basil) plant in the flower garden of Vishnu Chittar.
 
@@ -619,7 +619,7 @@ verses.
 
 7. A.M.D. Hughes, Oxford....Shelly-Poetry & Prose ...pp. 130 & 154.
 
-பெரியாழ்வார் திருமொழி
+पॆरियाऴ्वार् तिरुमॊऴि
 
 poesy of Sri Andal and Periyazhvar; one can peep through the window of their outpourings the glorious divine paths to reach the Lord.
 
@@ -638,12 +638,12 @@ The beatific anecdote rapturously described in Brahmanda Purana, from chapter ei
 
 Once during his surveillance around the city, at midnight, he had seen a stranger coming out of temple and questioned him. The stranger informed the king that he was called "Soma Sanma" belonged to Kousika Gotra, hailing from the state Avanti, on his pilgrimage to the southern part of the country. Listening to his experience, the king requested the old brahmin to teach him the doctrine of Parama Purushartha', and got the reply thus: "One should gather all materials in summer season such of those required for the rainy days; that which is required for the night should be obtained during day time; and those required for the old age should be collected when one is young and energetic; like wise, that which is required after death, should be accumulated in this life itself "The relevant verse cited is.
 
-வருட நாள் வேண்டும் பண்டம் மற்றை எண் மதிப்பிற் கொள்க இரவிடை வேண்டிற்றெல்லாம் எல்லொளிபகலே தேர்க : நரையுறு மூப்பிற் கேற்பது இளமையே நாடிச் சேர்க்க : பரகதிக் கேதுவாவது இம்மையிற்றே டற்பால.
+वरुड नाळ् वेण्डुम् पण्डम् मऱ्ऱै ऎण् मदिप्पिऱ् कॊळ्ग इरविडै वेण्डिऱ्ऱॆल्लाम् ऎल्लॊळिबगले तेर्ग : नरैयुऱु मूप्पिऱ् केऱ्पदु इळमैये नाडिच् चेर्क्क : परगदिक् केदुवावदु इम्मैयिऱ्ऱे टऱ्पाल.
 
 9. Sri. T.N. Apan Iyengar - Koodal Maanmiyan -- p.69
 
 10
-பெரியாழ்வார் திருமொழி
+पॆरियाऴ्वार् तिरुमॊऴि
 
 "Next day, the king called his ministers as also the Royal priest Selva Nambi, informed them, all that has happened the previous night. He specifically requested the priest Selva Nambi to clear his doubt. Learned scholars were invited to explain the "one required after death". But their exposition were not revealing the truth; an eerie voice was heard rejecting all their statements and told the king to call all the learned people to assemble and explain, for which he should keep the prize kitty (gold coins) as "Vidhya Sulka" and whoever reveals the secret of 'Vedanta Tatva' (vedic truth) he should attain it. Accordingly, all arrangements were made".
 
@@ -657,7 +657,7 @@ but could not make the Vidhya Sulka bag to accept his principle. Finally, Vishnu
 
 "There is no other First Principle (Ens Entium)--Reality, than Sriman Narayana. He is the highest, excellent, formless, attributeless. Supreme Being, so declare manu and other scriptures, without any ambiguity! And without any deficiency, He stays, "Omnipresent", everywhere, as Lord Govinda, thus prolaim the scriptures, epics and puranas. The whole universe, all vedas, are the forms of Vishnu, and nothing else! The sacred hymn (Pasuram) was spelled out as under10.
 
-"யான்மறையனைத் துங்கான நின்றுள்ளேன் யான் இவ்வையம் தான் முழுதுடையான் என்னைச் சார்ந்த இச்சராசரங்கள் நூன்மணிக் கொத்த தென்ன நுடங்கும் என்று இறைவன் தானே மேன் மொழிந்துள்ள பாரதாதிகள் மெய்யே தேற்றும்"
+"याऩ्मऱैयऩैत् तुङ्गाऩ निऩ्ऱुळ्ळेऩ् याऩ् इव्वैयम् ताऩ् मुऴुदुडैयाऩ् ऎऩ्ऩैच् चार्न्द इच्चरासरङ्गळ् नूऩ्मणिक् कॊत्त तॆऩ्ऩ नुडङ्गुम् ऎऩ्ऱु इऱैवऩ् ताऩे मेऩ् मॊऴिन्दुळ्ळ पारदादिगळ् मॆय्ये तेऱ्ऱुम्"
 
 The antiquity of vedic scripture, elaborately speaks about the system of worshipping Lord Vishnu; Brahma Khandam also describes Lord's natural form, His valour, and omnipotence, the Supreme Lord as Sriman Narayana".
 
@@ -668,13 +668,13 @@ No sooner Vishnu Chittar firmly established it in the august assembly, the prize
 12. Sri M.P. Srinivasan - Periyalwar - P.48
 
 12
-பெரியாழ்வார் திருமொழி
+पॆरियाऴ्वार् तिरुमॊऴि
 
 This event is beautifully narrated in "Kudar Puranam" a versified Tamil treatise by an unknown author of yesteryear, and that appeared probably at the close of the nineteenth century or at the beginning of twentieth century in the journal "Sentamizh" - This is based on twelve chapters (Contained in chapters 82 to 93). It is stated that "Kudar Puranam" which is in poetic form, is rather difficult to understand. And hence, rendered in prose form by Tiru Appan lyengar (1898-1964 A.D) in 1925 and published in the journal, "Harisamaya Divakaran" under the title "Kudal Manmiyam".
 
 It describes the event thus:-
 
-"பல்லியம் பெரிது மார்ப்பப் பரிசனர் பரவி மொய்ப்ப வெல்லுறு தடக்கை ஏந்தல் வேழத்தின் பிடரி லேற்றி மல்லுறு திணி தோள் வென்றி மன்னவன் நடந்து பின்னே செல்லுவதாகிக் கூடல் வலஞ் செய்வித்தானே
+"पल्लियम् पॆरिदु मार्प्पप् परिसऩर् परवि मॊय्प्प वॆल्लुऱु तडक्कै एन्दल् वेऴत्तिऩ् पिडरि लेऱ्ऱि मल्लुऱु तिणि तोळ् वॆऩ्ऱि मऩ्ऩवऩ् नडन्दु पिऩ्ऩे सॆल्लुवदागिक् कूडल् वलञ् जॆय्वित्ताऩे
 13
 
 Palliyam peridu márppa parisanar paravi moippa Velluru tadakkai yéndal Vézhattin pidarilérri Malluru tini tól venri mannavan nadandu pinne Selluvadagi 'kúdal, nagar valam saivittáne!
@@ -693,7 +693,7 @@ Vishnu Chittar at the very sight of such phenomenon fell in trance and eloquentl
 
 It is stated in Kudal Manmiyam thus:
 
-திருமால் கருணை பேரழகாந் தெய்வத்திருப்பாற் கடல் மூழ்கி வருமாதரத்தாற் பேரன்பு வளரத் தளரா மொழி விம்மக் கருமாணிக்கச் செழுந்திரளே, கண்ணே, மணியே, கற்பகமே, பெருமா வென்று புதுவை நகர்ப் பெம்மான் வாழி,
+तिरुमाल् करुणै पेरऴगान् दॆय्वत्तिरुप्पाऱ् कडल् मूऴ्गि वरुमादरत्ताऱ् पेरऩ्बु वळरत् तळरा मॊऴि विम्मक् करुमाणिक्कच् चॆऴुन्दिरळे, कण्णे, मणिये, कऱ्पगमे, पॆरुमा वॆऩ्ऱु पुदुवै नगर्प् पॆम्माऩ् वाऴि,
 
 6ÿÿÅGOT MIT GOT !14
 
@@ -712,21 +712,21 @@ About this event Sri Vedanta Desika (1268-1369 A.D) who expounded the tenets of 
 acharva.org
 
 14
-பெரியாழ்வார் திருமொழி
+पॆरियाऴ्वार् तिरुमॊऴि
 
-பேரணிந்த வில்லிபுத்தூர் ஆனி தன்னில்
+पेरणिन्द विल्लिबुत्तूर् आऩि तऩ्ऩिल्
 
-பெருஞ் சோதி தன்னில் தோன்றும் பெருமானே - முன் சீரணிந்த பாண்டியன் தன் நெஞ்சு தன்னில்
+पॆरुञ् जोदि तऩ्ऩिल् तोऩ्ऱुम् पॆरुमाऩे - मुऩ् सीरणिन्द पाण्डियऩ् तऩ् नॆञ्जु तऩ्ऩिल्
 
-துயக்க மற மால் பரத்துவத்தைத் திறமார்ச் செப்பி
+तुयक्क मऱ माल् परत्तुवत्तैत् तिऱमार्च् चॆप्पि
 
-வாரண மேல் மதுரை வலம் வரவே வானில்
+वारण मेल् मदुरै वलम् वरवे वाऩिल्
 
-மால் கருட வாகனனாய் தோன்ற வாழ்த்தும் ஏரணி பல்லாண்டு முதல் பாட்டு நானூற்
+माल् करुड वागऩऩाय् तोऩ्ऱ वाऴ्त्तुम् एरणि पल्लाण्डु मुदल् पाट्टु नाऩूऱ्
 
-றெழுபத் தொன்றிரண்டுமெனக் குதவு நீயே!15
+ऱॆऴुबत् तॊऩ्ऱिरण्डुमॆऩक् कुदवु नीये!15
 
-ப்ரபந்த ஸாரம் தேசிகப்பரபந்தம்
+प्रबन्ध सारम् देशिकप्परबन्दम्
 
 Péraninda villiputúr ani tannil
 
@@ -759,7 +759,7 @@ genious; brilliant mind
 
 The holy place where Vishnu Chittar had, during his stately procession on the royal elephant, blest with the grandeur vision of the Lord on "Garuda" his vehicle in the sky, is known as "Mei kattum Pottal" (Gui Gumil). This place can be seen even today.
 
-மெய் காட்டு (Mei kattu) means நேரில் வந்து தோன்றுதல் (Appearing in person manifestation of God; apparantly shown; conspicuously displayed; ostensively present; experiencing reality). பொட்டல் (Pottal) denotes பாழிடம்; வெறுமை;
+मॆय् काट्टु (Mei kattu) means नेरिल् वन्दु तोऩ्ऱुदल् (Appearing in person manifestation of God; apparantly shown; conspicuously displayed; ostensively present; experiencing reality). पॊट्टल् (Pottal) denotes पाऴिडम्; वॆऱुमै;
 
 ш L; Amis flui (barren land; desolated place; un-inhabited place; open space; etc).
 
@@ -768,7 +768,7 @@ This place 'Mei Kattum Portal', as it were a mirabile dictu, where the lord made
 Towards expressing unfailing gratitude and offering homage to the saint-savant Vishnu Chittar, who became Periyazhvar since this phenomenon, and, whose spontaneous outpouring Tirupallandu, the perennial poem studded with pearls of events from puranas, itihasas and vedic lore, at this hollowed place and to commemorate this episode a festival is organized year after year just before Tiru adhyayana festival that falls ahead of Vaikunta - Ekadasi, when Sravan [Tiruvonam] star is nearest to the winter solstice.
 
 16
-பெரியாழ்வார் திருமொழி
+पॆरियाऴ्वार् तिरुमॊऴि
 
 The ineradicable religious instinct in human nature finds fulfilment in the consciousness of spiritual reality, in the back- drop of cosmic process.
 
@@ -776,7 +776,7 @@ It is indeed a fact that it takes centuries' of history to shape up a little-tra
 
 As such it leads us to experience the revealing statement of Vishnu Chittar (Periyazhvar) himself in his Tirumozhi- (5-4-3)
 
-பறவை ஏறு பரமபுருடா, நீ என்னைக் கை கொண்ட பின் பிறவி என்னும் கடலும் வற்றிப் பெரும் பதம் ஆகின்றதால்...
+पऱवै एऱु परमबुरुडा, नी ऎऩ्ऩैक् कै कॊण्ड पिऩ् पिऱवि ऎऩ्ऩुम् कडलुम् वऱ्ऱिप् पॆरुम् पदम् आगिऩ्ऱदाल्...
 
 Ascend Garuda, the bird vehicle, O! Lord, Supreme Purusha Ever since you adopted me, the ocean of births and deaths, Dried up; and became a sanctified place, amazing indeed!
 
@@ -797,7 +797,7 @@ Tennyson reports of himself as follows: "I have never had any revelations throug
 17. ...ibid... - p.83
 
 acharya od 18
-பெரியாழ்வார் திருமொழி
+पॆरियाऴ्वार् तिरुमॊऴि
 
 trance - this for lack of a better word - I have frequently had, quite up from boyhood, when I have been all alone. This has come upon me through repeating my own name to myself silently, till all at once, as it were out of the intensity of the consciousness of individuality, individuality itself seemed to dissolve and fade away into boundless being, and this not a confused state but the clearest, the surest of the surest, utterly beyond words where death was an almost laughable impossibility - the loss of personality (if so it were) seeming no extinction, but the only true life. I am ashamed of my feeble description. Have I not said the state is utterly beyond words?"
 
@@ -817,7 +817,7 @@ sapphire hue, Krishna, to grant her, to observe sacred vow, in the month of Marg
 
 This event brought Vishnu Chittar, the Battar Piran, the eminent and unique name 'Periyazhvar', as we are told in Upadesa Rathnamala" by Manavala Mamunigal thus: [verse 18].
 
-“மங்களா சாசனத்தின் மற்றுள்ள ஆழ்வார்கள் தங்க ளார்வத்தளவு தான் அன்றிப் -- பொங்கும் பரிவாலே வில்லிபுத்தூர் பட்டர்பிரான் பெற்றான் பெரியாழ்வார் என்னும் பெயர்
+“मङ्गळा सासऩत्तिऩ् मऱ्ऱुळ्ळ आऴ्वार्गळ् तङ्ग ळार्वत्तळवु ताऩ् अऩ्ऱिप् -- पॊङ्गुम् परिवाले विल्लिबुत्तूर् पट्टर्बिराऩ् पॆऱ्ऱाऩ् पॆरियाऴ्वार् ऎऩ्ऩुम् पॆयर्
 
 Two important events give us the certain clue of Periyazhvar's period. First is the spontaneous outpouring of benedictory hymns viz., "Pallandu" on having seen the vision of Lord Narayana on his vehicle Garuda, while on the stately procession accompanied by the Pandiyan King Rajasimhan-I, at the conclusion of the religious convention. The second one was the marriage of his fondling, daughter Sri Goda Devi who became 'Andal' after her mergence with the Lord
 
@@ -826,7 +826,7 @@ at Srirangam.
 This Pandian King, named Rajasimhan by his father Kocchadiya Rana Deeran, called by other names also such as Arikesari Parankusa Maravarman, Srivallbadevan etc. He ruled from 710-765 AD.
 
 20
-பெரியாழ்வார் திருமொழி
+पॆरियाऴ्वार् तिरुमॊऴि
 
 His grand father, Sri Mara Varman, was also known as Nedumaran, Sundara Pandiyan, Kun Pandiyan, Maravarman Arikesari and so on. He was a Jain like his ancestors starting from Kadunkon who seized the Pandiyan Kingdom, his ancestral country, from "Kalabarans" who reigned the state from about 210 A.D. This Pandiyan King embraced Saivism having been proselytized by Tiru Gnana Sambadar, one of the great Saivite saints.
 
@@ -855,7 +855,7 @@ pp.xi....xxx33-70
 acarya.org
 
 22
-பெரியாழ்வார் திருமொழி
+पॆरियाऴ्वार् तिरुमॊऴि
 
 in Nacchiyar Tirumozhi 10-10 that "Villi puduvai Vittu Chittar tangal devarai valla parisu varuvipparel adu kandume!" (i.e. Perchance, our Lord ever compliant to Vishnu Chittar, and if he calls Him we may get a chance to glance at His Form gracious and enjoy bliss eternally". The modern scholarship has firmly fixed the date of Sri. Goda Devi (Andal) as 716-732 A.D. and that of Periyazhvar as 690-775A.D.
 
@@ -898,7 +898,7 @@ It is a known fact that emotions are not isolated functions, but morally colourl
 aarya.org
 
 24
-பெரியாழ்வார் திருமொழி
+पॆरियाऴ्वार् तिरुमॊऴि
 
 love. "His flute doth call and I must go: and though the way through the forest thick, with thorns, I must go" thus declares loudly a folk song"22.
 
@@ -939,7 +939,7 @@ And finally he concludes his Tirumozhi, speaking in exultation that how gracious
 coja ya ora
 
 26
-பெரியாழ்வார் திருமொழி
+पॆरियाऴ्वार् तिरुमॊऴि
 
 glorious place, the milky ocean, reclining on Anantha, the serpent couch. [5:4:9] (471).
 
@@ -949,8 +949,8 @@ await you
 
 O! Lord! you chose to live in me; how marvellous it is!
 
-In the same strain he asserts at 5:4:5 (467) as உன்னைக் கொண்டு என் நாவகம் பால் மாற்றின்றி உரைத்துக்
-QESIT GOOT GLGOT. “உன்னைக் கொண்டு என்னுள் வைத்தேன் என்னையும்
+In the same strain he asserts at 5:4:5 (467) as उऩ्ऩैक् कॊण्डु ऎऩ् नावगम् पाल् माऱ्ऱिऩ्ऱि उरैत्तुक्
+QESIT GOOT GLGOT. “उऩ्ऩैक् कॊण्डु ऎऩ्ऩुळ् वैत्तेऩ् ऎऩ्ऩैयुम्
 
 2601 60flo CLGOT
 
@@ -972,7 +972,7 @@ In most verses Vishnu Chittar gives vent to his Krishna experience. As Krishna's
 
 Andal's utterance
 $600T 600T 60T 6001 600 JD &
-Sri தெய்வம் காட்சி பழகிக்கிடப்பேனை Forever, conscious of Krishna my Lord in dark complexion, Habitually, I immerge in His trance vision. ......" seems to explain fully the condition of Periyazhvar.
+Sri तॆय्वम् काट्चि पऴगिक्किडप्पेऩै Forever, conscious of Krishna my Lord in dark complexion, Habitually, I immerge in His trance vision. ......" seems to explain fully the condition of Periyazhvar.
 
 as -
 And in Perumal Tirumozhi' [7-5] Kulasekara Azhvar sings
@@ -981,9 +981,9 @@ And in Perumal Tirumozhi' [7-5] Kulasekara Azhvar sings
 
 24..... ibid....p.131.
 
-பெரியாழ்வார் திருமொழி
+पॆरियाऴ्वार् तिरुमॊऴि
 
-திருவிலேன், ஒன்றும் பெற்றிலேன்; எல்லாம் தெய்வ நங்கை அசோதை பெற்றாளே...
+तिरुविलेऩ्, ऒऩ्ऱुम् पॆऱ्ऱिलेऩ्; ऎल्लाम् तॆय्व नङ्गै असोदै पॆऱ्ऱाळे...
 
 O! hapless me, I haven't obtained any -Enjoying you with all mischief of child-hood; The godly dame, Yasoda, got them all! ...
 
@@ -991,9 +991,9 @@ Suchlike is the lament of Devaki, whilst Yasoda experienced the delight of Krish
 
 When Yasoda got annoyed with the mischief of child Krishna, due to complaints received, she bursts -
 
-பொருள் தாயம் இலேன் எம் பெருமான் உன்னைப் பெற்ற குற்றம்
+पॊरुळ् तायम् इलेऩ् ऎम् पॆरुमाऩ् उऩ्ऩैप् पॆऱ्ऱ कुऱ्ऱम्
 
-அல்லால்.... (3-1-7)
+अल्लाल्.... (3-1-7)
 
 Oh ! my Lord, I haven't wronged any except begetting
 
@@ -1002,9 +1002,9 @@ you,
 
 In another place we meet with surprise the mother Yasoda, in jubilation, who proudly says -
 
-ஞாலத்து புத்திரனைப் பெற்றார் நங்கைமீர் நானே மற்று ஆரும்
+ञालत्तु पुत्तिरऩैप् पॆऱ्ऱार् नङ्गैमीर् नाऩे मऱ्ऱु आरुम्
 
-இல்லை.... (3-3-1)
+इल्लै.... (3-3-1)
 
 In this world among parents O! darling dona, fortunate am I, to have blest with such exalted son, and none-else.
 Out of 461 verses, excluding Tiruppallandu, 294 verses exuberantly articulate the enjoyable unique childhood experience - krishnanubhava of Periyazhvar. He excels in deft handling of similes, comparisons, and also metaphor while
@@ -1013,7 +1013,7 @@ Out of 461 verses, excluding Tiruppallandu, 294 verses exuberantly articulate th
 
 referring to anecdotes and describes the scenario sharply beautifully and gracefully with brevity. Few of them are as follows:-
 
-பக்கம் கருஞ்சிறுப்பாறை மீதே அருவிகள் பகர்ந்தனைய அக்குவடம் இழிந்து ஏறித்தாழ அணி அல்குல் புடைபெயர .(1-8-8)
+पक्कम् करुञ्जिऱुप्पाऱै मीदे अरुविगळ् पगर्न्दऩैय अक्कुवडम् इऴिन्दु एऱित्ताऴ अणि अल्गुल् पुडैबॆयर .(1-8-8)
 
 Like shining silvery streams flow, winding slowly, "Babble with pebbles black at stony ways into eddying
 
@@ -1021,50 +1021,50 @@ bays";
 
 The string of conches rise to descend, swing splendidly, as he Moves and shakes His hip and posterior, a gem of a
 
-சீதக் கடலுள் அமுதன்ன தேவகி... (1-3-1)
+सीदक् कडलुळ् अमुदऩ्ऩ तेवगि... (1-3-1)
 child is He!
 
 Devaki, like Lakshmi, the nectar born of milky ocean.
 
-அமுத கீத வலையால் சுருக்குண்டு. (3-6-6)
+अमुद कीद वलैयाल् सुरुक्कुण्डु. (3-6-6)
 
 Hearing melodies supernal, trapped in net of nectarous music.
 
-குழல் இரண்டு சுருண்டு ஏறிய குஞ்சிக் கோவிந்தனுடைய
+कुऴल् इरण्डु सुरुण्डु एऱिय कुञ्जिक् गोविन्दऩुडैय
 
-கோமளவாயில்
+कोमळवायिल्
 
-குரல் முழைஞ்சுகளின் ஊடு குமிழ்த்துக் கொழித்து இழிந்த அமுதப்
+कुरल् मुऴैञ्जुगळिऩ् ऊडु कुमिऴ्त्तुक् कॊऴित्तु इऴिन्द अमुदप्
 
 4601 60 601 607601... (3-6-11)
 
 While Krishna with dark unfasten'd curly locks, plays The flute placing on his lips lov'ly, wherefrom springs, Bubbling, gushes from holes of flute- the ambrosial river.
 
-இலைவேய் குரம்பைத் தவ மா முனிவர்
+इलैवेय् कुरम्बैत् तव मा मुऩिवर्
 
-இருந்தார் நடுவே சென்று அணார் சொறியக் கொலை வாய்ச்சின வேங்கைகள் நின்று உறங்கும்
+इरुन्दार् नडुवे सॆऩ्ऱु अणार् सॊऱियक् कॊलै वाय्च्चिऩ वेङ्गैगळ् निऩ्ऱु उऱङ्गुम्
 
-கோவார்த்தன மென்னும் கொற்றக் குடையே (3-5-8)
+कोवार्त्तऩ मॆऩ्ऩुम् कॊऱ्ऱक् कुडैये (3-5-8)
 
 echarya lorg
 
 30
 
 The hill....
-பெரியாழ்வார் திருமொழி
+पॆरियाऴ्वार् तिरुमॊऴि
 
 Where live the eminent sages in hovels covered by leaves Fiercely raging killer tigers, calmly enter amid group of rishis, Get their necks fondly caressed by them, stand quietly! Such place called Govardhana, the hill, a mighty umbrella!
 
-ஊத்தைக் குழியில் அமுதம் பாய்வது போல்... (4-6-9) As nectar flows into filthy pit........
+ऊत्तैक् कुऴियिल् अमुदम् पाय्वदु पोल्... (4-6-9) As nectar flows into filthy pit........
 
-According to scholars it is impossible to cite another verse like the one commences with "வட்டு நடுவே வளர்கின்ற LDIT 600fl&& (1-10-1) [Vattu naduve valarginra manikka mottu] in Tamil literature that speaks of everlasting enjoyment of experiencing infant prodigy! Only Periyazhvar could express such an episode so excellently narrated with similes alone leaving the subject matter to be imagined by the reader.25
+According to scholars it is impossible to cite another verse like the one commences with "वट्टु नडुवे वळर्गिऩ्ऱ LDIT 600fl&& (1-10-1) [Vattu naduve valarginra manikka mottu] in Tamil literature that speaks of everlasting enjoyment of experiencing infant prodigy! Only Periyazhvar could express such an episode so excellently narrated with similes alone leaving the subject matter to be imagined by the reader.25
 
 We find in this Tirumozhi, consisting of 473 verses, in the beginning of Tiruppallandu, Periyazhvar sings as LOGUGUIT 600TL 600T CGT 600 6600 600! "With wondrous shoulders strong, O! Lord of sapphire hue; Vanquishing wrestlers, dance and rule the universe whole.........." and at the end in verse 5-4-11 (473), he emphatically says-
 
-வேயர் தங்கள் குலத்துதித்த விட்டுசித்தன் மனத்தே கோயில்
+वेयर् तङ्गळ् कुलत्तुदित्त विट्टुचित्तऩ् मऩत्ते कोयिल्
 
 GEST GOTL CS66060
-கொண்ட கோவலன்
+कॊण्ड कोवलऩ्
 
 Bom in Veyar race, Vishnu Chitta, whose mind adopted
 
@@ -1080,7 +1080,7 @@ At the end of Periyazhvar's Krishnanubhava, amazingly we meet his utterance, thu
 
 260T 60760T & GESIT 600 660 60 67607601606016060
 
-இட்டேன்...(5-4-5)
+इट्टेऩ्...(5-4-5)
 
 The Azhvar superbly expresses here concisely the great significance of Visishtadvaita doctrine.
 
@@ -1091,15 +1091,15 @@ To conclude we may say that
 Vacharya nig
 
 32
-பெரியாழ்வார் திருமொழி
+पॆरियाऴ्वार् तिरुमॊऴि
 
 PERIYAZHVAR TRUMOZHI
 
-(Sublime Hymns of Mystic Consciousness) தனியன்... INVOCATION
+(Sublime Hymns of Mystic Consciousness) तऩियऩ्... INVOCATION
 
-குருமுக மநதித்ய ப்ராஹ வேதாந் அசேஷான் நரபதி பரிக்ல்ப்தம் சுல்கம் ஆதா துகாம் : ச்வசுரம் அமரவந்தத்யம் ரங்கநாதஸ்ய ஸாக்ஷாத் த்விஜகுல திலகம் தம் விஷ்ணு சித்தம் நமாமி
+कुरुमुग मनदित्य प्राह वेदान् अशेषाऩ् नरबदि परिक्ल्प्तम् सुल्गम् आदा तुगाम् : च्वसुरम् अमरवन्दत्यम् रङ्गनादस्य साक्षात् त्विजगुल तिलगम् तम् विष्णु चित्तम् नमामि
 
--ஸ்ரீமத் நாத முனிகள்
+-श्रीमत् नाद मुऩिगळ्
 
 Gurumukham-anadhitya práha vedan aséshan narapati-pariklptam sulkam-ádátukámah svasuram amaravandyam ranganathasya sakshad dvijakulatilakam tam vishnuchittam namámi
 
@@ -1108,23 +1108,23 @@ Gurumukham-anadhitya práha vedan aséshan narapati-pariklptam sulkam-ádátuká
 The one who desired to win the prize-money Awarded by Pandiya King, inspiringly expounded The truth of Transcandental Being, though not Learnt vedas through a preceptor; I worship him, Vishnu chitta, adored by celestials, who, directly, Related as father-in-law of Lord Ranganatha, and
 Who is regarded as crown-jewel of the race of twice-born!
 
-மின்னார்தட மதிள் சூழ் வில்லிபுத்தூரென்று ஒரு கால் சொன்னார் கழற்கமலம் சூடினோம் - முன்னாள் கிழியறுத்தா னென்றுரைத்தோம் கீழ்மையினிற் சேரும் வழியறுத்தோம் நெஞ்சமே! வந்து
+मिऩ्ऩार्दड मदिळ् सूऴ् विल्लिबुत्तूरॆऩ्ऱु ऒरु काल् सॊऩ्ऩार् कऴऱ्कमलम् सूडिऩोम् - मुऩ्ऩाळ् किऴियऱुत्ता ऩॆऩ्ऱुरैत्तोम् कीऴ्मैयिऩिऱ् सेरुम् वऴियऱुत्तोम् नॆञ्जमे! वन्दु
 
 Minnár tada madil súzh villiputtúr yenru, oru kál Sonnár kazhar kamalam súdinom - munnál Kizhiyaruttán enruraittóm; keezhmaiyinil serum Vazhiyaruttóm nenjame, vandu.
 33
 
-பாண்டிய பட்டர்
+पाण्डिय पट्टर्
 
 - Pandiya Bhattar
 
 As one tells even once, "Splendourous Villiputtur, surround By the Fortified walls"; 0 ! mind, we prostrate before Such a person's lotus feet, and worship him; Earlier, he who, at king's assemblage, cut asunder The prize-money, Periyazhvar, with whose Fraternization, we sever the path to decadence!
 
-பாண்டியன் கொண்டாட பட்டர்பிரான் வந்தானென்று ஈண்டிய சங்கம் எடுத்தூத - வேண்டிய வேதங்களோதி விரைந்து கிழியறுத்தான் பாதங்கள் யாமுடைய பற்று
+पाण्डियऩ् कॊण्डाड पट्टर्बिराऩ् वन्दाऩॆऩ्ऱु ईण्डिय सङ्गम् ऎडुत्तूद - वेण्डिय वेदङ्गळोदि विरैन्दु किऴियऱुत्ताऩ् पादङ्गळ् यामुडैय पऱ्ऱु
 
 Pándiyan Kondáda battarpirán vandánenru
 
 Eendiya sangam yeduttúda - véndiya
-பாண்டிய பட்டர்
+पाण्डिय पट्टर्
 
 Vedangalodi viraindu kizhiyaruthan
 
@@ -1145,17 +1145,17 @@ acharya.dige
 103
 
 34
-பெரியாழ்வார் திருமொழி
+पॆरियाऴ्वार् तिरुमॊऴि
 
 Perumal Koil, Kanchipuram - 'Anantasaras' tank with hundred pillar hall (Mandapam) and temple towers
 
 Periyazhvar - Srivilliputtur
 
-மங்களா சாசனத்தின் மற்றுள்ள ஆழ்வார்கள் தங்கள் ஆர்வத்தளவு தானன்றிப் பொங்கும் பரிவாலே வில்லிபுத்தூர்ப் பட்டர் பிரான் பெற்றான்
-பெரியாழ்வார் என்னும் பெயர்
+मङ्गळा सासऩत्तिऩ् मऱ्ऱुळ्ळ आऴ्वार्गळ् तङ्गळ् आर्वत्तळवु ताऩऩ्ऱिप् पॊङ्गुम् परिवाले विल्लिबुत्तूर्प् पट्टर् पिराऩ् पॆऱ्ऱाऩ्
+पॆरियाऴ्वार् ऎऩ्ऩुम् पॆयर्
 
-உபதேசரத்தின மாலை - 18
-(மணவாள மாமுனிகள்)
+उपदेशरत्तिऩ मालै - 18
+(मणवाळ मामुऩिगळ्)
 
 PERIYAZHVAR --- SRIVILLIPUTTUR
 
@@ -1167,28 +1167,28 @@ Back Cover: Kinchitkaram Trust
 
 PERIYAZHVAR TRUMOZHI (Sublime Hymns of Mystic Consciousness)
 
-முதற் பத்து - CANTO - I
+मुदऱ् पत्तु - CANTO - I
 35
 
 TABLE - A
 
 Page No.
 
-1. திருப்பல்லாண்டு
+1. तिरुप्पल्लाण्डु
 Tiruppalandu
 37
 
 (Sacred Hymn Benedictory)
 
-2. கண்ணன் பிறந்திட்டான்
+2. कण्णऩ् पिऱन्दिट्टाऩ्
 
-3. பாதாதி கேசம் - வண்மை
+3. पादादि केसम् - वण्मै
 
-அன்புடன் ஆராதித்தல்
+अऩ्बुडऩ् आरादित्तल्
 
-4. தாலாட்டுப் பாடல்
+4. तालाट्टुप् पाडल्
 
-5. சந்திரனை அழைத்தல்
+5. सन्दिरऩै अऴैत्तल्
 Birth of Krishna
 44
 
@@ -1201,35 +1201,35 @@ Cradle Song
 Inviting Moon
 64
 
-6. ஆடுக செங்கீரை
+6. आडुग सॆङ्गीरै
 Dance Senkeerai
 69
 
-7. சப்பாணி கொட்டுதல்
+7. सप्पाणि कॊट्टुदल्
 Clap, Chappani Clap
 78
 
-8. தளர் நடை நடத்தல்
+8. तळर् नडै नडत्तल्
 Toddling Child
 83
 
-9. முன்புறம் வந்தணைத்தல் ॥ Embrace From Front
+9. मुऩ्बुऱम् वन्दणैत्तल् ॥ Embrace From Front
 
-10. என்னை புறம் புல்குவான் Embrace Me from Behind
+10. ऎऩ्ऩै पुऱम् पुल्गुवाऩ् Embrace Me from Behind
 89
 
 95
 
 achatya.org 36
-பெரியாழ்வார் திருமொ
+पॆरियाऴ्वार् तिरुमॊ
 
 96
 
 Lord Varadaraja and his consorts, Kanchipuram
 
-ருருமகாசன்
+रुरुमगासऩ्
 195
 
 PERIYAZHVAR TRUMOZHI (Sublime Hymns of Mystic Consciousness)
 
-முதற்பத்து - ஒன்றாம் திருமொழி
+मुदऱ्पत्तु - ऒऩ्ऱाम् तिरुमॊऴि

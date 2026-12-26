@@ -1,6 +1,6 @@
 +++
-title = "+ஆசார்ய ஹ்ருதயம் — மணவாளமாமுனிகள் வ்யாக்யானம் (Ācārya Hṛdayam)"
-author = "அழகிய மணவாளப் பெருமாள் நாயனார், மணவாளமாமுனிகள்"
+title = "+आचार्य हृदयम् — मणवाळमामुऩिगळ् व्याक्याऩम् (Ācārya Hṛdayam)"
+author = "अऴगिय मणवाळप् पॆरुमाळ् नायऩार्, मणवाळमामुऩिगळ्"
 unicode_script = "devanagari"
 text_extraction_tools = ["drive 20261223"]
 +++
@@ -18,4 +18,4 @@ Paid-LLM proofreading pending (do not treat as fully proofread).
 Remove this block only when the pending pass is completed.
 </details>
 
-அழகிய மணவாளப் பெருமாள் நாயனார் அருளிச்செய்த ஆசார்ய ஹ்ருதயத்திற்கு மணவாளமாமுனிகள் அருளிச்செய்த வியாக்கியானம்.
+अऴगिय मणवाळप् पॆरुमाळ् नायऩार् अरुळिच्चॆय्द आचार्य हृदयत्तिऱ्कु मणवाळमामुऩिगळ् अरुळिच्चॆय्द व्याख्यानम्.
