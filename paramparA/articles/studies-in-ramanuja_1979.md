@@ -4,7 +4,7 @@ unicode_script = "latin"
 proofreader = ["Muse Ember 1.1"]
 +++
 
-> Source: `vv-pdfs:AgamaH/vaiShNavaH/shrIvaiShNavaH/Studies_In_Ramanuja.pdf`  
+> **Source**: `vv-pdfs:AgamaH/vaiShNavaH/shrIvaiShNavaH/Studies_In_Ramanuja.pdf` ([archive.org `dli.ernet.170106`](https://archive.org/details/dli.ernet.170106)).  
 
 Srimate Ramanujāya Namaḥ:
 
