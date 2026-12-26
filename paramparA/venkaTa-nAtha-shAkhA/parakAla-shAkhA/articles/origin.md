@@ -2,6 +2,8 @@
 title = "Origin"
 +++
 
+Source: [Internet Archive (`in.gov.ignca.7352`)](https://archive.org/details/in.gov.ignca.7352) (cf. [`in.ernet.dli.2015.56751`](https://archive.org/details/in.ernet.dli.2015.56751))
+
 Sri Lakshmi Hayagriva
 
 The Origin and Growth OF Śri Brahmatantra Parakala Mutt
