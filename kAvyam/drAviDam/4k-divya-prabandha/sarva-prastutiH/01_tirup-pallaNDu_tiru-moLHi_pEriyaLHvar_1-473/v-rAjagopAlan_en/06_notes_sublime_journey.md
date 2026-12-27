@@ -21,7 +21,7 @@ Remove this block only when the pending pass is completed.
 SELECT SUGGESTIVE SHORT NOTES
 329
 
-முதற் பத்து - CANTO - I
+मुदऱ् पत्तु - CANTO - I
 
 The whole gamut of first Tirumozhi consisting of twelve solemnly classical benedictory hymns - 'Pallandu' clearly spells out the welding of Space and Time. One becomes completely bewildered, dumb - founded, as Bhagavad Gita declares in II - 29, thus:
 
@@ -42,7 +42,7 @@ Such a Lord is described in TAITTIRIYODANISAD Chapter II - VII as,
 "In the beginning, this was indeed Non-being. From that verily, Being sprang up. That of itself assumed a self. Therefore
 
 330
-பெரியாழ்வார் திருமொழி
+पॆरियाऴ्वार् तिरुमॊऴि
 
 it is called the self made, (cause par- excellence, He is called 'Sukrta'), or the well made. He, truly, is the flavour which is the essence of existence. Surely by grasping the flavour, this one, the individual soul, becomes blessed.Who, indeed would breathe, who would remain alive, if this Bliss were not in the ether! Indeed it is He alone that causes blessedness. Now, the individual soul becomes fearless only when it obtains a firm and peaceful ground in that invisible, selfless, unutterable, supportless, Reality. Whenever it assumes the smallest interval in that state of identity, then it has fear. That is why even a wise man has fear when he is not reflective1
 
@@ -53,7 +53,7 @@ Like the first line of the opening verse speaks of 'Infinity' the "Timeless Time
 
 concept.
 
-The word '0' (mal) in шUT 60TL (mallanda) 'மல்' மல்லாண்ட is interpreted as uur (mallar) and accordingly commented. But it has other meanings also such as; 'Strength'; Flourish': a kind of dance"; "Dance of Vishnu'; etc. The word 600L (Aanda) gives the meaning as 'Svadeena'; 'one's own master'; in one's -possession"; "ruler" etc.
+The word '0' (mal) in шUT 60TL (mallanda) 'मल्' मल्लाण्ड is interpreted as uur (mallar) and accordingly commented. But it has other meanings also such as; 'Strength'; Flourish': a kind of dance"; "Dance of Vishnu'; etc. The word 600L (Aanda) gives the meaning as 'Svadeena'; 'one's own master'; in one's -possession"; "ruler" etc.
 
 Lord Vishnu is omnipresent in Vishva (Universe). He is 'Vishvakrit' (creator of Universe). The rhythmic movements 1. Swami Sharvananda - Taittiriyopanisad - PP 118-120
 
@@ -64,7 +64,7 @@ of innumerable planets and stars in the ever expanding borderless space as per H
 A
 But elsewhere Periyazhvar uses the term '
 
-' (yedirnda mallar yiruvar) in verse 2:2:8 (135) and LOGUGUTC' (Cikkena mallargalodu) in verse 2:7:6 (187) instead the word 'us' to convey the meaning of wrestler or wrestling. The derivatives of the words '' and '' ஆண்ட Speak for themselves. But he adopts the word 'u' (mal) in
+' (yedirnda mallar yiruvar) in verse 2:2:8 (135) and LOGUGUTC' (Cikkena mallargalodu) in verse 2:7:6 (187) instead the word 'us' to convey the meaning of wrestler or wrestling. The derivatives of the words '' and '' आण्ड Speak for themselves. But he adopts the word 'u' (mal) in
 
 verse 5:4:7 to denote wrestler.
 
@@ -75,7 +75,7 @@ Dr. "Dr. Fritzoy Capra, has drawn similarities between modern physcis and ancien
 Dr. Janardan Ganapat Rao Negil - The Hindu, dt. May, 5, 1985.
 
 332
-பெரியாழ்வார் திருமொழி
+पॆरियाऴ्वार् तिरुमॊऴि
 
 undergoing interaction and forming enormous variety of energy patterns".
 
@@ -106,7 +106,7 @@ within about 5°..
 "These clusters are not near the Milky Way, but far away from that. Its distance is about ONE LAKH light years from the sun and is also greater in number in the direction of Moola Nakshatra. Though it looks like that with a radius of 50,900 Light years from the centre of the Milky Way, these clusters are spread out..."
 
 334
-பெரியாழ்வார் திருமொழி
+पॆरियाऴ्वार् तिरुमॊऴि
 
 "There are many cosmic dust in the Milky Way. This dust (looks like small particles of sand), spreads blue light and that is why the sky is blue". (cerulean hue of lord Krishna)
 
@@ -140,7 +140,7 @@ And as Lord Krishna declares in - B.G. 10:33 as I the Everlasting Time', it brin
 
 3. Ibid. p.140
 
-பெரியாழ்வார் திருமொழி
+पॆरियाऴ्वार् तिरुमॊऴि
 
 these to some extent in Human years, Devas 'Years and Gods' Years. According to Manu Smriti, "A month of the human beings constitute a day of the Pitrus. The course of moon determine their day and night i.e., the half month commencing from the full moon is their day for their actions and the other commencing from new-moon is their night for slumber". A year of the human beings constitute a day for celestial beings. The course of the sun to North and South of the equator determines their day and that of the night".
 
@@ -173,27 +173,27 @@ Thus we see the colossal of the principle lying behind the term "Pallandu" in th
 4. Prof. K. Srinivasa Raghavan - Ancient India - PP.68-69.. Sri S. Balasubramanian - Modern Science & Veda Sastras - pp.28-44
 
 338
-பெரியாழ்வார் திருமொழி
+पॆरियाऴ्वार् तिरुमॊऴि
 
 axis at its own speed, pointing to the past, directing the present, and deviating to the future actions. "Time" by itself is very difficult to and almost impossible to define "5
 
 Periyazhvar affirms the truth as,
 
-(a) "அடியோ போடும் நின்னோடும். பிரிவின்றி ஆயிரம்
+(a) "अडियो पोडुम् निऩ्ऩोडुम्। पिरिविऩ्ऱि आयिरम्
 
 UGOUT 600" (Verse 1:1:2)
 
-"For splendourous years in thousands, we live With thee inseparably, as thy servitors!" (b) “எந்நாளெம் பெருமானுன்றனக் கடியோம் என்று
+"For splendourous years in thousands, we live With thee inseparably, as thy servitors!" (b) “ऎन्नाळॆम् पॆरुमाऩुऩ्ऱऩक् कडियोम् ऎऩ्ऱु
 
-எழுத்துப்பபட்ட.... 6 ágú....." (Verse 1:1:10)
+ऎऴुत्तुप्पबट्ट.... 6 ágú....." (Verse 1:1:10)
 
 Whence, writ are we, as thy bonded servitors....
 
 And Sri Andal explicitly says.
 
-(c) “உன் தன்னோடு உறவேல் நமக்கிங்கு ஒழிக்க
+(c) “उऩ् तऩ्ऩोडु उऱवेल् नमक्किङ्गु ऒऴिक्क
 
-@lur...." Tiruppavai - 28) ஒழியாது.
+@lur...." Tiruppavai - 28) ऒऴियादु.
 
 Our bond with thee as made, is not to sever.........
 
@@ -213,9 +213,9 @@ This relationship could be understood clearly with the monosyllable word "OM" wh
 
 3. Periyazhvar makes a clarion call in verse 4 as (1:1:4)
 
-எங்கள் குழாம் புகுந்து கூடு மனமுடையீர்கள் வரம் பொழி வந்தொல்லைக் கூடுமினோ...
+ऎङ्गळ् कुऴाम् पुगुन्दु कूडु मऩमुडैयीर्गळ् वरम् पॊऴि वन्दॊल्लैक् कूडुमिऩो...
 
-நாடும் நகரமும் நன்கறிய நமோ நாராயணா வென்று ...
+नाडुम् नगरमुम् नऩ्गऱिय नमो नारायणा वॆऩ्ऱु ...
 
 Ere you lay in dust, desist being worldly
 
@@ -226,13 +226,13 @@ It is stated that "the reality of the self affirms the existence of freedom, Jiv
 acharva org
 
 340
-பெரியாழ்வார் திருமொழி
+पॆरियाऴ्वार् तिरुमॊऴि
 
 giving our all to the purpose of God; In love, "thraldom is as glorious as freedom"" And service is true life"7
 
 4. Yedu nilam (): It is described as Gurun lovi (Polla Nilam) which means land full of mire; marshy land; wicked and ruinous land; etc. But doyan of commentators, Periyavachan Pillai in his elucidation mentioned it as 'Kaivalyam" and "Yedu" is clarified as subtle body (Sukshma sareeram). He says once you obtain kaivalya and lives in solitude with subtle body, you do not get the body to enjoy the direct mystic experience of Godliness, as one loses expediency.8
 
-5. In the decads that follow,, Periyazhvar as mother Yasoda, enjoys Pratyakshanubhuti" of the ultimate reality, Lord Krishna, since His birth, in the depth of the soul. He calls Him “அத்தத்தின் பத்தாம் நாள் தோன்றிய அச்சுதன்” i.e., Achula born on the tenth clay form star "Hasta". It is a beautiful, statement. If one calculates backward from 'Hasta' one will arrive at Lord Krishna's birth star, Rohini" and if reckoned forward one reaches "Sravana" the star of Lord Vishnu. Azhvar, got immersed in the celebrations of Lord's birth as Krishna, admiring him from foot to head, sings cradle songs, lullaby; calls the moon to come and play with child Krishna, child's dance of rock and roll to sway, claps and crawls, toddling while learning to walk. Lord's coming and embracing the bosom and at the back from behind etc.
+5. In the decads that follow,, Periyazhvar as mother Yasoda, enjoys Pratyakshanubhuti" of the ultimate reality, Lord Krishna, since His birth, in the depth of the soul. He calls Him “अत्तत्तिऩ् पत्ताम् नाळ् तोऩ्ऱिय अच्चुदऩ्” i.e., Achula born on the tenth clay form star "Hasta". It is a beautiful, statement. If one calculates backward from 'Hasta' one will arrive at Lord Krishna's birth star, Rohini" and if reckoned forward one reaches "Sravana" the star of Lord Vishnu. Azhvar, got immersed in the celebrations of Lord's birth as Krishna, admiring him from foot to head, sings cradle songs, lullaby; calls the moon to come and play with child Krishna, child's dance of rock and roll to sway, claps and crawls, toddling while learning to walk. Lord's coming and embracing the bosom and at the back from behind etc.
 
 7. Dr. K.C. Varadachari - The living Teaching of Vedanta - pp. 15-16
 
@@ -243,7 +243,7 @@ Tiruppallandu Vyakyanam - pp.53-55
 
 341
 
-இரண்டாம் பத்து - CANTO - II
+इरण्डाम् पत्तु - CANTO - II
 
 The second canto consists of ten decads. Periyazhvar depicts his exhilarating experience as Mother of the divine child Krishna's growth as had enjoyed by Yasoda.
 
@@ -256,17 +256,17 @@ In the next three decads to come (i.e. 5, 6, and 7 Tirumozhi) dressing the tress
 Fearing the evil eye that may befall on the prodigious child Krishna, Yasoda beseeches him to have the amulet worn as protection (eighth Tirumozhi).
 
 342
-பெரியாழ்வார் திருமொழி
+पॆरियाऴ्वार् तिरुमॊऴि
 
 And in the ninth and tenth decads Periyazhvar expressly speaks about the mischievous and amusing sports of the child and the infelicitous grievances reported by young maidens, respectively.
 
-In verse 2 of sixth decad Periyazhvar says “கொங்கும், குடந்தையும், கோட்டியூரும், பேரும்..." (Kongum, Kudandaiyum, Kottiyurum, Perum.....”) - The word 'Kongu' denotes : a part of Tamil country (State of Seran); Pollen of flowers; fragrance; toddy etc. Traditionally it is interpreted as fragrance; and qualifying the noun, Kudandai, to give the meaning as “fragrant Kudandai". But no such adjective is used for other names viz.. Kottiyur, Perur; to call the place kudandai alone as “fragrant kudandai" does not seem to ratiocinate well in the given context. Sri Uttamur Veera-Raghavacharyar Swami opines in his Prabhanda-rakshai (p 210) that during the time of Azhvar, Kongu too must have been a holy place like others and may be indicating to the country 'Kongu' ruled by kings of Seran dynasty and refers to Swami Desikan's "Paramapadangam" In this long poem in verse 53, Swami Vedanta Desikan Sings as -
+In verse 2 of sixth decad Periyazhvar says “कॊङ्गुम्, कुडन्दैयुम्, कोट्टियूरुम्, पेरुम्..." (Kongum, Kudandaiyum, Kottiyurum, Perum.....”) - The word 'Kongu' denotes : a part of Tamil country (State of Seran); Pollen of flowers; fragrance; toddy etc. Traditionally it is interpreted as fragrance; and qualifying the noun, Kudandai, to give the meaning as “fragrant Kudandai". But no such adjective is used for other names viz.. Kottiyur, Perur; to call the place kudandai alone as “fragrant kudandai" does not seem to ratiocinate well in the given context. Sri Uttamur Veera-Raghavacharyar Swami opines in his Prabhanda-rakshai (p 210) that during the time of Azhvar, Kongu too must have been a holy place like others and may be indicating to the country 'Kongu' ruled by kings of Seran dynasty and refers to Swami Desikan's "Paramapadangam" In this long poem in verse 53, Swami Vedanta Desikan Sings as -
 
-...தூதுவயொரு கோடி மறைகளெல்லாம்
+...तूदुवयॊरु कोडि मऱैगळॆल्लाम्
 
-தொடர்ந்தோடத் தனியோடித் துயரந்தீர்த்த மாதவனார் வட கொங்கில் வானியாற்றின்
-வண்ணிகை நன்னங்கண்டு மகிழ்ந்து வாழும்..." போது, இவை நாம் பொன்னயிந்தை நகரில் முன்னாள்
-புணராதப் பரதமப் போர் பூரித்தோமே!”
+तॊडर्न्दोडत् तऩियोडित् तुयरन्दीर्त्त मादवऩार् वड कॊङ्गिल् वाऩियाऱ्ऱिऩ्
+वण्णिगै नऩ्ऩङ्गण्डु मगिऴ्न्दु वाऴुम्॥।" पोदु, इवै नाम् पॊऩ्ऩयिन्दै नगरिल् मुऩ्ऩाळ्
+पुणरादप् परदमप् पोर् पूरित्तोमे!”
 
 343
 
@@ -278,16 +278,16 @@ After annexing the 'Kongu Nadu', the Pandiyan king Nedun Sadaiyan, built a large
 
 The Sreevaramangalam edict reads among other things the following informaiton:
 
-"கொங்க பூமியடிப் படுத்துக் கொடுஞ்சிலை பூட்டி விழித்துப் பூஞ்சோலை அணி புறவிற் காஞ்சி வாய்ப் பேரூர் புக்குத் திருமாலுக் கமர்ந் துறையைக்
+"कॊङ्ग पूमियडिप् पडुत्तुक् कॊडुञ्जिलै पूट्टि विऴित्तुप् पूञ्जोलै अणि पुऱविऱ् काञ्जि वाय्प् पेरूर् पुक्कुत् तिरुमालुक् कमर्न् दुऱैयैक्
 
-குன்ற மன்ன தோர் கோயிலாக்கியும்”
+कुऩ्ऱ मऩ्ऩ तोर् कोयिलाक्कियुम्”
 
 9. International Institute of Tamil Studies - Pandiyan Chappedugal Pattu
 
 - PP. xxiv, 16 and 65.
 
 344
-பெரியாழ்வார் திருமொழி
+पॆरियाऴ्वार् तिरुमॊऴि
 
 And the large temple built at "Perur" on the banks of river Kanchi does not exist now as it might have been perished
 
@@ -298,7 +298,7 @@ in due course due to some unknown reasons. This 'Kanchi' river is mentioned in "
 
 345
 
-மூன்றாம் பத்து - CANTO - III
+मूऩ्ऱाम् पत्तु - CANTO - III
 
 In the third canto Periyazhvar sings Krishna's growth of Childhood days passing over to boyhood and further into adolescent stage.
 
@@ -311,11 +311,11 @@ The fifth decad brings to the fore the adventure of Krishna, due to compassion, 
 the Lord.
 
 acharva 346
-பெரியாழ்வார் திருமொழி
+पॆरियाऴ्वार् तिरुमॊऴि
 
 In the next decad (Sixth Tirumozhi) through the allegory of Krishna's flute recital, the Sound (Nada) aspect of the Supreme Lord is brought out. Sri.M.Sundar Raj in his Rg Vedic Stidies, says, "Divine sound and human voice (or sound in nature) are distinguished in the Rg Veda by the use of different words. It is in music, human speech and the thunder of the dark rain clouds that the Divine is seen as manifesting its voice. Vak (voice) and Vani (Music) play for sound similar to the part played by Jyoti in the case of LIGHT. In Rg verses 6.61, 7.95 and 7.96 a play upon the root 'nad" from which are derived the words 'nadi"" and 'nada' meaning river and sound are spoken respectively. The majesty and soul stirring trait of songs made men consider them as divine, and they found in rivers an apt symbol to represent the song as divine sound. Sarasvati's realm is Antariksa, which is the region of the waters, the source of all energy and power in life, the first manifestations of the primordial Jyoti. The Antariksa is the ocean filled with waters. The rivers are songs of praise"11.
 
-It is required to be noted that in mystical literature self- contradictory phrases as 'dazzling obscurity'; 'whispering silence'; 'teeming desert'; "Soundless sound"; ш Cu வாராதாய் (Vandai Pola varadai) மிழற்றி, மிழற்றாது (Mizharri mizharradu) திங்களும் ஆதித்யனும் எழுந்தாற் போல் (Tingalum Adityanum yezhundar pol) etc., are met with continually. These
+It is required to be noted that in mystical literature self- contradictory phrases as 'dazzling obscurity'; 'whispering silence'; 'teeming desert'; "Soundless sound"; ш Cu वारादाय् (Vandai Pola varadai) मिऴऱ्ऱि, मिऴऱ्ऱादु (Mizharri mizharradu) तिङ्गळुम् आदित्यऩुम् ऎऴुन्दाऱ् पोल् (Tingalum Adityanum yezhundar pol) etc., are met with continually. These
 
 11. Sri. M. Sundar Raj.... Rg Vedic Studies......... pp. 323-327
  नद्  नदि नाद्
@@ -335,7 +335,7 @@ when to himself his form appears unreal, as do on waking all the forms he sees i
 acharva org.
 
 348
-பெரியாழ்வார் திருமொழி
+पॆरियाऴ्वार् तिरुमॊऴि
 
 resounds throughout, eternities, exempt from change, from sin exempt, the seven sounds in one, the VOICE OF THE SILENCE... OM tat Sat"13
 
@@ -353,7 +353,7 @@ The seventh decad discusses in vivid manner how the young pretty girl of the Sag
 
 But in the next (eighth) decad we too feel grieved along with Azhvar, due to sudden disappearance of the lovely girl. Periyazhvar laments as -
 
-“ஒரு மகள் தன்னையுடையேன். உலகம் நிறைந்த புகழால் திருமகள் போல வளர்த்தேன், செங்கண் மால் தான்
+“ऒरु मगळ् तऩ्ऩैयुडैयेऩ्। उलगम् निऱैन्द पुगऴाल् तिरुमगळ् पोल वळर्त्तेऩ्, सॆङ्गण् माल् ताऩ्
 
 GET 600T GUIT G60T 60T (3:8:4)
 
@@ -367,11 +367,11 @@ and
 
 349
 
-இல்லம் வெறி யோடிற்றா லோ என் மகளை எங்கும்
+इल्लम् वॆऱि योडिऱ्ऱा लो ऎऩ् मगळै ऎङ्गुम्
 
 ITG600T GOT
 
-மல்லரை மாட்டியவன் பின் போய் மதுப்புறம் புக்காள்
+मल्लरै माट्टियवऩ् पिऩ् पोय् मदुप्पुऱम् पुक्काळ्
 
 GE COU! (3:8:1)
 
@@ -389,7 +389,7 @@ In this decade the Azhvar described the sports (events) of Krishna, the scion of
 Tiruparaitturai, Trichy Dt. Tiruvachakam - pp.590-599.
 
 350
-பெரியாழ்வார் திருமொழி
+पॆरियाऴ्वार् तिरुमॊऴि
 
 And finally the tenth decad describes beautifully the lovely conversation between Hanuman and Sita devi that took place in Ashoka Vana in the Ravana's city of Lanka. The narration drawn from Sundara Kanda of Srimad Ramayana is presented in an excellent style and manner, due to which we get transported to that place and time of Rama's days!
 
@@ -397,7 +397,7 @@ And finally the tenth decad describes beautifully the lovely conversation betwee
 
 351
 
-நான்காம் பத்து - CANTO -IV
+नाऩ्गाम् पत्तु - CANTO -IV
 
 The fourth decad ( ) brings out expressly the definition of direct 'unpremeditated art', the experience of enjoying God which is peculiar to mysticism. "When the mysticism leans towards identity of the religious experience, gleans towards organic unity or union with God, it becomes religious mysticism known as experience of union with God in all respects. And such experience of God "-itself becomes liberation or mukti. And Service of God itself a liberation from the cycle of births and deaths. And Periyazhvar proclaims it well combined with his personal experience. For him, the icon in a temple is very real, speaking and communicating the presence of God. "The enjoyment of God says. Dr.Varadachari, in iconic representation shows the supreme possibility of Godly presence in material objects under circumstances defined by the seers and sages themselves. 16
 
@@ -408,7 +408,7 @@ flows, the renowned temple at Tirukkotiyur where the Lord Uraga Mellanaiyan is i
 16. Dr. K.C. Varadachari - The Alvars of South India - pp.xiv.xvii
 
 352
-பெரியாழ்வார் திருமொழி
+पॆरियाऴ्वार् तिरुमॊऴि
 
 of his joyful heart, the great eight syllabled sacred mantra, "Om Namo Narayanaya" at a later date, that of Periyazhvar; then to Tiru Khandam Kadinagar (Devaprayag) on the banks of Ganges where Lord Purushottama resides and also to the holy of holy places for Srivaishnavites, Srirangam, where the Lord stays reclined on Anantha in yogic meditation.
 
@@ -420,20 +420,20 @@ In verse 4:7:10 Vishnu Chittar conveys the significance of Pranava mantra AUM (O
 
 353
 
-And in verse 4:9:2 periyazhvar declares unambiguously to seek saranagati at His feet, is the only path-way in the code of conduct open to us “என்னுடைய திருவரங்கற்கன்றியும் மற்றொருவர்க்கு ஆளாவரே” if not to my Ranga, will the savants become servitors to any others?" And Nammazhvar too exclaims in the same manner as, வார்த்தை அறியவர் மாயவற்கு ஆளன்றி ஆவரோ? திருவாய்மொழி (7-5-10)-Will the knowledgeable savants be servitors to any except the mysterious Lord (Krishna)?
+And in verse 4:9:2 periyazhvar declares unambiguously to seek saranagati at His feet, is the only path-way in the code of conduct open to us “ऎऩ्ऩुडैय तिरुवरङ्गऱ्कऩ्ऱियुम् मऱ्ऱॊरुवर्क्कु आळावरे” if not to my Ranga, will the savants become servitors to any others?" And Nammazhvar too exclaims in the same manner as, वार्त्तै अऱियवर् मायवऱ्कु आळऩ्ऱि आवरो? तिरुवाय्मॊऴि (7-5-10)-Will the knowledgeable savants be servitors to any except the mysterious Lord (Krishna)?
 89%E
 
 354
-பெரியாழ்வார் திருமொழி
+पॆरियाऴ्वार् तिरुमॊऴि
 
-ஐந்தாம் பத்து - CANTO - V
+ऐन्दाम् पत्तु - CANTO - V
 
 Finally in the first decad of fifth Canto the Azhvar appeals to the Lord to remove all impediments, on the way to reach Him. In this regard Dr. Varadachari says, "Vedanta Desika, the most brilliant expounder of Ramanuja's thought, in his last and greatest work, Rahasyatrayasara expounds the attainment of the Divine consciousness by the individual soul through Bhara-nyasa-yoga (offering of all impediments of body, action, etc.. to God). When this offering happens intelligently and constantly, the body becomes more and more a creative instrument of the Divine Integral Consciousness, more and more aware of its integral character with the self, and not a source of misery and limitation. Such then is the goal of the body, which becomes the perfect medium of the individual self and the instrument of integral consciousness, the Divine All18
 
 In the next decad Azhvar explores the characteristics of the bridal Mysticism, owing to unbearable torments of Love in verse 5:3:5 and declares emphatically, "
 HÿGÜ
 
-என் மனனே! உன்னை வாழத்தலைப் பெய்திட்டேன்” (Malugala nirkum yen manane! unnai vazha talai paiditten !] that is, "Perplexed am I; but enlivened thoughts heart and soul, lay concerted on you to live with you!"
+ऎऩ् मऩऩे! उऩ्ऩै वाऴत्तलैप् पॆय्दिट्टेऩ्” (Malugala nirkum yen manane! unnai vazha talai paiditten !] that is, "Perplexed am I; but enlivened thoughts heart and soul, lay concerted on you to live with you!"
 
 18. Dr.K.C. Varadachai - The Living Teaching of Vedanta - pp.23-24
 
@@ -461,7 +461,7 @@ Whereas katopanishad speaks of the "the body is like a town with eleven gate....
 
 21. Ibid.,
 
-பெரியாழ்வார் திருமொழி
+पॆरियाऴ्वार् तिरुमॊऴि
 
 Interestingly the modern science informs us "that the vedas are like a architectural deisgn and the human body is based on theis design. Explaining this in his study, Dr. Tony Nader says on the relationship between the 27 branches of vedic literature and 27 aspects of human physiology, the body was an exact replica of vedas which had every detail on the human physiology22.
 
@@ -469,7 +469,7 @@ And Ramanuja says, "Atman (the integral consciousness) a real being, not merely 
 
 It is why when Battar Piran the Periyazhavar, when he meets the Lord face to face, declares, excitedly,
 
-உன்னைக் கொண்டு என் நாவகம்பால் உரைத்துக்
+उऩ्ऩैक् कॊण्डु ऎऩ् नावगम्बाल् उरैत्तुक्
 
 GET GODT GOLGOT!
 
@@ -501,7 +501,7 @@ For, as shelly observes, "a great poem is a fountain- head forever overflowing w
 acharye.org
 
 358
-பெரியாழ்வார் திருமொழி
+पॆरियाऴ्वार् तिरुमॊऴि
 
 A mystic expresses his experience in terms like, "Soundless Sound"; Teeming desert; Luminosity sans Light; SathyasyaSathyam; Tat tavam asi; Devas thirty and three"; Trini pada vi chakrame; Child is father of the Man; Yerreikkum Yezhezh piravikkum; Tamasoma Jyothirgamaya; Eternal sun shine settles on its head; Timeless Time; Immensely vacuous vacuity; Trance Consciousness etc., etc.
 
@@ -533,7 +533,7 @@ And in conclusion one can only say -
 achervatorg
 
 360
-பெரியாழ்வார் திருமொழி
+पॆरियाऴ्वार् तिरुमॊऴि
 
 PERIYAZHAVAR THIRUMOZHI
 
@@ -564,7 +564,7 @@ As such, with the rightful guidance found in the utterances of Vishnu Chittar, t
 Sri Vankeepuram Varadachari - Concept of Matter -- pp.iii.iv.
 
 362
-பெரியாழ்வார் திருமொழி
+पॆरियाऴ्वार् तिरुमॊऴि
 
 And when we speak of mysticism we speak of an area
 
@@ -616,7 +616,7 @@ acharva.org
 364
 
 With ardent desire, if you live
-பெரியாழ்வார் திருமொழி
+पॆरियाऴ्वार् तिरुमॊऴि
 
 As servitors of Lord, scrupulously hurry
 
@@ -635,8 +635,8 @@ Ye servitors of the sovereign Lord of cosmos Hrisheekesah, the controller of sen
 Raksasas Come, join our fraternity to worship at His feet; Let us utter extolling thousand names of Lord Singing hymns and orison of benedictory - "May He livelong for years several thousands ! [1:1:5]
 
 In the first line of verse 1:1:11 it is said
-கொன்றுமில்லா அணி கோட்டியர் கோன் அபிமான துங்கன்
-செல்வனைப் போலத் திருமாலே...
+कॊऩ्ऱुमिल्ला अणि कोट्टियर् कोऩ् अबिमाऩ तुङ्गऩ्
+सॆल्वऩैप् पोलत् तिरुमाले...
 
 "Alvazhakku onrum illa ani kottiyar kon abhimana tungan
 selvanai pola, Tirumale..."
@@ -645,10 +645,10 @@ selvanai pola, Tirumale..."
 
 Traditionally it is commented that the word "Kottiyar" refers to Tirukkottiyur', the holy place, where Sri Ramanuja obtained, the esoteric sense and significance of the mystic mantra 'Narayana' from Swami Goshtipurna and made it public for the well-being of all.
 
-In the very first stanza of next decad (1:2:1), Periyazhvar clearly states "வண்ண மாடங்கள் சூழ் திருக்கோட்டியூர்” - [Tiruk-kottiyur surround by grandeur mansions]. Similarly in verse 1-2-10 the saint-poet sings as "
+In the very first stanza of next decad (1:2:1), Periyazhvar clearly states "वण्ण माडङ्गळ् सूऴ् तिरुक्कोट्टियूर्” - [Tiruk-kottiyur surround by grandeur mansions]. Similarly in verse 1-2-10 the saint-poet sings as "
 
-திருக்கோட்டியூர், மின்னு நாரணன் நம்பி பிறந்தமை”.
-சூழ்
+तिरुक्कोट्टियूर्, मिऩ्ऩु नारणऩ् नम्बि पिऱन्दमै”.
+सूऴ्
 
 In "Tiruk-kottiyiur", which is surround by fertile lands, Where stalks of paddy, grow thick and high,
 
@@ -659,7 +659,7 @@ eternally........
 
 verse 2:6:2 Azhvar sings as as
 
-"கொங்கும் குடந்தையும், கோட்டியூரும் பேரும் எங்கும் திரிந்து விளையாடும் என் மகன்...." i.e.,
+"कॊङ्गुम् कुडन्दैयुम्, कोट्टियूरुम् पेरुम् ऎङ्गुम् तिरिन्दु विळैयाडुम् ऎऩ् मगऩ्...." i.e.,
 
 The incense fragrance waft around in cities Tiruk-kudandai, Tiruk-kottiyur, and Tirupper, and at Other places of Kongu-desa where my son roams and
 
@@ -667,9 +667,9 @@ plays at will.........
 
 Further in canto IV, dccad 4, Battar Piran, the Vishnu Chittar mentions in all the eleven verses as 'Tiruk-kottiyur' only when he eulogizes the eminencere of 'Tirukkottiyur'.
 
-பெரியாழ்வார் திருமொழி
+पॆरियाऴ्वार् तिरुमॊऴि
 
-Therefore, it may be, the word kottiyar (Gaur) used in verse 1-1-11 denotes other than the place Tirukkottiyur. It may be read as Kotti + ar (Cary + g), that becomes 'Kottiyar'. 'Kotti means a gateway under a temple tower or a portal of a large mansion, fortified temple; and 'ar1 (9) as case ending of noun. It stands to show the form of a noun or pronoun that shows the relationship to another word, (அர் - பலர்பால் விகுதி - பகுதிப் பொருள் விகுதி - மரியாதை ஒருமை ). Hence it will be in the fitness of things to read the
+Therefore, it may be, the word kottiyar (Gaur) used in verse 1-1-11 denotes other than the place Tirukkottiyur. It may be read as Kotti + ar (Cary + g), that becomes 'Kottiyar'. 'Kotti means a gateway under a temple tower or a portal of a large mansion, fortified temple; and 'ar1 (9) as case ending of noun. It stands to show the form of a noun or pronoun that shows the relationship to another word, (अर् - पलर्बाल् विगुदि - पगुदिप् पॊरुळ् विगुदि - मरियादै ऒरुमै ). Hence it will be in the fitness of things to read the
 
 verse as :
 
@@ -712,7 +712,7 @@ ultimately. He is chosen as pati (husband or Lord). The divine Lord is the real 
 Smt. Dr. Bhuma Venkatakrishnan - Nanjiyar - pp.57-58 & 209.
 
 368
-பெரியாழ்வார் திருமொழி
+पॆरियाऴ्वार् तिरुमॊऴि
 
 And Andal marrying Krishna as described in Varanamayiran of Andal's Nacchiyar Tirumozhi is classic example of the pinnacle of bridal mysticism.
 
@@ -766,7 +766,7 @@ irai milai.
 It transpires that 'Paratatva', para-rupa, i.e., Parabrahman, Paramatma, Para Vasudeva, Parama Purusha, Sriman Narayana are the names by which He is affectionately called and worshipped with devotion.
 
 370
-பெரியாழ்வார் திருமொழி
+पॆरियाऴ्वार् तिरुमॊऴि
 
 Periyazhvar in verse 4-7-10 clearly states about
 
@@ -818,14 +818,14 @@ sins accumulated and continue to pile up afresh, serve as obstacles to attain th
 
 (e) Purushartha Swarupa denotes the experience of divine splendour or God. The spiritual consciousness on this plane is poetic consciousness. The poet-sage expresses his exquisite astonishment on the visions and glory and wonder. For him the worship is ecstatic wonder. This splendorous path never loses its connectivity with material reality which is realized by sense perception though it seeks a 'transcendental' beyond the limits of senses".
 
-The saint-poet, Vishnu Chitta uses the aphorism "yennai velluyirakkvalla” (என்னை வெள்ளுயிராச்சு வுல்ல) in the eighth verse of canto I, Decad I, viz., Tiruppallandu, (Sacred Hymn Bendictory). It is rendered as He makes me a soul purified. In other words it can be said to make the soul to possess 'Sattva' guna-noble traits -- being a man of excellent qualities. It stands for Purity, Rhythm, and Harmony.
+The saint-poet, Vishnu Chitta uses the aphorism "yennai velluyirakkvalla” (ऎऩ्ऩै वॆळ्ळुयिराच्चु वुल्ल) in the eighth verse of canto I, Decad I, viz., Tiruppallandu, (Sacred Hymn Bendictory). It is rendered as He makes me a soul purified. In other words it can be said to make the soul to possess 'Sattva' guna-noble traits -- being a man of excellent qualities. It stands for Purity, Rhythm, and Harmony.
 "Control of the mind and senses i.e., restraint,
 forbearance, discrimination, tapas, absence of greed, truthfulness, compassion, contentment, faith, renunciation, shame, or shirking from what is unrighteous; modest; straight forwardness; uprightness; and delight in the self; are some of the attributes of "Sattva" guna.
 
 372
-பெரியாழ்வார் திருமொழி
+पॆरियाऴ्वार् तिरुमॊऴि
 
-ஒழுக்கத்தன்மை)
+ऒऴुक्कत्तऩ्मै)
 The other two gunas (character - @mu) are:-
 
 Rajas -- Passion, Activity or Motion - It is identified with worldly desire; activity; pride; craving; arrogance; material enjoyment; excitement due to pride; love of fame; fun; power; violence; and striving hard - are some of the attributes, and
@@ -869,15 +869,15 @@ vol. IV........... p.32
 acharyerorg
 
 374
-பெரியாழ்வார் திருமொழி
+पॆरियाऴ्वार् तिरुमॊऴि
 
 And such an evolved soul (man), embraces all things in God and also pleads men to divine life and acts in the world with the power of spirit, and luminous consciousness. In essence, it brings out the characteristics of Sat Purusha i.e., the transformation of the individual into the Universal outlook with all embracing divinity linking the psychic self and the inner man with the external purpose that makes one truly human as well as humane, an Altruist. Francis Bacon's "Character of a gentleman is quite interesting to compare".
 
 In verse 1:3:1 Periyazhvar narrates that Devaki, the natural mother, sent the child Krishna to Yasoda, the foster mother, who enjoyed the childhood of the Lord at every moment, the pranks and gestures of the prodigious child. The poet says in the role of Yasoda,
 
-பேதைக் குழவி பிடித்துச் சுவைத்து உண்ணும் பாத கமலங்கள்
+पेदैक् कुऴवि पिडित्तुच् चुवैत्तु उण्णुम् पाद कमलङ्गळ्
 
-காணீரே!...... Look, the innocent babe holds the toe sucks enjoying it.
+काणीरे!...... Look, the innocent babe holds the toe sucks enjoying it.
 
 This is normally seen with every active child. Some babies used to hold both the toes together and suck them alternately and at times simultaneously. Traditionally, the sucking of the toe by baby Krishna, is commented by Acharyas and Scholars as" (CC60T LOGU) i.e., Lord's toes from where springs the nectary juice. Vedas describe it as "Vishno: pade parame madhva utsa (विष्णोः पदे परमे मध्व उत्सः). It is said that Lord
 
@@ -909,12 +909,12 @@ and Periyazhavar Tirumozhiyum pp.30-31
 15. Swami Chinmayananda - Thousand Ways to the Transcendental -
 Vishnu Sahasrananama - p.79
 
-பெரியாழ்வார் திருமொழி
+पॆरियाऴ्वार् तिरुमॊऴि
 On Nappinnai, Periyazhvar, in the role of Yasoda
 
 says,
-நாண் இத்தனையும் இலாதாய் நப்பின்னை காணிற் சிரிக்கும் மாணிக்கமே! எண் மணியே! மஞ்சனம் ஆட நீ வாராய்!
-ம்
+नाण् इत्तऩैयुम् इलादाय् नप्पिऩ्ऩै काणिऱ् सिरिक्कुम् माणिक्कमे! ऎण् मणिये! मञ्जऩम् आड नी वाराय्!
+म्
 
 (2-4--9)
 
@@ -927,9 +927,9 @@ manalanai) in 2:5:1 i.e., "Dame Nappinnai's hubby......"
 
 And in verse 4; 1 :4 (331 ) he sings as
 
-ஆயர் மடமகள் பின்னைக்கு ஆகி அடல்விடை ஏழினையும் வீயப் பொருது வியர்த்து நின்றானை மெய்ம்மையே
+आयर् मडमगळ् पिऩ्ऩैक्कु आगि अडल्विडै एऴिऩैयुम् वीयप् पॊरुदु वियर्त्तु निऩ्ऱाऩै मॆय्म्मैये
 
-கண்டாருளர் ---
+कण्डारुळर् ---
 
 For obtaining the hands of Nappinnai, innocently
 simpleton,
@@ -938,7 +938,7 @@ perspiring
 
 There are many who have really seen Him, thus !...... Nappinnai according to tradition is one of the consorts of Krishna, is the daughter of 'Kumbha', Yasoda's brother.
 
-Nappinnai is a compound word. Na + Pinnai (ந + பின்னை) 'na' means eminent, illustrious, excellent and "pinnai" denotes younger sister. And it becomes Nappinnai,
+Nappinnai is a compound word. Na + Pinnai (न + पिऩ्ऩै) 'na' means eminent, illustrious, excellent and "pinnai" denotes younger sister. And it becomes Nappinnai,
 the “eminent younger sister”.
 
 377
@@ -954,7 +954,7 @@ And Periyazhvar uses the same term, Aayar - madamagal pinnai and also "the one w
 acharva.org
 
 378
-பெரியாழ்வார் திருமொழி
+पॆरियाऴ्वार् तिरुमॊऴि
 
 In verse 1:8:6 (91) Vishnu Chittar exuberantly sings as-
 
@@ -996,12 +996,12 @@ This statement of Periyazhvar, provides an effective evidence to the episode of 
 
 And it echoes in Swami Vedanta Desika's Prabhanda Saram (versc-10) thus:
 
-வேயர் புகழ் வில்லி புத்தூ ராடிப் பூரம்
-மேன் மேலும் விளங்க, விட்டு சித்தன்.
+वेयर् पुगऴ् विल्लि पुत्तू राडिप् पूरम्
+मेऩ् मेलुम् विळङ्ग, विट्टु चित्तऩ्.
 
-தூய மகளாய் வந்து அரங்கனார்க்குத்
+तूय मगळाय् वन्दु अरङ्गऩार्क्कुत्
 
-துழாய் மாலை முடி சூடிக் கொடுத்த மாதே...'
+तुऴाय् मालै मुडि सूडिक् कॊडुत्त मादे...'
 18
 
 Villiputtur, of renown'd veyar race, Where purva-phalguni of the month Ashad, To excel more and more gloriously, incarnate As brilliantly immaculate loving daughter
@@ -1017,7 +1017,7 @@ p.84
 acharyalerg
 
 380
-பெரியாழ்வார் திருமொழி
+पॆरियाऴ्वार् तिरुमॊऴि
 
 In the words of Dr.Prema Nandakumar, "Ranganatha is the nectarean ocean of all auspicious qualities' (Samastha Kalyana gunamrutodadhih). He is now accepting Goda Devi's scarf to wear it as a head-dress, as if He did not already have a prescious, bejewelled crown. And happily does He take her garland and decorate His crown with it. The scarf and the garland of Goda Devi are the royal insignia that enhance Ranganatha's right to be the Emperor of Cosmos."19 In Sri Goda Stuti, Swami Vedanta Desika sings as -
 
@@ -1060,7 +1060,7 @@ Mr. G. N. M. Tyrrell says, "Paranormal phenomena will not fit into a niche in th
 acharya ergi
 
 382
-பெரியாழ்வார் திருமொழி
+पॆरियाऴ्वार् तिरुमॊऴि
 
 And Sri. Vankeepuram Varadachari observes that "Taittiriyopanishad speaks of five vehicles of consciousness in an ascending order through which a soul can function. They are the Annamaya Kosha, the Pranamya Kosha, the Manomaya Kosha, the Vignanamaya Kosha, and the Anandamya Kosha, meaning the physical, the vital or the etheric, the astro-mental or the concrete intellectual, the higher mental or the conceptual and the intuitional bodies. The Annamaya and Pranamaya Koshas practically form one body viz. the gross physical body with its etheric matrix and so long as man is working through this body his higher bodies composed of superphysical materials function only in a latent way; though as man evolves, their impacts are increasingly registered through the physical body. But when man withdraws his consciounsess or his conscious mental energy inwards, throwing the physical senses into abeyance through yogic practices, the higher bodies are activised in successive order into fullfledged vehicles for manifestation of the innerman, the Jivatma, in dynamic terms. This state results in the wielding of occut powers by the spiritual man and constitutes positive psychism.
 
@@ -1083,7 +1083,7 @@ Dr. K. C. Varadachari - Alvars of South, India - p.xvi
 - p.53.
 
 384
-பெரியாழ்வார் திருமொழி
+पॆरियाऴ्वार् तिरुमॊऴि
 
 Sri Goda Devi sings overwhelmingly in her Tirumozhi,
 
@@ -1126,14 +1126,14 @@ ANDAL'S NACCHIYAR TIRUMOZHI ....
 
 As regards the love laden heart of a girl, Sri Nammazhvar emotionally expresses in Tiruvoimozhi - (The Sacred Revelation) thus -
 
-விரும்பிப் பகவரைக் காணில் வியலிட முண்டானேயென்னும் கரும்பெரும் மேகங்கள் காணில் கண்ண னென்றேறப்
+विरुम्बिप् भगवरैक् काणिल् वियलिड मुण्डाऩेयॆऩ्ऩुम् करुम्बॆरुम् मेगङ्गळ् काणिल् कण्ण ऩॆऩ्ऱेऱप्
 
-பறக்கும்
+पऱक्कुम्
 
-பெரும் புலவா நிரை காணில் பிரானுளனென்று பின் செல்லும் அரும் பெறல் பெண்ணினை மாயோன்
-அலற்றியயர்ப்பிக்கின்றானே!
+पॆरुम् पुलवा निरै काणिल् पिराऩुळऩॆऩ्ऱु पिऩ् सॆल्लुम् अरुम् पॆऱल् पॆण्णिऩै मायोऩ्
+अलऱ्ऱिययर्प्पिक्किऩ्ऱाऩे!
 
-திருவாய் மொழி (4:4:9)
+तिरुवाय् मॊऴि (4:4:9)
 
 Looking desirously at saintly mendicant, Lord's
 
@@ -1147,23 +1147,23 @@ these", And goes behind them! The mysterious Lord, who is Difficult to attain, s
 Blab, as she immerged herself in Trance!
 Tiruvoimozhi [4:4:9]
 
-பெரியாழ்வார் திருமொழி
+पॆरियाऴ्वार् तिरुमॊऴि
 
-அயர்க்கும் சுற்றும் பற்றி நோக்கி அகலவே நீள் நோக்குக்
+अयर्क्कुम् सुऱ्ऱुम् पऱ्ऱि नोक्कि अगलवे नीळ् नोक्कुक्
 
-கொள்ளும்
-வியர்க்கும் மழைக்கண் துளும்ப வெவ்வுயிர் கொள்ளும் மெய்
+कॊळ्ळुम्
+वियर्क्कुम् मऴैक्कण् तुळुम्ब वॆव्वुयिर् कॊळ्ळुम् मॆय्
 
-சோரும்
-பெயர்த்தும் கண்ணா! என்று பேசும் பெருமானே! வாவென்று
+सोरुम्
+पॆयर्त्तुम् कण्णा! ऎऩ्ऱु पेसुम् पॆरुमाऩे! वावॆऩ्ऱु
 
-கூவும்
+कूवुम्
 
-மயல் பெருங்காதலென் பேதைக்கு என் செய் கேன் ?
+मयल् पॆरुङ्गादलॆऩ् पेदैक्कु ऎऩ् सॆय् केऩ् ?
 
-வல்வினையேனே
+वल्विऩैयेऩे
 
-- திருவாய்மொழி! [4:4:10]
+- तिरुवाय्मॊऴि! [4:4:10]
 
 She swoons, stares around vacuously, though looks
 for Him; Sweating severely looks keenly into far places Eyes tumble with tears that pours down like rain, She sighs hotly; though depressed, wearily cries, “Krishna” my Lord, come hither! Bewildered, My fledgling daughter, swirl in fascinating Love, Woefully, cruel sinner am I, what can I do ?
@@ -1192,12 +1192,12 @@ in verse 1:1:6, and continues to stress the point of being a servitor to the Lor
 
 In the same vein Nammazhvar in his Tiruvoimozhi says
 
-ஒழிவில் காலமெல்லாம் உடனாய்மன்னி
+ऒऴिविल् कालमॆल्लाम् उडऩाय्मऩ्ऩि
 
-வழுவிலா அடிமை செய்ய வேண்டும்
-தெழிகுரலருவித் திருவேங்கடத்து
-எழில் கொள் சோதி எந்தை தந்தை தந்தைக்கே
-- திருவாய்மொழி (3:3:1)
+वऴुविला अडिमै सॆय्य वेण्डुम्
+तॆऴिगुरलरुवित् तिरुवेङ्गडत्तु
+ऎऴिल् कॊळ् सोदि ऎन्दै तन्दै तन्दैक्के
+- तिरुवाय्मॊऴि (3:3:1)
 
 Render together the ceaseless service for aeons, Being His servitors we perform blemishless service To my father, his father and to his father, on and on- As to Him, the radiant Lord at Venkata Hills Where through lofty mountains slip through ridges, Make noise, chatter, natter, as it flows, the stream!
 Tiruvoimozhi (3:3:1)
@@ -1205,7 +1205,7 @@ Tiruvoimozhi (3:3:1)
 And according to Ramanuja, "service of God which fulfills itself in Bhagavata Kainkarya or service of those who belong to God. This is the highest end conceivable to man. The vaisnava teachers who preceded and followed Ramanuja had
 
 388
-பெரியாழ்வார் திருமொழி
+पॆरियाऴ्वार् तिरुमॊऴि
 
 no hesitation in asserting that true liberation for the individual lay in obtaining the privilege to serve God ever and anon and to enjoy the bliss (Kainkarya Rati), that comes out of service rendered to God and to all that belonged to Him. "26
 
@@ -1242,7 +1242,7 @@ Sri Vallabacharya, a great poet, erudite scholar and a pious devotee of Krishna 
 acitarya.org
 
 390
-பெரியாழ்வார் திருமொழி
+पॆरियाऴ्वार् तिरुमॊऴि
 
 वेणुर्मधुरो रेणुर्मधुर पाणिर्मधुरः पादौ मधुरौ । नृत्यं मधुरं सख्यं मधुरं मधुराधिपतेरखिलं मधुरं ॥
 
@@ -1320,7 +1320,7 @@ Imbued with collyrium of lines black, And intent reverent, glance at Him, stand 
 (3:6:2) (276)
 
 392
-பெரியாழ்வார் திருமொழி
+पॆरियाऴ्वार् तिरुमॊऴि
 
 In the eighth stanza, Vishnu Chittar describes enjoying Krishna's playing on flute and how the birds, and cows and in the next how deers behave hearing the music as also the effects of such music on trees etc.
 
@@ -1366,7 +1366,7 @@ And RG Veda declares that "Jyoti" is the ultimate divinity, whose essence is unm
 32. Dr. N. Gandaharan - Gita Govindan - p.60.
 
 394
-பெரியாழ்வார் திருமொழி
+पॆरियाऴ्वार् तिरुमॊऴि
 
 docs all material objects including the stars, the moon and the earth. Similarly, the moon holds sound in store, spread it downwards. The moon also converts sound into 'Soma', the giver of immortality. In Rg Vedic thought song and prayers, as outputs of Vak, a constituent of the Primordial Jyoti, possess the same divine power as light, both (svar and svan) being merely two different manifestation of the same Eternal Mother" 33
 
@@ -1404,7 +1404,7 @@ It speaks of 'Ananya Seshatvanm, Ananya Saranatvam' and 'Ananya Bhogyatvam'.
 35. Swami Prabhavananda and Frederick Manchester - The Uparishands
 (Breath of the Eternel) pp.50-51
 
-பெரியாழ்வார் திருமொழி
+पॆरियाऴ्वार् तिरुमॊऴि
 
 The "three" also denotes 'Earth', 'Antarisksha' (mid region) and 'Akas (heaven). It also represents the Trine i.e., Brahma, Vishnu and Rudra as well as creation, sustention
 
@@ -1420,14 +1420,14 @@ It is quite interesting to observe the querry of Arjuna in Gita [10:17]
 
 How may I know Thee, O! yogi by constant meditation? And the Lord replies, "Blessed be thou! I will declare to thee my divine glory by its chief characteristics. And He elaborately states in slokas 20 to 40 of his Infinite glory. And the Lord showed toPartha His supreme forms by providing him special power (Chapter II) to see.
 
-And Periyazhvar asks the Lord, in verse 5-1-7 சொல்லாய்யான் உன்னைத் தத்துறுமாறே (Sollaiyan unnai tatturumare?) — I beseech you, tell me how to reach you? And he immediately affirms 260 60 60 600 67 60 601 GİT 60660T. 67601 6060 260 60LGLGUT (Unnai kondu yennul vaitten, yennaiyum unnilitten) - "I have encapsulated you in me, whilst put myself in you!" A mystical statement indeed!
+And Periyazhvar asks the Lord, in verse 5-1-7 सॊल्लाय्याऩ् उऩ्ऩैत् तत्तुऱुमाऱे (Sollaiyan unnai tatturumare?) — I beseech you, tell me how to reach you? And he immediately affirms 260 60 60 600 67 60 601 GİT 60660T. 67601 6060 260 60LGLGUT (Unnai kondu yennul vaitten, yennaiyum unnilitten) - "I have encapsulated you in me, whilst put myself in you!" A mystical statement indeed!
 
 397
 
 When chandogyopanishad declares that "all these beings have their self in him alone; He is the Truth; He the subtle essence of all is the self- "That thou art" Periyazhvar emphatically says, 67 601 60 60 260
 2Å§
 
-Cш (5-4-9) O! Lord you chose to live in me and made me suitable and belonging of you". But Nammazhvar declares, தானே எம்பெருமான் அவன் என்னாகி நின்றான் (5-1-2) (Aшury). "He the Lord Himself, becomes me!
+Cш (5-4-9) O! Lord you chose to live in me and made me suitable and belonging of you". But Nammazhvar declares, ताऩे ऎम्बॆरुमाऩ् अवऩ् ऎऩ्ऩागि निऩ्ऱाऩ् (5-1-2) (Aшury). "He the Lord Himself, becomes me!
 
 In verse 1:10:4 Vishnu Chittar sings as:
 
@@ -1442,7 +1442,7 @@ And elsewhere he says, "a complete surrender means to cut the knot of the ego in
 36. Ms. Morwenna Donnelly - Founding the life Divine pp.75-76.
 
 398
-பெரியாழ்வார் திருமொழி
+पॆरियाऴ्वार् तिरुमॊऴि
 
 it, free and whole, to the Divine. The mind, the vital (being), the physical consciousness (and even each part of these in all its movements) have one after the other to surrender separately to give up their own way and to accept the way of the Divine". 37
 
@@ -1464,12 +1464,12 @@ names
 
 And we get the assurances from Nammazhuar thus:-
 
-“சரணமாகும் தனதாளடைந்தார்க்கெல்லாம்
+“सरणमागुम् तऩदाळडैन्दार्क्कॆल्लाम्
 
 LOIT 600T LOST 60T IT 60 606gisi
 häg 60
 
-- திருவாய்மொழி (9:10:5)
+- तिरुवाय्मॊऴि (9:10:5)
 
 To all those who make abject surrender Unto him, 'Narayana', who grants refuge Here now, and also vaikunta on death!
 
@@ -1478,7 +1478,7 @@ Swami Vedanta Desikar proclaims in His
 37. Ibid pp.77.
 "Meiviradhamanmiyam", as,
 
-'சரணாகதியெனுஞ் சார்வுடன் மற்றொன்றை அரணாகக் கொள்ளா தாரன்பு”..
+'शरणागतियॆऩुञ् जार्वुडऩ् मऱ्ऱॊऩ्ऱै अरणागक् कॊळ्ळा तारऩ्बु”..
 38
 
 "With the support of surrender made to him, Shall not seek to obtain protection from another Suchlike, is their love and affection".
@@ -1499,7 +1499,7 @@ pp.87.
 Desika......p.141.
 
 400
-பெரியாழ்வார் திருமொழி
+पॆरियाऴ्वार् तिरुमॊऴि
 
 consciousness, more and more aware of its integral character with the self and not a source of misery and limitation".41
 

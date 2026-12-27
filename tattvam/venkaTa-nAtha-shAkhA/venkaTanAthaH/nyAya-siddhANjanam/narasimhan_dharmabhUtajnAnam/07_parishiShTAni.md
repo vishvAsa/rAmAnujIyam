@@ -176,11 +176,11 @@ As per Thirukkudantai Nadathur Narasimhan:[^19] "It may be remembered that Śrī
 
 meaning "who abides in Earth, Sun, Fire, Air, *ākāśa* and *ātmā* as their soul, who controls them and who is not known by any of them, He is the divine Inner soul of all beings (Br. Up. III.7); this supreme Brahman is identified as *Śrīman Nārāyaṇa* in the *[[Subalāba|Subāla]] Upaniṣad* — that is why he had been called '*kalpa sūtra [[vyākyātha|vyākhyātā]]*' by none other than Śrī Vedānta Deśika and justifiably developed the concept of '*Ubhaya Vedāntam*'). The fact that *Āḻvārs* were proponents of *Viśiṣṭādvaita* is very pellucid from the following few passages:
 
-> *உயிரெனக் [[கரந்தெங்கம்|கரந்தெங்கும்]] பரந்துளன் (திருவாய்மொழி 1.1-7)*  
-> *உளன் கண்டாய் நன்னெஞ்சே உத்தமனென்றும்*  
-> *உளன் கண்டாய் உள்ளுவாருள்ளத்து உளன்கண்டாய் (முதல் திருவந்தாதி 99)*  
-> *உள்ளத்தினுள்ளே உளன் (மூன்றாம் திருவந்தாதி 83)*  
-> *அண்டமும் தானாய் நின்ற எம்பெருமான் அரங்கமாநகரமர்ந்தானே (பெரியதிருமொழி 5.7-1)*
+> *उयिरॆऩक् [[करन्दॆङ्गम्|करन्दॆङ्गुम्]] परन्दुळऩ् (तिरुवाय्मॊऴि 1.1-7)*  
+> *उळऩ् कण्डाय् नऩ्ऩॆञ्जे उत्तमऩॆऩ्ऱुम्*  
+> *उळऩ् कण्डाय् उळ्ळुवारुळ्ळत्तु उळऩ्गण्डाय् (मुदल् तिरुवन्दादि 99)*  
+> *उळ्ळत्तिऩुळ्ळे उळऩ् (मूऩ्ऱाम् तिरुवन्दादि 83)*  
+> *अण्डमुम् ताऩाय् निऩ्ऱ ऎम्बॆरुमाऩ् अरङ्गमानगरमर्न्दाऩे (पॆरियदिरुमॊऴि 5.7-1)*
 
 "The *Brahman* dwells everywhere as soul in a body" — *[[Thiruvoi Mozhi|Tiruvāymoḻi]]* 1.1-7  
 "The *Puruṣottama* lives in the heart of all" — *Mudal Tiruvandāti* 99  

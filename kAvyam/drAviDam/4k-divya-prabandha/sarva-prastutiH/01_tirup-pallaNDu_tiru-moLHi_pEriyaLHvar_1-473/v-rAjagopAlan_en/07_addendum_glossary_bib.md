@@ -28,24 +28,24 @@ Nilam (ouu) stands for Mula Prakriti - The First Cause.
 
 Iduvadan munnam (606060TL) - To become one with the being the Gross Matter
 
-Talelo (தாலே லோ) - Lullaby — தாலாட்டுப் பாட்டு - It is derived thus: தால் + ஏல் + &
+Talelo (ताले लो) - Lullaby — तालाट्टुप् पाट्टु - It is derived thus: ताल् + एल् + &
 'Palate'. Yel (676)stands for
-தாலே லோ; தால் -(Tal) means . i.e., suitable, appropriate-
+ताले लो; ताल् -(Tal) means . i.e., suitable, appropriate-
 O' (@) - a musical note 'O' is a symbol of oxygen - Pranavayu
 It also means zero - naught. It is also a preposition.
 
-Traditional lullaby song was உளு உளு ஆ இ இ
-இ இ.... (ulu,ulu,a,e,e). The word ulu (265) when pronounced like the peculiar consonant 'y' (zha) is pronounced by folding the tongue and the tip touches the soft palate with air escaping through sides. Hence, Ta, le, lo (srGaGaur)
+Traditional lullaby song was उळु उळु आ इ इ
+इ इ.... (ulu,ulu,a,e,e). The word ulu (265) when pronounced like the peculiar consonant 'y' (zha) is pronounced by folding the tongue and the tip touches the soft palate with air escaping through sides. Hence, Ta, le, lo (srGaGaur)
 
 Senkeerai (a) one of the kinds of Pillai Tamizh (Poem describing various stages of childhood) Senkeerai is a compound word. Semmai + Keerai. (sumu+) becomes
 
 acharva.org
 
 402
-பெரியாழ்வார் திருமொழி senkeerai. It also denotes a vegetable plant variety - Red Amaranthus Gangeticus. The stage next to 'crawling' when a child makes an effort to stand up and makes little paces to walk, it fixes its knees on the floor, raise the head, and swings its hands on sides. Such movement is called Sankeerai.
+पॆरियाऴ्वार् तिरुमॊऴि senkeerai. It also denotes a vegetable plant variety - Red Amaranthus Gangeticus. The stage next to 'crawling' when a child makes an effort to stand up and makes little paces to walk, it fixes its knees on the floor, raise the head, and swings its hands on sides. Such movement is called Sankeerai.
 
 Pavitran (u) = sacred, pure, etc; adopted from
-(பவித்ரன்) Sanskrit पवित्र
+(पवित्रऩ्) Sanskrit पवित्र
 
 Parametti (urGuy) derived from Sanskrit word parameshti. It is suitably modified as 'parametti' according to Tamil vocabulary. It means, Guru, Brahman, Siva, Vishnu, Spiritual Teacher General preceptor etc., etc.
 
@@ -84,7 +84,7 @@ Balam (usi) - (c) dexterity; cleverness; power strength; .valour; virility etc.
 might; power; affluence; splendouous Omnipotence; Omnipresence etc.
 
 404
-பெரியாழ்வார் திருமொழி
+पॆरियाऴ्वार् तिरुमॊऴि
 
 (e) Veeryam (ш)-() Valour; strength; prowess;
 
@@ -149,19 +149,19 @@ Vanam (60) abbreviated form of the word 61600 6000 L (vannam)- It means colour; 
 
 method; virtue etc.
 
-பெரியாழ்வார் திருமொழி
+पॆरियाऴ्वार् तिरुमॊऴि
 
-Sunam (TL) abbreviated form of "சு
+Sunam (TL) abbreviated form of "सु
 816001 15J (5" (Sunangu) (6) (Sunakkam). It denotes beauty pollen dust; delay; dalliance; yellow dots or patches on the skin etc,
 
 etc.
 
-Perttum (Guru)-It means "again and again" (gy) மீண்டும் மீண்டும் மறுபடியும்.
+Perttum (Guru)-It means "again and again" (gy) मीण्डुम् मीण्डुम् मऱुबडियुम्.
 
 Kuvalai (6) derived from the Sanskrit word kuvalayam (4) It denotes earth blue, water lily; purple Indian lily; tumbler; socket for a gem in a jewel; upper eye lid; socket for the eye etc, etc.
 
 Mozhai (Cummy) subterranean river; underground
-(மோழை)
+(मोऴै)
 
 pool; fount; bottomless fount.
 
@@ -170,19 +170,19 @@ pool; fount; bottomless fount.
 SOME OF THE ADAGES USED
 
 1.
-திருவோணத்தான் உலகாளும் என்பார்களே! (1-2-3)
+तिरुवोणत्ताऩ् उलगाळुम् ऎऩ्बार्गळे! (1-2-3)
 407
 
 As the adage goes, one born in asterism 'Shravan1, shall rule the world entire!
 
-2) "தாயர் வாய்ச் சொல் கருமம் கண்டாய்” “(Tayar Vai sol
+2) "तायर् वाय्च् चॊल् करुमम् कण्डाय्” “(Tayar Vai sol
 Karumam kandai)... (V 2-2-5)
-Listen to mother's words, it being your solemn duty! 3) உன்னைக் கண்டார் "என்ன நோன்பு தோற்றாள் கொலோ
-இவளைப் பெற்ற வயிறு உடையாள்..." (V 2-2-6)
+Listen to mother's words, it being your solemn duty! 3) उऩ्ऩैक् कण्डार् "ऎऩ्ऩ नोऩ्बु तोऱ्ऱाळ् कॊलो
+इवळैप् पॆऱ्ऱ वयिऱु उडैयाळ्..." (V 2-2-6)
 Unnai Kandar Yenna nonbu norral kolo yivalai perra vayiru udaiyal......
 All those who see you, wonder, "What penance his mother did to beget this child.
 
-4) பெண்டிர் வாழ்வார் நின் ஒப்பாரைப் பெறதும் (V 2-2-7)
+4) पॆण्डिर् वाऴ्वार् निऩ् ऒप्पारैप् पॆऱदुम् (V 2-2-7)
 Pendir vazhar nin opparai perudum .....
 
 The woman live with hubbies, fondly look with twain large eyes, yearning to have kids like you!
@@ -190,12 +190,12 @@ The woman live with hubbies, fondly look with twain large eyes, yearning to have
 5)
 
 6)
-புண்ணில் புளிப் பெய்தா லொக்கும் (V 2-9-1)
+पुण्णिल् पुळिप् पॆय्दा लॊक्कुम् (V 2-9-1)
 Punnil pulippaidalokkum.
 
 It's all like adding salt to injury.
 
-தாய் சொல் கொள்வது தன்மம் கண்டாய் தாமோதரா! (V -2-9-8) Tail sol kolvadu tanmam kandai, Damodara (2-9-8)
+ताय् सॊल् कॊळ्वदु तऩ्मम् कण्डाय् तामोदरा! (V -2-9-8) Tail sol kolvadu tanmam kandai, Damodara (2-9-8)
 
 Don't you aware O! Damodara, listening to mother's words, is dharma par excellence!
 
@@ -208,14 +208,14 @@ acharva org
 8)
 
 9)
-மூழை உப்பு அறியாது.... (V-3-7-4)
+मूऴै उप्पु अऱियादु.... (V-3-7-4)
 
 Muzhai Uppu arivadu
 
 The laddle does not taste the salt.
-பெரியாழ்வார் திருமொழி
+पॆरियाऴ्वार् तिरुमॊऴि
 
-எதிர் கோல் கழிந்தான் மூழையாய்... கிஞ்சுவாய் மொழியாள் (V-3-7-7)
+ऎदिर् कोल् कऴिन्दाऩ् मूऴैयाय्॥। किञ्जुवाय् मॊऴियाळ् (V-3-7-7)
 
 Yedir kol, kazhindan muzhaiyai... kinjuga vai
 
@@ -225,11 +225,11 @@ Like ladle slipped from its handle and as parrot
 
 speaks......
 
-காக்கை வாயிலும் கட்டுரை கொள்வர் (V -5-1-1) Kakkai vayilum katturai kolvar
+काक्कै वायिलुम् कट्टुरै कॊळ्वर् (V -5-1-1) Kakkai vayilum katturai kolvar
 
 Even in the cawing of crows, a harsh cry, good omen are found by nobility.
 
-10) உழைக்கு ஓர் புள்ளி மிகையன்று கண்டாய் (V -5-1-2)
+10) उऴैक्कु ओर् पुळ्ळि मिगैयऩ्ऱु कण्डाय् (V -5-1-2)
 
 Uzhaikku ór pulli migaianru kandai
 
@@ -271,7 +271,7 @@ de novo - (L) afresh; anew (Introduction - p. 1)
 acherva.org
 
 410
-பெரியாழ்வார் திருமொழி
+पॆरियाऴ्वार् तिरुमॊऴि
 
 11. en masse (Fr) all together (v. 5-4-3 (465)).
 
@@ -317,8 +317,8 @@ proper pronounciation.
 
 The twelve vowels in Tamil (Tamizh) include short (67) 'e' and short () 'O'.
 
-The consonants are grouped as (660) Val-linam (6,8,L,5,u,m) - hard consonants; (L) Idai yinam (க,ச,ட,த,ப,ற) (w,,60,6,4,6) Medial consonants and mel-linam (Guru) soft nasal consonants 5,600T,15,4D,600T.
-ங,ண,ந,ம,ண.
+The consonants are grouped as (660) Val-linam (6,8,L,5,u,m) - hard consonants; (L) Idai yinam (क,स,ट,त,प,ऱ) (w,,60,6,4,6) Medial consonants and mel-linam (Guru) soft nasal consonants 5,600T,15,4D,600T.
+ङ,ण,न,म,ण.
 
 The peculiar consonant in Tamil is "y" (zha). It is pronounced by folding the tongue backwards and the tip touching the soft palate with air escaping through the side gaps. There is no capitalizing of letters in Indian languages.
 
@@ -328,19 +328,19 @@ acharya orgu
 
 412
 न
-அ
+अ
 -a-
 as in
-பெரியாழ்வார் திருமொழி
+पॆरियाऴ्वार् तिरुमॊऴि
 
 but ; fun
 of
-ஆ
+आ
 -a-
 as in
 morn dawn
 
-இ
+इ
 -i-
 as in
 it ; pin
@@ -350,7 +350,7 @@ FT-
 as in
 meet; fee
 
-உ
+उ
 ส
 -u-
 as in
@@ -373,7 +373,7 @@ play; say; male
 83
 G
 G
-ஐ
+ऐ
 - ai, ay -
 as in
 high, eye, imply,
@@ -391,7 +391,7 @@ more; shore
 16
 606TT - Ou
 
-க
+क
 as in
 bound; sound
 
@@ -403,7 +403,7 @@ grant kin block
 
 head youghurt (1)
 
-ச
+स
 2 t
 15)
 ♫ -n-
@@ -435,11 +435,11 @@ dart god head
 as in.
 under; (3) - bold 'n'
 
-த
+त
 
-ந
+न
 
-ய
+य
 b
 2 E 6 CG
 - t-
@@ -492,7 +492,7 @@ vision, brazier,
 
 fission, etc.
 
-ற
+ऱ
 183 9
 -1-
 as in
@@ -518,7 +518,7 @@ Diphthong such as 'oi' 'ou' - not shown separately
 Libial
 
 414
-பெரியாழ்வார் திருமொழி
+पॆरियाऴ्वार् तिरुमॊऴि
 
 ANANTA (S) (M) - endless; countless; one who is beyond death; immortal; divine; eternal; name of Vishnu; also a name of Adi- Sesha, the snake God; the Supreme Spirit; another name of Brahma, Vishnu, Siva, Krishna, Balarama, Sesha Vasuki, and Born of Kasyapa and Kadru, dwelling in Patala wearing the earth as a grown for his 1000 heads and partially incarnated as Balarama (M.Bh.) Lakshmana (V.Ramayana) etc. (The Penguin book of Hindu Names - pp 21-22).
 
@@ -548,7 +548,7 @@ The emphasis is only on the object sought, a complete un-conditioned love of God
 Gita declares, "Mindful of Me, their lives given upto me, illumining each other, ever conversing about Me, they
 
 acharyborg 416
-பெரியாழ்வார் திருமொழி
+पॆरियाऴ्वार् तिरुमॊऴि
 
 are contented and rejoice in Me. And to these, ever harmonious, worship Me with love and devotion, I grant the power of understanding by which they come to me. (B.G.-X: 9 & 10).
 
@@ -587,7 +587,7 @@ Sanatanah'
 The complex institutions and influences which shape moral feelings and character of the people, called 'Dharma', is the fundamental feature of Hinduism.
 
 418
-பெரியாழ்வார் திருமொழி
+पॆरियाऴ्वार् तिरुमॊऴि
 
 DHARMA BHUTA JNANA-- Attributive Consciousness.
 
@@ -631,7 +631,7 @@ flows.
 acharva.org
 
 420
-பெரியாழ்வார் திருமொழி
+पॆरियाऴ्वार् तिरुमॊऴि
 
 MUMKSHU... An aspirant for Moksha. MURALI - Flute
 
@@ -671,7 +671,7 @@ James William-The Varieties of Religious Experience The New American Library of 
 York 1958.
 
 422
-பெரியாழ்வார் திருமொழி
+पॆरियाऴ्वार् तिरुमॊऴि
 
 Juan Mascaro - The Upanishads - Penguin Books, England 1965.
 
