@@ -986,3 +986,5 @@ The picture seen here is the Presiding Deity of Sri Parakala Matham, **Lakshmi H
 
 > **कमप्याद्यं गुरुं वन्दे कमलागृहमेधिनम्।**  
 > **प्रवक्ता छन्दसां वक्ता पञ्चरात्रस्य यः स्वयम् ॥ 1 ॥**
+
+* **Tirunakshatram (Jayantī)**: Shrāvana, Pūrnimā, Shravana (Āvani, Avittam)
