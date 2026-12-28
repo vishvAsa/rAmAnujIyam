@@ -88,8 +88,10 @@ This text is not reliable - sadly, many have been taken for a ride by such peopl
 
 It quotes a vAsudeva saMhitA to justify vaishvadeva avoidance- 
 
-> मद्-यागानन्तरं देवि वैश्वदेवं विना रमे ।  
-अनुयागस् तदा कार्यः परमैकान्तिभिर् द्वि-जैः ॥
+> मद्-यागानन्तरं देवि  
+वैश्वदेवं विना रमे ।  
+अनुयागस् तदा कार्यः  
+परमैकान्तिभिर् द्वि-जैः ॥
 
 Videos - 
 
