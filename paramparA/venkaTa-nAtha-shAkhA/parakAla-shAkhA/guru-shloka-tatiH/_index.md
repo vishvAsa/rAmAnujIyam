@@ -34,15 +34,15 @@ For a more detailed account of his life and accomplishments as well as some memo
 
 ![Śri Abhinava Rāmānuja Brahmatantra Swatantra Parakāla Swāmi](https://www.parakalamatham.org/wp-content/uploads/3500-Brahmatantra-Swatantra-Jeer-Swami-CLEAN.png)
 
-> नूत्न श्रीरङ्गनाथाजिघ्रमपदकलिजिल्लब्ध चक्राङ्कन श्री:  
-> त्रय्यन्त द्वन्द्व तत्वं तदनघचरणं न्यस्तभारं यतीन्द्रात् ।  
-> प्रत्यग्न श्रीनिवासात् समधिगत तुरीयाश्रमं संश्रयामः  
+> नूत्न श्रीरङ्गनाथाग्रिमपदकलिजिल्लब्ध चक्राङ्कन श्रीः  
+> त्रय्यन्त द्वन्द्व तत्त्वं तदनघचरणं न्यस्तभारं यतीन्द्रात् ।  
+> प्रत्यग्र श्रीनिवासात् समधिगत तुरीयाश्रमं संश्रयामः  
 > नव्यं रामानुजाख्यं कलिमथनगुरुं ब्रह्मतन्त्रस्वतन्त्रम् ।  
-> श्रीलक्ष्मीहयास्य पादूवरिवस्यै कान्तमानसस्सततम् ।  
+> श्रीलक्ष्मीहयास्य पादूवरिवस्यैकान्तमानसस्सततम् ।  
 > जयतु श्रीमदभिनवरामानुज संयमीन्द्र परकालः ।।३५।।
 
 * **Period of Adorning the Peetam**: 1972-1992  
-* **Tirunakshatram**: —
+* **Tirunakshatram**: Bhādrapada, Shukla Dvādashi, Shravana (Purattasi, Sravanam)
 
 ---
 
@@ -52,13 +52,13 @@ For a more detailed account of his life and accomplishments as well as some memo
 
 > श्रीकृष्णब्रह्मतन्त्राभिधकलिमथनाल्लब्ध चक्राङ्कभाष्यम्  
 > नव्य श्रीरङ्गनाथे कलिमथनगुरावर्पितात्मीय भारम् ।  
-> तद्दीवीक्षालब्ध तुर्यंहयवदनपदत्राणसेवाधुरीणम्  
+> तद्वीक्षालब्धतुर्यं हयवदनपदत्राणसेवाधुरीणम्  
 > ध्यायेयं ब्रह्मतन्त्रं कलिमथनगुरुं श्रीनिवासं नवीनम् ।।  
 > श्रीमल्लक्ष्मी हयग्रीव पादुका सेवकोवशी ।  
 > जीयान्नव्य श्रीनिवास परकाल गुरूत्तमः ।।३४।।
 
 * **Period of Adorning the Peetam**: 1967-1972  
-* **Tirunakshatram**: —
+* **Tirunakshatram**: Kārttika, Bharani
 
 ---
 
@@ -66,12 +66,12 @@ For a more detailed account of his life and accomplishments as well as some memo
 
 ![Śri Abhinava Ranganātha Brahmatantra Swatantra Parakāla Swāmi](https://www.parakalamatham.org/wp-content/uploads/3300-Brahmatantra-Swatantra-Jeer-Swami-CLEAN.png)
 
-> श्रीकृष्णब्रह्मतन्त्रोत्तमगुरुकरुणाप्तचक्राङ्कभाष्यम्  
-> वैराग्याचारवार्घो वरदपदमुखे लक्ष्मणे न्यस्तभारम् ।  
+> श्रीकृष्णब्रह्मतन्त्रोत्तमगुरुकरुणावाप्तचक्राङ्कभाष्यम्  
+> वैराग्याचारवार्धौ वरदपदमुखे लक्ष्मणे न्यस्तभारम् ।  
 > श्रीवागीशात्ततुर्यं शठरिपुयतिराड्वेदचूडार्यमूर्तिम्  
-> नूतनं श्रीरङ्गनाथं कलिरिपुमनघं ब्रह्मतन्त्रं श्रयामः ।  
+> नूत्नं श्रीरङ्गनाथं कलिरिपुमनघं ब्रह्मतन्त्रं श्रयामः ।  
 > श्री तुरगवदन पादूसन्ततपरिचरणमात्र परमार्थः ।  
-> जयतु श्रीमानभिनवरङ्गेन्द्रब्रह्म तन्त्र परकालः ।।३३।।
+> जयतु श्रीमानभिनवरङ्गेन्द्रब्रह्मतन्त्र परकालः ।।३३।।
 
 * **Period of Adorning the Peetam**: 1925-1967  
 * **Tirunakshatram**: Aashāda, Punarvasu  
@@ -106,12 +106,12 @@ His Highness Sri Maharaja Marthanda Singhjee of Rewah visited the Mutt and paid 
 ![Śri Vāgeesha Brahmatantra Swatantra Parakāla Swāmi](https://www.parakalamatham.org/wp-content/uploads/3200-Brahmatantra-Swatantra-Jeer-Swami-CLEAN.png)
 
 > शुभगुणनिधिं श्रीकृष्णब्रह्मतन्त्रकलिद्विषद्  
-> गुरुवरकृपादिव्यच्चक्रान्कभाष्यभरार्पणम् ।  
+> गुरुवरकृपादिव्यच्चक्राङ्कभाष्यभरार्पणम् ।  
 > तदनघकृपाराजन्मोक्षाश्रमं कलयामहे  
 > वशिनमनघं वागीशब्रह्मतन्त्रकलिद्विषम् ।।३२।।
 
 * **Period of Adorning the Peetam**: 1914-1925 (C.E.)  
-* **Tirunakshatram**: —
+* **Tirunakshatram**: Ashāda, Swāti
 
 ---
 
@@ -119,10 +119,10 @@ His Highness Sri Maharaja Marthanda Singhjee of Rewah visited the Mutt and paid 
 
 ![Śri Krishna Brahmatantra Swatantra Parakāla Swāmi](https://www.parakalamatham.org/wp-content/uploads/3100-Brahmatantra-Swatantra-Jeer-Swami-CLEAN.png)
 
-> श्रीवासब्रह्मतंत्राभिधकलिमथनावप्त चक्राङ्कभष्यं  
+> श्रीवासब्रह्मतंत्राभिधकलिमथनावाप्त चक्राङ्कभाष्यं  
 > श्रीवासे देशिकेन्द्रे कलिमथनगुरावर्पितात्मीयभारम्  
 > रङ्गेन्द्रब्रह्मतन्त्रादिमपदकलिजिद्देशिकेन्द्रात्ततुर्यं  
-> श्रीकृष्णब्रह्मतन्त्राग्रि मपदपरकालार्यवर्यं श्रयाम : ।।३१।।
+> श्रीकृष्णब्रह्मतन्त्राग्रिमपदपरकालार्यवर्यं श्रयामः ।।३१।।
 
 * **Period of Adorning the Peetam**: 1885-1914 (C.E.)  
 * **Tirunakshatram**: Jyeshta, Krishna Panchami, Tiruvona
@@ -140,10 +140,10 @@ Maha Matāshri Śri Maharani Vanivilasam Ammanni (the wife of Chamarajendra Wode
 
 ![Śri Ranganātha Brahmatantra Swatantra Parakāla Swāmi](https://www.parakalamatham.org/wp-content/uploads/3000-Brahmatantra-Swatantra-Jeer-Swami-CLEAN.png)
 
-> श्रीघंटांशात्तचक्राङ्‌ङ्कनमुदितहृदं प्राप्तवेदान्तयुग्म  
-> वेदान्ताचार्यदधीतहितनिगमभरं श्रीनिवसांघ्रियुग्मात् ।  
-> श्रीमच्छ्रीवाससध्धेशिकवरपुरुहूतात्ततुर्याश्रमं  
-> तम् वन्दे श्रीरङ्गनाथं कलिमथनगुरुं ब्रह्मतन्त्राध्यशब्दं ।।  
+> श्रीघंटांशात्तचक्राङ्कनमुदितहृदं प्राप्तवेदान्तयुग्म  
+> वेदान्ताचार्यदधीतहितनिगमभरं श्रीनिवासांघ्रियुग्मात् ।  
+> श्रीमच्छ्रीवाससद्देशिकवरपुरुहूतात्ततुर्याश्रमं  
+> तं वन्दे श्रीरङ्गनाथं कलिमथनगुरुं ब्रह्मतन्त्राख्यशब्दं ।।  
 > श्रीरामानुजसिद्धान्तस्थापको जयतादयम्।  
 > रङ्गनाथब्रह्मतन्त्र परकालयतीश्वरः ।।३०।।
 
@@ -164,7 +164,7 @@ He composed *Śri Rahasya Traya Saara Sangraham* in Śloka format, *Tapa Chakrā
 > श्रीमद्धंटावतारोत्तमकलिमथनाल्लब्ध चक्राङ्कभाष्यम्  
 > वेदान्तब्रह्मतन्त्रोत्तमकलिमथनश्रीपदन्यस्तभारम्।  
 > श्रीवासब्रह्मतन्त्रोत्तमकलिमथनोपात्ततत्त्वार्थतुर्यं  
-> वन्दे श्रीब्रह्मतन्त्रं कलिमथन रमावास सद्देशिकेन्द्रम् ।।२९ ।।
+> वन्दे श्रीब्रह्मतन्त्रं कलिमथन रमावास सद्देशिकेन्द्रम् ।।२९।।
 
 * **Period of Adorning the Peetam**: 1861-1873 (C.E.)  
 * **Tirunakshatram**: Mārgashirsa, Shukla, Asvini
@@ -181,9 +181,9 @@ He performed Bhagavad Vishayam Upanyasams at various places. He composed *Dhatu 
 ![Śri Śrinivasa Brahmatantra Swatantra Parakāla Swāmi](https://www.parakalamatham.org/wp-content/uploads/2800-Brahmatantra-Swatantra-Jeer-Swami-CLEAN.png)
 
 > श्रीमद्धंटावतारोत्तमकलिमथनावाप्तसत्संप्रदाय  
-> श्रीभाष्यश्रीरहस्यत्रयसृतिमदसीयांन्ध्रि विन्यस्तभारम्।  
-> वेदान्तब्रह्मतन्त्रभिधकलिमथनाल्लब्धतुर्याश्रमं श्री  
-> श्रीवासब्रह्मतन्त्रदिमपदपरकालाख्यमाचार्यमीडे ।।२८।।
+> श्रीभाष्यश्रीरहस्यत्रयसृतिमदसीयाङ्घ्रि विन्यस्तभारम्।  
+> वेदान्तब्रह्मतन्त्राभिधकलिमथनाल्लब्धतुर्याश्रमं श्री  
+> श्रीवासब्रह्मतन्त्रादिमपदपरकालाख्यमाचार्यमीडे ।।२८।।
 
 * **Period of Adorning the Peetam**: 1836-1861 (C.E.)  
 * **Tirunakshatram**: Ashāda, Shukla/Poornima, Poorāda
@@ -199,9 +199,9 @@ He performed Ubhaya Vêdānta pravachanam at Tirunārāyanapuram and Mahisurapur
 
 ![Śri Vêdānta Brahmatantra Swatantra Parakāla Swāmi](https://www.parakalamatham.org/wp-content/uploads/2700-Brahmatantra-Swatantra-Jeer-Swami-CLEAN.png)
 
-> श्रीमद्रामानुजाधैः कलिरिपुगुरुर्भिवीक्षितं ब्रह्मतन्त्र  
-> श्रीमद्धंटावतारोत्तमकलिमथनांघ्रयब्ज विन्यस्तभारम् ।  
-> श्रतद्द्वीक्षालब्धवेदाञ्चलयुगळतुरीयाश्रमं शान्तिभूमिं  
+> श्रीमद्रामानुजाद्यैः कलिरिपुगुरुभिर्वीक्षितं ब्रह्मतन्त्र  
+> श्रीमद्धंटावतारोत्तमकलिमथनांघ्र्यब्ज विन्यस्तभारम् ।  
+> तद्द्वीक्षालब्धवेदाञ्चलयुगळतुरीयाश्रमं शान्तिभूमिं  
 > वेदान्तब्रह्मतन्त्राभिधकलिमथनाचार्यवर्य प्रपद्ये ।।२७।।
 
 * **Period of Adorning the Peetam**: 1829-1836 (C.E.)  
@@ -220,11 +220,11 @@ Born in the Shaka year 1714 (1791 C.E.) at Nallur along the banks of the river P
 > वेदान्तयुग्मचरमाश्रमसंप्रदायम्।  
 > श्रीशिङ्गरार्यगुरुवीक्षितमात्मवन्तं ।  
 > घण्टावतारपरकालगुरुं श्रयामः ।।  
-> वेदान्तदेशिकेन्द्रस्य सिधान्तस्थापनोत्सुकः।  
-> जयतु श्रीशघंतशं परकालगुरूत्तमः ।।२६।।
+> वेदान्तदेशिकेन्द्रस्य सिद्धान्तस्थापनोत्सुकः।  
+> जयतु श्रीशघण्टांशं परकालगुरूत्तमः ।।२६।।
 
 * **Period of Adorning the Peetam**: 1810-1837 (C.E.)  
-* **Tirunakshatram**: —
+* **Tirunakshatram**: Pushya, Dhanishthā (Thai, Avittam)
 
 **Biography:**  
 Born at Nallur along the banks of the river Pinākini in Shaka 1679 (1756 C.E.) in the lineage of the famed Śrivathsa Gotra, this Jîyar was named Krishnamacharya. He was initiated into Sannyāsāshrama by Śri Rāmānuja Brahmatantra Swatantra Swami in the year 1810 C.E. and ascended the Śri Peetam of the Matam in the same year. In virtue, this Jîyar was like the reincarnation of Vêdānta Deśika, hence the title ‘Ghantāvatāra’ was bestowed upon him.  
@@ -239,7 +239,7 @@ Under his leadership, the Śri Matam moved to Tirunārāyanapuram. He undertook 
 
 > वन्देय श्रीनिलयपरकालात्तवेदान्तयुग्मं  
 > तत्पादाब्जे विनिहितभरं ब्रह्मतन्त्रात्ततुर्यम् ।  
-> श्रीकृष्णार्यादधिगतरथांगाब्जमब्जाक्षह्द्यं  
+> श्रीकृष्णार्यादधिगतरथांगाब्जमब्जाक्षहृद्यं  
 > श्रीमद्रामावरजपरकालाभिधं देशिकेन्द्रम्।।२५।।
 
 * **Period of Adorning the Peetam**: 1772-1810 (C.E.)  
@@ -263,7 +263,7 @@ Maha Matrashree Lakshmammani, the Maharani of the Mysore kingdom, received Vaish
 * **Tirunakshatram**: —
 
 **Biography:**  
-Born at TiruNārāyanapuram in Shaka 1627. He accepted Sannyāsāshrama from Vêdānta Brahmatantra Swatantra Swami in the year Shaka 1693 (1770 C.Ε.)
+Born at TiruNārāyanapuram in Shaka 1627. He accepted Sannyāsāshrama from Vêdānta Brahmatantra Swatantra Swami in the year Shaka 1693 (1770 C.E.)
 
 ---
 
@@ -274,7 +274,7 @@ Born at TiruNārāyanapuram in Shaka 1627. He accepted Sannyāsāshrama from Vê
 > पद्मावासकलिद्विषन्मुनिवर श्रीपादसेवार्जित  
 > श्रुत्यन्तद्वय सारसारथिवचस्तात्पर्यतुर्याश्रमम् ।  
 > श्रीमद्वेदवतंसयुग्मविशदीकारैकबद्धस्पृहम्  
-> श्रीवेदान्तकलिद्विषं मुनिवरं सेवे शामांभोनिधिम् ।।२३।।
+> श्रीवेदान्तकलिद्विषं मुनिवरं सेवे शमांभोनिधिम् ।।२३।।
 
 * **Period of Adorning the Peetam**: 1751-1770 (C.E.)  
 * **Tirunakshatram**: —
@@ -298,10 +298,16 @@ This Jîyar was born along the banks of the river Jayamangala, in Honavanapalli,
 > श्री श्रीनिवासपरकालगुरुं श्रयामः ।।२२।।
 
 * **Period of Adorning the Peetam**: 1738-1751 (C.E.)  
-* **Tirunakshatram**: —
+* **Tirunakshatram**: Pushya, Krittikā
 
 **Biography:**  
-This Jîyar accepted Sannyāsāshrama in the year Shaka 1661 (1738 C.Ε.). He composed works such as *Lakshmyopāyatva Deepa*, *Nyāsa Prakāshika*, *Nyāsa Prakāshika Vivrithi*, *Parakāla Mangalam*, *Parakāla Vaibhava Prakāshika Stotram*, and many others.
+This Jîyar accepted Sannyāsāshrama in the year Shaka 1661 (1738 C.E.). He composed works such as *Lakshmyopāyatva Deepa*, *Nyāsa Prakāshika*, *Nyāsa Prakāshika Vivrithi*, *Parakāla Mangalam*, *Parakāla Vaibhava Prakāshika Stotram*, and many others.
+
+<details><summary>विस्तारः (द्रष्टुं नोद्यम्)</summary>
+
+Was a tirumalai tAtAchArya.
+</details>
+
 
 ---
 
@@ -311,7 +317,7 @@ This Jîyar accepted Sannyāsāshrama in the year Shaka 1661 (1738 C.Ε.). He co
 
 > विन्यस्तात्मभरं वरप्रदगुरौ तद्देशिकैर्वीक्षितं  
 > श्रीवेदान्तयतीन्द्रभूरिकृपया संप्राप्तमोक्षाश्रमम्।  
-> सārārthāmṛtalābhavantamanaghācchrī śrīnivāsādgurōḥ  
+> सारार्थामृतलाभवन्तमनघाच्छ्री श्रीनिवासाद्गुरोः  
 > वन्दे श्रीपरकालयोगिनमहं वेदान्तविद्यागुरुम् ।।२१।।
 
 * **Period of Adorning the Peetam**: 1677-1738 (C.E.)  
@@ -323,6 +329,14 @@ This Jîyar was born as the son of Sri Srinivasa Mahadeśika in the year Shaka 1
 He composed numerous works, including *Nālāyira Divya Prabandham Vyākhyānam*, *Deśika Prabandha Vyākhyānam*, *Yati Prativandana Khandanam*, *Âchārya Avatāra Ghattartha*, *Parakāla Sthāna Paddhati*, *Mita Prakāshika*, *Sāra Sangraha*, and many others. Śri Dodda Krishna Raja Wodeyar received Vaishnava Deeksha and Pancha Samskārās from this Jîyar. Under his guidance, the Śri Matam moved from Tirumala to Śrirangapattanam, Mysore. This Swāmi completed sixty Chaturmāsya Sankalpams. Establishing the authority of the Grantha *Śri Rahasya Traya Sāra*, this Swāmi showed the efficacy of Artha Prapatti.
 
 ---
+<details><summary>विस्तारः (द्रष्टुं नोद्यम्)</summary>
+
+Was a tirumalai tAtAchArya.
+
+Original arcaka family died out. Ekangi (v4) took charge, but was thrown out by PPS. ekAngi practice seen in srirangam now, was prevalent elsewhere too.
+</details>
+
+
 
 ## 20. Śri Varada Vêdānta Yogindra Brahmatantra Swatantra Swāmi
 
@@ -332,19 +346,24 @@ He composed numerous works, including *Nālāyira Divya Prabandham Vyākhyānam*
 > श्रीतातयार्यकरुणापरिणाहपात्रम् ।  
 > वेदान्तलक्ष्मणमुनीन्द्रपदाब्जभृंगं ।  
 > वन्दे सदा वरदवेदशिरोयतीन्द्रम् ।।  
-> वेदान्तदेशिक श्रेष्ठसिद्धन्तोद्धारधूर्वहम् ।  
+> वेदान्तदेशिक श्रेष्ठसिद्धान्तोद्धारधूर्वहम् ।  
 > वेदान्तसंयमीशानं श्रयेमकरुणानिधिम् ।।२०।।
 
 * **Period of Adorning the Peetam**: 1673-1677 (C.E.)  
 * **Tirunakshatram**: —
 
+
+<details><summary>विस्तारः (द्रष्टुं नोद्यम्)</summary>
+
+Was a tirumalai tAtAchArya.
+</details>
 ---
 
 ## 19. Śri Vêdānta Lakshmana Brahmatantra Swatantra Swāmi
 
 ![Śri Vêdānta Lakshmana Brahmatantra Swatantra Swāmi](https://www.parakalamatham.org/wp-content/uploads/1900-Brahmatantra-Swatantra-Jeer-Swami-CLEAN.png)
 
-> वराहब्रह्मतंत्रश्रीकृष्णपास्पदमुपास्महे ।  
+> वराहब्रह्मतंत्रश्रीकृष्णास्पदमुपास्महे ।  
 > वेदान्तलक्ष्मणाभिख्य ब्रह्मतंत्रमहागुरुम् ।।१९।।
 
 * **Period of Adorning the Peetam**: 1663-1673 (C.E.)  
@@ -372,7 +391,7 @@ Chikka Devarāja Wodeyar Maharaja received Panchasamskāra from this Jîyar.
 ![Śri Varada Vêdānta Brahmatantra Swatantra Swami](https://www.parakalamatham.org/wp-content/uploads/1700-Brahmatantra-Swatantra-Jeer-Swami-CLEAN.png)
 
 > वीरराघवयोगीन्द्र विशेषकरुणेक्षितम् ।  
-> नमामिमूर्धा वरदवेदान्तमुनिपुङ्गवम् ।।१७।।
+> नमामिमूर्ध्ना वरदवेदान्तमुनिपुङ्गवम् ।।१७।।
 
 * **Period of Adorning the Peetam**: 1640-1652 (C.E.)  
 * **Tirunakshatram**: —
@@ -412,8 +431,8 @@ This Jîyar composed the work *Vijayindra Parājaya*. Swāmi Ranga Rāmānuja Mu
 
 ![Śri Vêdānta Yativarya Brahmatantra Swatantra Swāmi](https://www.parakalamatham.org/wp-content/uploads/1400-Brahmatantra-Swatantra-Jeer-Swami-CLEAN.png)
 
-> कविताकिर्कसिंहाख्य यतिवर्यकृपावशात् ।  
-> विव्रद्धसंपदं वन्दे वेदान्तयतिशेखरम् ।।१४।।
+> कवितार्किकसिंहाख्य यतिवर्यकृपावशात् ।  
+> विवृद्धसंपदं वन्दे वेदान्तयतिशेखरम् ।।१४।।
 
 * **Period of Adorning the Peetam**: 1583-1607 (C.E.)  
 * **Tirunakshatram**: —
@@ -424,8 +443,8 @@ This Jîyar composed the work *Vijayindra Parājaya*. Swāmi Ranga Rāmānuja Mu
 
 ![Śri Kavitaarkika Simha Brahmatantra Swatantra Swāmi](https://www.parakalamatham.org/wp-content/uploads/1300-Brahmatantra-Swatantra-Jeer-Swami-CLEAN.png)
 
-> पराङ्‌कुशयतीशांघ्रि कृपात्तचरमाश्रमे ।  
-> कविताकिर्कसिंहेऽस्तु यतीन्द्रे मे नमश्शतम् ।।१३।।
+> पराङ्कुशयतीशांघ्रि कृपात्तचरमाश्रमे ।  
+> कवितार्किकसिंहेऽस्तु यतीन्द्रे मे नमश्शतम् ।।१३।।
 
 * **Period of Adorning the Peetam**: 1552-1567 (C.E.)  
 * **Tirunakshatram**: —
@@ -448,7 +467,7 @@ This Jîyar composed the work *Vijayindra Parājaya*. Swāmi Ranga Rāmānuja Mu
 
 ![Śri Varada Brahmatantra Swatantra Swāmi](https://www.parakalamatham.org/wp-content/uploads/1100-Brahmatantra-Swatantra-Jeer-Swami-CLEAN.png)
 
-> यतिराजयतिन्द्राङ्घ्रि समाश्रय समेधितं।  
+> यतिराजयतीन्द्राङ्घ्रि समाश्रय समेधितं।  
 > वरदब्रह्मतंत्रार्यं वरदं संश्रयामहे ।।११।।
 
 * **Period of Adorning the Peetam**: 1535-1552 (C.E.)  
@@ -472,7 +491,7 @@ This Jîyar composed the work *Vijayindra Parājaya*. Swāmi Ranga Rāmānuja Mu
 
 ![Śri Brahmatantra Swatantra Maha Deśikan](https://www.parakalamatham.org/wp-content/uploads/0900-Brahmatantra-Swatantra-Jeer-Swami-CLEAN.png)
 
-> रन्गराजयतिवर्य वीक्षितं तत्कृपात्त निगमांचलद्वयम् ।  
+> रङ्गराजयतिवर्य वीक्षितं तत्कृपात्त निगमांचलद्वयम् ।  
 > तत्पदार्पितभरं दयानिधिं ब्रह्मतंत्रयतिवर्यमाश्रये ।।९।।
 
 * **Period of Adorning the Peetam**: 1498-1517 (C.E.)  
@@ -485,7 +504,7 @@ This Jîyar composed the work *Vijayindra Parājaya*. Swāmi Ranga Rāmānuja Mu
 ![Śri Rangaraja Brahmatantra Swatantra Swāmi](https://www.parakalamatham.org/wp-content/uploads/0800-Brahmatantra-Swatantra-Jeer-Swami-CLEAN.png)
 
 > नारायणाख्य मुनिवर्य कृपाकटाक्ष वीक्षावशात्तचरमाश्रमतत्वसारम् ।  
-> तद्दिव्यपाद सरसीरुह दत्तभारं श्रीरङ्गराजयतिरजमुपासिषीय।।८।।
+> तद्दिव्यपाद सरसीरुह दत्तभारं श्रीरङ्गराजयतिराजमुपासिषीय।।८।।
 
 * **Period of Adorning the Peetam**: 1482-1498 (C.E.)  
 * **Tirunakshatram**: —
@@ -497,7 +516,7 @@ This Jîyar composed the work *Vijayindra Parājaya*. Swāmi Ranga Rāmānuja Mu
 ![Śri Nārāyana Brahmatantra Swatantra Swāmi](https://www.parakalamatham.org/wp-content/uploads/0700-Brahmatantra-Swatantra-Jeer-Swami-CLEAN.png)
 
 > श्रीनिवासब्रह्मतंत्रकृपासारपरिप्लुतम् ।  
-> श्रीनारायणयोगिन्द्रं ब्रह्मतंत्रगुरुं भजे ।।७।।
+> श्रीनारायणयोगीन्द्रं ब्रह्मतंत्रगुरुं भजे ।।७।।
 
 * **Period of Adorning the Peetam**: 1460-1482 (C.E.)  
 * **Tirunakshatram**: —
@@ -510,7 +529,7 @@ This Jîyar composed the work *Vijayindra Parājaya*. Swāmi Ranga Rāmānuja Mu
 
 > वेदान्तलक्ष्मणमुनीश्वर पादपद्म  
 > युग्माश्रयं सकलसद्गुणवारिराशिम्।  
-> तत्प्राप्ततुर्यंमनघं कमलानिवास  
+> तत्प्राप्ततुर्यमनघं कमलानिवास  
 > श्रीब्रह्मतंत्रगुरुवर्यमहं प्रपद्ये ।।६।।
 
 * **Period of Adorning the Peetam**: 1440-1460 (C.E.)  
@@ -547,7 +566,7 @@ This Jîyar composed the work *Vijayindra Parājaya*. Swāmi Ranga Rāmānuja Mu
 ![Śri Śrinivasa Triteeya Brahmatantra Swatantra Swāmi](https://www.parakalamatham.org/wp-content/uploads/0300-Brahmatantra-Swatantra-Jeer-Swami-CLEAN.png)
 
 > श्रयामो वात्स्यवेदान्तरामानुजकृपासंपदम्  
-> ब्रह्मतंत्रस्वतंत्रश्री श्रीनिवासगुरूत्तमम् ।।३।
+> ब्रह्मतंत्रस्वतंत्रश्री श्रीनिवासगुरूत्तमम् ।।३।।
 
 * **Period of Adorning the Peetam**: 1394-1406 (C.E.)  
 * **Tirunakshatram**: —
@@ -561,7 +580,7 @@ This Swami composed the 3,000-verse *Muvāyirappadi Guruparampara Prabhāvam* an
 
 ![Śri Vātsya Vêdānta Rāmānuja ‘Perarulāla Aiyan Appai’ Dviteeya Brahmatantra Swatantra Swāmi](https://www.parakalamatham.org/wp-content/uploads/0200-Brahmatantra-Swatantra-Jeer-Swami-CLEAN.png)
 
-> ब्रह्मतंत्रकृपावप्त ज्ञानयाथात्म्यस्पदम् ।  
+> ब्रह्मतंत्रकृपावाप्त ज्ञानयाथात्म्यास्पदम् ।  
 > नमामि वात्स्यवेदान्तरामानुजमुनीश्वरम् ।।२।।
 
 * **Period of Adorning the Peetam**: 1386-1394 (C.E.)  
@@ -576,7 +595,7 @@ This Jîyar composed the 12,000-verse *Pannirāyirappadi Guruparampara Prabhāva
 
 ![Śri Perarulāla Jîyar Brahmatantra Swatantra Swāmi](https://www.parakalamatham.org/wp-content/uploads/0100-First-Sri-Brahmatantra-Swatantra-Jeer-Swami-CLEAN.png)
 
-> पर्याय भाष्यकराय प्रणतार्तिं विधून्वते ।  
+> पर्याय भाष्यकाराय प्रणतार्तिं विधून्वते ।  
 > ब्रह्मतंत्रस्वतंत्राय द्वितीय ब्रह्मणे नमः ।।१।।
 
 * **Period of Adorning the Peetam**: 1359-1386 (C.E.)  
@@ -593,6 +612,8 @@ Lord Varadarāja proclaimed this Jîyar as Rāmānuja Matha Sthapanāchārya in 
 
 ![Kumāra Varadāchārya](https://www.parakalamatham.org/wp-content/uploads/F17-Sri-Kumara-Varadacharya.png)
 
+* **Tirunakshatram**: Āvani, Rohini (Shrāvana, Rohini)
+
 ---
 
 ## Nigamānta Mahā Desikan
@@ -603,6 +624,8 @@ Lord Varadarāja proclaimed this Jîyar as Rāmānuja Matha Sthapanāchārya in 
 > वेदान्ताचार्यवर्यो मे सन्निधत्तां सदा हृदि ॥
 
 **Meaning:** May Śrīmān Veṅkaṭanātha — the lion among poets and logicians, and the illustrious ācārya who adorns the firmament of Vedānta — ever dwell in my heart.
+
+* **Tirunakshatram**: Purattasi, Sravanam (Bhādrapada, Shravana)
 
 ### Śrī Vedānta Deśika – The Divine Incarnation of Compassion and Wisdom
 
@@ -622,106 +645,106 @@ He was also celebrated by the great scholars of Śrīraṅgam as **Kavi-tārkika
 
 Swāmi Deśika propagated the *sampradāya* through his *pravachanams* in the sacred *divya desams* of Śrīraṅgam, Tiruvahīndrapuram, Śrī Kanchipuram, and Tiru Nārāyaṇapuram, among others. He composed more than **120 divine Śrī Sūktis**, thereby safeguarding and enriching the *Bhagavad Rāmānuja Darśanam* in every respect. He remains the only *Āchārya* who has composed *Śrī Sūktis* covering both the **Śārīraka Śāstra** (Vedānta) and the **Rahasya-traya-Viṣaya Śāstras**.
 
-### Swāmi Deśika’s Works (SrI sUktis)
+### Swāmi Deśika’s Works (Śrī Sūktis)
 
-**Vedanta Granthams**
-* sESwara mImAmsa
-* SatadhUshaNi
-* adhikaraNa sArAvaLi
-* tattva tIka
-* nyAya pariSuddhi
-* nyAya sidhdAnjanam
-* tattva muktA kalApam
-* nikshEpa raksha
-* saccharitra raksha
-* vaditraya khaNDanam
-* dramidOpanishath tAtparya ratnAvaLi
-* dramidOpanishath sAram
+**Vedānta Granthams**
+* Seśvara Mīmāṃsā
+* Śatadūṣaṇī
+* Adhikaraṇa Sārāvali
+* Tattva Ṭīkā
+* Nyāya Pariśuddhi
+* Nyāya Siddhāñjanam
+* Tattva Muktā Kalāpam
+* Nikṣepa Rakṣā
+* Saccaritra Rakṣā
+* Vāditraya Khaṇḍanam
+* Dramiḍopaniṣat Tātparya Ratnāvali
+* Dramiḍopaniṣat Sāram
 
-**Vyakya Granthams**
-* chatuSSlOki bhAshyam
-* stOtra (ratna) bhAshyam
-* rahasya raksha
-* gItArtha sangraha raksha
-* tAtparya chandrikA
-* ISAvAsya-upanishad bhAshyam
-* sarvArtha sidhdi
-* adhikaraNa darpaNam
+**Vyākhyā Granthams**
+* Catuḥślokī Bhāṣyam
+* Stotra (Ratna) Bhāṣyam
+* Rahasya Rakṣā
+* Gītārtha Saṅgraha Rakṣā
+* Tātparya Candrikā
+* Īśāvāsyopaniṣad Bhāṣyam
+* Sarvārtha Siddhi
+* Adhikaraṇa Darpaṇam
 
-**Nataka Grantham**
-* sankalpa sUryOdayam
+**Nāṭaka Grantham**
+* Saṅkalpa Sūryodayam
 
-**Kaviya Granthams**
-* SubhAshita nIvI
-* yAdavAbyudayam
+**Kāvya Granthams**
+* Subhāṣita Nīvī
+* Yādavābhyudayam
 
 **Rahasya Granthams**
-* sampradAya pariSudhdi
-* tattva padavI
-* rahasya padavI
-* tattva navanItam
-* rahasya navanItam
-* tattva mAtrukA
-* rahasya mAtrukA
-* tattva sandESam
-* rahasya sandESam
-* rahasya sandESa vivaraNam
-* tattva ratnAvaLi
-* tattva ratnAvaLi pratipAdya sangraham
-* rahasya ratnAvaLi
-* rahasya ratnAvaLi hrudayam
-* tattva traya chulakam
-* rahasya traya chulakam
-* abhaya pradAna sAram
-* rahasya SikhAmaNi
-* anjali vaibhavam
-* pradAna Satakam
-* upahAra sangraham
-* sAra sangraham
-* muni vAhana bhOgam
-* madhura kavi hrudayam
-* paramapada sOpAnam
-* paramatha bhangam
-* hastigiri mAhAtmyam
-* SrImath rahasya traya sAram
-* sAra sAram
-* virOdha parihAram
-* nigama parimaLam
-* tirumudi adaivu
+* Sampradāya Pariśuddhi
+* Tattva Padavī
+* Rahasya Padavī
+* Tattva Navanītam
+* Rahasya Navanītam
+* Tattva Mātṛkā
+* Rahasya Mātṛkā
+* Tattva Sandeśam
+* Rahasya Sandeśam
+* Rahasya Sandeśa Vivaraṇam
+* Tattva Ratnāvali
+* Tattva Ratnāvali Pratipādya Saṅgraham
+* Rahasya Ratnāvali
+* Rahasya Ratnāvali Hṛdayam
+* Tattva Traya Culakam
+* Rahasya Traya Culakam
+* Abhaya Pradāna Sāram
+* Rahasya Śikhāmaṇi
+* Añjali Vaibhavam
+* Pradāna Śatakam
+* Upahāra Saṅgraham
+* Sāra Saṅgraham
+* Muni Vāhana Bhogam
+* Madhura Kavi Hṛdayam
+* Paramapada Sopānam
+* Paramata Bhaṅgam
+* Hastigiri Māhātmyam
+* Śrīmad Rahasya Traya Sāram
+* Sāra Sāram
+* Virodha Parihāram
+* Nigama Parimaḷam
+* Tirumuḍi Aḍaivu
 
 **Tamizh Prabandhams**
-* amruta ranjani
-* adhikAra sangraham
-* amrutAswAdini
-* parama pada sOpAnam
-* para matha bhangam
-* mei-virata mAnmiyam
-* adaikalappattu
-* aruttapanchakam
-* SrI vaishNava dinachari
-* tirucchinnamAlai
-* panniru nAmam
-* tiru-mantra churukku
-* dwaya churukku
-* charama SlOka churukku
-* gItArtha sangraham
-* mumkaNi kOvai
-* nava maNi mAlai
-* pantu
-* kazhal
-* ammAnai
-* Uusal
-* Eesal
-* prabanda sAram
-* AahAra niyamam
+* Amṛta Rañjani
+* Adhikāra Saṅgraham
+* Amṛtāsvādinī
+* Parama Pada Sopānam
+* Para Mata Bhaṅgam
+* Mey-virata Mānmiyam
+* Aḍaikkalappattu
+* Aruttapañcakam
+* Śrī Vaiṣṇava Dinacari
+* Tiruccinnamālai
+* Panniru Nāmam
+* Tirumantra Curukku
+* Dvaya Curukku
+* Carama Śloka Curukku
+* Gītārtha Saṅgraham
+* Mummaṇikkovai
+* Navamaṇimālai
+* Pantu
+* Kaḻal
+* Ammānai
+* Ūsal
+* Īsal
+* Prabandha Sāram
+* Āhāra Niyamam
 
 **Stotra Granthams**
-* SrI hayagrIva stOtram
-* daSavatAra stOtram
-* bhagavath dyAna sOpAnam
-* gOpAla vimSati
-* SrI stuti
-* bhU stuti
+* Śrī Hayagrīva Stotram
+* Daśāvatāra Stotram
+* Bhagavad Dhyāna Sopānam
+* Gopāla Viṃśati
+* Śrī Stuti
+* Bhū Stuti
 
 ---
 
@@ -729,11 +752,15 @@ Swāmi Deśika propagated the *sampradāya* through his *pravachanams* in the sa
 
 ![Kidambi Appuḷḷār](https://www.parakalamatham.org/wp-content/uploads/F15-Kidambi-Appular.png)
 
+* **Tirunakshatram**: Chittirai, Tiruvādirai (Mesha, Ārdrā)
+
 ---
 
 ## Kidambi Raṅgarājāchārya
 
 ![Kidambi Raṅgarājāchārya](https://www.parakalamatham.org/wp-content/uploads/F14-Kidambi-Rangarajacharya.png)
+
+* **Tirunakshatram**: Panguni, Rohini (Mīna, Rohini)
 
 ---
 
@@ -741,11 +768,15 @@ Swāmi Deśika propagated the *sampradāya* through his *pravachanams* in the sa
 
 ![Naḍāḍur Ammāḷ](https://www.parakalamatham.org/wp-content/uploads/F13-Nadadur-Ammal.png)
 
+* **Tirunakshatram**: Chittirai, Chithrai (Mesha, Chitrā)
+
 ---
 
 ## Kidambi Rāmānuja Piḷḷān
 
 ![Kidambi Rāmānuja Piḷḷān](https://www.parakalamatham.org/wp-content/uploads/F12-Kidambi-Ramanuja-PIllan.png)
+
+* **Tirunakshatram**: Chittirai, Tiruvādirai (Mesha, Ārdrā)
 
 ---
 
@@ -753,17 +784,23 @@ Swāmi Deśika propagated the *sampradāya* through his *pravachanams* in the sa
 
 ![Engalāḷvān](https://www.parakalamatham.org/wp-content/uploads/F12-Engalalvan.png)
 
+* **Tirunakshatram**: Chittirai, Rohini (Mesha, Rohini)
+
 ---
 
 ## Kidambi Ācchan
 
 ![Kidambi Ācchan](https://www.parakalamatham.org/wp-content/uploads/F10-Kidambi-Acchan.png)
 
+* **Tirunakshatram**: Chittirai, Hastham (Mesha, Hastā)
+
 ---
 
 ## Tirukkurugai Pirān Piḷḷān
 
 ![Tirukkurugai Pirān Piḷḷān](https://www.parakalamatham.org/wp-content/uploads/F09-Sri-Tirukkurugai-Piran-Pillan.png)
+
+* **Tirunakshatram**: Aippasi, Poorādam (Tulā, Pūrvāshādhā)
 
 ---
 
@@ -778,12 +815,14 @@ Swāmi Deśika propagated the *sampradāya* through his *pravachanams* in the sa
 
 **Meaning:** I surrender at the lotus-feet of Śrī Rāmānujā, whose every moment remains lost in the radiant pair of the Lord’s lotus-feet, who thinks all else like blades of grass, who is the ocean of compassion by virtue of his divine preceptor.
 
+* **Tirunakshatram**: Chittirai, Tiruvādirai (Mesha, Ārdrā)
+
 ### Śrī Bhagavad Rāmānujāchārya – The Beacon of Compassion and the Crest Jewel of the Āchārya Paramparā
 
 Śrī Rāmānujāchārya stands as the radiant central pendant in the resplendent garland of the *Āchārya paramparā*. Among the most illustrious and venerated ācāryas of the *Śrī Vaiṣṇava sampradāya*, he firmly established the doctrine of *Śrī Viśiṣṭādvaita Vedānta*, fulfilling the divine intent of his predecessor, *Śrī Āḷavandār (Yāmunāchārya)*.
 
 #### Early Life and Divine Grace
-Śrī Rāmānuja was born in the year 1017 CE (Panguni Tiruvādirai star) in Sriperumbudur to Śrī Keśava Somayāji and Śrī Kāntimati, both devout followers of Lord Nārāyaṇa, belonging to the Harita *gotra*. From birth, he radiated divine brilliance, and even as a young boy, his compassion and sharp intellect were evident to all.
+Śrī Rāmānuja was born in the year 1017 CE (Chittirai Tiruvādirai star) in Sriperumbudur to Śrī Keśava Somayāji and Śrī Kāntimati, both devout followers of Lord Nārāyaṇa, belonging to the Harita *gotra*. From birth, he radiated divine brilliance, and even as a young boy, his compassion and sharp intellect were evident to all.
 
 In his youth, he studied in Kāñchīpuram under the Advaitin scholar *Śrī Yādava Prakāśa*. His cousin, *Śrī Govinda Bhaṭṭar*, joined him in these studies. Endowed with extraordinary insight, Rāmānuja often offered interpretations of the *Upaniṣads* that reflected the supremacy and personal nature of the Lord, differing from his teacher’s interpretations.
 
@@ -849,17 +888,23 @@ Before ascending to the Lord’s abode, he assured his disciples that his divine
 
 ![Sri Periya Nambi](https://www.parakalamatham.org/wp-content/uploads/F07-Sri-Periya-Nambi.png)
 
+* **Tirunakshatram**: Mārgazhi, Kettai (Dhanu, Jyeshthā)
+
 ---
 
 ## Srimad Yamunacharya
 
 ![Srimad Yamunacharya](https://www.parakalamatham.org/wp-content/uploads/F06-Sri-Alavandar.png)
 
+* **Tirunakshatram**: Ādi, Uththirādam (Karkataka, Uttarāshādhā)
+
 ---
 
 ## Sri Manakkāl Nambi
 
 ![Sri Manakkāl Nambi](https://www.parakalamatham.org/wp-content/uploads/F05-Sri-Manakkal-Nambi.png)
+
+* **Tirunakshatram**: Māsi, Magam (Kumbha, Maghā)
 
 ---
 
@@ -870,6 +915,8 @@ Before ascending to the Lord’s abode, he assured his disciples that his divine
 > **नमस्याम्यरविन्दाक्षं नाथभावे व्यवस्थितम्।**  
 > **शुद्धसत्त्वमयं शौरेः अवतारमिवापरम् ॥ 6 ॥**
 
+* **Tirunakshatram**: Chittirai, Kārthigai (Mesha, Krittikā)
+
 ---
 
 ## Sriman Nātha Muni
@@ -878,6 +925,8 @@ Before ascending to the Lord’s abode, he assured his disciples that his divine
 
 > **नाथेन मुनिना तेन भवेयं नाथवानहम्।**  
 > **यस्य नैगमिकं तत्त्वं हस्तामलकतां गतम् ॥ 5 ॥**
+
+* **Tirunakshatram**: Āni, Anusham (Mithuna, Anurādhā)
 
 ---
 
@@ -890,6 +939,8 @@ Before ascending to the Lord’s abode, he assured his disciples that his divine
 > **आद्यस्य नः कुलपतेर्वकुळाभिरामं**  
 > **श्रीमत्तदङ्घ्रियुगळं प्रणमामि मूर्ध्ना॥ 4 ॥**
 
+* **Tirunakshatram**: Vaikāsi, Vishākam (Vrishabha, Vishākhā)
+
 ---
 
 ## Sri Vishvaksena
@@ -899,14 +950,18 @@ Before ascending to the Lord’s abode, he assured his disciples that his divine
 > **वन्दे वैकुण्ठसेनान्यं देवं सूत्रवतीसखम्।**  
 > **यद्वेत्रशिखरस्पन्दे विश्वमेतद्व्यवस्थितम् ॥ 3 ॥**
 
+* **Tirunakshatram**: Aippasi, Poorādam (Tulā, Pūrvāshādhā)
+
 ---
 
 ## Thayar Mahalakshmi, Our Divine Mother
 
 ![Thayar Mahalakshmi](https://www.parakalamatham.org/wp-content/uploads/F01-Thaayar.png)
 
-> सह धर्म चरीं शौरेः सम्मन्त्रित जगध्दिताम् ।  
+> सह धर्म चरीं शौरेः सम्मन्त्रित जगद्धिताम् ।  
 > अनुग्रहमयीं वन्दे नित्यमज्ञात निग्रहाम् ॥
+
+* **Tirunakshatram**: Panguni, Uththiram (Mīna, Uttaraphalguni)
 
 Thayar Mahalakshmi is the second Acharyan immediately after Sriman Narayana. She acts as a Purushakara (recommending intermediary) between Badda Jivathma and Sriman Narayana. Without the compassion of the divine mother, it would be impossible to approach the Lord.
 
