@@ -14,6 +14,14 @@ OCR cleanup and proofreading pending (ingested from `Jan'27 Publish.md`, Tamil t
 Remove this block only when the pending pass is completed.
 </details>
 
+<details><summary>SV (द्रष्टुं नोद्यम्)</summary>
+
+Issue is satsampradaya muktavali seems to have been made keeping M3 bhaichara in mind. hence wherever differences erupted they have been whitewashed. Reason for this is most likely vk tk fights - annavappangar pointing out vks themselves have internal differences - so to neutralise this ig aitihyams were made appropriately. note that entire satsampradaya muktavali never mentions IDu kalakshepam.
+
+maTha was in a sense M3 fied since 1850s I feel. Another example is that in satsampradaya muktavali itself the thaniyans used were the same as what tks too had from srimannarayana to ramanuja. Now we use yatiraja saptati only. ("M3s probably started using yatiraja saptati also probably 200 yrs ago only" - SM)
+</details>
+
+
 **वङ्गिपुरम् – श्रीशठकोपयतीन्द्रमहादेशिकन् अरुळिच्चॆय्द**
 
 **सत्सम्प्रदायमुक्तावली ऎऩ्ऩुम् श्री सन्निधिगुरुबरम्बरै**
