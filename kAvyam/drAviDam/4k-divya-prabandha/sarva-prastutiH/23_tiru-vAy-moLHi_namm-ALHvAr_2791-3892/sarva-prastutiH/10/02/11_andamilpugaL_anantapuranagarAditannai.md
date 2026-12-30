@@ -99,6 +99,12 @@ With bamboo-like arms, bedecked with jewels nice.
 
 <details><summary>नम्पिळ्ळै-वडक्कुत्तिरुवीदिप्पिळ्ळै - ईडु (३६०००)</summary>
 
+
+<details><summary>नम्पिळ्ळै-वडक्कुत्तिरुवीदिप्पिळ्ळै-मूलम् (यान्त्रिक-पाठः)</summary>
+
+ईडु - निगमत्तिल्, इत्तिरुवाय्मॊऴिवल्लार् तिरुनाट्टिलुळ्ळार्क्कु पोक्यूराव रॆऩ्गिऱार्.
+</details>
+
 <details><summary>श्रीरङ्गदेशिक-स्वामी</summary>
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी - अवतारिका - ११</summary>
