@@ -19,7 +19,8 @@ Source: [TW](https://archive.org/details/nYWi_sri-bhashyam-of-ramanujacharya-ved
 
 Thibaut (English): [Archive.org](https://archive.org/details/vedntasutrastr03badauoft)  
 रङ्ग-वरदौ (En) — M. Rangacharya & M. B. Varadaraja Aiyangar, 3 Vols., The Educational Publishing Co., Madras, 1961–1965: [Archive.org (3 Vols.)](https://archive.org/details/sri_bhashya_english_translation_by_m_rangacharya_mb_varadaraja_aiyangar_1899)  
-ललित-कृष्णः (हिन्दी-अनुवादः, स्वामी ललितकृष्ण गोस्वामी महाराज, भगवानदास मुन्नीलाल, बाँदा, वि.सं. २०३० / १९७३–७४): [भाग १ (Archive.org)](https://archive.org/details/SriBhasyaHindi01), [भाग २ (Archive.org)](https://archive.org/details/SriBhasyaHindi02)
+ललित-कृष्णः (हिन्दी-अनुवादः, स्वामी ललितकृष्ण गोस्वामी महाराज, भगवानदास मुन्नीलाल, बाँदा, वि.सं. २०३० / १९७३–७४): [भाग १ (Archive.org)](https://archive.org/details/SriBhasyaHindi01), [भाग २ (Archive.org)](https://archive.org/details/SriBhasyaHindi02)  
+Nyasabhakti.com: [श्रीभाष्यम् (रामानुजग्रन्थमाला)](https://nyasabhakti.com/book-reader/?book=Sribhashya_RGM&wc=Sribhashya_RGM-text-style-v0001-20261110&page=page-0001), [कन्नडानुवादः (एन्. एस्. अनन्तरङ्गाचार्यः)](https://nyasabhakti.com/book-reader/?book=sribhashya-nsa-kannada-editor&wc=sribhashya-nsa-kannada-editor-candidate-20261214T033856Z&page=page-0001), [श्रीभाष्यामृतसारः (कन्नड, के. एस्. कृष्णताताचार्यः)](https://nyasabhakti.com/book-reader/?book=sribhashya-swamy-kannada&wc=sribhashya-swamy-kannada-candidate-20261214T033704Z&page=page-0001)
 </details>
 
 <details><summary>लुप्त-पृष्ठानि</summary>
