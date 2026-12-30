@@ -3,11 +3,11 @@ title = "+१०"
 +++
 <details><summary>TODO: Pending</summary>
 
-Paid-LLM proofreading pending (do not treat `नम्पिळ्ळै-वडक्कुत्तिरुवीदिप्पिळ्ळै-मूलम्` blocks as fully proofread).
+Paid-LLM proofreading pending (do not treat `(यान्त्रिक-पाठः)` commentary blocks as fully proofread).
 
-- Source: `bhagavad-viShayam/aNNangarAchAryaH_1975/10_bhAgam_10.md` (`drive 20261229`).
-- Done: Deterministic extraction and insertion of `नम्पिळ्ळै-वडक्कुत्तिरुवीदिप्पिळ्ळै-मूलम् (यान्त्रिक-पाठः)` (and `(प्रवेशम्) (यान्त्रिक-पाठः)` in decad `_index.md` files) across Centum 10 (10 decads, 110 pāśurams).
-- Pending (paid/human): Paid proofreading of Maṇipravāḷam Īḍu OCR text (and removing `(यान्त्रिक-पाठः)` suffix upon completion).
+- Sources: `bhagavad-viShayam/aNNangarAchAryaH_1975/10_bhAgam_10.md` (`drive 20261229`) and `bhagavad-viShayam/che-kRShNamAchAryaH_1925/10_paththu_10.md` (`drive 20261228`).
+- Done: Deterministic extraction and insertion of `नञ्जीयर् - ऒम्बदिनायिरप्पडि (९०००)` (from `aNNangarAchAryaH_1975`), `पॆरियवाच्चाऩ्पिळ्ळै - इरुबत्तुनालायिरप्पडि (२४०००)` (from `aNNangarAchAryaH_1975`), `सीयर् - अरुम्बदवुरै` (from `che-kRShNamAchAryaH_1925`).
+- Pending (paid/human): Paid proofreading of OCR Maṇipravāḷam commentary blocks (`(यान्त्रिक-पाठः)`).
 
 Remove this block only when the pending pass is completed.
 </details>
