@@ -4,7 +4,7 @@ unicode_script = "kannada"
 proofreader = ["Muse Ember 1.1"]
 +++
 
-> Source: `vv-pdfs:AgamaH/vaiShNavaH/shrIvaiShNavaH/rAmAnujaH/shrI-bhAShyam/shrI-bhAShyAmRta-sAraH_ks-kRShNatAtAchAryaH.pdf`
+> Source: `vv-pdfs:AgamaH/vaiShNavaH/shrIvaiShNavaH/rAmAnujaH/shrI-bhAShyam/shrI-bhAShyAmRta-sAraH_ks-kRShNatAtAchAryaH.pdf` · [Nyasabhakti.com](https://nyasabhakti.com/book-reader/?book=sribhashya-swamy-kannada&wc=sribhashya-swamy-kannada-candidate-20261214T033704Z&page=page-0001)
 
 ## ಶ್ರೀಭಾಷ್ಯಾಮೃತಸಾರಃ - ಮುಖಪುಟ
 

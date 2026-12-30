@@ -1,6 +1,16 @@
 +++
 title = "+०८"
 +++
+<details><summary>TODO: Pending</summary>
+
+Paid-LLM proofreading pending (do not treat `(यान्त्रिक-पाठः)` commentary blocks as fully proofread).
+
+- Sources: `bhagavad-viShayam/aNNangarAchAryaH_1975/08_bhAgam_08.md` (`drive 20261229`) and `bhagavad-viShayam/che-kRShNamAchAryaH_1925/08_paththu_08.md` (`drive 20261228`).
+- Done: Deterministic extraction and insertion of `नञ्जीयर् - ऒम्बदिनायिरप्पडि (९०००)` (from `aNNangarAchAryaH_1975`), `पॆरियवाच्चाऩ्पिळ्ळै - इरुबत्तुनालायिरप्पडि (२४०००)` (from `aNNangarAchAryaH_1975`), `सीयर् - अरुम्बदवुरै` (from `che-kRShNamAchAryaH_1925`).
+- Pending (paid/human): Paid proofreading of OCR Maṇipravāḷam commentary blocks (`(यान्त्रिक-पाठः)`).
+
+Remove this block only when the pending pass is completed.
+</details>
 <details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>वेङ्कटनाथः - द्रमिडोपनिषत्-तात्पर्यरत्नावली (शतक-सङ्ग्रहः)</summary>
