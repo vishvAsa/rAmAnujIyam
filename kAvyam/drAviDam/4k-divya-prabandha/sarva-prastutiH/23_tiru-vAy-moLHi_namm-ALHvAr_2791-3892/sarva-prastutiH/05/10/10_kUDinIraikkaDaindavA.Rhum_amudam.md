@@ -104,6 +104,8 @@ The fickle-minded Asuras gave up their bid for the nectar that came from the Mil
 
 समुद्र-मथन-वैचित्र्यम् अनुसन्धाय शिथिलीभवामि, त्वां धृतिं प्राप्य स्थित्वा ऽनुभवामि येनोपायेन तं वदेत्य् आह।
 
+[[P418]]
+
 </details>
 
 <details><summary>श्रीरङ्गदेशिक-स्वामी - टीका - १०</summary>
