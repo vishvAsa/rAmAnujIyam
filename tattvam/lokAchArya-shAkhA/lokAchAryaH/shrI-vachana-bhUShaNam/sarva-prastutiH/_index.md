@@ -6,7 +6,7 @@ title = "+सर्व-प्रस्तुतिः"
 
 Paid-LLM proofreading & semantic spot-check pending (do not treat as fully proofread):
 
-- Sources interleaved by deterministic/DP alignment: `en/rAma_au.md` (1–463), `kn/vakuLa-bhUShaNa` (`1.md..4.md`, deduplicated across repeated OCR scans; missing sūtras 115–184, 351–380, 444–463 in source), `sa-hi` (`0.md..4.md`, 1–480 mapped to 1–463), `ta_aNNangarAchArya_sAraH.md`, and `ta_aNNangarAchArya_sArArthaH.md` (Devanagarified & Maṇipravāḷified).
+- Sources interleaved by deterministic/DP alignment: `en/rAma_au.md` (1–463), `shrIvachana-bhUShaNam_kn.pdf` (pp. 8–183 re-OCR'd via `surya-ocr-2.5` + `aistudio/gemini-3.5-flash` on pp. 168–177; full `1..463` coverage except sūtra `292` omitted in edition), `sa-hi` (`0.md..4.md`, 1–480 mapped to 1–463), `ta_aNNangarAchArya_sAraH.md`, and `ta_aNNangarAchArya_sArArthaH.md` (Devanagarified & Maṇipravāḷified).
 - Pending (paid, Kannada/Sanskrit/Hindi/Tamil): OCR cleanup of `वकुळ-भूषणः (सं)/(क) (यान्त्रिक-पाठः)`, `गोवर्धन-रङ्गाचार्यः / पुरी-राजगोपालमठः (यान्त्रिक-पाठः)`, and `अण्णङ्गराचार्यः - सारः / सारार्थः (यान्त्रिक-पाठः)`, plus fine boundary spot-checks on merged/split sūtras.
 
 Remove this block only when the pending pass is completed.
@@ -22,7 +22,7 @@ Remove this block only when the pending pass is completed.
 - **Recension differences & source quirks**:
   - `en/rAma_au.md`: covers all `1..463` sūtras + Introduction + 63 topical headings + 2 footnotes (`[^rAma_1]` on 348, `[^rAma_2]` on 381).
   - `sa-hi`: covers `1..463` in 473 units (numbered `1..480` due to printed numbering jumps/skips `81->83`, `232` duplicated, `248->289->259`, `293->299`); splits canonical sūtras `5` (`5–6`), `8` (`9–11`), `32` (`35–36`), `33` (`37–38`), `34` (`39–40`), `84` (`88–89`), `182` (`187–190`), `348` (`367–368`); merges canonical sūtras `57–59` (`#63`), `78–79` (`#83`), `199–200` (`#207`), `343–344` (`#363`), `353–354` (`#373`), `399–401` (`#418`).
-  - `kn/vakuLa-bhUShaNa`: 409 OCR entries deduplicated to 325 unique items across repeated scan segments (`2.md` `156..219` vs `3.md` `220..236` vs `4.md` `344..403`); missing sūtras `115–184`, `351–380`, `444–463` in source; quoted-śloka sub-items (`1.md #32,35,52`, `2.md #198–200`, `3.md #322`) merged into parent sūtras; closing colophon (`4.md #463`) placed at end of `6_charama-parva-niShThA-prakaraNam.md`.
+  - `shrIvachana-bhUShaNam_kn.pdf` (`वकुळ-भूषणः`): replaced the mangled legacy OCR (`325` partial entries) with fresh vision OCR over pages `8–183` (`surya-ocr-2.5` on pp. `8–167, 178–183`, `aistudio/gemini-3.5-flash` on pp. `168–177`) transliterated to Devanagari (`sanscript.KANNADA` → `DEVANAGARI`); covers `462/463` sūtras (`243` split across `243–249` in source; combined spans `244–245`, `276–277`, `289–290`, `338–339`, `359–360`, `370–371`, `414–415`; `292` omitted in source); maṅgalaślokas (p. 8) added to `0.md` and closing śloka/colophon (p. 183) to `6_charama-parva-niShThA-prakaraNam.md`.
   - `ta_aNNangarAchArya_sAraH.md` & `ta_aNNangarAchArya_sArArthaH.md`: both Devanagarified and restored via `manipravaalifier`; `sAraH` covers `1..463` in 403 summary spans (combining runs such as `23–25`, `65–68`, `280–288`, `301–306`, `343–348`, `357–362`); `sArArthaH` covers `1..463` (separating duplicate `मूलम्` lines and attributing combined runs such as `23–25`, `41–42`, `66–68`, `78–79`, `105–107`, `228–233`, `269–273`, `315–319` to the opening sūtra of each span).
 </details>
 
