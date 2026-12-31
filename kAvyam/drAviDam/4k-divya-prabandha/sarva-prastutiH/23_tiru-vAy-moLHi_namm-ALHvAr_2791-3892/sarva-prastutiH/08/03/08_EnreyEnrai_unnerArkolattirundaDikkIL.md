@@ -90,6 +90,12 @@ The worlds seven, islands seven, mountains seven and the oceans round about.
 ऎऩ्ऩैक्
 </details>
 
+<details><summary>वादिकेसरि-जीयर् - पऩ्ऩीरायिरप्पडि (१२०००) (यान्त्रिक-पाठः)</summary>
+
+प।- अनन्तरम्, अविलवस्तु सम्लेष स्वञावऩाऩ नी, उऩ्दिरुवडि कळिले नाऩ् अडिमैसॆय्युम्बडि अङ्गीगरिप्पदु ऎऩ्ऱु ? ऎऩ्गिऱार्।
+</details>
+
+
 
 <details><summary>पॆरियवाच्चाऩ्पिळ्ळै - इरुबत्तुनालायिरप्पडि (२४०००) (यान्त्रिक-पाठः)</summary>
 

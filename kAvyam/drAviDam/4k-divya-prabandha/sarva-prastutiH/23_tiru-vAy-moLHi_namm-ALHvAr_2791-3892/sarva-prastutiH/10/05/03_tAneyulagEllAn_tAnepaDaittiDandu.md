@@ -79,6 +79,12 @@ Lift the Earth from deep waters, everything He does ordain.
 सर्वलोकङ्गळैयुम्
 </details>
 
+<details><summary>वादिकेसरि-जीयर् - पऩ्ऩीरायिरप्पडि (१२०००) (यान्त्रिक-पाठः)</summary>
+
+प।- अन्तरम्, सृष्ट्यादि कर्त्रुत्वरूपमाऩ अर्थत्तै अरुळिच्
+</details>
+
+
 
 <details><summary>पॆरियवाच्चाऩ्पिळ्ळै - इरुबत्तुनालायिरप्पडि (२४०००) (यान्त्रिक-पाठः)</summary>
 
