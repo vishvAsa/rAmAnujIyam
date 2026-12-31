@@ -2,6 +2,8 @@
 title = "+वेङ्कटनाथ-विकरणम्"
 +++
 
+- **Model / updated:** Gemini 4 Hydrogen, 2026-12-28
+
 ## Overview
 
 [*Sad-anuṣṭhāna-darpaṇam*](/rAmAnujIyam/kriyA/lokAchArya-shAkhA/varadarAja-sad-anuShThAna-darpaNam/) (SAD, composed 1881 CE by Śuddhasattva Varadācārya / Tiruvazhi Aṇṇan of the *lokācārya-śākhā*, published 1977 with prefaces by Kāñcī P. B. Aṇṇaṅgarācārya, Vṛndāvana Aṇṇaṅgarācārya, and V. Śaurirāja Iyengār) adopts a distinctive rhetorical strategy toward Vedānta Deśika (Veṅkaṭanātha, VD) and the *veṅkaṭanātha-śākhā*:

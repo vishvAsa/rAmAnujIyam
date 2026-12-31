@@ -4,7 +4,8 @@ title = "वैश्वदेव-कार्यता"
 
 <details><summary>विश्वास-टिप्पनी</summary>
 
-Video - [TW](/conversations/YT/ten-vaDa-kalais/sad-anuShThAna-darpaNa/2026-04-14_sachcharitra-raxA-fraud)
+Video - [TW](/conversations/YT/ten-vaDa-kalais/sad-anuShThAna-darpaNa/2026-04-14_sachcharitra-raxA-fraud)  
+On *āśauca*/*āpad*/*yati-bhikṣā* exceptions vs. *akaraṇe pratyavāya* parity with *Sandhyāvandanam*: [TW](/rAmAnujIyam/kriyA/lokAchArya-shAkhA/varadarAja-sad-anuShThAna-darpaNam/LLM/vaishvadeva-like-sandhyAvandana/)
 </details>
 
 
