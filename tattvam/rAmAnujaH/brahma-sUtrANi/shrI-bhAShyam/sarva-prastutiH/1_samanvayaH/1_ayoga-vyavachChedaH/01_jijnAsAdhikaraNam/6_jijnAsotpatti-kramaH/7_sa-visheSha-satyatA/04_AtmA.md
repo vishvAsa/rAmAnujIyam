@@ -5234,9 +5234,12 @@ This has been declared thus:-"It does not stand to reason that the principle of 
 </details>
 </details>
 
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
 > तद् उक्तं –  
 > शान्ताङ्गार इवाऽदित्यम् अहङ्कारो जडात्मकः।  
 > स्वयञ्ज्योतिषम् आत्मानं व्यनक्तीति न युक्तिमत्॥ (आत्मसिद्धिः) इति
+</details>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
