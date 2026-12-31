@@ -30,4 +30,4 @@ title = "AchArya utsavas"
 > - ravilochanaH
 
 ## shrIrangam
-See separate page - Source: [TW](/purANam_vaiShNavam/history/shrI-rangam/tenkalai-victory)
+See separate pages under [`/purANam_vaiShNavam/history/shrI-rangam/`](/purANam_vaiShNavam/history/shrI-rangam/), especially [Vedānta Deśika utsava suppression](/purANam_vaiShNavam/history/shrI-rangam/goShThI/articles/vedAnta-deshika-utsava-suppression/).
