@@ -156,6 +156,7 @@ title = "१७ वैश्वदेवाकरणम्"
 
 तथा चेत् पञ्चमहायज्ञेष्व् अपि तुल्यम्।  
 लेखकस् तु विषमदृष्टिर् अन्यथा गदति - "भृगुः काम्यत्वमाह" इत्यादिनाग्रे।  
+विस्तारः [सन्ध्या-वैश्वदेव-साम्य-टिप्पण्याम्](/rAmAnujIyam/kriyA/lokAchArya-shAkhA/varadarAja-sad-anuShThAna-darpaNam/LLM/vaishvadeva-like-sandhyAvandana/) ।
 </details>
 
 
