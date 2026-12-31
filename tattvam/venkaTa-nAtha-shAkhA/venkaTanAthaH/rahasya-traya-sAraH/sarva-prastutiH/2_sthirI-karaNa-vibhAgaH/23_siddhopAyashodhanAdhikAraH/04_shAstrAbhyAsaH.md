@@ -223,6 +223,6 @@ y por **convencer** a los que están engañados por los argumentos engañosos (d
 
 <details><summary>उत्तमूर्-वीरराघवः (यान्त्रिक-पाठः)</summary>
 
-वेदार्त्त
+वेदार्थ
 </details>
 </details>
