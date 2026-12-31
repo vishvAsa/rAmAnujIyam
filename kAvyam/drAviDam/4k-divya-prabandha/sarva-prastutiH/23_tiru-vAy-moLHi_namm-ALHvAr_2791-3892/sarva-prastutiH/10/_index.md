@@ -6,7 +6,7 @@ title = "+१०"
 Paid-LLM proofreading pending (do not treat `(यान्त्रिक-पाठः)` commentary blocks as fully proofread).
 
 - Sources: `bhagavad-viShayam/aNNangarAchAryaH_1975/10_bhAgam_10.md` (`drive 20261229`) and `bhagavad-viShayam/che-kRShNamAchAryaH_1925/10_paththu_10.md` (`drive 20261228`).
-- Done: Deterministic extraction and insertion of `नञ्जीयर् - ऒम्बदिनायिरप्पडि (९०००)` (from `aNNangarAchAryaH_1975`), `पॆरियवाच्चाऩ्पिळ्ळै - इरुबत्तुनालायिरप्पडि (२४०००)` (from `aNNangarAchAryaH_1975`), `सीयर् - अरुम्बदवुरै` (from `che-kRShNamAchAryaH_1925`).
+- Done: Deterministic extraction and insertion of `नञ्जीयर् - ऒम्बदिनायिरप्पडि (९०००)` (from `aNNangarAchAryaH_1975` / `che-kRShNamAchAryaH_1925`), `वादिकेसरि-जीयर् - पऩ्ऩीरायिरप्पडि (१२०००)` (from `che-kRShNamAchAryaH_1925`), `पॆरियवाच्चाऩ्पिळ्ळै - इरुबत्तुनालायिरप्पडि (२४०००)` (from `aNNangarAchAryaH_1975` / `che-kRShNamAchAryaH_1925`), `सीयर् - अरुम्बदवुरै` (from `che-kRShNamAchAryaH_1925`), `मणवाळमामुऩिगळ् - तिरुवाय्मॊऴि नूऱ्ऱन्दादि` (from `tiruvAy-moLHi-nURRaNDAdi/sarva-prastutiH.md`).
 - Pending (paid/human): Paid proofreading of OCR Maṇipravāḷam commentary blocks (`(यान्त्रिक-पाठः)`).
 
 Remove this block only when the pending pass is completed.
