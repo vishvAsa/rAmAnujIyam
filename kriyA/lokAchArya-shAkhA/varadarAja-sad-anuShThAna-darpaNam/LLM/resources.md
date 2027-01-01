@@ -1,5 +1,5 @@
 +++
-title = "+Resource Guide"
+title = "Resource Guide"
 +++
 
 - **Model / updated:** Gemini 4 Hydrogen, 2027-01-01

@@ -1,5 +1,5 @@
 +++
-title = "+औपासन-विचारः"
+title = "औपासन-विचारः"
 +++
 
 - **Model / updated:** Gemini 4 Hydrogen, 2027-01-01

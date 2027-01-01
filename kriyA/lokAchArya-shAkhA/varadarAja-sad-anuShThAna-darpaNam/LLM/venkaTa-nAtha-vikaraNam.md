@@ -1,5 +1,5 @@
 +++
-title = "+वेङ्कटनाथ-विकरणम्"
+title = "वेङ्कटनाथ-विकरणम्"
 +++
 
 - **Model / updated:** Gemini 4 Hydrogen, 2026-12-28
