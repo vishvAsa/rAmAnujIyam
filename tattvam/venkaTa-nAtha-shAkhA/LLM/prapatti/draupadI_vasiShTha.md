@@ -1,5 +1,5 @@
 +++
-title = "+द्रौपदी-वसिष्ठौ (प्रपत्ति-प्रयोगः?)"
+title = "द्रौपदी-वसिष्ठौ (प्रपत्ति-प्रयोगः?)"
 +++
 
 Verified finding (2026-12-21, Gemini Hydrogen) on whether Draupadī is said to have been taught *prapatti-prayoga* by Vasiṣṭha.
