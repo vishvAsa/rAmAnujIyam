@@ -1,6 +1,14 @@
 +++
 title = "082 आराध्यादिप्रकाशः स्फुटमुपकुरुते"
 +++
+<details><summary>GPT 6 Sol.</summary>
+
+of the verse  
+The mantras assist injunctions by clearly identifying the being worshiped and related matters; explanatory passages foster the perception of excellence and similar considerations, which could not be achieved by false assertions. Since both kinds of passage communicate real matters required for the injunction, no defect of multiple independent sentences arises. The same holds in ordinary language; denying it would disturb the authority of many kinds of teaching.  
+of Vedānta Deśika's commentary  
+He rejects the objection that taking mantras and explanatory passages as communicating actual facts about a deity and its qualities would divide a Vedic unit into disconnected sentences. Mantras serve injunctions by specifying who is worshiped and similar practical features; that helpfulness is itself what binds their meaning to the injunction. Explanatory or commendatory passages (*arthavādas*) produce appreciation of the action's worth and other relevant understanding. Such appreciation cannot genuinely be secured by known falsehoods: telling a knowledgeable listener that a claim is false does not increase his sense of its excellence. Thus their real descriptive content is part of the means by which they assist the injunction. Since the injunction needs both the identification furnished by the mantra and the excellence taught by the explanatory passage, their truthful content does not impose objectionable sentence-division (*vākya-bheda*). This holds in ordinary discourse as well. Praising a king as ruling seven continents or a Brahmin as learned in fourteen branches of knowledge presupposes the asserted excellence if it is to function as reliable praise. To deny truthful descriptive content indiscriminately would undermine the value of Veda, smṛti, history, Purāṇa, and other texts which establish or illuminate the merits of particular acts and persons. Their supportive role does not entail semantic emptiness or falsehood. This answers the objection to meaningful mantra and *arthavāda* statements.
+</details>
+
 <details><summary>मूलम्</summary>
 
 आराध्यादिप्रकाशः स्फुटमुपकुरुते मन्त्रसाध्यो विधीनां प्राशस्त्यादिप्रतीतिर्न च भवति मृषावर्णनैरर्थवादैः ।  

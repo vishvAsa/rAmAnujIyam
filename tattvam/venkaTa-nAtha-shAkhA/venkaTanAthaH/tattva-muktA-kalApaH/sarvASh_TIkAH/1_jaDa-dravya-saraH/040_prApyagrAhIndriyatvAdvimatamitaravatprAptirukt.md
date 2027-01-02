@@ -1,6 +1,15 @@
 +++
 title = "040 प्राप्यग्राहीन्द्रियत्वाद्विमतमितरवत्प्राप्तिरुक्तप्रकारा वृत्तिम्"
 +++
+<details><summary>GPT 6 Sol.</summary>
+
+of the mūla  
+The disputed sense organ apprehends through contact, because it is an apprehending sense, like the others. The contact takes the form already explained. Transparent water, glass, and the like permit the operation of sight to pass, as a loosely woven cloth does. Otherwise, with covering and the like serving no purpose, everyone would apprehend equally and simultaneously everything inherently fit to be apprehended. On the theory of enduring things, the object's suitability does not cease merely because it is covered; and even on your theory of a momentary succession the difficulty is the same.  
+of the author's commentary  
+It was said that the eye and other organs produce awareness of distant objects by an operation. Opponents respond that the proposed spreading of an operation admits neither a satisfactory account of successive movement nor of simultaneous movement, and so cannot establish contact with distant objects. They infer: an organ which grasps colour, or one which grasps sound, must apprehend without reaching its object, like the mind. The author first supplies a counter-inference in “because it is an apprehending sense.”  
+An opponent objects that, because a sense in the previous instant could not contact an object confined to the present instant, the other sense organs also apprehend without contact; the example therefore lacks the property to be established. Not so: the doctrine that everything perishes in a moment has already been rejected. As further verses explain:
+</details>
+
 <details><summary>मूलम्</summary>
 
 प्राप्यग्राहीन्द्रियत्वाद्विमतमितरवत्प्राप्तिरुक्तप्रकारा वृत्तिं दृष्टेर् न रुन्धे विरलपटनयादम्बुकाचादिरच्छः ।  

@@ -1,6 +1,17 @@
 +++
 title = "035 धीत्वाच्छब्दानुविद्धां विमतमतिमुशन्त्यत्र"
 +++
+<details><summary>GPT 6 Sol.</summary>
+
+of the verse  
+Some grammarians infer that disputed cognition is always permeated by words because it is cognition. That is impossible, since the object must first be apprehended in order to recall the word. And how could a word thus be present in the apprehension of children, speechless persons, and others? No such name, allegedly present merely as subtle speech, has ever been established in that form. Authorities understand statements about the subtle and other stages of speech as intended for meditation and related purposes.  
+of Vedānta Deśika's commentary  
+Some argue here that they establish, by inference alone, the interpenetration of words and all cognitions. The author restates their argument with “Because it is cognition.” He rejects the asserted conclusion by “That is not possible” and gives the reason in “Because the object is what makes the word remembered.” Only an object already perceived can call its corresponding word to mind. How, then, could that object first become manifest as identical in nature with the very word which its prior apprehension brings to memory?  
+The phrase “And even granting that” raises the further obstacle presented by cognition in children, those unable to speak, and similar persons. An opponent may seek to escape it by teaching that speech occurs in four stages, called *sūkṣmā*, *paśyantī*, *madhyamā*, and *vaikharī*, so that a subtle form of speech is present even in children and speechless persons. The author replies with “Subtle.” A word in such an alleged state, incapable of designating anything and not functioning as a spoken sign, has no bearing on cognition at the moment of apprehension. He clarifies the point with “For.” Only the meaningful, denoting word is under discussion here.  
+But why do various scriptural treatises speak of speech as having subtle and other conditions? The author answers “Of speech”: competent authorities understand the description of these stages as intended for the purposes of meditation and similar contemplative disciplines, not to establish that a subtle stage of speech serves as an actual signifier in every cognition. Therefore the inference that every apprehension is permeated by a word fails.  
+The same answer disposes of the frequently cited statement:
+</details>
+
 <details><summary>मूलम्</summary>
 
 धीत्वाच्छब्दानुविद्धां विमतमतिमुशन्त्यत्र शाब्दा न सत्तत्तस्यार्थः स्मार्यभावात् स्फुरतु च स कथं बालमूकादिबोधे ।  

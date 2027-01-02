@@ -1,6 +1,14 @@
 +++
 title = "060 नित्यं नित्यादिबुद्धिर्निखिलविषयिणी"
 +++
+<details><summary>GPT 6 Sol.</summary>
+
+of the verse  
+The knowledge of the Eternal Lord naturally ranges over all objects. Scripture establishes the same universal capacity as the inherent nature of the individual self's knowledge. Karma restricts that power; its contraction and expansion are regulated by differing limiting conditions. When all such conditions are removed, knowledge attains its natural capacity to apprehend everything.  
+of Vedānta Deśika's commentary  
+Having discussed how cognition becomes related to particular objects, he explains why its scope varies. The eternal cognition of the Lord is directed toward everything. Scripture indicates that the individual self's cognition too is, in its intrinsic nature, capable of knowing all things, as is conveyed by scriptural reasoning that its luminosity is not an artificial creation: “just as moonlight is not manufactured,” and similar statements. The natural capacity is not absent; its exercise is obstructed through the individual self's karma. Differing karmic conditions account for the regulated contraction and expansion of *dharmabhūta-jñāna*, knowledge that is an attribute of the self. Once every such condition is removed, that very knowledge possesses its naturally unrestricted range. Here the so-called limiting adjunct is karma, but on final analysis the effect of karma is the restraining power of the Lord. Consequently it is the Lord who, through restraint and grace (*nigraha* and *anugraha*), brings about the contraction and expansion of the self's knowledge. This explains the different extents of actual cognition without compromising its intrinsic capacity.
+</details>
+
 <details><summary>मूलम्</summary>
 
 नित्यं नित्यादिबुद्धिर्निखिलविषयिणी तद्वदेव स्वभावः शास्त्रैः क्षेत्रज्ञबुद्धेरपि समधिगतः कर्मभिस्तन्निरोधः ।  

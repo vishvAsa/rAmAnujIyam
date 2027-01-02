@@ -1,6 +1,15 @@
 +++
 title = "053 न प्राणो"
 +++
+<details><summary>GPT 6 Sol.</summary>
+
+of the mūla  
+Vital breath (*prāṇa*) is not merely air in general, since scripture enumerates it separately. Nor is it simply an activity, because it is spoken of as a substance. Nor is it a distinct element like fire, since it is not separately counted among the principles and never ceases to be air. Thus air assumes a particular condition—like water becoming solid hail—and within the body takes ten forms, rendering various services through its diverse operations.  
+of the author's commentary  
+In order to answer someone who identifies *prāṇa* with the rājasa form of *mahat*, the author intends to establish it as a special condition of air and first rejects the denial of any distinction between vital air and air in general. An opponent might say that since it is commonly recognised as air, it is simply air without qualification. But then every more specific thing would have to lose its distinguishing features whenever it is recognised under a general description. Nor can absence of direct observation refute a distinction that is not independently perceptible.  
+The verse furnishes the scriptural reason with “enumerated alongside.” In the account of creation we read:
+</details>
+
 <details><summary>मूलम्</summary>
 
 न प्राणो वायुमात्रं सह परिपठनान्न क्रिया द्रव्यतोक्तेस्तेजोवद्वा न तत्त्वान्तरमगणनतो वायुतानुज्झनाच्च ।  

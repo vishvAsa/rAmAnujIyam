@@ -1,6 +1,14 @@
 +++
 title = "123 यज्जातीयं सदा"
 +++
+<details><summary>GPT 6 Sol.</summary>
+
+of the verse  
+Whatever belongs to a particular kind, at a particular time, with particular characteristics and in a particular place, differs from other things possessing different conditions. The Vaiśeṣika too acknowledges such observed distinctions. Even among eternally existing things that are very similar, scripture teaches determinate differences of states; and eminent yogins may know their distinct earlier qualifying conditions.  
+of Vedānta Deśika's commentary  
+Having addressed universals, he begins to show that the special category of ultimate particularity (*viśeṣa*) postulated by the Vaiśeṣikas is unnecessary. We commonly distinguish things by conditions that are already known: their kind (*jāti*), time, intrinsic nature, distinctive qualities, and place. A thing of one kind, existing at a given time and location with determinate qualities, is not numerically identical to some other thing otherwise characterized. The Vaiśeṣika himself recognizes the differentiation of worldly objects through these evident features. The objection concerns eternally existing objects alleged to be otherwise exactly alike, such as liberated selves or atoms, where a further particularizer is imagined. But for those following scriptural authority, even eternal selves may possess distinct states or conditions. The world remains under the Lord's governance through its processes, and liberated beings are described in scripture as enjoying activity—**“जक्षत्क्रीडन् रममाणः”**—“Eating, playing, and delighting.” Moreover, differences in the prior qualifications or histories belonging to distinct liberated selves can mark them even if those earlier conditions no longer bind them in liberation. One may ask who knows such distinguishing features. Eminent yogins and other beings with exceptional knowledge can apprehend these differences; their not being manifest to ordinary observers is not proof of their impossibility. Thus the claim of complete indiscernibility does not establish an additional ultimate *viśeṣa*.
+</details>
+
 <details><summary>मूलम्</summary>
 
 यज्जातीयं सदा यद्यदवधिगुणकं यत्र न ह्यन्यदीदृक् दृष्टैरित्थं विशेषैर्जगति विषमतां वक्ति वैशेषिकोऽपि ।  

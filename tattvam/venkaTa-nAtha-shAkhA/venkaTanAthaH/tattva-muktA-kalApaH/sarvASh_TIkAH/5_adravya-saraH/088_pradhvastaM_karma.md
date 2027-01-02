@@ -1,6 +1,14 @@
 +++
 title = "088 प्रध्वस्तं कर्म"
 +++
+<details><summary>GPT 6 Sol.</summary>
+
+of the verse  
+Others argue that an action long since destroyed cannot produce a future result. Therefore the optative and related verbal forms must express a lasting, newly produced duty called *apūrva*: otherwise the desiring person could not be connected with the injunction. This *apūrva* is primary and gives the fruit for the sake of its own realization, while in obligatory acts it is said to have no fruit. These constructions too are overturned.  
+of Vedānta Deśika's commentary  
+Having criticized *apūrva* imagined merely as an intervening causal entity, he turns to the Prābhākara doctrine that *apūrva* is itself what an injunction directly signifies (*vācya-apūrva*). The proponents argue that an action which has long ceased cannot produce a fruit at some future time. Thus an injunction must signify a persistent “to-be-done” entity which survives the physical act and later produces its result. Without such a surviving element, how can the phrase “one who desires heaven” be meaningfully joined to an injunction? A sentence, in their semantics, must express an already related sense rather than disconnected meanings. Their *apūrva* is therefore principal, not merely an instrumental conduit as in the rival Kumārila construction. By analogy with a master or king nourishing servants for the accomplishment of his own purpose, the primary *apūrva* would provide the desired heaven and other rewards to the person enjoined, so that its own realization or significance is secured. The theory is extended to obligatory rites as well: one cannot arbitrarily grant that the optative expresses *apūrva* in rites prompted by desire but not in daily duties, since the grammatical form and its established sense are the same. If one changed the meaning merely because an obligatory rite is said not to confer a separate desired result, the optative would become pointless or equivocal. Deśika replies that the theory's special vocabulary does not remove the problems already established. It too abandons the scripturally taught relation to the pleasure of the deity, and posits an unwarranted independent causal entity. The objections to imagined *apūrva* therefore apply equally to directly signified *apūrva*.
+</details>
+
 <details><summary>मूलम्</summary>
 
 प्रध्वस्तं कर्म कालान्तरभवितृफलासाधकं तल्लिङादेर्वाच्योऽर्थः स्थायि कार्यं न यदि कथमिवान्वेतु कामी नियोज्यः ।  

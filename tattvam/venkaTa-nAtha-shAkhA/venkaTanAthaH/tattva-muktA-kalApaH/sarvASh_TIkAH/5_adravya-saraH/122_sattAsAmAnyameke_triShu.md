@@ -1,6 +1,14 @@
 +++
 title = "122 सत्तासामान्यमेके त्रिषु"
 +++
+<details><summary>GPT 6 Sol.</summary>
+
+of the verse  
+Some confine the universal “existence” to substance, quality, and action; others extend it even to universals. Since cognitions of being occur equally in those cases, why not recognize existence wherever it is known? Yet, examined ultimately, existence is nothing beyond being established by a valid means of knowledge and related determinations. Those who identify existence itself with Brahman thereby mistake an attribute for its bearer.  
+of Vedānta Deśika's commentary  
+After the general discussion of universals, Deśika considers the alleged universal of existence (*sattā*) in particular. Its recognized range in one Vaiśeṣika account includes substances, qualities, and actions. Some expand the range to universals themselves. Their reason is that cognition and usage provide the very evidence for universals: we say “cowhood exists” and “horseness exists,” as we say a substance or quality exists. If recurrence of such cognition is the argument for existence, why should its application to a universal be arbitrarily excluded? Deśika agrees that ordinary usage cannot simply be disregarded; yet further analysis shows no need for a separately existing universal called being over and above the object's being genuinely established or known through a valid means of knowledge. The status of being established is itself intelligible, and a cognition such as “existence exists” does not introduce a vicious regress or self-dependence, since the distinction between bearer and qualifying consideration may be understood according to ordinary and philosophical usage. Dependently framed predicates remain applicable wherever their relevant conditions obtain. Deśika then addresses the Advaitin assertion that existence is Brahman itself. Existence, as functioning in “this exists,” is a qualifying character, not the thing that is qualified. To equate it outright with Brahman confuses the attribute with its subject. If Brahman is instead treated as a predicate inhering in another bearer, that bearer would have to be supplied; on the theory that such attribution is a superimposition, the result would even make Brahman depend on something else as the substratum of a supposed false appearance. Thus the verbal equation of existence with Brahman, taken in that simplistic ontological sense, undermines what its proponents wished to establish.
+</details>
+
 <details><summary>मूलम्</summary>
 
 सत्तासामान्यमेके त्रिषु परिजगृहुः केऽपि जातवपीदं प्रख्यादीनां समत्वात्कथय न किमिदं सर्वनिष्ठं गृहीतम् ।  

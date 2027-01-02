@@ -1,6 +1,14 @@
 +++
 title = "070 तत्रेच्छैव द्विधोक्ता"
 +++
+<details><summary>GPT 6 Sol.</summary>
+
+of the verse  
+Desire has two forms according to its object: attraction and aversion. Intense attraction is called passion or craving, and intense aversion is called anger. In discussions of the Lord, one and the same desire is variously named the wish to create or to withdraw the world. Why should ordinary desire not likewise receive different names according to its objects? Inventing extra qualities would yield an uncontrolled proliferation.  
+of Vedānta Deśika's commentary  
+He explains attraction and aversion as modes of willing distinguished by what they concern. A wish to obtain or embrace something agreeable is called *rāga* (attraction); a wish to reject or avoid what is disagreeable is *dveṣa* (aversion). Their difference is accordingly established by differences in their objects, without postulating two fundamentally separate qualities. When strong, the former is styled *kāma* (intense desire or passion), and the latter *krodha* (anger). He adds a counterexample from the opponent's own theology. In the Nyāya system the Lord possesses cognition, volition, and effort, and the one divine willing is designated a wish to create (*cikīrṣā*), a wish to withdraw (*saṃjihīrṣā*), a wish to protect, and so forth, merely according to the intended activity. If such varying names do not entail distinct independent qualities in God, the same principle may govern ordinary human willing. Otherwise one would have to invent separate qualities for hunger, thirst, the wish to leave or abandon something, and thousands of other specific expressions of desire. Nothing limits that absurd multiplication. Thus aversion itself is a determinate variation of desire rather than a completely distinct ontological category.
+</details>
+
 <details><summary>मूलम्</summary>
 
 तत्रेच्छैव द्विधोक्ता विषयनियमतो रागविद्वेषनाम्ना पूर्वस्तीव्रस्तु कामः पर इह भजते तादृशः क्रोधसंज्ञाम् ।  

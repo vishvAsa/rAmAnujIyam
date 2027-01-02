@@ -1,6 +1,14 @@
 +++
 title = "025 कर्माविद्यादिचक्रे प्रतिपुरुषमिहानादिचित्रप्रवाहे"
 +++
+<details><summary>GPT 6 Sol.</summary>
+
+of the mūla  
+Every person belongs to an endlessly flowing, varied wheel of karma, ignorance, and associated factors. At different times these come to fruition in different ways, as accepted by the philosophical systems. At some time a person may be seized by the grace of the primal teacher when a favorable occasion arises, and through insight acquire even the wealth of liberation and divine glory.  
+of the author's commentary  
+If the Lord awards results according to karma, and karmas are countless and would require limitless time for their fruition, how could knowledge or the means of liberation arise later if they have not arisen earlier? “The wheel of karma” replies: calling the beginningless stream “varied” already points toward the answer. “At different times” refers to differences in the fruition of karma, just as an embodied person's later acquisition of a status such as Brahmā's or Prajāpati's is not disproved by the fact that he has not previously held it. Fruition means either the obtaining of contributory conditions or the particular result that emerges. The Yoga statement reads:
+</details>
+
 <details><summary>मूलम्</summary>
 
 कर्माविद्यादिचक्रे प्रतिपुरुषमिहानादिचित्रप्रवाहे तत्तत्काले विपक्तिर्भवति हि विविधा सर्वसिद्धान्तसिद्धा ।  

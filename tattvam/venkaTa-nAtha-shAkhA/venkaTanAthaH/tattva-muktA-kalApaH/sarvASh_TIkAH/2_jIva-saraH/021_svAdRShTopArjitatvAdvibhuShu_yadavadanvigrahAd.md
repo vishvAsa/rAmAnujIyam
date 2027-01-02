@@ -1,6 +1,15 @@
 +++
 title = "021 स्वादृष्टोपार्जितत्वाद्विभुषु यदवदन्विग्रहादेर्व्यवस्थाम्"
 +++
+<details><summary>GPT 6 Sol.</summary>
+
+of the mūla  
+If, when selves are all-pervading, you explain the restriction of bodies and experiences by their respective unseen merits, that restriction has no foundation for the reasons just given. Why should not all everywhere enjoy everything? But when the all-knowing witness of the universe, who grants appropriate results, is the one worshiped, an analogy with a king provides the answer: the Lord's equal disposition does not entail identical experiences for all, because he distributes their fruits according to their karma.  
+of the author's commentary  
+If every individual self were present within every body, every body should become a field of enjoyment for every self. The opponent answers that one's own unseen merit generates one's particular body and experience. “That, too, is groundless” rejects this answer. If merit produced its fruit by generating a body in the region occupied by its own cause, ritual performance intended to secure heaven would produce its reward here, not elsewhere. Nor, for the reasons discussed under effort, could that merit produce a reward in a different spatial region. Hence merit in the opponent's theory cannot yield individually restricted results, and a universal confusion of all enjoyments remains unavoidable.  
+What prevents the same difficulty in our account of minute souls, since karma belonging to a given person is not a quality of his own substance but is associated with the Lord? “The worshiped Lord” answers that his relations to those who worship and act, like relations observed between a king and the different persons whom he rewards and disciplines, support fitting distribution. “Witness of the universe” shows that he knows the conditions for distributing every fruit. Witnesshood and presiding over karma are scripturally taught together. Is not the Lord's declaration “I am equal toward all beings” inconsistent with unequal rewards? “Equality” replies that equal governance does not mean identical pleasures for different selves: the Lord gives in accordance with each person's actions. [End of verse 21.]
+</details>
+
 <details><summary>मूलम्</summary>
 
 स्वादृष्टोपार्जितत्वाद्विभुषु यदवदन्विग्रहादेर्व्यवस्थां तच्चैवं निर्निमित्तं तत इह न कथं सर्वतस्सर्वभोगः ।  

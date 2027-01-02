@@ -1,6 +1,17 @@
 +++
 title = "017 स्थैर्यं चेन्नाभ्युपेतम्"
 +++
+<details><summary>GPT 6 Sol.</summary>
+
+“Both primordial nature and the person ...” [The source cites only the opening words.] Hundreds of passages from revelation and remembered tradition should be considered. Apparent declarations of the self's creation include “He brought forth living beings with water,” while statements that “both primordial nature and person are absorbed in the Supreme Self” concern dissolution. In everyday speech a Brahmin or a warrior “is born,” meaning birth in a particular body or station. The same mode of explanation governs the primary and occasional cosmic creations and dissolutions: embodiments supported by insentient nature are produced or withdrawn, not the underlying self. “And so forth” encompasses corresponding changes. Attentive readers are those who concentrate on the intentions of scripture as a whole. [End of verse 16: Eternity of the self.]
+
+of the mūla  
+If stability were denied to the embodied person, no one would undertake endeavors with results in this life. If the self lasted only until bodily death, the universal, unqualified pursuit of the path of righteousness would be inexplicable. If it lasted only until cosmic dissolution, teachings on the way to liberation would be fruitless; and if only until liberation, scripture would fail to teach the fourth human goal as something desirable.  
+of the author's commentary  
+Four theories deny the self's eternality. Advocates of knowledge as self take the self to perish even while the body persists. Advocates of breath or senses as self let it last through bodily life. One section of Purāṇic interpreters makes it endure to the end of a cosmic period. Pseudo-Upaniṣadic interpreters make it last only until liberation. The verse indicates objections to each, selecting representative faults.  
+Against the first: someone believing he will not survive into the time when a result matures would not rationally strive for a prospective result. All such actions aim at later pleasure or avoiding future pain. But if he is absent when the result occurs and no result occurs while he exists, such action would be unintelligible. Evasions through a unity of successive cognitions have already been rejected. Against the second: if the self ceases with the body, an intelligent person's universal and beginningless religious conduct, independent of immediate material benefit, cannot be accounted for. Thus it is said:
+</details>
+
 <details><summary>मूलम्</summary>
 
 स्थैर्यं चेन्नाभ्युपेतं भवभृति न भवेदैहिकार्थप्रवृत्तिः देहान्तत्वे तु धर्म्ये पथि निरुपधिका विश्ववृत्तिर्न सिध्येत् ।  

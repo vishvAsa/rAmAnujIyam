@@ -1,6 +1,14 @@
 +++
 title = "060 अर्चिर्घस्रोऽथ पक्षस्सित"
 +++
+<details><summary>GPT 6 Sol.</summary>
+
+of the mūla  
+Flame, day, the bright fortnight, the northern solstice, the year, wind, sun, moon, lightning, and the deities Varuṇa, Indra, and Prajāpati serve as stages on the path of the gods. The one appointed by the world's ruler to carry travelers onward, called “nonhuman,” is the well-known lord of lightning, also described as mind-born.  
+of the author's commentary  
+The knower who has shaken off good and bad deeds departs the gross body through the channel in the head. The author now gives the sequence of the supernatural guides (*ātivāhikas*) taught in the Vedānta section on the path beginning with light. “With Varuṇa and the others” gives those deities instrumental grammatical forms to indicate that the nonhuman person who actually conveys the soul to Brahman has priority. Scripture says:
+</details>
+
 <details><summary>मूलम्</summary>
 
 अर्चिर्घस्रोऽथ पक्षस्सित उदगयनं वत्सरो मातरिश्वा मार्तण्डस्तारकेशस्तडिदपि वरुणामर्त्यनाथप्रजेशैः ।  

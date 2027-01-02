@@ -1,6 +1,15 @@
 +++
 title = "035 ब्रह्मण्यैकान्त्यभाजां मुहुरनुकथितो"
 +++
+<details><summary>GPT 6 Sol.</summary>
+
+of the mūla  
+For those exclusively devoted to Brahman, the *Mokṣa-dharma* repeatedly teaches liberation. “Consequently worship of many gods cannot be an auxiliary to supreme devotion” is not correct. Those who understand the rules exemplified by the Indra-hymn and the teaching to Pratardana know that expressions such as Agni and Indra, when applied to the one indwelling Self, make all rites an offering received by that one all-pervading Lord.  
+of the author's commentary  
+The objection is that obligatory caste-and-stage rites may contradict the exclusive devotion of which they are supposed to be limbs. The exclusive devotees have no other deity; tradition calls them the foremost of worshipers without other gods and says that one who has awakened to the truth obtains release. The *Mokṣa-dharma* also describes enlightened devotees as not worshiping subordinate divinities as independent objects. Yet sacrifices seem to name many gods—Agni, Indra, and others—and when an auxiliary contradicts its principal, surely the auxiliary should be abandoned.  
+The proposed contradiction disappears once the language of the rites is properly understood. An Indra-hymn may, by explicit ritual assignment, be used in worship of the household fire, showing that divine names can operate in more than one manner. Likewise, “Worshiping him through one's own duty” and other declarations explain that names such as Agni may, in a given context, refer to Brahman through their component meanings. Elsewhere, under the rule expounded in the instruction to Pratardana, when recognizable marks of sentient and insentient forms remain real, the designation comes to rest on Brahman as the inner self qualified by those forms. Accordingly an enlightened worshiper applies the names Agni, Indra, and others to the indwelling self, and the one Lord receives all sacrifices. Exclusive devotion remains undamaged. If direct worship can be practiced, why use rites that worship indirectly? Because the aspirant's prescribed ritual eligibility must not be set aside without warrant. [End of verse 35.]
+</details>
+
 <details><summary>मूलम्</summary>
 
 ब्रह्मण्यैकान्त्यभाजां मुहुरनुकथितो मोक्षधर्मेऽपवर्गस्तस्मान्नानाऽमरेज्या न भवति परभक्त्यङ्गमित्यप्ययुक्तम् ।  

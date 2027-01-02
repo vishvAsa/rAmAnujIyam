@@ -1,6 +1,14 @@
 +++
 title = "080 शक्तिर्यागादिकस्य स्वफलवितरणे"
 +++
+<details><summary>GPT 6 Sol.</summary>
+
+of the verse  
+The suggestion of Kumārila's followers that an unseen power resides either in a sacrifice and distributes its future fruit, or in the fruit and brings it into existence, is not acceptable. A power cannot subsist when the thing empowered no longer exists; the alleged identity of quality and bearer has already been refuted. If “power” merely designates an instrumental means, let that figurative expression stand, but the independently imagined entity is rejected.  
+of Vedānta Deśika's commentary  
+Having surveyed the competing theories of an unseen cause, he now addresses the Kumārila school. They identify *adṛṣṭa* with a power (*śakti*): either a potency left by the sacrifice for producing its fruit or a power of the future fruit whereby it will appear. Deśika points out the contradiction in both constructions. If the ritual has already ceased, it cannot remain as the present bearer of its power; and if the fruit is not yet in existence, it cannot now possess a power as one of its attributes. An objector might say that power is identical with its bearer, so that recognizing power preserves the reality of the empowered object. That explanation has already been excluded in the discussions rejecting confused accounts of both difference and nondifference between property and substrate. But if the expression “power” is used merely in a secondary sense for some causal medium or means, there is no objection to the word itself. What is rejected is the Bhāṭṭa construction of *adṛṣṭa* as the intrinsic power of a vanished action or a nonexistent fruit, together with the alternative Mīmāṃsā interpretations that imagine an unwarranted distinct referent. One may use a convenient figurative word without accepting the associated unnecessary entity.
+</details>
+
 <details><summary>मूलम्</summary>
 
 शक्तिर्यागादिकस्य स्वफलवितरणे संभवे वा फलस्य स्थाप्या मध्ये तयोरित्यबहुमतिपदं सत्सु तौतातिती वाक् ।  

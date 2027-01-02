@@ -1,6 +1,14 @@
 +++
 title = "038 यच्चोक्तं दैवदत्ती"
 +++
+<details><summary>GPT 6 Sol.</summary>
+
+of the verse  
+It has also been argued that, like the valid cognition belonging to another person, Devadatta's valid cognition destroys something beginningless distinct from his own absence of valid cognition, because it is valid cognition. But here, too, no contradiction follows on the contrary hypothesis. An absence is not a separate positive entity; under the doctrine of a single individual self there is no difference between the persons invoked. Nor has the proposed example been established to possess the property of destroying something: only the occurrence of a cessation has been established.  
+of Vedānta Deśika's commentary  
+The author reports a certain thinker's inference:
+</details>
+
 <details><summary>मूलम्</summary>
 
 यच्चोक्तं दैवदत्ती मितिरितरमितिन्यायतो हन्त्यनादिं मात्वात्तन्मित्यभावाधिकमिति तदपि स्यादबाधं विपक्षे ।  

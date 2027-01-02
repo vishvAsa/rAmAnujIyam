@@ -1,6 +1,14 @@
 +++
 title = "028 ब्रह्मोपात्तान् विकारान्"
 +++
+<details><summary>GPT 6 Sol.</summary>
+
+of the verse  
+Some declare that the modifications of Brahman are the conscious selves, insentient things, and the Lord. This is untenable: scripture teaches that Brahman is no other than the Lord, is free of defect, and is changeless. If these changes belong instead to a power distinct from Brahman, the claim that they are produced out of Brahman fails. If everything is explained through both difference and non-difference, the sevenfold predication of the Jainas can no longer be condemned.  
+of Vedānta Deśika's commentary  
+The opponent argues as follows: scripture promises that everything is known by knowing one, and illustrates this through clay and its products. A verse of Kātyāyana says:
+</details>
+
 <details><summary>मूलम्</summary>
 
 ब्रह्मोपात्तान् विकारान् कतिचिदभिदधुश्चेतनाचेतनेशान्नैतद्युक्तं यदीशादनधिकमनघं निर्विकारं श्रुतं तत् ।  

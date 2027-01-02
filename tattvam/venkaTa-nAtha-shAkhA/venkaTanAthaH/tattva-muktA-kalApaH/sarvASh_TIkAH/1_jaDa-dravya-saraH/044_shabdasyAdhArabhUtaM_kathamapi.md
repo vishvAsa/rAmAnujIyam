@@ -1,6 +1,17 @@
 +++
 title = "044 शब्दस्याधारभूतं कथमपि"
 +++
+<details><summary>GPT 6 Sol.</summary>
+
+of the mūla  
+Ether as the support of sound cannot be inferred by any satisfactory argument. The reasoning by elimination advanced arbitrarily here founders on overextension and similar faults. Nor is ether established through exit and entry, for these do not occur in walls and the like, although ether is present there. If one says that coverings obstruct them, those movements can be explained by the absence of obstruction instead.  
+of the author's commentary  
+The author next refutes the attempt to establish ether by inference. The argument “sound resides somewhere, because it is a quality” does not establish a support different from earth and the other elements, since it proves only that sound has some locus. Arguments that proceed by eliminating the known elements have no convincing opposing-instance contradiction. Nothing absurd follows if sound inheres in earth or another admitted substance. Ordinary people speak of the sound of a drum, just as they speak of the fragrance of a flower, and following such common cognition would be the lighter explanatory course.  
+One can also construct an opposite inference by elimination: sound is not a quality of an all-pervading substance, because it is a quality known by an external sense. Corresponding arguments such as “touch is not an attribute of earth or the other elements, since it is apprehended by a sense that is without colour” would compel the invention of a separate bearer of touch. The verse alludes to such arbitrariness with “at one's own pleasure”; the accompanying expression “and so forth” gathers in the converse undesirable consequences.  
+Another proposed mark of ether is the possibility of moving out from, or entering into, a place. The verse rejects this by “not from exiting” and explains with “when it exists.” Where ether exists, departure and entrance do not necessarily occur: one cannot go through a wall, although a wall is pervaded by ether. Nor may one avoid this by denying ether's presence in the wall, for that would undermine the opponent's account of its pervasive character and of the wall's constitution with openings.  
+“But the absence of cooperating conditions, or the presence of a covering, prevents movement through walls.” The verse answers “obstruction, however, by coverings.” The particle distinguishes such walls from unobstructed ether. Once that explanation is admitted, exit and entry are already explained by the absence of obstructions; introducing ether on their account becomes groundless. Ether is not the inherent cause of exit or entry, since the action of moving belongs to the body and not to ether. It is not their non-inherent cause either, because the opponent does not place a substance in that category and because the required close relation to an inherent cause is absent. As to an efficient cause, there is no need to introduce an unprecedented one besides God and other accepted causes. Here ends the rejection of ether's inferability by those arguments.
+</details>
+
 <details><summary>मूलम्</summary>
 
 शब्दस्याधारभूतं कथमपि गगनं शक्यते नानुमातुं स्वेच्छातः पारिशेष्यक्रम इह कथितोऽतिप्रसङ्गादिदुःस्थः ।  

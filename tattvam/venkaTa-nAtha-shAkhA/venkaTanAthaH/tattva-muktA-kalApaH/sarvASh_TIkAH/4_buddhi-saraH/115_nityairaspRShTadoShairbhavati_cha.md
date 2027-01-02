@@ -1,6 +1,16 @@
 +++
 title = "115 नित्यैरस्पृष्टदोषैर्भवति च"
 +++
+<details><summary>GPT 6 Sol.</summary>
+
+of the verse  
+Faultless, eternal Vedic utterances contradict humanly composed doctrines, and their established reputation as heterodox is not without a reason once partisanship is set aside. Moreover, those doctrines contradict one another: if their teachers have comparable claims to reliability or error, they cannot all establish their mutually opposed conclusions. Agreement with the Veda in occasional passages proves no more than agreement in those passages; other borrowed teachings may simply have been introduced to make a deceptive construction plausible.  
+of Vedānta Deśika's commentary  
+Having established the Veda's authority, the author offers its opposition to non-Vedic teachings as a reason for judging the latter invalid. “By the eternal Vedas” asserts that a conclusion established by unauthored scripture, regarded as free from the defects affecting human speakers, overrides contradictory humanly authored teachings. Hence their widespread designation as heterodox is, from the author's standpoint, not entirely without basis.  
+There is also a further reason: the teachings of Buddhist, Cārvāka, Jaina, Sāṅkhya and similar authorities contradict one another. The opponent cannot simply call the founder of one teaching reliable and ignore the comparable competing claims of the others; if one founder is taken as reliable on the evidence being offered, the rival can make the same claim, and if lack of discernment is charged, similar doubts may be brought against the first. Their mutual opposition therefore prevents this line of justification from establishing their joint authority.  
+An objector says that some passages in these works agree with the Veda and must therefore have a measure of authority. “Agreement in parts is comparable” concedes that a portion agreeing with already accepted evidence may be regarded as correct so far as the agreement extends. But the presence of some true or borrowed elements does not authenticate contradictory additions. The author attributes the introduction of such mixed materials to an intention to establish a deceptive or misleading system. Thus concludes his account of the distinction between the Veda and external religious scriptures (115).
+</details>
+
 <details><summary>मूलम्</summary>
 
 नित्यैरस्पृष्टदोषैर्भवति च निगमैः पौरुषेयेषु बाधः पाषण्डत्वप्रथैषां जगति न च मृषा पक्षपातप्रहाणे ।  

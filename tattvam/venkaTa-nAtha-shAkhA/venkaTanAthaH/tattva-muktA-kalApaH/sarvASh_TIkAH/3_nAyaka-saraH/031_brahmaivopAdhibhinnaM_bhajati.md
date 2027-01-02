@@ -1,6 +1,16 @@
 +++
 title = "031 ब्रह्मैवोपाधिभिन्नं भजति"
 +++
+<details><summary>GPT 6 Sol.</summary>
+
+of the verse  
+If Brahman itself, differentiated only by limiting adjuncts, experiences all the forms of transmigration, and those adjuncts are beginningless and not utterly distinct from Brahman, inertness does not prevent suffering from belonging to Brahman directly rather than through another entity. Why do such adjuncts not produce the desired distinctions in Saubhari and similar cases and in His own incarnations? And how, being omniscient and aware of His identity with the selves, can He avoid suffering through their limitless distress?  
+of Vedānta Deśika's commentary  
+The author next censures Bhāskara's position, which resembles the preceding one. “Brahman itself” brings out the contradiction. To avoid mixing merits, faults, and experiences of different selves, including the Lord, this theory asserts that selves differ through limiting adjuncts, as pot-space differs from great space. But if all the adjuncts disappear at cosmic dissolution, the distinctions disappear and all become liberated. This would again yield the arrival of undeserved experiences, the destruction of already earned results, and the other difficulties previously stated. The words “they too are beginningless” represent the opponent's reply: even at dissolution, the adjuncts persist in a subtle state for each individual self, so the distinction between the limited selves is maintained.  
+But accepting eternally distinct adjuncts seems to admit a reality other than Brahman. The verse responds, on the opponent's behalf, “not utterly different”: although the adjuncts have many distinctions, they are claimed to be in some respect identical with Brahman, so no separate non-Brahman reality need be conceded. The opponent's word “inert” marks a further distinction between the adjunct and its possessor despite their purported sameness in nature. The words “on this view” distinguish it from those previously refuted. The author's objection is that suffering would be attached to Brahman without mediation, not as in our doctrine where qualities of a body or other subordinate qualifier do not become qualities of the embodied Lord, nor can the opponent locate the suffering in some genuinely distinct transforming part.  
+The author tests the explanation by adjuncts against counterexamples in “Saubhari and the rest.” Yogins such as Saubhari are said to possess many bodies simultaneously and to recollect experiences undergone through them. Tradition says:
+</details>
+
 <details><summary>मूलम्</summary>
 
 ब्रह्मैवोपाधिभिन्नं भजति बहुविधां संसृतिं सोऽप्यनादिस्तस्मान्नात्यन्तभिन्नो जड इति तु मते दुःखमद्वारकं स्यात् ।  

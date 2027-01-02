@@ -1,6 +1,18 @@
 +++
 title = "110 दृष्टं मान्थालभोगिप्रभृतिषु"
 +++
+<details><summary>GPT 6 Sol.</summary>
+
+of the verse  
+Extraordinary variations of the senses, their locations, and related conditions are observed among creatures such as the mānyāla and the serpent. What is heard of comparable phenomena in distant islands need not therefore be false, and the same applies all the more to what the Veda establishes. Where there is no reason to suspect an unreliable speaker and no contradiction or impossibility, why demand an established concomitance? Figurative interpretation belongs where there is contradiction, not merely where familiar parallels are difficult to find.  
+of Vedānta Deśika's commentary  
+An objection is raised: even if the validity of a means of knowledge is intrinsic, surely the Veda's statements about extraordinary things do not describe realities as they are. The answer begins “They are observed.” Extraordinary things are encountered not only in the Veda but in ordinary experience too. Something is called extraordinary when a phenomenon not observed elsewhere is found in some particular place or being.  
+For example, mānyāla creatures and certain serpents are said to perceive forms even in darkness; the mānyāla has organs of eating and excretion at one location; serpents are described as hearing through the eyes. Some birds are said to live on burning embers. Fish, tortoises, and birds nourish their offspring through looking, concentration or contemplation, and bodily contact respectively. Inhabitants of a coconut island are said to sustain their bodies on uncooked food alone. The verse alludes to such accounts with “In other islands.”  
+“The Veda establishes” transfers the lesson of such observed illustrations to the matter illustrated. Extraordinary occurrences in the world are accepted on the authority of the evidence establishing them; how much more readily may an extraordinary matter be accepted when the Veda establishes it?  
+Does that mean absolutely everything incoherent must be accepted just because it is presented as Vedic? No; the verse qualifies the conclusion with “Where there is no suspicion of an unreliable speaker.” The rule is that one may accept what is established by an authoritative statement even without a familiar parallel, **provided** one has no ground for judging its source unreliable and the content contradicts neither an established cognition nor possibility. Thus “Why demand concomitance?” means “Why insist upon an observed example?”  
+If so, where is figurative interpretation appropriate? “Where there is contradiction” supplies the answer. Mere difficulty in finding a parallel is not sufficient ground for converting literal teaching into figurative speech. A genuinely unprecedented object, when established by a means of knowledge, is not invalidated by its difference from what was observed before. In this sense accounts such as the Lord dwelling in Devakī's womb while showing the universe within his own belly are appropriate to the Lord possessing a universal form. Thus concludes the defense of the truth of extraordinary statements in the Veda (110).
+</details>
+
 <details><summary>मूलम्</summary>
 
 दृष्टं मान्थालभोगिप्रभृतिषु करणस्थानभेदादिचित्रं तादृग्द्वीपान्तरादौ श्रुतमपि न मृषा वेदसिद्धे तथा नः ।  

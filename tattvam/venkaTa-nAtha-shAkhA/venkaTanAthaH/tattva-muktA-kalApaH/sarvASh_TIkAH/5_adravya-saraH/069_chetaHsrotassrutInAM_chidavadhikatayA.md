@@ -1,6 +1,14 @@
 +++
 title = "069 चेतःस्रोतस्स्रुतीनां चिदवधिकतया"
 +++
+<details><summary>GPT 6 Sol.</summary>
+
+of the verse  
+How can advocates of momentariness coherently assert the existence of attachment, aversion, and other “mental factors” as states following a stream of momentary consciousness? Yet if they deny these factors entirely, how could they dismiss realities whose causal sequences are regular and which all conscious beings attest? If they are unreal, how could disputants even enter into philosophical debate?  
+of Vedānta Deśika's commentary  
+He examines the Buddhist distinction between *citta* and *caitta*. In that division, *citta* is a stream or series of cognitions, and *caittas* are associated mental factors, such as attachment and aversion, accompanying or depending upon that stream. Deśika asks how this division can be maintained consistently by theorists who say that every cognition ceases as soon as it arises. If no moment of cognition remains, there is no enduring cognitive bearer capable of undergoing an additional, associated mental state in the way presupposed by the explanation. But to escape that difficulty by denying the existence of the mental factors themselves is equally untenable. Attachment, aversion, and the like enter recognizable patterns of cause and effect, and the Buddhist opponent himself treats causal efficacy as a criterion of reality. Moreover, they are attested in immediate experience by conscious subjects, and they have not been overthrown by any valid defeating cognition. One cannot simply dismiss what is thus experienced as unreal, even by claiming the superior apprehension of an omniscient observer. Finally, if desires, aversions, and other motivating or cognitive factors were wholly unreal, what would account for the actual undertaking of debate by two disputants? The denial would make the opponent's own philosophical activity unintelligible. Hence neither the momentary-stream explanation nor outright dismissal establishes the unreality of these mental experiences.
+</details>
+
 <details><summary>मूलम्</summary>
 
 चेतःस्रोतस्स्रुतीनां चिदवधिकतया चैत्तसङ्केतभाजां रागद्वेषादिकानामभिदधतु कथंभावमस्थेमभावाः ।  

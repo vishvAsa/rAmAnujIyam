@@ -1,6 +1,17 @@
 +++
 title = "070 शास्त्रादीनां प्रवृत्तिः"
 +++
+<details><summary>GPT 6 Sol.</summary>
+
+of the verse  
+The distinct functions of establishing scripture and related activities are assigned to the forms beginning with Saṅkarṣaṇa. Likewise the particular identifications with individual self and other categories, and the activities of dissolution, creation, and protection, are separately described. The latter assignments should be understood in the manner in which particular qualities are specified for different meditations: the single Lord is the Self of all and the one agent of every activity in the universe.  
+of Vedānta Deśika's commentary  
+In the emanated forms three series of functions are described: (1) transmitting scripture, conveying the law, and imparting knowledge of reality; (2) identifying respectively with the individual self, the mind, and the ego-principle; and (3) dissolution, production, and preservation. The author believes that the first distribution is easy to interpret without contradiction and therefore begins by mentioning “the transmission of scripture and so forth.” He explicitly recalls the second and third series with “the individual self and so forth.”  
+The underlying objection is this: if Saṅkarṣaṇa and the other emanations are merely Vāsudeva Himself, the acts of identifying with the individual, of wishing to destroy, of creating, and of sustaining would share one agent. The announced division of functions would lose its sense. Hence, it is argued, the emanations must be distinct persons from the supreme Lord.  
+The answer begins “in each special meditation.” As established in the section of the *Brahma-sūtras* on combining the qualities taught in different meditations, one Supreme Self may be worshipped in diverse meditative disciplines under the particular attributes prescribed there. Similarly, in the teaching of the divine emanations one Lord can be separately contemplated as possessing the characteristic forms, particular identifications, and actions appropriate to each. The variety lies in specific devotional presentations, not in mutually independent supreme persons.  
+An additional obstacle to multiplying persons is provided by “the one Self of all.” Identification by the universal Lord cannot be confined to just one small portion of the world, because He is the Self of the entire universe. Nor is He absent from any undertaking of creation, maintenance, or destruction. No other scriptural text introduces distinct conscious persons of this kind as subordinate attributes of the emanated forms, as it does in the case of particular cosmic beings such as Hiraṇyagarbha. Rather, revelation affirms their essential unity. Thus ends the reconciliation of the distinct forms of identification and action in the emanations (verse 70).
+</details>
+
 <details><summary>मूलम्</summary>
 
 शास्त्रादीनां प्रवृत्तिः प्रतितनु नियता स्याद्धि संकर्षणादौ जीवादौ या विभज्याभिमतिरिह लयोत्पत्तिरक्षाविधिश्च ।  

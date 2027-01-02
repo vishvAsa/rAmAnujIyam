@@ -1,6 +1,14 @@
 +++
 title = "083 बुद्धिर्मन्त्रार्थवादैर्भवति दृढतरा"
 +++
+<details><summary>GPT 6 Sol.</summary>
+
+of the verse  
+Mantras and explanatory texts establish firm cognition of deities and their properties. Sense perception cannot refute supersensible matters, and on our view cognitions are intrinsically authoritative unless defeated. Scripture speaks of deities as givers of fruits and as beings to be reached, just as it speaks of heaven beyond suffering. How, then, can deities be mere words?  
+of Vedānta Deśika's commentary  
+When authentic means of knowledge establish the existence and character of deities, why reduce them to the mere sounds or words by which they are designated? Deśika examines the possible grounds for doing so. Perhaps mantras and explanatory texts generate no cognition of deities; but they plainly do. Perhaps the cognition remains mere doubt; but their statements can establish determinate, firm understanding of deities and their qualifications. Perhaps, though determinate, the cognition is refuted. But by what? Perception cannot either affirm or deny supersensible subjects beyond the scope of the senses, and an inference contradicting sound scripture is not thereby an authoritative defeater. Perhaps, despite the absence of a defeater, the cognition is intrinsically invalid and needs further proof to acquire validity. That is a thesis characteristic of an opposed epistemological view, not of the author's accepted doctrine that cognition is authoritative of itself in the absence of a defeating consideration. A final objection might deny that scripture even speaks of deities as real beings involved in producing results. That simply denies an observed fact about what the texts state. Scripture teaches both the nature of heaven, described as free from admixture with pain, and the reality of deities who are propitiated and who grant results or are themselves approached. Why accept the scriptural language in the former instance but treat the latter as naming no real entity? The deity cannot justly be reduced to its name alone.
+</details>
+
 <details><summary>मूलम्</summary>
 
 बुद्धिर्मन्त्रार्थवादैर्भवति दृढतरा देवतातद्गुणादौ बाधश्चातीन्द्रियेऽक्षैर्न हि भवति धियां मानता च स्वतो नः ।  

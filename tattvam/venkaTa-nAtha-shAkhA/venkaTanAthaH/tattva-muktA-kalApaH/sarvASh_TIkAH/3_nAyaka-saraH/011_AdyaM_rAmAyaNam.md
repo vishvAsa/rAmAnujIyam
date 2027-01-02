@@ -1,6 +1,17 @@
 +++
 title = "011 आद्यं रामायणम्"
 +++
+<details><summary>GPT 6 Sol.</summary>
+
+of the verse  
+The ancient *Rāmāyaṇa*, that [*Mahābhārata*] which is honoured as the fifth among the Vedas, the *Pāñcarātra*, Purāṇas revealed in predominating sattva, codes of dharma composed by sages headed by Manu, the fundamental Veda concerned with no other deity, the *vallīs* recited in the *Kaṭha*, and the *Tāpanīya*, *Subāla*, *Brahmabindu*, and other Upaniṣads—all of these, in their principal purport, are devoted to His supremacy.  
+of Vedānta Deśika's commentary  
+The author now points to the abundance of independent and unambiguous evidence supporting the preceding conclusion, starting with “ancient.” This means that the *Rāmāyaṇa* precedes even the codes of Manu and other authorities. The demonstrative “that” also recalls its widespread acceptance; “that [*Mahābhārata*]” has the same force. The epic's position as fifth within the Vedic corpus is indicated in:
+
+‘He taught the Vedas with the *Mahābhārata* as their fifth.’ The authority of the *Pāñcarātra* in its entirety is established in the *Mahābhārata* and elsewhere and has also been demonstrated in the *Śārīraka*.  
+“Sattva-inspired” describes the Vaiṣṇava and similar Purāṇas, originating from a predominance of the quality of sattva. This indicates their greater weight than the *Mātsya* and other texts classified as rājasa or tāmasa. By “sages headed by Manu” the author indicates Manu's superior authority, expressed in:
+</details>
+
 <details><summary>मूलम्</summary>
 
 आद्यं रामायणं तत्स च निगमगणे पञ्चमः पञ्चरात्रं सत्त्वोपज्ञं पुराणं मनुमुखमुनिभिर्निर्मितं धर्मशास्त्रम् ।  

@@ -1,6 +1,17 @@
 +++
 title = "090 यत्प्रत्येकादिकल्पे गमकविषययोरप्रतीत्यादिदोषात्"
 +++
+<details><summary>GPT 6 Sol.</summary>
+
+of the verse  
+Because individual and collective accounts of signifier and signified lead to difficulties of non-apprehension and the like, some Buddhists and grammarians call a cognition itself the sentence and its meaning. This is not defensible: there is the experienced cognition that an external object is known through an external word, and the dilemmas raised against external signifier and signified apply equally to the proposed cognition. The unity apprehended in sentences and their meanings can already be explained by the previously established account.  
+of Vedānta Deśika's commentary  
+Having rejected the grammarian who understands the world as a modification of word-Brahman, as other thinkers understand it as a modification of cognition alone, the author now refutes those Buddhist and quasi-grammatical thinkers who maintain that nothing exists beyond a single cognition, appearing under the forms of sentence and sentence-meaning. Their doctrine is summarized with “Because of the difficulty.”  
+The opponent divides the possibilities: does each verbal element individually denote an object, or does the whole collection denote it? If each element by itself conveys the meaning, the claim fails by deviation, since single letters do not ordinarily communicate the completed sentence meaning. If the whole conveys it, the opponent alleges a difficulty of indefinitely many elements. Similarly one may ask whether each part of a word signifies, or whether all its components must simultaneously possess significative power. On this basis the opponent argues that signifier and signified cannot be established, either being altogether unapprehended or being mistakenly apprehended. Some Buddhists and grammarians accordingly treat a single cognition as appearing under the two aspects of sentence and sentence-meaning. The first half of the verse presents this theory.  
+The second half rejects it. Ordinary cognition presents the relation precisely as “An external object was understood by means of an external utterance”; the proposed theory contradicts that experience. Moreover its alternatives are just as destructive of the one cognition it admits. Is the cognition which supposedly constitutes sentence and meaning determinate or indeterminate? If indeterminate, ordinary linguistic practice cannot be explained. If determinate, the same determinate order may be admitted for external expressions and external meanings without turning them into modifications of cognition. There is no advantage in the idealist reconstruction.  
+Finally the earlier explanation of unity in collective apprehension answers why people speak of one sentence, one word, one sentence meaning and so forth. This was the purpose of “In the sentence and the like.” Thus ends the rejection of making sentence and sentence-meaning mere appearances of cognition (90).
+</details>
+
 <details><summary>मूलम्</summary>
 
 यत्प्रत्येकादिकल्पे गमकविषययोरप्रतीत्यादिदोषात् बौद्धाश्शब्दाश्च बुद्धिं कतिचिदभिदधुर्वाक्यवाक्यार्थरूपाम् ।  

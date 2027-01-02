@@ -1,6 +1,15 @@
 +++
 title = "041 कैवल्यं नैकसङ्ख्यापरविरहतया"
 +++
+<details><summary>GPT 6 Sol.</summary>
+
+of the verse  
+Isolation is not the quality of numerical unity, since it consists in the absence of another. Neither superiority nor otherness is unity. The supposed unity of a collection is figurative, like that of a heap; and the separate composite whole has already been rejected. Thus genuine, unqualified numerical unity belongs to something non-composite. It lasts as long as its own substrate; in the class of non-substances its application is only figurative.  
+of Vedānta Deśika's commentary
+
+Having rejected the independently existing qualities of duality and higher numbers, he now examines the nature of unity, beginning **“Isolation.”** Speakers use the word *eka* (“one”) of what is primary or chief, what is other than something else, and what is alone or without a companion. But being alone is not itself numerical unity, for solitude consists in the absence of another thing, whereas the cognition “one” presents something positively existing. Nor is being principal or chief the meaning of unity, since secondary and non-principal things are also called “one.” Nor is otherness unity, since one can speak of one thing even when referring simply to itself. Hence a property of being one must be distinguished from primacy, otherness, and isolation. Nor can it be established in a separately existing whole composed of parts, because such an additional whole has already been denied. Calling a heap or collection “one” is a figurative usage. This is the point of **“Unity of a collection.”** In the case of an atom or another non-composite entity, unity may be accepted in its own right, without a limiting adjunct. Its duration is coextensive with the continued existence of its substrate, rather than being produced afresh by an act of enumeration. What of calling a quality or other non-substance “one”? The verse says **“only figuratively.”** There are two types of usage: principal and figurative. Unity is literal in a non-composite substance; it is figurative in aggregates and in qualities or other non-substances, where treating it as another independently inhering numerical attribute would invite an infinite regress and allied difficulties. The conclusion is that no extra duality or higher number is needed because comparison explains their application; unity alone is recognized where not contradicted, and its use elsewhere is secondary. Thus the nature and substrates of unity are examined.
+</details>
+
 <details><summary>मूलम्</summary>
 
 कैवल्यं नैकसंख्यापरविरहतया नापि मुख्यान्यभावौ सङ्घातैक्यं तु राशिक्रममवयवि तु प्राङ्निरस्तं ततोऽन्यत् ।  

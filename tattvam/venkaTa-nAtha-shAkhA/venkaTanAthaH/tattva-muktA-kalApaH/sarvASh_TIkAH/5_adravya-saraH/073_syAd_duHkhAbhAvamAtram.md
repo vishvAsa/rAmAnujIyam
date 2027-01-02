@@ -1,6 +1,14 @@
 +++
 title = "073 स्याद् दुःखाभावमात्रम्"
 +++
+<details><summary>GPT 6 Sol.</summary>
+
+of the verse  
+If pleasure were merely the absence of pain, then, conversely, the absence of pleasure would have to be pain. If one says there is no pain in dreamless sleep despite its absence of pleasure, neither is there the relevant pleasure simply because pain is absent there. Just as one recognizes a state neither hot nor cold, there is a state beyond pleasure and pain. Figurative uses of the corresponding words are readily explained.  
+of Vedānta Deśika's commentary  
+An objector proposes that, in keeping with the rejection of unnecessary categories, pleasure should be reduced to the mere absence of pain. Deśika meets this with a counterexample: on that logic the absence of pleasure would also constitute pain. Consider dreamless sleep. One cannot infer that the sleeper actually suffers merely because a particular pleasure is not then experienced. Equally, one cannot infer the positive presence of pleasure from the fact that pain is absent. Deep sleep thus provides a third experiential condition, in which the relevant manifestations of both pleasure and pain are absent. This resembles the recognized distinction among hot touch, cold touch, and touch which is neither hot nor cold. The state of sleep free of both positive and negative feelings cannot reasonably be abolished merely to protect an overly simple twofold classification. What, then, of customary expressions that call the removal of a burden “pleasure,” or call the absence of a previously enjoyed pleasure “pain”? Such language may be figurative. There are countless contextually appropriate secondary usages, and the mere existence of a word or colloquial predication never suffices to establish a rigid and exceptionless metaphysical equivalence. Thus pleasure, pain, and neutrality are distinguishable experiential conditions.
+</details>
+
 <details><summary>मूलम्</summary>
 
 स्याद् दुःखाभावमात्रं सुखमभिदधतो वैपरीत्यप्रसक्तिः स्वापादौ दुःखसिद्धिर्न यदि सुखमपि ह्यत्र नैवास्ति तादृक् ।  

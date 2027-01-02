@@ -1,6 +1,14 @@
 +++
 title = "099 यद्भ्रंशान्मन्त्ररुद्धो न"
 +++
+<details><summary>GPT 6 Sol.</summary>
+
+of the verse  
+Let the power supposedly lost when fire fails to burn under the restraint of a mantra be nothing but the absence of an obstruction. That absence is a causal condition; when it disappears, burning does not occur because the necessary condition is absent. If a distinct power were destroyed, what would produce it again? It is simpler to say that fire's activity was blocked. Such objections cease to be decisive when the reality of power is learned from authoritative revelation.  
+of Vedānta Deśika's commentary  
+The Naiyāyikas raise a set of criticisms of power when it is imagined as something additional to the nature of a cause and its assisting conditions. Those criticisms may legitimately be pressed against a power established only by speculative inference; they do not, Deśika says, overturn a power taught by revelation, as in the scriptural reference **“शक्तयस्सर्वभावानाम्”**—“the powers of all things.” Their reasoning runs thus. A fire prevented from burning by a jewel, mantra, or similar counteracting factor fails to produce its effect because the absence of an obstruction, which is required for burning, is no longer present. The absence of a counteracting factor is itself a necessary causal condition: fire together with this absence burns. Where the counteracting condition exists, the causal assemblage is incomplete and there is no effect. There is consequently no need to add a separate power whose action is suspended, since that would make the explanation unnecessarily complex. Moreover, if the opposing factor is said actually to destroy this additional power, one must explain what reproduces the power when the obstruction is removed. If an agent removing the obstruction is made the producer, the alleged power would have varying and irregular causes; if it is not reproduced, subsequent burning would never occur. If one retreats to saying that the power is merely restrained and not destroyed, there is no reason not to say directly that the activity of the fire is restrained. Deśika's point is not to ignore this argument but to restrict its force: it is an objection to an unwarranted, separately inferred entity, whereas an account of *śakti* grounded in authoritative testimony must be interpreted according to what that testimony establishes.
+</details>
+
 <details><summary>मूलम्</summary>
 
 यद्भ्रंशान्मन्त्ररुद्धो न दहति दहनश्शक्तिरेषाऽस्तु सोऽयं हेतुर्मन्त्राद्यभावस्स च गत इति तद्धेत्वभावाददाहः ।  

@@ -1,6 +1,14 @@
 +++
 title = "045 देशाधिक्यादिसिद्धावुपधिभिरिह तद्युक्तसंयोगभेदात्"
 +++
+<details><summary>GPT 6 Sol.</summary>
+
+of the verse  
+Someone may say that magnitude is merely diversity in the spatial extension of things joined to various limiting adjuncts: an increase of occupied space results from those conditions. Not so; the adjuncts themselves have magnitude. Explaining their being smaller or larger through further places creates mutual dependence. Some magnitude must therefore be admitted as intrinsic somewhere, whereas the measurement of heaps and other aggregates may depend merely on their special spatial relationships.  
+of Vedānta Deśika's commentary  
+An interlocutor claims that, just as expressions of number can be explained through differences of adjuncts, all expressions of size among substances can be explained through spatial conditions, without a naturally present attribute of magnitude. Pots, small vessels, and other adjuncts differentiate larger and smaller regions of space; objects occupying such differentiated regions are accordingly called large or small. Hence magnitude is merely a difference in the extent of space with which they are connected. Deśika rejects this with **“Not so.”** Those very pots, vessels, and other supposed limiting adjuncts already possess their own bounded size. Therefore size cannot everywhere be explained in terms of a borrowed spatial condition: at least in some things it must be intrinsic. If one attempts to establish even the adjuncts' extent from the spaces they occupy, an unacceptable mutual dependence results. The measure of the adjunct is explained by its associated region of space, while the extent of the region of space is explained by that adjunct. Accordingly a self-established magnitude must be acknowledged in some non-aggregate substance. In heaps and similar aggregates, by contrast, numerical size and spatial extension can be predicated on account of relations among their constituents. The fact that an expression is figurative or conditioned in certain cases does not establish that it is so everywhere. This proves magnitude where intrinsically warranted.
+</details>
+
 <details><summary>मूलम्</summary>
 
 देशाधिक्यादिसिद्धावुपधिभिरिह तद्युक्तसंयोगभेदात् देशव्याप्तिप्रभेदः परिमितिरिति चेन्नोपधीनां मितत्वात् ।  

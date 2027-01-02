@@ -1,6 +1,16 @@
 +++
 title = "015 तोयाधारेषु दोषाकर"
 +++
+<details><summary>GPT 6 Sol.</summary>
+
+of the mūla  
+“Just as the moon appears in many pools, pure Brahman takes on apparent diversity when reflected in differing adjuncts; embodied selves are those images.” That too is completely untenable. Each liberation would then destroy an individual self; no shadow ever merges with the object that casts it; and on your doctrine Brahman cannot be the observer of the supposed reflection.  
+of the author's commentary  
+Here an alternative form of the plurality-of-selves theory is entertained. The eternally pure Brahman is not itself deluded. Just as the reflected moon exhibits imaginary differences corresponding to the waters reflecting it, so Brahman, appearing separately in the transformations of ignorance, seems to have the differing characteristics of many living beings. This should preserve the practical differentiation of bondage, liberation, instructor, and instructed. “That too” rejects the proposal. If all these differences are established by illusion, they are equally possible under the one-self theory, so why invent many selves and many ignorances? If the difference of reflected selves is needed because Brahman cannot itself become an individual soul, there is no contradiction in calling an individual self illusory; otherwise one would equally deny Brahman's status as the support of superimposition. The theory does not permit an illusion lacking a substratum. Indeed, having praised ignorance as inexplicable, why should its defender refuse to admit Brahman's involvement in it?  
+There is a second defect. When the water that supports a reflection disappears, its indefinable reflected image disappears rather than becoming identical with the moon. Similarly, if an individual's ignorance ceased, on this account that particular self would perish. But liberation is alleged to mean union with Brahman, not destruction. “Shadow” replies: when the medium is removed or the erroneous reflection corrected, nobody experiences a shadow becoming numerically identical with its original. Nor does the case of two moons seen by a person with defective vision help: when the defect is corrected, the second apparent moon is not observed to merge into the first.  
+Third, “nor is there an observer.” In the example of the moon and its reflections, or of multiple apparent moons, an observer distinct from the seen objects is established. Who is the observer in the proposed theological analogy? Brahman is admitted to be consciousness alone; ignorance cannot be an experiencing subject; and the supposed reflected selves cannot cause their own superimpositions. If the illusion is beginningless and without cause, why posit ignorance as its cause at all? If beginningless simply means a beginningless sequence, the individual selves become perishable, reducing the doctrine to a stream-of-cognitions theory and inviting the faults of receiving fruits of actions not performed and losing fruits of actions performed, besides contradicting scripture. To remove precisely such confusions the aphorism concerning the person awakened from sleep says:
+</details>
+
 <details><summary>मूलम्</summary>
 
 तोयाधारेषु दोषाकर इव बहुधोपाधिषु ब्रह्म शुद्धं छायापन्नं विशेषान् भजति तनुभृतस्तत्प्रतिच्छन्दभूताः ।  

@@ -1,6 +1,14 @@
 +++
 title = "139 स्यादित्थं शिक्षितार्थो"
 +++
+<details><summary>GPT 6 Sol.</summary>
+
+of the verse  
+Let the person instructed in this manner, independent in the mastery of every system, whose understanding follows the straight line drawn by the arrow dancing at the fingertips of the chief of ascetics' disciples, wear on his left foot an anklet of the eightfold contest—a fit emblem for sportive victory over the skulls of rival scholars who noisily parade their cleverness in empty disputation.  
+of Vedānta Deśika's commentary  
+The verse describes the special benefit of studying this work, namely mastery that permits victory over disputants whose arguments consist chiefly of sophistical display. One taught its contents becomes *sarvatantra-svatantra*, independently competent in all branches or systems of learning, without departing from the instruction carried by the disciples of Yatipati, Rāmānuja. The metaphor of the arrow moving at those disciples' fingertips represents the firmness, directness, and penetrating character of the received instruction. The image of an eightfold anklet worn on the left foot is a deliberate figure of triumph: the properly instructed scholar can playfully overcome rival learned antagonists, depicted with the fierce image of an opponent's skull being struck in verbal contest. The author's short commentary says that the words are plain in their sense and that the verse characterizes the treatise as a means of defeating purely contentious disputants. Its martial imagery belongs to the conventional rhetoric of philosophical debate; the stated educational result is doctrinal and dialectical competence arising from study.
+</details>
+
 <details><summary>मूलम्</summary>
 
 स्यादित्थं शिक्षितार्थो य इह यतिपतिच्छात्रहस्ताग्रनृत्यन्नाराचन्यासरेखासहचरितमतिस्सर्वतन्त्रस्वतन्त्रः ।  

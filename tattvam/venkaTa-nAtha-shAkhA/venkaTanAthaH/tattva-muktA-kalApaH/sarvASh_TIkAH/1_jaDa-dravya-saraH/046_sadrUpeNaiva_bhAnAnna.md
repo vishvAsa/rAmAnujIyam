@@ -1,6 +1,16 @@
 +++
 title = "046 सद्रूपेणैव भानान्न"
 +++
+<details><summary>GPT 6 Sol.</summary>
+
+of the mūla  
+Because it appears as something existent, ether cannot be merely the absence of a covering. Nor can it be simply the absence of contact, for there is no cognition of the relata required to determine such contact. Absolute absence, subsequent destruction, and prior nonexistence cannot serve either, since these are established only in relation to existent things. Nor could the absence of identity be determined independently of the particular objects whose identity is being denied.  
+of the author's commentary  
+Some materialists and Buddhists argue that there are only four elements. Ether, they maintain, is nothing other than the absence of an obstacle, and this absence has no positive nature. It is apprehended only as a nothing. Where an obstacle exists there is no ether: it cannot be perceived without breaking the obstruction, and once that is done only the absence of the obstacle becomes apparent. If ether were present inside the obstacle too, nothing would lack space. Hence, like the absence of a pot where the pot is present, ether is absent in coverings and is just their absence. As this so-called void element is unreal, expressions such as “ether” and “sky” rest on delusion, like talk of sky-flowers or of the water of a mirage. Since no negative particle is attached to these expressions, however, they do not explicitly signify nonbeing.  
+On this account the apparent flatness, expanse, colour, and cloudiness of the sky must all arise by superimposition. Features belonging to remembered counterpositives are projected upon the present cognition. That such superimpositions occur is allegedly demonstrated by mistaking the absence of pain for pleasure, by the attribution of blue and thickness to an absence of light admitted by the Vaiśeṣikas, and by expressions such as “a hare's horn is sharp.” Some maintain that conceptual construction follows words and cognitions even when no corresponding object exists, as when one says “the son of a barren woman is going.” They therefore conclude that ether does not exist at all.  
+The author replies with “because it appears as existent.” All objects are established in awareness, and the sky is cognised as a positive existent. We shall show that absence itself is a form of reality different from a positive existence. But even apart from this, the claim that an absence has no nature is false: an absence is established precisely as an absence, which is its own nature. No thing, whether positive or negative, is established by having some nature other than its own; nor should an entity be denied merely because it lacks the nature of another, for that would deny everything. As the *Nyāya-bhāṣya* says:
+</details>
+
 <details><summary>मूलम्</summary>
 
 सद्रूपेणैव भानान्न भवति वरणाभावमात्रं विहायः संसर्गाभावमात्रं न च भवति यतो नास्ति संसर्गिबोधः ।  

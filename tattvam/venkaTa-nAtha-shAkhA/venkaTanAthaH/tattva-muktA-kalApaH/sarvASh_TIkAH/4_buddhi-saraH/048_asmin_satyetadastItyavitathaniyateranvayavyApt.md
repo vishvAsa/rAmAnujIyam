@@ -1,6 +1,18 @@
 +++
 title = "048 अस्मिन् सत्येतदस्तीत्यवितथनियतेरन्वयव्याप्त्यभिख्या"
 +++
+<details><summary>GPT 6 Sol.</summary>
+
+of the verse  
+“This exists when that exists”: the infallible regularity so expressed is called positive concomitance. “Where that is absent, this too is absent”: that regularity is negative concomitance. These may occur together or separately. Hence some distinguish three kinds of inference; others, rejecting one, distinguish two. If someone insists on retaining only their combination, he is welcome to describe a single kind of inference.  
+of Vedānta Deśika's commentary  
+He now clarifies the divisions of concomitance, beginning with “When this exists.” Positive concomitance (*anvaya*) is the presence of the probandum where the reason is present. He illustrates negative concomitance by “In its absence.” Negative concomitance (*vyatireka*) is the absence of the reason where the probandum is absent; it is **not** the absence of the probandum wherever the reason is absent. As authorities say:
+
+“The relation of pervaded and pervader that is admitted between two positive properties is apprehended in the reverse order between their absences.”  
+According to the tradition of Nyāya, the two modes of concomitance occur together in an inference possessing positive and negative instances, but separately in purely positive and purely negative inference respectively. This is conveyed by “They both,” and is the basis of the threefold division announced by “Hence.” Kumārila and his followers reject purely negative inference, while Vādīndra and others reject purely positive inference; the words “rejecting one” refer to such differences.  
+If someone is attached exclusively to combined positive-and-negative inference, let him accept only that form and reject both the others. This is the force of “If someone.” The actual purpose is to indicate that purely positive inference should not be rejected as combined inference is not rejected, since its positive concomitance remains steady; the author himself will reject the purported purely negative form. Thus concludes the distinctions of concomitance (48).
+</details>
+
 <details><summary>मूलम्</summary>
 
 अस्मिन् सत्येतदस्तीत्यवितथनियतेरन्वयव्याप्त्यभिख्या तस्याभावे तु तन्नेत्ययमपि नियमस्तौ पृथक् चापृथक् च ।  

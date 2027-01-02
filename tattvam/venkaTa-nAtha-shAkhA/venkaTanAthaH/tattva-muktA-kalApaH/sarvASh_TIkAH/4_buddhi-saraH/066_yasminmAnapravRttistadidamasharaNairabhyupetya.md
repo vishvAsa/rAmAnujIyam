@@ -1,6 +1,18 @@
 +++
 title = "066 यस्मिन्मानप्रवृत्तिस्तदिदमशरणैरभ्युपेत्यं हि"
 +++
+<details><summary>GPT 6 Sol.</summary>
+
+of the verse  
+All disputants, having no other refuge, must accept what is established by the operation of a valid means of knowledge; where contradiction is evident, no such statement can be relied upon either as proof or as refutation. This is the secret of debate. Nevertheless, to ensure the abundant vigilance of both speakers, a correct rule of discussion approved by the assembly permits successive responses extending to six turns, until further legitimate grounds for restraint have been exhausted.  
+of Vedānta Deśika's commentary  
+Someone may ask: if the appearance of any of the faults already explained suffices to end a debate at the second or another early stage, what is the purpose of a scheme of six turns (*ṣaṭpakṣī*)? The author answers with “That in which a means of knowledge operates.” Whatever is established by an authoritative means of knowledge must be accepted by every participant, even one who otherwise lacks a common basis with his opponent. Conversely, if either a proof or a refutation contains manifest contradiction, it is no means for establishing one's own position or overthrowing another's.  
+Once this secret of all three forms of debate has been settled, an impartial assembly may discover an objection already at the second turn. Nevertheless the procedure may allow the participants to proceed as far as six successive turns, to promote vigilance on both sides. “No further occasion for restraint” means that until those exchanges have taken place, the arbiters may not yet have the appropriate occasion for a definitive intervention.  
+There are two principal starting conditions: an exchange introduced by a sound proof, and one introduced by an unsound proof. The impartial adjudicators must be able to declare the fault of failing to challenge something that should have been challenged (*paryanuyojyopekṣaṇa*). If both disputants are at fault, they must not name only one person's defect, for that would compromise impartiality.  
+In an exchange initiated by sound proof, the original proponent is not at fault. If the opponent replies with a defective answer in the second turn, it is the opponent who is at fault. If the original proponent then adopts a defective statement in the third, he incurs the further fault of neglecting to challenge a defective answer; this is the appropriate occasion for the arbiters to speak. Suppose instead that they wait for the opponent to offer a sound response, but he again speaks incorrectly: a fourth turn results. They then await a proper response from the original proponent, but he too speaks incorrectly: a fifth turn results. Finally, should the two speakers become silent and expect a question from the presiding judge, while the judge fails to ask one, the outcome becomes mere irrelevant talk at the sixth stage.  
+Thus an exchange starting from a sound proof allows the analysis of six turns. An exchange starting from an unsound proof has only five relevant stages, since failure to challenge what ought to have been challenged arises already in the second turn. It is reasonable for the arbiters to intervene according to this six-turn or five-turn scheme. Thus concludes the account of the possibility of *ṣaṭpakṣī* (66).
+</details>
+
 <details><summary>मूलम्</summary>
 
 यस्मिन्मानप्रवृत्तिस्तदिदमशरणैरभ्युपेत्यं हि सर्वैर्व्याघातो यत्र दृष्टस्तदपि न शरणं साधने दूषणे वा ।  

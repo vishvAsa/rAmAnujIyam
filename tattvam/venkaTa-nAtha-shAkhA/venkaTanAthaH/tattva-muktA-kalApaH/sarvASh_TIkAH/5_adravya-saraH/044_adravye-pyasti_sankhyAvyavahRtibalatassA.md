@@ -1,6 +1,14 @@
 +++
 title = "044 अद्रव्येऽप्यस्ति सङ्ख्याव्यवहृतिबलतस्सा"
 +++
+<details><summary>GPT 6 Sol.</summary>
+
+of the verse  
+One may argue that numerical usage applies even to non-substances, so their numbers must be qualities distinct from qualities and the other non-substances themselves. Not so. Numerical usage about numbers themselves arises through the same kind of limiting conditions; otherwise an infinite regress follows. Any proposed restriction of figurative usage can be discussed in exactly the same way. Consequently those who uphold the Kaṇāda theory must accept the parallel objection here as well.  
+of Vedānta Deśika's commentary  
+He applies a counter-analogy against a Prābhākara thinker who would add a number-quality beyond what the Vaiśeṣikas themselves accept. The Prābhākara argues that we numerically enumerate qualities and other non-substances, and therefore a number distinct from those qualities must truly belong to them. He replies **“Not so.”** Numbers themselves belong, on the opponent's reckoning, to the class of non-substances. Yet the opponent must also admit numerical language *about numbers*, as in enumerating numbers. This numerical usage cannot require the inherence of one further number-quality in each number, for that would demand another number in the new number, and so without end. As one treats the numerical description of numbers as secondary or conditioned by an adjunct, one can treat the numerical description of other non-substances in precisely that manner. The similarity of the conditions is the ground of the analogy. If the objector insists that literal number belongs to qualities but its application to numbers is secondary, the challenge recurs: why should that special restriction be made in this case rather than the other? The explanation would require the very distinction in dispute. Thus any Prābhākara who relies on the Kaṇāda construction of numerical properties must face the same problem when applying that construction to number itself. The attempt to establish an additional number-quality in non-substances fails.
+</details>
+
 <details><summary>मूलम्</summary>
 
 अद्रव्येऽप्यस्ति संख्याव्यवहृतिबलतस्सा ततोऽन्या गुणादेर्मैवं संख्यासु संख्याव्यवहृतिवदियं स्यात्त्विहोपाधिसाम्यात् ।  

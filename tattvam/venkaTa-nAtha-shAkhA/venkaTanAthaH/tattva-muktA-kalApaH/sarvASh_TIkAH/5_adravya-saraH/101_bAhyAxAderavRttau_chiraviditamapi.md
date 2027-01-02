@@ -1,6 +1,14 @@
 +++
 title = "101 बाह्याक्षादेरवृत्तौ चिरविदितमपि"
 +++
+<details><summary>GPT 6 Sol.</summary>
+
+of the verse  
+That by which something known long ago is remembered although the external senses are no longer functioning is the latent disposition (*saṃskāra*). Assisted by the perception of something similar and other conditions, it helps consciousness produce recollection. It cannot be identical with the earlier experience, which has already ceased, nor merely with the present sight of something similar, which by itself could not recall something never experienced.  
+of Vedānta Deśika's commentary  
+Having rejected an additional productive power in non-substances, he begins to establish that recollection depends upon a *saṃskāra* distinct from the original act of experience and the later assisting circumstances. Recollection does not require present contact between an external sense and the remembered object. Even a thing known a long time earlier comes back to mind when such contact has ceased. The factor permitting that later recollection is called *saṃskāra*. It assists the mind or knowing consciousness when activated by auxiliary circumstances, for example the perception of something similar. The traditional formulation is **“सदृशादृष्टचिन्ताद्याः स्मृतिबीजस्य बोधकाः”**—“Similarity, the unseen factor, thought, and the like awaken the seed of memory.” This disposition cannot simply be the earlier cognition itself, because that cognition has long since disappeared and cannot now act as the presently operating assistance. Nor is the present sight of a similar thing sufficient by itself; otherwise the sight of something similar would produce memory even of things never previously encountered. Prior experience must have left a distinct causal trace, available to be awakened by those later circumstances.
+</details>
+
 <details><summary>मूलम्</summary>
 
 बाह्याक्षादेरवृत्तौ चिरविदितमपि स्मर्यते येन सोऽयं संस्कारस्तुल्यदृष्टिप्रभृतिसहकृतश्चेतसस्साह्यकारी ।  

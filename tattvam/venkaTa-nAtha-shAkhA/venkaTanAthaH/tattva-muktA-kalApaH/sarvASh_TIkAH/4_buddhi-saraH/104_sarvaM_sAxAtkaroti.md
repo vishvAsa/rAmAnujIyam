@@ -1,6 +1,14 @@
 +++
 title = "104 सर्वं साक्षात्करोति"
 +++
+<details><summary>GPT 6 Sol.</summary>
+
+of the verse  
+The liberated self, freed from restricting conditions, directly knows everything; no additional condition confers validity on that knowledge. By analogy intrinsic validity belongs to other cognition as well. Error does not concern the self's own essence or the bare essence of its object. Where it does arise, it concerns a qualification in one of two forms: a property constituting the object's identity or a property further distinguishing an identity already determined.  
+of Vedānta Deśika's commentary  
+The author adds that anyone who follows the meaning of scripture cannot readily abandon the doctrine of intrinsic validity. Scripture says, for example:
+</details>
+
 <details><summary>मूलम्</summary>
 
 सर्वं साक्षात्करोति स्वत उपधिगणैरुज्झितस्संप्रसादः प्रामाण्यं तत्र नोपाध्युपनतमिति तत्तुल्यताऽन्यत्र युक्ता ।  

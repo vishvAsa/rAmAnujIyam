@@ -1,6 +1,12 @@
 +++
 title = "037 साङ्ख्यैस्त्रेधोक्तमन्तःकरणमिह मनोबुद्ध्यहङ्कारभेदाच्चित्तम्"
 +++
+<details><summary>GPT 6 Sol.</summary>
+
+“The very mind is designated by the terms *buddhi*, *ahaṃkāra* and *citta* on account of the differences in its operations of determination, self-reference and reflection.”  
+Therefore even the listing of these items after mind and through *citta* among the principles can be understood as a listing of mind itself distinguished by particular operations. Nor is *citta* taught as an additional independent principle in scriptural accounts of creation and dissolution. The opening commentary on the first aphorism, which begins “It is this egoity that causes excessive pride of birth and contempt for others,” concerns a different issue: refuting the claim that the referent of “I” must be rejected. Even granting the alternative interpretation, there is no contradiction, since egoity may cause pride indirectly or merely by assisting in its production. Thus ends section 37: the rejection of a multiplicity of internal instruments.
+</details>
+
 <details><summary>मूलम्</summary>
 
 साङ्ख्यैस्त्रेधोक्तमन्तःकरणमिह मनोबुद्ध्यहङ्कारभेदाच्चित्तं चान्ये चतुर्थं विदुरुभयमसत्तादृशश्रुत्यभावात् ।  

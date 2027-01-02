@@ -1,6 +1,14 @@
 +++
 title = "065 प्राकट्यं नाम"
 +++
+<details><summary>GPT 6 Sol.</summary>
+
+of the verse  
+Some imagine a quality named “manifestness” in the object, produced by its relation to cognition. Such a quality is not observed. What renders ordinary dealings possible is simply being manifest: this is natural in self-revealing things and, elsewhere, consists in becoming the object of cognition. Usage such as “it shines” can be explained like “the sweetmeat tastes pleasant,” where the grammatical description implicitly involves the object of another's experience.  
+of Vedānta Deśika's commentary  
+Some philosophers posit in an object an extra quality called *prākaṭya* (“manifestness”), over and above the luminosity constituted by cognition itself. This supposed quality arises through the object's relation to cognition. He states and rejects the proposal, beginning **“Manifestness.”** No distinct such quality is actually perceived. What people mean when they say that something is revealed or manifest is that it becomes accessible for appropriate cognition and practical use. In something self-revealing this intelligibility belongs to it by nature; in other things it consists in being apprehended by cognition. The objector asks why, if manifestation resides in cognition, speakers grammatically predicate the verb “shines” or “appears” of the thing itself. Deśika answers by comparison. One says **“देवदत्ताय स्वदते मोदकः”**—“The sweetmeat tastes pleasant to Devadatta.” The sweetmeat is properly the object of Devadatta's tasting or enjoyment, even though it is grammatically treated as the subject of “tastes pleasant.” Similarly an object may be said to “shine” or “appear” even where the underlying cognitive fact is its being an object of knowing; the usage involves objecthood without requiring a separate quality of manifestness inhering in the thing. This defeats the unnecessary postulation of *prākaṭya*.
+</details>
+
 <details><summary>मूलम्</summary>
 
 प्राकट्यं नाम धर्मं कतिचन विषये बुद्धिसंबन्धजन्यं मन्यन्ते तन्न दृष्टं व्यवहरणविधावानुगुण्यं तु भानम् ।  

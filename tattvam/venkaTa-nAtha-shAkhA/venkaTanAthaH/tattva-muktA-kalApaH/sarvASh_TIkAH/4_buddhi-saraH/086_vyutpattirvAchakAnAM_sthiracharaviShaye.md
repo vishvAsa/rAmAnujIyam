@@ -1,6 +1,17 @@
 +++
 title = "086 व्युत्पत्तिर्वाचकानां स्थिरचरविषये"
 +++
+<details><summary>GPT 6 Sol.</summary>
+
+of the verse  
+Word-meanings concerning moving and unmoving things are learned from ordinary practice, not from direct application to God. Therefore one might say that extending such words to Him is merely figurative, like applying a country-name to its ruler. Not so: the Upaniṣads complete, rather than contradict, the earlier learning of meanings. The Lord's being the indwelling embodied Self is more than mere rulership such as Akṣapāda teaches.  
+of Vedānta Deśika's commentary  
+An objection is raised: if Brahman is the referent of every word, this seems opposed to ordinary acquisition of word-meanings. People learn the words “pot,” “cloth” and so forth in relation to pots and cloths, not by being shown the Supreme Lord. How can this conflict with learned usage be endured? The verse puts the objection with “Learning of denotative words.”  
+How, the opponent asks, can such expressions then apply to God? He offers a figurative explanation: just as “the king is the kingdom” or an expression identifying king and realm rests on the king's sovereignty, the application of words for the world to God could rest merely on His overlordship. The author rejects this with “Not so.”  
+The meaning is that the Upaniṣads **complete** the preliminary acquisition of words and do not abolish it. Upon listening to the Upaniṣadic teaching, one learns the fuller structure of the qualified referent. A similar supplementation occurs when a term like “god” has first been learned in relation to the bodily form in ritual discourse and is later understood to extend to the embodied self, which is distinct from the body. In the same way, knowledge that the Lord is the indwelling Self of the world completes the earlier understanding of worldly terms. Thus “There is no obstruction” means no genuine contradiction of ordinary verbal usage exists.  
+One might ask: Akṣapāda too admits God to be creator of the world; what more is gained by calling Him the embodied Self of the cosmos? The reply is “Embodiment is more than sovereignty.” If Akṣapāda accepted that the Lord upholds and controls the world, that the world exists solely for His purpose, and that words for a body ultimately refer to its embodied possessor, we could accept his view on those points. If he did not, the present reasoning opposes him. Akṣapāda as interpreted by the rival school speaks chiefly of sovereignty; our doctrine speaks of the whole world as God's body, and consequently of all words for the universe reaching Him. Thus concludes the reconciliation of ordinary learned word-meanings with Brahman's universal denotation (86).
+</details>
+
 <details><summary>मूलम्</summary>
 
 व्युत्पत्तिर्वाचकानां स्थिरचरविषये लोकतो नेश्वरादावव्युत्पन्नार्थवृत्तिस्त्वधिपतिनयतः स्यादमुख्येति चेन्न ।  

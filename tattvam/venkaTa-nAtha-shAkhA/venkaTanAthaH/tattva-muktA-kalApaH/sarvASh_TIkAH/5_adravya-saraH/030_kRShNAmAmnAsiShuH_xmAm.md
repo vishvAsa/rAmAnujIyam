@@ -1,6 +1,14 @@
 +++
 title = "030 कृष्णामाम्नासिषुः क्ष्माम्"
 +++
+<details><summary>GPT 6 Sol.</summary>
+
+of the verse  
+Scripture describes earth as black; that does not mean that other colors are absent from it, for perception and other evidence contradict such exclusion. Earth's touch, smell, and other qualities likewise vary under different kinds of heating. When water or fire displays altered colors, the earthly material mixed with it accounts for those appearances; water itself is nowhere seen to undergo alteration of its qualities merely through cooking.  
+of Vedānta Deśika's commentary  
+Someone asks how to understand the scriptural attribution of blackness to earth. He replies with **“Scripture describes it as black.”** The declaration **“What is black belongs to food [earth]”**—*यत्कृष्णं तदन्नस्य*—does not assert the absence of other colors in earth; such an interpretation is contradicted by perception and other established sources of knowledge. Earth is in fact apprehended in other colors too. Similarly, it must be admitted that variations in heating or cooking can produce differences in its touch, smell, and other properties, as observed. In turbid water, or in flame and smoke mixed with chaff and similar earthly material, differences of color are observed because of the special conjunction of earth with them. Those must be admitted according to observation rather than treated as intrinsic transformations of pure water or fire; hence **“When water ...”**. Even when water undergoes cooking, one never observes a genuine transformation of its characteristic qualities in the manner attributed to cooked earth. Accordingly, a constancy of its own characteristic properties may be stated. All these conclusions rest on fidelity to the observed course of things, not on an arbitrary insistence on uniform attributes. Thus the distinction between qualities produced by cooking and those not so produced is stated.
+</details>
+
 <details><summary>मूलम्</summary>
 
 कृष्णामाम्नासिषुः क्ष्मां तदिह न विरहं वक्ति रूपान्तराणां प्रत्यक्षादेर्विरोधात्पचनविषमितं स्पर्शगन्धादि चास्याः ।  

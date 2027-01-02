@@ -1,6 +1,16 @@
 +++
 title = "007 बुद्धिर्द्रव्यं विकारान्वयत"
 +++
+<details><summary>GPT 6 Sol.</summary>
+
+of the verse  
+Knowledge is a substance because it undergoes modification, like other substances; and because it is non-insentient, like the knower. Moreover, the many expressions concerning its contraction and the like would not be figurative. Its being a quality is not lost thereby; such being-a-quality is not established solely through the conventions of another school. In ordinary speech a quality is known as a dependent attribute; knowledge too is established as such, like radiance.  
+of Vedānta Deśika's commentary  
+At the appropriate point the author confirms what was stated earlier concerning the substantiality of knowledge: “Knowledge is a substance.” Even those opponents who define a substance as an inherent cause accept that what serves as a substrate of modifications is a substance. Thus “because it undergoes modification” affirms that knowledge possesses the distinguishing mark of substance. “Like another” means like a substance whose status is already agreed upon. Every other substance has some modification or other; hence the mark pervading substances is also present here, and substantiality is reasonably predicated of knowledge. This is not an inference with a conclusion indistinguishable from its reason: it establishes the applicability of the expression “substance”; the use of defining characteristics to regulate linguistic practice is acknowledged even by opponents.  
+He offers another inference with “like the knower.” Scripture has already shown that the self is self-luminous, and the opening of this *sara* has established the same of knowledge. The inference is accordingly: “Knowledge is a substance because it is self-luminous, like the self.”  
+To resolve any objection that the first reason is unestablished, while reinforcing the second inference, the author adds “the expressions concerning contraction and the like.” Contraction is expressed, for example, in:
+</details>
+
 <details><summary>मूलम्</summary>
 
 बुद्धिर्द्रव्यं विकारान्वयत इतरवद्बोद्धृवच्चाजडत्वात् संकोचादिप्रयोगा बहव इह तथा न ह्यमुख्या भवेयुः ।  

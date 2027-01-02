@@ -1,6 +1,18 @@
 +++
 title = "087 न ह्यक्षैः"
 +++
+<details><summary>GPT 6 Sol.</summary>
+
+of the verse  
+No attentive observer directly apprehends a signifying word over and above audible letters. The ordinary statement “We know a meaning from a word” does not reveal some additional unitary entity. Cognition of a collection of letters, or of collections of words, is accounted for by their common causal setting and their unity within apprehension. No further *sphoṭa* is therefore directly perceived.  
+of Vedānta Deśika's commentary  
+Having established that Brahman is ultimately denoted by every word, the author now investigates the nature of a word itself. The theorists of *sphoṭa* say that letters, being many, cannot convey meaning. We nevertheless speak of understanding a meaning “from a word,” as though the word were one. Therefore they posit a single, unchanging *word-sphoṭa* distinct from the letters, which conveys the word's meaning; similarly they posit a *sentence-sphoṭa* distinct from the separate words, which conveys the complete sentence meaning.  
+They further say that unity cannot belong merely to a collection of letters or words. The separate sounds lack identity both in place and time. Letters articulated through movements of the palate and other organs do not occur at a single place. If the fact that all are heard through one ear were enough to establish their spatial unity, every sound heard by that ear would form one word. Nor are the letters simultaneous, since speech successively articulates them. Accordingly, the *sphoṭa*-theorists posit a unitary word and a unitary sentence directly apprehended beyond the audible elements.  
+The answer is that letters which have been learned through grammar and other instruction as communicating one meaning are gathered by a single cognition into a composite: that composite is the word. Similarly, words which communicate their respective parts of a single connected sentence meaning compose the sentence. The relevant unity concerns items assembled into a unity in cognition; it does not require identity of physical location or simultaneity. Hence no conflict arises, since neither a word-sphoṭa nor a sentence-sphoṭa distinct from these collections has been apprehended, and awareness of unity can otherwise be explained.  
+Moreover, if letters and words collected in cognition were incapable of communicating meanings, they would equally be incapable of manifesting the alleged *sphoṭa*. The opponent would have to ask whether each letter manifests the *sphoṭa* separately or whether the collection does so, precisely the dilemma he raised against our account of conveying meaning. If he resolves this difficulty by accepting the cognitive combination of letters, why imagine a *sphoṭa* which has never been experienced? The known combined letters can convey the meaning directly.  
+The verse sums up all this with “No one apprehends.” Does direct perception reveal the *sphoṭa*? No; no such perception occurs. Nor may it be supplied as something required to explain the phenomenon: the statement “From a word we understand a meaning” is already intelligible through combinations apprehended together. The analogy is with a causal complex (*sāmagrī*), where one need not invent some further separate causal thing beyond the collection of cooperating causes. Likewise, no unitary word- or sentence-sphoṭa need be imagined beyond the grouped letters or words. Thus ends the rejection of the alleged perceptibility of *sphoṭa* (87).
+</details>
+
 <details><summary>मूलम्</summary>
 
 न ह्यक्षैः केऽपि वर्णाभ्यधिकमिह विदुर्वाचकं सावधानाः शब्दादर्थं प्रतीमस्त्विति च जनवचो नैकमन्यद्व्यनक्ति ।  

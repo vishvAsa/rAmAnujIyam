@@ -1,6 +1,14 @@
 +++
 title = "110 कर्मोत्क्षेपादिभेदात् कतिचिदकथयन्"
 +++
+<details><summary>GPT 6 Sol.</summary>
+
+of the verse  
+Some divide motion into five kinds, such as upward throwing, but this classification is weak. If direction determines the divisions, even ten kinds should be admitted for different directions. If any difference whatever determines them, they become innumerable. If the cause decides, the classification is not universally applicable; and if cognition decides, other varieties must be counted too, while overlapping descriptions are unavoidable.  
+of Vedānta Deśika's commentary  
+Continuing the discussion of action, Deśika questions the familiar fivefold Vaiśeṣika division into throwing upward, throwing downward, contraction, extension, and going. Why stop at five if what matters is direction? Differences of direction would license more divisions, including ten corresponding to the several directions. If the criterion is any distinctive character whatever, there is no fixed limit: motions vary in indefinitely many ways. If one instead appeals to their specific producing causes, no single such causal distinction is uniformly present in every member of a supposedly fixed class. If the five kinds are defined simply by our different cognitions of lifting, lowering, and so on, parallel cognitions of rotation, discharging, and innumerable other actions would equally demand separate kinds. Nor are the verbal and cognitive classifications mutually exclusive. A single occurrence may be described as going or returning, emerging or entering, according to its relation to different places or observers. Such overlap is evident in common usage. Therefore there is no demonstrated necessity that action possess exactly five ultimate subdivisions; one may distinguish particular motions according to their actually observed qualifying conditions.
+</details>
+
 <details><summary>मूलम्</summary>
 
 कर्मोत्क्षेपादिभेदात् कतिचिदकथयन् पञ्चधा तच्च मन्दं दिग्भेदात्तस्य भेदे दशविधमपि तत्कल्पनं सांप्रतं स्यात् ।  

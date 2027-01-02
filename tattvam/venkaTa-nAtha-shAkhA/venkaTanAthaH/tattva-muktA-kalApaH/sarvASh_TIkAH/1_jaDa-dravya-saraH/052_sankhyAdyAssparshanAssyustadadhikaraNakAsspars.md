@@ -1,6 +1,17 @@
 +++
 title = "052 सङ्ख्याद्यास्स्पर्शनास्स्युस्तदधिकरणकास्स्पर्शने गन्धवाहे"
 +++
+<details><summary>GPT 6 Sol.</summary>
+
+of the mūla  
+If it is objected that number and other qualities belonging to air must likewise be apprehended through touch, because their fitness for perception is tied to that of the supporting substance, we accept part of that consequence. The supposed invariable connection is not established universally: it fails in the self and similar instances, whose nature may be apprehended without all their qualities. If one insists on confining it to other substances, let the continually moving wind itself also fall under the acknowledged external cases.  
+of the author's commentary  
+The objection to the direct perception of air proceeds as follows. If air is perceived by touch, the two-sense qualities belonging to it—number, size, and the like—must be perceived by touch at the same time. For such qualities are allegedly fit for apprehension precisely when the substance that supports them is fit to be apprehended. The verse concedes that part of the result is welcome. Just as one recognises a single flame or a single stream of water, one can recognise “this is one current of air.” In winds emerging from distinct openings, a careful observer who feels them can recognise two currents, their distinctness, and other quantitative relations.  
+The extent of air in contact with a particular area of the tactile organ is indeed apprehended, as delimited by that contact. Even in touching a pot, the sense of touch does not reveal the size of those regions that lie outside the area contacted. When wind touches a person and then withdraws, conjunction and separation become evident. If several streams of air reach different parts of one body through openings in reeds or similar channels, relative distance and proximity can also be recognised. Its motion is apparent from the cognition “the wind blows”; otherwise we would have to deny that the flow of a river can be detected by touch. If number and similar qualities are not apprehended when air forms an indistinct or coalescent mass, corresponding failures occur with water too.  
+The author also defeats the alleged universal rule. A person cognises “I am one,” yet does not thereby apprehend the size of the self; indeed this explains the dispute whether the self is minute, all-pervasive, or coextensive with the body. Other such exceptions occur. Even among external things, an object may be apprehended without one's detecting whether there are two or three. The opponent might restrict his rule to entities outside those acknowledged exceptions. The author responds, with a hint of irony, “then also in the continually moving thing”: according to what is actually experienced, wind too must be included among such external cases. Even the opponent cannot avoid determining these matters by the observed range of apprehension. Here ends the establishment of the direct perception of air.  
+**Textual note:** The transcript `इ(ष्टंत्वं)ष्टस्त्वंशेन` is visibly corrupt. The English follows the commentary's explanation that part of the objection is admitted (*iṣṭam aṃśena*).
+</details>
+
 <details><summary>मूलम्</summary>
 
 संख्याद्यास्स्पर्शनास्स्युस्तदधिकरणकास्स्पर्शने गन्धवाहे तेषां द्रव्योपलम्भप्रतिनियतनिजाध्यक्षयोग्यत्वतश्चेत् ।  

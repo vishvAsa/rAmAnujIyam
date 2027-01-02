@@ -1,3 +1,14 @@
+<details><summary>GPT 6 Sol.</summary>
+
+of the verse  
+At first the pervaded sign is known as occurring in the subject, but the pervader is not thereby known as occurring there. Next the relation of pervasion is recollected, but that does not establish both sign and pervader in the subject. Even the judgment that this subject possesses such a pervaded sign does not yet present the pervader in the subject. Hence the cognition determining that the pervader belongs to the subject cannot arise merely from perception or a retained impression.  
+of Vedānta Deśika's commentary  
+To reinforce what has been established, the author again considers and dismisses the proposed alternatives: “The pervaded property in the subject.” Is fire itself perceived at the moment smoke is seen? At that time smoke and its visible characteristics are apprehended, but the fire to be inferred is not. This is conveyed by “Here there is no occurrence of the pervader.”  
+When the pervasion is subsequently remembered, fire has already been established in the illustration, such as the kitchen, where the relation was previously observed. Yet fire is not thereby established in the subject now being examined. Hence the verse says “Nor from that.”  
+The opponent next suggests that when the minor premise is applied to the subject, the probandum may already be established, making inference superfluous. To reject this, the verse says “Possessing such a pervaded sign.” Cognition arising from the application apprehends that the inferential mark whose pervasion has been learned is a property of the subject; it does not yet apprehend that the conclusion itself belongs to the subject. Thus apprehension of the conclusion as present in the subject is not produced by sensory perception; nor is it produced by an impression left by the earlier apprehension of pervasion; nor by the two taken together. But the cognition that the *pervaded reason* occurs in this particular subject produces apprehension that the pervader or probandum occurs there too. Inference is thereby securely established as a distinct source of knowledge (verse 39).  
+Thus ends the establishment that inference is not subsumed under perception or the other preceding means.
+</details>
+
 <details><summary>मूलम्</summary>
 
 पक्षस्थं व्याप्यमादौ विदितमिह तु न व्यापकस्य प्रसक्तिर्व्याप्तिस्तेन स्मृता स्यान्न च तत उभयोर्निश्चयः पक्षयोगे ।  

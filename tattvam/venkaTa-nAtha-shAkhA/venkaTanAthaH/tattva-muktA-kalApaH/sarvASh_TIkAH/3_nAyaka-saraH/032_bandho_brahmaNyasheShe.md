@@ -1,6 +1,16 @@
 +++
 title = "032 बन्धो ब्रह्मण्यशेषे"
 +++
+<details><summary>GPT 6 Sol.</summary>
+
+of the verse  
+If bondage results merely from the conjunction of Brahman with an adjunct, the whole of Brahman would be bound. If it depends instead on the portion spatially associated with the adjunct, that association varies as the adjunct moves, and bondage and release would lose their fixed subjects. Cutting off a portion of what cannot be divided is impossible; the supposed part cannot be intrinsic to Brahman on this theory. Nor can the adjunct, even if called Brahman, experience being a living self, since it is insentient.  
+of Vedānta Deśika's commentary  
+The opponent defines a living self as Brahman restricted by a qualifying adjunct. Several interpretations of that statement are possible. Does it mean (1) Brahman itself, merely qualified by conjunction with an adjunct; (2) a spatial portion separated by delimitation, like space within a pot; (3) a portion actually cut off, like water drawn into a jar; (4) a partial separation like the split tip of a piece of timber; (5) a naturally existing part of Brahman whose distinction is merely made manifest by contact with an adjunct; or (6) a part whose very dimensions are restricted by the adjunct, like the portion of earth enclosed in a pot? The author considers all six.  
+Against the first he says “bondage.” If connection with an adjunct qualifies Brahman itself, no eternally liberated divine part can be separated from what is affected; nor can there be a definite distinction between bound and liberated subjects. The second alternative is represented by “through spatial association.” As the adjunct moves, the portion of space it delimits changes, just as the space inside a moving pot is not an unchanging individual section of the all-pervasive sky. There could then be no fixed individual self who remains bound or is liberated: bondage would arise irrespective of karma, while liberation would arise without regard to the knowledge appropriate at the relevant time.  
+The objector cites the remembered statement:
+</details>
+
 <details><summary>मूलम्</summary>
 
 बन्धो ब्रह्मण्यशेषे प्रसजति स यदोपाधिसंयोगमात्रात् सादेश्याच्चेदुपाधौ व्यभिचरति भवेद्बन्धमोक्षाव्यवस्था ।  

@@ -1,6 +1,16 @@
 +++
 title = "074 युक्तिः प्रश्नोत्तरादेर्न"
 +++
+<details><summary>GPT 6 Sol.</summary>
+
+of the verse  
+“Questioning and answering cannot be explained without a distinction of persons and of their knowledge; therefore some of the emanations must be persons distinct from the Supreme, yet related to Him.” Not so. The omniscient Lord, whose play is free, enacts the distinction between Himself and another, compassionately teaching good people how teacher and pupil and others should conduct themselves.  
+of Vedānta Deśika's commentary  
+The author considers another argument for treating the Supreme and the emanations as different persons. The phrase “questioning and answering, and so forth” includes the sorrow, anger, and other reciprocal activities described between Kṛṣṇa and Balabhadra. In the *Sāttvata* and related scriptures, Vāsudeva, Saṅkarṣaṇa, and the other forms appear in a succession of questions and replies, as between teacher and disciple, through which knowledge is obtained. A person would not question and answer **himself**, since the ordinary motives and purposes of such an exchange would be absent; the interlocutors must therefore be two conscious persons.  
+Could this distinction be asserted without first identifying their differing characteristics? The verse adds “and a difference in knowledge.” An ordinary student asks because he knows less, while the teacher answers because he knows more. This is familiar from worldly conduct and Vedic instruction, and the opponent invokes it to support his proposal.  
+The author replies that the narrated conduct can be explained even without distinct divine individuals. The omniscient Lord freely engages in play and voluntarily **acts as though He were another**. The emphatic “Himself” signifies His assumption of both roles. The purpose is instruction: through a compassionate sport He teaches religious persons how students, teachers, and other persons should conduct themselves. The apparent interpersonal exchange therefore provides a model for conduct, not a proof that the one omniscient Lord is divided into independently knowledgeable and ignorant persons. Thus ends the explanation of the Lord's enactment of teacher and disciple within His own manifestations (verse 74).
+</details>
+
 <details><summary>मूलम्</summary>
 
 युक्तिः प्रश्नोत्तरादेर्न हि पुरुषभिदां बुद्धिभेदं च मुक्त्वा तस्माद्व्यूहादिभेदे कतिचन पुरुषाः स्युः परेणानुबद्धाः ।  

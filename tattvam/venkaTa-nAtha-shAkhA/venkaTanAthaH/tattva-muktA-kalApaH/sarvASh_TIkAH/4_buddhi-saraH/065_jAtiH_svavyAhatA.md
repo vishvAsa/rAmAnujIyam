@@ -1,6 +1,15 @@
 +++
 title = "065 जातिः स्वव्याहता"
 +++
+<details><summary>GPT 6 Sol.</summary>
+
+of the verse  
+A *jāti* is an answer contradicting itself, and under different qualifying conditions it takes many forms. Among its faults are relinquishing what is correct, adopting what is incorrect, and applying an objection where it is irrelevant; contradiction of oneself runs through all its kinds. A *chala* is a denial based on a fabricated meaning of another's words; its several varieties depend upon the ways words function. No lengthy exposition is needed here.  
+of Vedānta Deśika's commentary  
+He now explains the definitions and divisions of *chala* and *jāti*. Earlier two variant definitions of *jāti* were reported: “a reply that contradicts itself,” and “a reply incapable of proving the defect it alleges.” By “According to qualifying conditions” he indicates that these rejoinders divide into many forms, such as the counter-property argument (*pratidharmasamā*) and the other customary varieties, each distinguished by subsidiary definitions.  
+The specific faults in such rejoinders are abandoning a sound element of an argument, adopting an unsound element, and extending an objection to a subject to which it does not apply. But the common defect running through every *jāti* is self-contradiction. The verse then defines *chala*: an assertion of a supposed refutation based on a fabricated interpretation of the speech under attack. It is threefold according to the primary, figurative, and intended usages of words—differences in the means through which utterances convey their meanings. Since this classification is well known from numerous works, there is no need to elaborate it here. Thus concludes the definitions and divisions of *jāti* and *chala* (65).
+</details>
+
 <details><summary>मूलम्</summary>
 
 जातिः स्वव्याहता वागुपधिनियतिभिर्भिद्यतेऽनेकधा सा युक्तत्यागस्त्वयुक्तग्रहणमविषये वृत्तिरप्यत्र दोषाः ।  

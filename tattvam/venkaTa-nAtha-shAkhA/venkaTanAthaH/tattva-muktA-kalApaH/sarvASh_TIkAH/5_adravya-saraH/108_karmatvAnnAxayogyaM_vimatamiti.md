@@ -1,6 +1,14 @@
 +++
 title = "108 कर्मत्वान्नाक्षयोग्यं विमतमिति"
 +++
+<details><summary>GPT 6 Sol.</summary>
+
+of the verse  
+If one argues that disputed motion is never perceptible because it is motion, the inference lacks an established concomitance. Even perceptible activities, such as the sun's movement, may escape observation through absence of appropriate conditions. Otherwise there would be no separate motion at all; the new location would arise from the admitted cause of motion. Or every conjunction involving two things would always have to involve motion in both.  
+of Vedānta Deśika's commentary  
+Certain opponents maintain that all motion must invariably be inferred, never directly seen. For them motion is inferred from a body attaining another place, and they argue: “The motion in dispute is imperceptible, because it is motion, like the motion of an atom.” Deśika answers that the required universal relation cannot be known if no motion is ever perceived. The opponent may ask whether this makes the movement of the sun immediately visible. But even an object suitable for perception need not be perceived when a required accessory condition is absent. Remoteness, obstruction, and similar conditions can prevent its apprehension; the sun's apparent motion is ordinarily not directly discerned because of distance. Furthermore, denying all perception of motion threatens the very reason for positing it as something distinct. If all that is given is the effect, attainment of a different place, why not attribute that attainment directly to whatever cause was already admitted as the cause of motion? The intervening, never apprehended movement would be redundant. Finally, the conjunction of two wrestlers or two butting rams may be produced by the motions of both parties. If that model were extended indiscriminately, conjunction between a post and a moving hawk would require motion in the post as well. The opponent escapes this only by appealing to the evident difference between a moving and a stationary participant, thereby acknowledging that motion is perceptible in some cases. His thesis of universal imperceptibility contradicts his own defense.
+</details>
+
 <details><summary>मूलम्</summary>
 
 कर्मत्वान्नाक्षयोग्यं विमतमिति यदि व्याप्तिशून्यं तदेतद्योग्यत्वेऽपि ह्यदृष्टिस्सहकृदपगमादर्यमादिक्रियाणाम् ।  

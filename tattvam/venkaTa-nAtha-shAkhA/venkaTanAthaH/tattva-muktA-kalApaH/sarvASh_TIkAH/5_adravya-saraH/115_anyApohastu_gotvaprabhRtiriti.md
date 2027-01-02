@@ -1,6 +1,14 @@
 +++
 title = "115 अन्यापोहस्तु गोत्वप्रभृतिरिति"
 +++
+<details><summary>GPT 6 Sol.</summary>
+
+of the verse  
+Cowhood and the other universals are not mere exclusions of what is other, because they are apprehended positively as definite natures. If mutual exclusions must first be known to establish each other, there is reciprocal dependence. Positive opposite natures already determine the relevant distinctions without such inventions. The inference that every meaning is exclusion because it is a word-meaning lacks a universal concomitance.  
+of Vedānta Deśika's commentary  
+Having stated the realist argument for universals, he rejects the Buddhist theory that the meaning of a generic word is merely exclusion (*apoha*). On that account cowhood amounts to the exclusion of non-cows and horseness to the exclusion of non-horses. But when one cognizes a cow or cowhood, the thing is experienced in a positive, affirmative way, as “this,” not merely as the absence of what is not a cow. Moreover, to know what counts as “non-cow” one must already know what a cow is, while to define cowhood wholly as exclusion of non-cows one would first need the very exclusion whose meaning is under discussion. The two depend on each other. Asked how the cognition “a cow is a cow” acquires its definite scope, Deśika points to the positively given, opposed characters involved. Horseness, as a determinate positive character incompatible with cowhood, helps demarcate cows from horses. In contrast, “non-cowhood” extends to indefinitely many unlike things; its indiscriminate breadth provides no positive account of the specific common nature of cows. There is therefore no need to postulate exclusion as the essence of universals once the real discriminating characters are acknowledged. Nor is the Buddhist inference sound: “Every meaning expressed by a word is an exclusion, because it is a word-meaning, like the meaning of ‘non-pot.’” The supposed universal relation is unestablished. The term *svalakṣaṇa* (“particular characteristic”) itself is not simply an expression for exclusion; this supplies a counterexample from the opponent's own vocabulary. Accordingly the theory of universals as mere exclusion fails.
+</details>
+
 <details><summary>मूलम्</summary>
 
 अन्यापोहस्तु गोत्वप्रभृतिरिति तु नेदंतया तत्प्रतीतेरन्योन्यापोहबुद्ध्या नियतिरिति मिथस्संश्रयस्तत्प्रतीतौ ।  

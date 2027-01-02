@@ -1,6 +1,26 @@
 +++
 title = "007 तत्र द्रव्यम्"
 +++
+<details><summary>GPT 6 Sol.</summary>
+
+of the verse  
+Among these, substance is that which admits of changing states. Primordial matter possesses the qualities beginning with sattva. Time is that to which designations such as “year” apply. The individual self is atomic and cognizant; the Lord is the other Self. Eternal manifestation is said to be distinct from the three-guṇa substance, while likewise possessed of sattva. Cognition is the manifestation of an object to a knower. These are the characteristics of substance stated in brief.  
+of the *Sarvārtha-siddhi* commentary  
+The author presents the defining characteristic of substance, the subject currently under discussion, and the characteristics of its subordinate divisions. He begins with **“तत्र”** (“among these”). **“Among these”** means among substance and non-substance.  
+**“द्रव्यं दशावत्”** (“substance is possessed of states”) means that it is capable of having changing attributes. Even in the case of the Lord and similar beings, connections with material things are adventitious. For when a material entity moves, a connection between it and the all-pervading Lord does indeed occur.  
+As before, the term **“प्रकृति”** (“primordial matter”) also indicates its transformations; it means the substance designated by the expression **“त्रिगुण”** (“possessed of the three guṇas”). He defines it by reference to its own qualities through the expression beginning **“गुणैः”** (“by the guṇas”). Here **“इह”** (“in this context”) refers to the distinction between the unmanifest and time. Of the three-guṇa substance, rajas and tamas are distinguishing characteristics taken separately, while sattva is specified in its character as a cause of bondage.  
+**“कालोऽब्दाद्याकृतिः”** (“time has the form of years and the like”) means that time is the subject of linguistic usage such as “year” because of distinctions produced by limiting conditions. Later the position that time itself undergoes the various transformations will also be presented.  
+The phrase **“अणुरवगतिमान्”** (“atomic and cognizant”) distinguishes the individual self both from the Lord, by atomicity, and from insentient atoms, by cognition. **“ईशोऽन्य आत्मा”** (“the Lord is the other Self”) means a conscious being distinct from the atomic individual self. Statements in the aphorisms and other authoritative texts attributing omnipresence to the individual self or atomicity to the Lord are said to have a different purport.  
+After **“संप्रोक्ता”** (“is declared”), the understood words are “by the scriptures concerned with this matter.”  
+**“त्रिगुणसमधिका”** means distinct from the substance constituted of the three guṇas. **“सत्त्वयुक्ता”** means endowed with the special quality called sattva. Time and other things too are distinct from the three-guṇa substance; this added qualification therefore distinguishes eternal manifestation from them.  
+The word **“तथैव”** (“in the same way”) is used with the intention that the likeness to the three-guṇa substance holds only to this extent: sattva is present. Alternatively, the common feature is expressed in the passage:
+
+“Because of its purity, sattva is illuminating.”  
+For there too sattva, which in primordial matter shares a locus with rajas and tamas, possesses that luminous character.  
+**“ज्ञातुर्ज्ञेयावभासो मतिः”** (“cognition is the manifestation of an object to a knower”) means: the object-directed manifestation, established as resting in the referent of “I” in the experience **“I know this”**, is cognition. Even when it is in a state of this kind, one apprehends it as qualified by that state.  
+Finally, **“द्रव्यलक्ष्म”** (“the characteristic of substance”) is to be understood as meaning the characteristics of substance both generally and in particular. Thus ends the seventh section: the definition of substance and its varieties.
+</details>
+
 <details><summary>मूलम्</summary>
 
 तत्र द्रव्यं दशावत्प्रकृतिरिह गुणैस्सत्त्वपूर्वैरुपेता कालोऽब्दाद्याकृतिस्स्यादणुरवगतिमान् जीव ईशोऽन्य आत्मा ।  

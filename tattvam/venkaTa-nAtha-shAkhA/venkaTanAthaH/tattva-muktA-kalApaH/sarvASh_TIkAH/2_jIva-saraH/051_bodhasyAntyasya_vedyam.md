@@ -1,6 +1,15 @@
 +++
 title = "051 बोधस्यान्त्यस्य वेद्यम्"
 +++
+<details><summary>GPT 6 Sol.</summary>
+
+of the mūla  
+What, precisely, does your last cognition know? Pure Brahman, Brahman associated with māyā, the realm of differences, the falsity of that realm, or nothing at all? In the first case Brahman becomes an object, in the next two illusion survives; in the fourth, a real falsity would generate duality while an unreal falsity would destroy your claim; in the fifth, the occurrence would not be cognition.  
+of the author's commentary  
+The cognition alleged to cancel illusion is either object-directed or objectless. If object-directed, is it directed at Brahman or something other than Brahman? If at Brahman, does it know pure Brahman or Brahman with māyā? If at something else, does it know the world of difference or the alleged falsity of that world? These make four cases; objectlessness is a fifth. In the first, Brahman must be an object of awareness and so would become a “seen” item, violating the opponent's own distinction between seeing consciousness and seen things. His arguments that the seen is unreal would become inconclusive—or would equally make Brahman unreal.  
+In the second case, perceiving Brahman together with māyā retains illusion. In the third, perceiving a differentiated world likewise retains illusion. In the fourth, does the cognition have the falsity of the world as a real or unreal object? If real, a second real item exists alongside Brahman and nonduality is defeated. If unreal, the claim that the final knowledge has genuinely established falsity contradicts itself. A supplementary verse states:
+</details>
+
 <details><summary>मूलम्</summary>
 
 बोधस्यान्त्यस्य वेद्यं किमु तव विशदं ब्रह्म मायान्वितं वा किं वा भेदप्रपञ्चः किमु तदनृतता किन्नु वेद्यं न किञ्चित् ।  

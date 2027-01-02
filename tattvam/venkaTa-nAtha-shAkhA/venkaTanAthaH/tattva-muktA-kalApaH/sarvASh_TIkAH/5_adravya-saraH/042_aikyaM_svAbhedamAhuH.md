@@ -1,6 +1,14 @@
 +++
 title = "042 ऐक्यं स्वाभेदमाहुः"
 +++
+<details><summary>GPT 6 Sol.</summary>
+
+of the verse  
+Some identify unity with a thing's nondifference from itself, citing judgments such as “there is no difference; it is just one,” and the familiar statement that an illusion of unity arises from failure to notice difference. Others understand it as the continued existence of the thing itself, even alongside other things. On this latter view too unity must be distinct from bare essence, because the erroneous apprehension of two or more things where there is one can occur.  
+of Vedānta Deśika's commentary  
+Having established a legitimate sense of unity, he sets out divergent accounts of its precise constitution. Certain teachers define unity as a thing's own absence of difference from itself. Their reason is that people explaining unity commonly say that it amounts to there being no difference: “There is no difference; it is one alone.” Other customary expressions favor this account. When a person is mistakenly thought to be one with another, it is commonly said that the illusion of unity arose through failure to notice difference. This locution is familiar and must be acknowledged by everyone, according to those teachers. Thus they conclude that unity consists in the absence of difference. Other teachers take unity to be the particular thing's own positive existence, which persists whether or not other things are present along with it. Yet that positive existence, too, must be differentiated from the thing's essence taken simply by itself. Otherwise erroneous cognition of two where only one exists would be impossible. In the familiar mistake “There are two moons,” the moon's actual nature still appears; what is not correctly apprehended is its unity. The same distinction must therefore be maintained even if unity is described as positive self-existence. Hence, whether the preferred explanation is nondifference or continued self-existence, some distinction between unity as cognized and the bare essential character of the object must be admitted to explain errors about number. This is the disagreement among teachers concerning the nature of unity.
+</details>
+
 <details><summary>मूलम्</summary>
 
 ऐक्यं स्वाभेदमाहुः कतिचन न भिदाऽस्त्येकमेवेति दृष्टेर्भेदादृष्ट्यैक्यमोहस्तदिति च वचनं तत्रतत्राभ्युपेतम् ।  

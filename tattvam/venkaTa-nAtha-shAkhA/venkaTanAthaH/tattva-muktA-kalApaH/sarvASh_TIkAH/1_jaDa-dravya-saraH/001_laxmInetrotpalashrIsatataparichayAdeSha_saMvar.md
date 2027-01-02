@@ -1,6 +1,12 @@
 +++
 title = "001 लक्ष्मीनेत्रोत्पलश्रीसततपरिचयादेष संवर्धमानो"
 +++
+<details><summary>GPT 6 Sol.</summary>
+
+of the verse  
+May the darkness of the body of the foe of Kaiṭabha grant us abundant streams of prosperity! It increases through unceasing intimacy with the beauty of the lotus-like eyes of Lakṣmī; it finds a supporting hand in the swarm of bees humming around the lotus of His navel; its splendour is heightened by the unbroken garland of tulasī; and it steals the lustre of the Yamunā.
+</details>
+
 <details><summary>मूलम्</summary>
 
 लक्ष्मीनेत्रोत्पलश्रीसततपरिचयादेष संवर्धमानो नाभीनालीकरि(ङ्ग)ङ्खन्मधुकरपटलीदत्तहस्तावलम्बः ।  

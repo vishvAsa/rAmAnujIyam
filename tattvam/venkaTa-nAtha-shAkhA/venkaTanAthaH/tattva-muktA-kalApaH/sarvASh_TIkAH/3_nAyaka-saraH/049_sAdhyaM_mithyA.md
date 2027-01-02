@@ -1,6 +1,16 @@
 +++
 title = "049 साध्यं मिथ्या"
 +++
+<details><summary>GPT 6 Sol.</summary>
+
+of the verse  
+Is the unreality which you wish to prove itself unreal or not? Neither alternative is appropriate: one is useless, and the other is encumbered by the defects of positing an indivisible reality and the like. The first is accepted by me too, while the other gives Brahman a real second. If the supposed unreality is included in the subject, contradiction and similar objections follow; if excluded, the inferential reason overextends to it. Should that unreality itself be Brahman's nature, the universe described as unreal would be accompanied by Brahman, which is exactly what we accept.  
+of Vedānta Deśika's commentary  
+Having shown that “unreality” cannot be maintained as a self-consistent type of entity, the author now shows that it is equally impossible to maintain it as a **property**. Does the property of unreality itself possess unreality or reality? This is the dilemma expressed by “is the conclusion unreal, or not?” It is addressed to the person who claims that the world apart from Brahman is unreal.  
+The two alternatives are respectively inadmissible because the first is useless and the second produces the other defects described. “And the like” includes opposition to the claimant's own system. The futility of the first is explained by “I too accept the first”: admitting that the world's alleged unreality is itself unreal produces only a result already conceded or void of its intended effect. The contradiction with the opponent's doctrine is expressed by “a real difference would arise in the Supreme,” since a really existent property of unreality would constitute an additional real thing alongside Brahman.  
+The author also asks whether this property of unreality is itself included in the subject of the proof. If it is included, and its reality is established by valid knowledge, proving its unreality contradicts that knowledge. If it is not independently established, the inference merely proves an admitted point; and negating the very property being predicated also makes the statement self-contradictory. The purported way out—that a concept may establish itself while negating its own reality—does not work here. As a further verse puts it:
+</details>
+
 <details><summary>मूलम्</summary>
 
 साध्यं मिथ्या न वा ते द्वितयमनुचितं निष्फलत्वादिदोषादाद्यं हीष्टं ममापि प्रसजति भवतस्सत्यभेदः परस्मिन् ।  

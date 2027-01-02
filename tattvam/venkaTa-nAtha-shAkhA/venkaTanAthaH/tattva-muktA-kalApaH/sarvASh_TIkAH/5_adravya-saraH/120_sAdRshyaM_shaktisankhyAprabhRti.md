@@ -1,6 +1,14 @@
 +++
 title = "120 सादृश्यं शक्तिसङ्ख्याप्रभृति"
 +++
+<details><summary>GPT 6 Sol.</summary>
+
+of the verse  
+Some declare resemblance, power, number, and the like separate from the established classes of qualities. But that would entail unlimited proliferation, since a distinct form is perceived in every quality. If similarity permits their common classification as qualities, the same applies to the disputed cases. Or what is gained from this inquiry—like investigating a crow's teeth—when the principal aim is to understand the self and Supreme?  
+of Vedānta Deśika's commentary  
+He reports and challenges the view that resemblance, causal power, number, and related notions must be placed in categories separate from quality and the accepted distinctions. If the slightest difference of character is sufficient to place resemblance outside the category of quality, the same rule would force every particular quality to be separated into another ultimate category, since each kind has distinctive features. Such a multiplication is excessive. The opponent may say that the many familiar qualities are gathered under qualityhood because they share a common character. Deśika responds that, by the very same principle, one should be able to bring the proposed exceptional items within an already acknowledged category, through whatever common characteristic is truly relevant. There is no warrant for insisting that one set can be grouped by likeness but another cannot. Finally, he offers a more pragmatic alternative: for a Vedāntic inquiry chiefly concerned with a correct knowledge of the individual self and the Supreme Self, the minute question whether resemblance and similar notions are ultimately separate from or included in the category of qualities may be as pointless as inspecting the teeth of a crow. It should not be allowed to obscure the substantive investigation.
+</details>
+
 <details><summary>मूलम्</summary>
 
 सादृश्यं शक्तिसंख्याप्रभृति च कतिचिद्भिन्नमूचुर्गुणादेः स्यादत्रातिप्रसक्तिः प्रतिगुणमगुणीकारलिङ्गोपलब्धेः ।  

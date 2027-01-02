@@ -1,6 +1,15 @@
 +++
 title = "022 देहान्तर्मात्रदृष्टेः पृथगिह"
 +++
+<details><summary>GPT 6 Sol.</summary>
+
+of the mūla  
+Because experience reveals the self only within its body, because scripture distinguishes the departures of sense powers, breath, and living self, because numerous statements agree, because minuteness is stated without a figurative adjunct, because the lower self is differentiated from the Lord as being no greater than a needle-point, and because texts describe its movement, the self is minute. Statements of its pervasion refer to its kind, an attribute, unhindered passage, or similar circumstances.  
+of the author's commentary  
+What is the positive evidence for minuteness? If the self were both ubiquitous and self-manifest, why would it not always appear everywhere? To say that a universal “I” is indeed experienced everywhere would require cognitions like “I am here in every body” as readily as “I am in this body.” There is no evidence for a dim form of universal self-apprehension. The suggestion that one appears only where another manifestation-aiding condition is present conflicts with self-luminosity. If self-perception is assigned instead to the mind, why would a pervading self still be perceived only locally? The place where cognitive conditions arise does not necessarily limit the object of awareness, as one sees from knowledge of unseen merit. A supposed illusion of location due to body-identification does not explain the fact that even correct introspection and concentrated awareness apprehend one's own self as restricted. Scripture likewise says that the self is situated within the heart.  
+Another reason is “separate departures.” Since scripture specifies departure of the self independently of the departures of senses and breaths, one cannot explain every reference to its movement as only the movement of its vital apparatus. “Numerous statements” gives the abundance of positive scriptural declarations precedence over statements seemingly suggesting pervasion. Examples include:
+</details>
+
 <details><summary>मूलम्</summary>
 
 देहान्तर्मात्रदृष्टेः पृथगिह विषयिप्राणजीवोत्क्रमोक्तेर्भूयोवाक्यानुसारदणुरिति वचने तादृशोपाध्यनुक्तेः ।  

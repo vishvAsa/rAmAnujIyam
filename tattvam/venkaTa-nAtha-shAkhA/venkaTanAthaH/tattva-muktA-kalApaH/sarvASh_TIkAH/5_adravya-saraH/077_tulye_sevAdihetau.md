@@ -1,6 +1,14 @@
 +++
 title = "077 तुल्ये सेवादिहेतौ"
 +++
+<details><summary>GPT 6 Sol.</summary>
+
+of the verse  
+If an unseen force is inferred because apparently similar service and other actions yield different results, some subtle difference among their causes may account for the divergence; there is no reason to invent an additional bearer of unseen efficacy. The outsiders' claim that actions necessarily yield fruits resembling their objects leads to excessive consequences. The unseen intermediary must therefore be established here by scripture, not independently of it.  
+of Vedānta Deśika's commentary  
+Some concede the need for *adṛṣṭa* but claim that inference alone establishes it, because similar acts of service, study, and the like are found to yield different results. He reports this claim and answers that unobserved small differences among the causal factors already accepted could explain divergent effects. Merely observing unequal fruits does not compel the invention of a further distinct entity or substrate called the unseen. On the inferential account one must posit both an additional unseen entity and further differences within that entity to explain different fruits; the author's alternative requires only some difference in the familiar causal conditions and is therefore simpler. Consequently an unidentified *adṛṣṭa* cannot be independently established by this reasoning, and its determinate character must be known through scripture. Another theory asserts that an action's fruit necessarily corresponds in pleasantness or painfulness to the object of the action itself. This yields counterexamples. An action associated with a pleasurable object may be sinful and bring suffering, while the painful discipline of a child or pupil may yield a genuinely beneficial or pleasant result. Neither pleasantness nor unpleasantness of the immediate object governs the final fruit in such a mechanical way. The determinate unseen moral consequence is therefore made known by authoritative teaching, not by speculative inference modeled on the immediate feeling of an action.
+</details>
+
 <details><summary>मूलम्</summary>
 
 तुल्ये सेवादिहेतौ फलभिदुरतया साध्यते चेददृष्टं हेतोस्सूक्ष्मोऽस्तु भेदो न खलु समुचिता धर्मिणोऽन्यस्य कॢप्तिः ।  

@@ -1,6 +1,14 @@
 +++
 title = "051 ख्यातत्वाच्छब्दवाच्यो विमतिविषय"
 +++
+<details><summary>GPT 6 Sol.</summary>
+
+of the verse  
+It is not correct to say that, in an inference such as “What is disputed is expressible because it is known,” the reason is pointless because no one can genuinely dispute the conclusion. A simpleton may become confused through failing to perceive the contradiction, through a fragment of scripture, or through specious reasoning; such a person must be instructed by those skilled in tracing the course of valid cognition.  
+of Vedānta Deśika's commentary  
+An objection remains: the purely positive inference “The disputed object is expressible because it is knowable” serves no purpose, because there is no real disagreement over that proposition. The author rejects this objection in the first half of the verse, beginning with “Because it is known.” He explains why such an inference does serve a purpose through the expression “Failure to recognize the contradiction.” Thoughtless persons whose intellectual maturity is like that of children may fail to recognize the self-contradiction involved in denying the expressibility of something while discussing it. Hearing an isolated fragment of scripture, “From which words return” (*yato vāco nivartante*), or encountering the doctrine of disguised Buddhists, they may be bewildered. The purely positive inference can awaken such persons to the contradiction and guide them to understanding. That is the meaning of the latter half. Thus concludes the purpose served by a special purely positive inference (51).
+</details>
+
 <details><summary>मूलम्</summary>
 
 ख्यातत्वाच्छब्दवाच्यो विमतिविषय इत्यादिरूपे तु साध्ये व्यर्थोऽसौ हेतुरित्थं विमतिसमुदयासंभवादित्ययुक्तम् ।  

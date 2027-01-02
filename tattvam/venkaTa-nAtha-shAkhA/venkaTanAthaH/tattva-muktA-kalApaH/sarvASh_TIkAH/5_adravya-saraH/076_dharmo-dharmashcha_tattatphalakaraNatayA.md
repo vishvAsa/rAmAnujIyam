@@ -1,6 +1,14 @@
 +++
 title = "076 धर्मोऽधर्मश्च तत्तत्फलकरणतया"
 +++
+<details><summary>GPT 6 Sol.</summary>
+
+of the verse  
+Dharma and adharma are actions and the like established by scripture as producing their respective results. For an effect occurring long after the action, however, some unseen intermediary is posited. Some make it a transformation of the inner instrument; others a latent impression in the mind; others a property of the self; yet others an all-pervasive principle or certain particles of matter.  
+of Vedānta Deśika's commentary  
+He now defines dharma and adharma and surveys competing explanations of the unseen intermediary (*adṛṣṭa*) through which their effects are produced. Dharma is the means to well-being ascertainable by scripture alone, as expressed in the Mīmāṃsā maxim **“चोदनालक्षणोऽर्थो धर्मः”**—“Dharma is that purpose or reality characterized by Vedic injunction.” It is action and similar practices; that substances, acts, and qualities may bear the description “dharma” is also stated in the relevant teaching. Since a ritual action may long since have ceased when its fruit arises, an additional means connecting the action with its later, appropriately determined result seems necessary. The Sāṅkhyas describe that intermediary as a transformation of the inner organ (*antaḥkaraṇa*). Buddhist theorists describe it as an impression (*vāsanā*) in the mental continuum. Nyāya thinkers take it to be a quality of the self. Certain Jains posit an all-pervading principle; others in the same circle explain it in terms of material particles (*pudgala*). But all these detailed rival identifications rest on theoretical constructions rather than an independently decisive proof. The tradition of those who know the truth understands the unseen factor, instead, as the specific determination of the Lord's intelligence, consequent upon the performance of the respective action. This, he indicates, is the intended conclusion of the survey. Thus the differing definitions and accounts of dharma, adharma, and their ensuing unseen efficacy are presented.
+</details>
+
 <details><summary>मूलम्</summary>
 
 धर्मोऽधर्मश्च तत्तत्फलकरणतया शास्त्रसिद्धं क्रियादिद्वारं त्वेतस्य कालान्तरनियतफले स्यादिहादृष्टमन्यत् ।  

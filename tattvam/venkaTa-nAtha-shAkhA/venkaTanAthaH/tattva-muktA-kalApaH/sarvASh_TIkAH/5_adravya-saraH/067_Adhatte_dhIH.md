@@ -1,6 +1,14 @@
 +++
 title = "067 आधत्ते धीः"
 +++
+<details><summary>GPT 6 Sol.</summary>
+
+of the verse  
+It is likewise unsound to infer that cognition, because it is an action like going, must produce something in its object: many replies have already defeated the inference, and no further effect is observed beyond the knowledge which guides avoidance and acquisition. If “action” means what a verb expresses, the reason is inconclusive; if it means bodily movement, it is absent in cognition. Some thinkers of our own tradition nevertheless accept an additional manifestation out of regard for the natural force of cognitive experience.  
+of Vedānta Deśika's commentary  
+An opponent proposes an inference: **“Cognition produces some effect in its object, because cognition is an action, like the action of going.”** The supposed effect would be the new quality of being revealed. Deśika answers that the reason has already been undermined by various counterexamples concerning desire, aversion, and other experiences. More directly, we observe no new effect residing in the known object distinct from the cognition by which one decides to avoid it, acquire it, or otherwise act in relation to it. Moreover, the middle term “being an action” is ambiguous. If it means simply “being expressed by a verbal root,” the inference overextends, because not all things expressed by verbs generate further products in their grammatical objects; otherwise every such produced state would itself require another produced state, without end. If it means “consisting in physical movement,” the predicate does not apply to cognition, so the proposed reason is unestablished. Having thus rejected extra manifestness on his preferred explanation, the author also records that certain thinkers within his own larger school accept it because they give particular weight to the intuitive force or natural presentation of cognitive experience. The word “some” identifies this as a distinct opinion, not one he has silently adopted as his own. Thus an additional quality called manifestness is shown to be unnecessary.
+</details>
+
 <details><summary>मूलम्</summary>
 
 आधत्ते धीः क्रियात्वात् किमपि गमनवत् कर्मणीत्यप्य(सारं)युक्तं दत्तानेकोत्तरत्वान्न च फलमधिकं भाति हानादिमात्रात् ।  

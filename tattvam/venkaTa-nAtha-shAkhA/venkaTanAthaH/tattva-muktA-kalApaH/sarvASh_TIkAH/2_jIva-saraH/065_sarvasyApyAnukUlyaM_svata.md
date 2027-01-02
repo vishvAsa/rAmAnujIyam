@@ -1,6 +1,15 @@
 +++
 title = "065 सर्वस्याप्यानुकूल्यं स्वत"
 +++
+<details><summary>GPT 6 Sol.</summary>
+
+of the mūla  
+Since the entire world has Vāsudeva as its Self, everything in it is in its own nature favorable to the liberated person. That favorableness becomes manifest at liberation, when the contraction of knowledge caused by embodied existence ceases. On remembering the succession of former experiences of what was unfavorable, the liberated person does not suffer, since even that former unpleasantness was produced solely by the Lord's restraint conditioned by one's own karma.  
+of the author's commentary  
+An objection is raised: If a liberated soul is omniscient, how can it avoid sorrow? Even for someone in bondage, seeing particular objects causes pain: suffering does not arise without some prior awareness of what occasions it. One cannot answer that liberated awareness concerns only favorable things, for scripture says, “The seer sees everything,” and we do not concede a contraction of that awareness. If the previously cited statement, “He does not see death, does not see disease, nor sorrow,” is taken as requiring a restriction, this cannot be accepted: all the causes capable of contracting knowledge have been entirely destroyed. The light of knowledge naturally possessed by a self cannot lose some of its illumination without a cause—any more than an ordinary lamp, by having particles of neem or turmeric upon it, would somehow generate blindness. Conversely, the perception of what is unpleasant in something formerly pleasant requires a definite cause, just as applying frog-fat to the eyes can occasion the mistaken sight of snakes in bamboo. If, in liberation, an unfavorable object were to appear favorable through a comparable adventitious condition, that continuing false appearance would make the continued operation of karma and its consequences impossible to exclude. Accordingly statements suggesting misplaced fear among the eternally free or liberated must be interpreted with reference to some other subject. Since liberated knowledge cannot be either restricted or unrestricted on the opponent's premises, it would be better, the opponent says, to accept a liberation resembling the insensibility of a stone.  
+The response begins with “since everything.” The world is the body of Vāsudeva and belongs to him. If everything, when seen in its true character as belonging to its inherently favorable Lord, is itself favorable, why does it not appear so even during bondage? “Becomes manifest” supplies the reason: this character shines forth once its obscuring impediment disappears. How, one may ask, can the world, having Brahman as its Self and therefore having a favorable nature, now be apprehended by some as unfavorable? The cognition of persons whose awareness is covered by karma varies according to their karma. Thus it has been said:
+</details>
+
 <details><summary>मूलम्</summary>
 
 सर्वस्याप्यानुकूल्यं स्वत इह जगतो वासुदेवात्मकस्य व्यक्तिं तन्मुक्तिकाले भजति भवकृतज्ञानसङ्कोचहानेः ।  

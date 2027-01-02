@@ -1,6 +1,14 @@
 +++
 title = "116 युज्येतोपाधितश्चेदनुगतधिषणा तत्र"
 +++
+<details><summary>GPT 6 Sol.</summary>
+
+of the verse  
+If recurring cognition is adequately explained by a qualifying condition, there is no reason to invent an additional universal. Among composites the arrangement of their parts supplies the relevant differences. Exact or close resemblance explains the regular application of class terms without indiscriminate extension. Otherwise, on your principles, further universals would have to be manifested by being embodied, and the like.  
+of Vedānta Deśika's commentary  
+Having refuted universals construed as Buddhist exclusions, Deśika challenges the additional universals that the Vaiśeṣikas and similar thinkers posit beyond distinctive characteristics. The very purpose of a universal is to explain repeated cognition and application of a common designation. If recurrent recognition can be explained through an appropriate qualifying feature (*upādhi*), adding another universal accomplishes nothing. In a composite whole, a configuration or arrangement of parts can function as that feature; it is not necessary to infer a further entity beyond configurations. A recurrent class designation based on likeness is not so unrestricted that everything becomes a member of every class, for the relevant likeness is a particularly close or precise similarity (*sausādṛśya*), not any faint resemblance whatever. Without accepting such a constraint grounded in actual recognition, the opponent's own ontology would multiply universals excessively. By the argument used for cowhood, why should terms such as “embodied” or “possessing physical form” not also require independent universals of embodiedness and the like, manifested by the same kinds of individuals? Thus an allegedly separate cowhood, over and above the determinative characteristics of the cows, has not been proved. The distinguishing configuration itself is adequate wherever configurations are present.
+</details>
+
 <details><summary>मूलम्</summary>
 
 युज्येतोपाधितश्चेदनुगतधिषणा तत्र नेष्टाऽन्यकॢप्तिस्तस्मात् संघातवर्गेष्ववयवरचनाभेदतोऽन्यन्न सिध्येत् ।  

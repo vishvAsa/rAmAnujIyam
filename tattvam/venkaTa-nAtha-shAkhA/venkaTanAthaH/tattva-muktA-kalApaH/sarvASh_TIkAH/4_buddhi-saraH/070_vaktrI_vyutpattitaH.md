@@ -1,6 +1,17 @@
 +++
 title = "070 वक्त्री व्युत्पत्तितः"
 +++
+<details><summary>GPT 6 Sol.</summary>
+
+of the verse  
+If language communicates its proper object even before its denotative relation has been learned, through case endings, syntactic connections, and the like, what purpose remains for learning that relation? Why do animals and young children then not understand it? If one replies that a word at least reveals itself without such training, that too fails: the same argument applies to its own expressive function. If untrained, it should not reveal even itself, just as it does not reveal an unfamiliar external meaning.  
+of Vedānta Deśika's commentary  
+Someone satisfied that language has the power to produce cognition argues that even a word whose meaning has not been learned reveals its object. The author replies with “Speaking.” Does the claim concern merely the word's possession of a power to denote, or the actual act of verbal communication? In the former sense there is no dispute: the powers of words are permanent. The latter is the proposition stated in “Speaking before learning.” The reference to case endings and syntactic relations indicates the opponent's supposition that words communicate because of such grammatical devices. The correct position is that a word, understood through distinctions of stems and suffixes, communicates its meaning after the relevant relation has been learned.  
+The reply is “What purpose learning?” If the word itself disclosed its meaning before training, learning would be useless. Why, in that case, would animals, small children, and persons unable to speak not comprehend meanings from unlearned words?  
+The opponent might say that a person not acquainted with a word's intended external meaning can nevertheless hear and recognize the word itself. Therefore a word's power to communicate something without training is established in the case of its own audible form. This is expressed in “Its own object.” The author rejects the analogy in “Not even that,” explaining it with “Because it is like the objects.” Just as a word makes known the external object when learned in relation to that object, so it makes its own nature known under the appropriate aspect when the word is understood as signifying itself. If there were no such learning in respect of its own nature, it would not communicate that nature either.  
+An inferential expression of the point is: “A word whose signifying capacity concerning itself has not been learned will not communicate itself, just as a word whose capacity concerning an external object has not been learned will not communicate that external object.” The underlying thought is that a word has two powers, revealing an object and revealing its own form as a word. Its power of revealing objects, if wholly unapprehended, is not an operative condition for revealing objects. Similarly, its power of revealing its own word-form, if unapprehended, is not operative for revealing that form. Thus a word, in relation to itself as in relation to its meaning, produces the appropriate understanding when the relation has been learned. Its inherent power is not denied; rather, one cannot make a word the cause of understanding a particular meaning without the cognition that connects word and meaning. Thus concludes the rejection of the claim that unlearned words generate comprehension (70).
+</details>
+
 <details><summary>मूलम्</summary>
 
 वक्त्री व्युत्पत्तितः प्राग्यदि निजविषयं वाग्विभक्त्यन्वयाद्यैः किं व्युत्पत्त्या तिरश्चामपि न कथमितो बालकानां च बोधः ।  

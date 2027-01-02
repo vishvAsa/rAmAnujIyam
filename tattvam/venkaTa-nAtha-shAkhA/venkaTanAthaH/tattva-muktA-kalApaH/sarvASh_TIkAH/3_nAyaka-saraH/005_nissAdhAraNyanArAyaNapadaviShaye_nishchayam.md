@@ -1,6 +1,15 @@
 +++
 title = "005 निस्साधारण्यनारायणपदविषये निश्चयम्"
 +++
+<details><summary>GPT 6 Sol.</summary>
+
+of the verse  
+When nothing contradicts the uniquely applicable term “Nārāyaṇa,” words such as “Being” and “Brahman” appearing in the same context, whose reference to other entities could otherwise be suspected, become definitely referential to Him. Nārāyaṇa is also explicitly taught to be the indwelling ruler and the cause, called the inner self. Thus the texts speak with one voice: in those passages even words such as “Śambhu” designate Him without a limiting condition.  
+of Vedānta Deśika's commentary  
+Thus it has been established that the Lord can be known through the Upaniṣads and designated by words. The possible doubt remains that He might be Hiraṇyagarbha or another such deity. The author summarizes the determination of His identity already made in such treatises as the *Puruṣa-nirṇaya*, saying “uniquely applicable.” He says “when not contradicted” because a scriptural statement is meaningful where no establishing or refuting evidence independently settles its import. How can such terms as *sat* (“Being”) be suspected of pointing to another referent? The term *sat*, since it is used of every existent thing, cannot by itself identify any particular individual. The word *brahman*, though conventionally associated with one, is used of many things in a manner resembling conventional names, and can therefore raise doubt regarding its object. The word *ātman* is applied both to individual and supreme selves; the same is true, in their different ways, of *puruṣa*, *prāṇa*, *akṣara*, and other words.  
+The term *Nārāyaṇa*, however, is neither a word for a general class or a contingent qualification nor a conventional designation of many unrelated individuals. Consequently it can determine which particular being the other expressions refer to. The reason is that they occur in the same contextual section; without the rule that expressions in the same context illuminate one another, accepted conclusions in interpretive discussions such as the *Paśu-adhikaraṇa* would collapse. The author then offers another way of determination with “indwelling ruler,” as in the *Subāla Upaniṣad*:
+</details>
+
 <details><summary>मूलम्</summary>
 
 निस्साधारण्यनारायणपदविषये निश्चयं यान्त्यबाधे सद्ब्रह्माद्यास्समानप्रकरणपठिताश्शङ्कितान्यार्थशब्दाः ।  

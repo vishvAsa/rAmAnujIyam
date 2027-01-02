@@ -1,6 +1,16 @@
 +++
 title = "092 स्वार्थे शब्दस्स"
 +++
+<details><summary>GPT 6 Sol.</summary>
+
+of the verse  
+The rival account would require separate powers in the word, in the meaning, and in the combined operation of the two; one power cannot serve all these roles in the proposed fashion. On our account meanings are initially recalled and then their compatibility and other relationships considered, but the understanding of their connection is brought about by the words themselves. On yours, the words cease to play that direct role once their separate meanings are known.  
+of Vedānta Deśika's commentary  
+After establishing *anvitābhidhāna*, its defender turns to the objection against *abhihitānvaya*, beginning with “In its own meaning.” That rival theory needs to posit three powers: first, the power of words to communicate their individual meanings; second, the power of those meanings to generate awareness of their mutual connection; and third, a further power of the words to endow their meanings with the capacity to make the connection known. “The word and that” refers to the two relata, the word and the meaning. Since the capacity by which the meanings are rendered fit to convey their association must still be assigned to the words, even proponents of subsequent connection must admit that words participate in the production of the complete cognition.  
+Perhaps they say that a single power both expresses a separate object and, through it, establishes connection. That is not possible on their own account, because the powers they have introduced have specifically different objects and distinct roles. This is “By no means can there be one such power.” Our account, by contrast, posits one power to express a word's meaning as suitably connected with the other meanings. This is more economical.  
+First comes recollection, during which there is no new act of denotation. Then comes consideration of what is compatible, expected, and proximate, again without a fresh verbal act. The words operate as signifiers directly when the qualified relation is understood. Hence the cognition of the sentence-meaning is genuinely **verbal cognition** on our account. On the rival account, it is only indirectly called verbal cognition because the words first revealed the separate meanings; the actual grasp of their connection is attributed to the meanings themselves. This indirectness makes the opponent's account inferior in the present argument. “By the words themselves,” says the verse, precisely to emphasize the contrast. Thus concludes the criticism of *abhihitānvaya* (92).
+</details>
+
 <details><summary>मूलम्</summary>
 
 स्वार्थे शब्दस्स चासावपि मिलितमतौ व्यापृतावित्यनेकाः कल्प्यास्ते शक्तयः स्युः कथमपि न भवेत्तादृशी शक्तिरेका ।  

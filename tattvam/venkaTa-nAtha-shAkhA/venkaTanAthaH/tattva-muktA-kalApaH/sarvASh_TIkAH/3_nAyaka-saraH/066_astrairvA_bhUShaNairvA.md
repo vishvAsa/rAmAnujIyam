@@ -1,6 +1,14 @@
 +++
 title = "066 अस्त्रैर्वा भूषणैर्वा"
 +++
+<details><summary>GPT 6 Sol.</summary>
+
+of the verse  
+“What need has the Lord, whose every desire is fulfilled, of weapons and ornaments? Therefore,” say some, beguiled by Jaina-like reasoning, “the deity, even when embodied, is without coverings.” What would such people say to those who ask, “What need has the Self of the world for a body at all?” If a divine body is accepted for the sake of those who depend on Him, let weapons, ornaments, and all similar things be admitted on that very basis.  
+of Vedānta Deśika's commentary  
+Some suggest that weapons and ornaments are bound up with emotional modes such as heroism and love. Although it may be appropriate for persons possessing the relevant qualifications to contemplate such items in their respective divine forms, this contemplation is unsuitable, they say, for those completely free from desire. Certain descriptions, for example the Lord's peaceful form holding a rosary, are taken to support the exclusion. The supreme Self, whose every end has already been attained and whose qualities are described as faultless and free from what is undesirable, has no unfulfilled need which ornaments could serve. Thus they cite:
+</details>
+
 <details><summary>मूलम्</summary>
 
 अस्त्रैर्वा भूषणैर्वा किमिह भगवतोऽवाप्तकामस्य तस्माद्देवो देहेऽपि वीतावरण इति जगुः केऽपि जैनोपजप्ताः ।  

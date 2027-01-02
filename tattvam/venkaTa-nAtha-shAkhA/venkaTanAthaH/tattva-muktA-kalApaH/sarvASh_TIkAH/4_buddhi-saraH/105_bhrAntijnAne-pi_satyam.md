@@ -1,6 +1,17 @@
 +++
 title = "105 भ्रान्तिज्ञानेऽपि सत्यम्"
 +++
+<details><summary>GPT 6 Sol.</summary>
+
+of the verse  
+Even on your theory, some truth is present in erroneous cognition, beginning with the substrate. Every school is compelled, to establish its own teaching, to acknowledge cognitions that depend upon truth alone. Certain Buddhists themselves have described cognition's inherent preference for its object; the truth of its own self-presentation is natural. The non-Vedic thinker therefore envies the Vedic teaching of intrinsic validity to no purpose.  
+of Vedānta Deśika's commentary  
+A Buddhist now maintains that invalidity rather than validity is intrinsic to cognition. The author replies with “Even in erroneous knowledge.” Even the defender of natural invalidity must acknowledge intrinsic correctness at least in the element of cognition that presents the substrate of an illusion. Otherwise errors without any substrate would follow, a result not sustainable by the opponent.  
+Moreover, all disputants who seek to establish any thesis must rely upon cognitions which reveal truth. Expressions like “An object is established through a means of knowledge” and “Speech supported by sound reasoning is to be accepted” are indispensable to everyone who argues for a doctrine. Such statements take truth as their sole support. Denying that any cognition can have natural validity would contradict the speaker's own undertaking to establish his theory. This is what “Dependent upon truth alone” signifies.  
+Some Buddhists themselves have spoken of cognition as naturally directed toward a true object. They regard nonconceptual cognition, uncorrupted by latent impressions, as valid by nature. Even conceptual cognition, in being self-revealing, cannot avoid being correct concerning its own existence as cognition. What conceptual construction adds in relation to an external object can be false, non-correspondent to reality, or distorted by impressions; but its own self-manifestation cannot simply be dismissed as untrue. The expression “Truth in its own part” identifies that unavoidable admission.  
+Since a measure of intrinsic correctness is thus acknowledged even by the opponent, hostility toward the Vedic account of the natural validity of cognition is pointless. Thus concludes verse 105.
+</details>
+
 <details><summary>मूलम्</summary>
 
 भ्रान्तिज्ञानेऽपि सत्यं किमपि तव मतेऽप्यस्त्यधिष्ठानपूर्वं सत्यैकालम्बि चैकं समयिभिरखिलैर्दुस्त्यजं स्वार्थसिद्ध्यै ।  

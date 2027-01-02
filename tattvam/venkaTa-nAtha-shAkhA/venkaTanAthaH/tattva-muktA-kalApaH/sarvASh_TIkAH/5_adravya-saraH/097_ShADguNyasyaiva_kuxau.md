@@ -1,6 +1,14 @@
 +++
 title = "097 षाड्गुण्यस्यैव कुक्षौ"
 +++
+<details><summary>GPT 6 Sol.</summary>
+
+of the verse  
+Just as the entire universe is contained in the Lord, the consort of Śrī, all the other excellences are included within his six primary attributes. Authorities have expressly explained that certain other excellences are extensions of knowledge and power within those six. Boundless bliss, governing and directing mobile and immobile beings, conscious and unconscious, and the other properties belonging to the Lord's knowledge include some that are constant and others that occur in particular circumstances.  
+of Vedānta Deśika's commentary  
+Having finished the discussion of injunction, he turns to the excellences of the ruler of the universe. A traditional declaration states: **“तवानन्तगुणस्यापि षडेव प्रथमे गुणाः । यैस्त्वयैव जगत्कुक्षावन्येऽप्यन्तर्निवेशिताः”**—“Although your excellences are infinite, six alone are primary; through them the others too are contained within you, as the universe is within your womb.” Following this teaching, all the Lord's innumerable attributes are understood as subdivisions or particular manifestations of the six primary attributes (*ṣāḍguṇya*). A further distinction must be made within the attributes of the Lord. Certain excellences, such as limitless bliss and the abiding characteristics of his knowledge, are eternally established and inseparable from him. Others, such as specific acts of resolve arising in connection with particular occasions, are adventitious in the sense that they arise in those circumstances. Thus attributes are classed as always established and as appearing on particular occasions; the latter designation does not imply that the Lord lacks his eternally perfect nature.
+</details>
+
 <details><summary>मूलम्</summary>
 
 षाड्गुण्यस्यैव कुक्षौ गुणगण इतरः श्रीसखस्येव विश्वं षट्स्वन्ये ज्ञानशक्त्योर्विततय इति च व्यक्तमुक्तं हि तज्ज्ञैः ।  

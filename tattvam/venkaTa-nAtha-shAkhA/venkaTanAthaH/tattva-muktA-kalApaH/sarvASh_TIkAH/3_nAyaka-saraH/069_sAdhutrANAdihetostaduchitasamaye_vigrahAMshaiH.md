@@ -1,6 +1,15 @@
 +++
 title = "069 साधुत्राणादिहेतोस्तदुचितसमये विग्रहांशैः"
 +++
+<details><summary>GPT 6 Sol.</summary>
+
+of the verse  
+For the protection of the good and similar purposes, at suitable times the all-pervading Lord, in truly existent forms that are His own portions, descends of His free will without relinquishing any of His abundant qualities. In the emanations beginning with Saṅkarṣaṇa, the assignment of particular qualities is merely a difference in their prominence of manifestation. Since He neither increases nor diminishes, He invariably possesses all six divine qualities in their fullness.  
+of Vedānta Deśika's commentary
+
+Although the Lord's auspicious qualities and divine forms are real, the objection is that the six divine excellences cannot be present throughout all His manifestations. Some incarnations appear to exhibit the opposite of particular qualities, and in the emanations beginning with Saṅkarṣaṇa the texts associate particular pairs such as knowledge and strength with individual forms. The author answers with “for the protection of the good,” recalling the well-known declaration:
+</details>
+
 <details><summary>मूलम्</summary>
 
 साधुत्राणादिहेतोस्तदुचितसमये विग्रहांशैः स्वकीयैः स्वेच्छातस्सत्यरूपो विभुरवतरति स्वान् गुणौघाननुज्झन् ।  

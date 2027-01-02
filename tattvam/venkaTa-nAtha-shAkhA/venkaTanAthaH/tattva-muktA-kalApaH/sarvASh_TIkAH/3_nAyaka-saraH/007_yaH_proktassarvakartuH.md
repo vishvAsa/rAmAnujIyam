@@ -1,6 +1,60 @@
 +++
 title = "007 यः प्रोक्तस्सर्वकर्तुः"
 +++
+<details><summary>GPT 6 Sol.</summary>
+
+‘There is no other path for attaining [the goal].’  
+Another objection cites a sentence beginning “When [there was] darkness,” in which “Śiva alone” is mentioned, and argues that the well-known Śiva must therefore be the cause. The verse answers “Śiva alone.” To start with, the statement does not independently teach a darkness that is the cause: it recalls a darkness belonging to a specified time, indicated by “when.” Its antecedent is given in the *Subāla Upaniṣad*:
+
+‘The unmanifest dissolves into the imperishable, and the imperishable dissolves into darkness.’ That same Upaniṣad repeatedly declares Nārāyaṇa the cause and the being to be contemplated. In its sequence of the unmanifest, the imperishable, and darkness, it says of the one in the place of darkness:
+
+‘Of whom Death is the body.’ Thus the prior identification is a darkness controlled by Nārāyaṇa.  
+Someone might suggest that the real antecedent is the creation hymn:
+
+‘There was then neither non-being nor being; there was darkness.’ Even so, it must be interpreted in agreement with the passage of the *Subāla*. Hence it is Nārāyaṇa, already identified as the governor of causal darkness, who is referred to by another name here. The same text proceeds with such expressions as “that is imperishable” and “that excellent [splendour] of Savitṛ” to elucidate His distinct aspects. The text of Manu begins:
+
+‘This was in the condition of darkness, unknowable,’  
+and ends its account with:
+
+‘For that reason He is called Nārāyaṇa,’  
+making explicit that He governs primordial darkness. The word “said” in the verse encompasses this evidence; “many contradictions” refers to the conflict with numerous passages of revelation, remembered tradition, and epic history that would result from the opponent's reading.  
+Furthermore, in the *Mahopaniṣad*, which teaches Nārāyaṇa as the universal cause, the opening “neither Brahmā, nor Īśāna, nor these heavens and earth” presents the arising and other dependent conditions of Brahmā and Īśāna from Nārāyaṇa. The statement about darkness merely says “neither day nor night” and does not establish the independent priority of another deity. This also settles the passage:
+
+‘Hiraṇyagarbha arose in the beginning,’  
+since another passage on the same subject says:
+
+‘Hiraṇyagarbha arose from the waters.’ Thus ends verse 6.
+
+of the verse  
+When scripture says “there is nothing higher or lower than Him,” it is speaking of the very One already declared to make everything and to have the entire universe as His body. Its subsequent mention of “what is still higher” must likewise refer to Him, because the existence of something higher than that One is contradicted. His apparent limitation is appropriate to a prescribed focus of meditation, even though He pervades the universe. He is called the bridge because He Himself leads one to the goal and because He securely sustains sentient and insentient things.  
+of Vedānta Deśika's commentary  
+One may object that the passage extending from:
+
+‘Beyond whom there is nothing higher or lower,’  
+through:
+
+‘All this is filled by that Person,’  
+recalls the Person famous from the *Puruṣasūkta* and other sources, but that the following expression:
+
+‘That which is still higher than that,’  
+teaches knowledge of something beyond Him as the means to immortality; that higher being would thus be the Supreme Lord. The author answers with “the one declared ...”. The Person's universal agency is established by recognition of the teaching of the *Puruṣasūkta*. His possessing everything as His body is indicated by “all this is filled by that Person,” just as by:
+
+‘The Person alone is all this.’ The former declaration is to be construed as “there is nothing higher than Him, nor is anything lower [outside His governance]”; it recalls the import of:
+
+‘No one is seen to equal or surpass Him.’ Thus the later “what is higher” must describe that same omnipresent One, who is without an equal or superior, with a reason for employing the further expression. In fact “formless, free from illness” and similar subsequent descriptions teach another aspect of Him. The verse therefore says “not of another,” recalling that no separately established entity exists for the phrase “what is higher” to resume.  
+Moreover “those who know this become immortal, while others arrive only at suffering” applies to that Person. Otherwise it conflicts with the *Puruṣasūkta*'s unequivocal restriction:
+
+‘There is no other path for attaining [the goal].’ Both can deny that knowledge of another brings release only if their object is the same. The term “contradicted” indicates further conflicts: because the earlier passage denies a superior, the later passage cannot, according to the rule that the beginning controls interpretation, assert precisely the contrary. Later descriptions of His having faces, heads, and necks everywhere recognize the very One earlier described by:
+
+‘The thousand-headed Person’; ‘the thousand-headed God.’ Hence there is no reason to attribute greater transcendence to another entity. Doing so would also contradict countless supplementary statements, such as:
+
+‘There is none equal to You; how could there be another superior?’  
+An opponent objects that texts such as:
+
+‘All beings constitute a quarter of Him,’  
+and:
+</details>
+
 <details><summary>मूलम्</summary>
 
 यः प्रोक्तस्सर्वकर्तुः परमखिलतनोर्नापरं किञ्चिदस्तीत्यस्यैव स्यादनुक्त्योत्तरतरकथनं न त्वितोऽन्यस्य बाधात् ।  

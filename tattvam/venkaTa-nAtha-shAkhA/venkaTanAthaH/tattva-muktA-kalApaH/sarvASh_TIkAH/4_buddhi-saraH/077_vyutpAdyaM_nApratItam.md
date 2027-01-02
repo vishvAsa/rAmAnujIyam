@@ -1,6 +1,15 @@
 +++
 title = "077 व्युत्पाद्यं नाप्रतीतम्"
 +++
+<details><summary>GPT 6 Sol.</summary>
+
+of the verse  
+It is argued that what has never been apprehended cannot be taught by definition, while what is already apprehended makes instruction superfluous; hence it is difficult to learn names referring to such unseen beings as Indra. This too is unsound. Townspeople learn from the speech of forest-dwellers about lions and other things they have never directly perceived; they also speak about them themselves. The same explanation applies here.  
+of Vedānta Deśika's commentary  
+The objection is raised: perhaps language can be learned through the methods described when its objects are perceptible, but it cannot be learned for existing entities such as Indra which are not perceptible. This is the force of “What is to be taught.” Is instruction possible when the referent has not yet been apprehended, or when it has already been apprehended? The unapprehended object, the critic claims, is unavailable as something to be taught; the apprehended object needs no further scriptural instruction making it known. It would follow that the status of the word “Indra” and the like as names of definite entities is difficult to establish. The author calls this argument unsound.  
+He gives the comparison “Concerning unseen lions.” Town-dwellers can learn expressions for lions and similar creatures from the speech of forest-dwellers, even though the animals are not yet directly before them. An opponent might reply that such learning really arises from *upamāna*, knowledge by comparison, rather than testimony. He cites the theory that a word's convention cannot initially be known by words or inference because resemblance itself is not the required determinant and the determinant has not been apprehended:
+</details>
+
 <details><summary>मूलम्</summary>
 
 व्युत्पाद्यं नाप्रतीतं प्रसजति विदिते नैरपेक्ष्यं श्रुतीनामिन्द्राद्यर्थे पदानामिति दुरधिगमा नामतेत्यप्ययुक्तम् ।  

@@ -1,6 +1,14 @@
 +++
 title = "023 सर्वस्यावीतहेतोरपि च"
 +++
+<details><summary>GPT 6 Sol.</summary>
+
+‘Nor can the other person's body and activities be governed by oneself, for on the analogy of Saubhari this would entail the same person's recollection of each of those experiences.’
+
+‘No inference to another self requires inventing a self of a wholly different kind. That inference is therefore free from the proposed adjunct.’  
+“However” distinguishes this inference from the unnecessarily complex inference to a novel Supreme Lord, or recalls the reductio already stated. The final verses add:
+</details>
+
 <details><summary>मूलम्</summary>
 
 सर्वस्यावीतहेतोरपि च निरसनं द्रक्ष्यसि स्वप्रसङ्गे श्रुत्याऽत्र व्याप्तिसिद्धावलमनुमितिभिर्निष्फलस्संप्लवोऽपि ।  

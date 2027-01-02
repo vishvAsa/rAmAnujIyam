@@ -1,6 +1,14 @@
 +++
 title = "084 प्राचीनेन्द्राद्यपाये दिशतु"
 +++
+<details><summary>GPT 6 Sol.</summary>
+
+of the verse  
+If Indra and other deities of an earlier cosmic period lose their offices, who gives the fruits of rites performed then? The new occupants of those positions were not worshiped by the former sacrificers. Not so: the one whose authoritative commands are the Veda and smṛti, the inner ruler of every deity worshiped, never loses his office and is never asleep or unaware, even across cosmic cycles.  
+of Vedānta Deśika's commentary  
+An objector raises a difficulty for explaining ritual results through the favor of deities. Deities worshiped in a previous cosmic period may cease to hold their offices when that period ends. Different beings occupy the offices of Indra and other deities in the next cosmic age; because they were not the objects of the earlier offerings, why would they grant the fruits of rites performed before their accession? Deśika answers **“Not so.”** Scripture and remembered teaching are established as the authoritative commands of the one supreme Lord, as expressed in the declaration **“श्रुतिः स्मृतिर्ममैवाज्ञा”**—“Śruti and smṛti are indeed my commands.” That one Bhagavān is the inward ruler (*antaryāmin*) of all other deities, in every cosmic period. He is the ultimate object of worship through all rites. Unlike officials who leave their posts, the Lord neither loses his sovereignty nor becomes unaware of past deeds through sleep or forgetfulness. He therefore causes each appropriate result to be given, regardless of a change in the subordinate officeholder through whom it is administered. A familiar illustration is a king who remains sovereign while successive officials occupy the posts through which the king's subjects receive their allotted benefits. In the same way the supreme Lord is the common sovereign and inner ruler of deities of previous and later cosmic ages. Thus the continuity of ritual fruits across cycles is not threatened by turnover among subordinate divine offices.
+</details>
+
 <details><summary>मूलम्</summary>
 
 प्राचीनेन्द्राद्यपाये दिशतु कृतफलं को नु कल्पान्तरादावन्ये तत्तत्पदस्था न तदुपजनकाः प्रागनाराधितत्वात् ।  

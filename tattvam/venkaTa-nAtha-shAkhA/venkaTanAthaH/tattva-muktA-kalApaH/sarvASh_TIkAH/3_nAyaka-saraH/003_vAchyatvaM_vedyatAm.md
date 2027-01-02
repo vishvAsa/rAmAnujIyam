@@ -1,6 +1,14 @@
 +++
 title = "003 वाच्यत्वं वेद्यताम्"
 +++
+<details><summary>GPT 6 Sol.</summary>
+
+of the verse  
+The Upaniṣads themselves declare that Brahman can be denoted by words and known. Revelations stating that speech and thought cannot reach Him are directed only to His immeasurability. Otherwise earlier and later passages, and one's own statements, would conflict, and the entire Vedānta would be contradicted. If His ineffability is to be proved instead through reasons, the terms for the subject, the thesis, and the like would entail contradiction.  
+of Vedānta Deśika's commentary  
+It is objected that the assertion “known through revelation” is unjustified, because Brahman is established as self-luminous. If He cannot be an object of knowledge at all, how can He be known through words? Both being known and being expressible are denied, it is said, by such revelations as:
+</details>
+
 <details><summary>मूलम्</summary>
 
 वाच्यत्वं वेद्यतां च स्वयमभिदधति ब्रह्मणोऽनुश्रवान्ता वाक्चित्तागोचरत्वश्रुतिरपि हि परिच्छित्त्वभावप्रयुक्ता ।  

@@ -1,6 +1,16 @@
 +++
 title = "103 संवित्तीनां यथावस्थितनिजविषयोल्लेख"
 +++
+<details><summary>GPT 6 Sol.</summary>
+
+of the verse  
+A cognition naturally presents its object as it actually stands, just as fire naturally burns. In erroneous cognition, deviation is introduced through some special condition, as jewels, mantras and similar agents can restrict fire's effects. You yourself acknowledge the unconditional validity of eternal divine knowledge, since it has no generating cause. If freedom from defect suffices there, our faultless Veda is equally victorious.  
+of Vedānta Deśika's commentary  
+After defending Vedic authority, he turns to the natural validity of cognitions generally, beginning with “Of cognitions.” A cognition's presentation of reality as it is constitutes its general character. Even a mistaken cognition is not mistaken concerning the mere existence of the substrate of its error. Thus, just as burning belongs naturally to fire, validity belongs by nature to cognition. Where an erroneous element arises, its invalidity is due to some conditioning fault, like the effect of a gem or mantra that changes or restrains the usual effect of fire. That is what “Through a condition” signifies.  
+Further, the opponent himself recognizes the validity of the Lord's eternal cognition as independent of any external generating factor, since that cognition has no cause. “Eternal knowledge” draws attention to this concession. If the opponent answers that God's knowledge is correct simply because it is free of faults, the same consideration supports the Veda: the Vedic text is also without an originating fault, and the cognition arising from such faultless testimony is correspondingly valid.  
+This explains intrinsic validity. When cognition “There is a pot” arises, its validity consists in the actual existence of the pot as presented. That existence is disclosed by the very cognition, so validity is disclosed through the cognition itself. In the case of mistaking nacre for silver, that cognition too presents its object under the affirmative form “Silver exists here,” not under the form “Silver does not exist here.” The latter absence is learned from a subsequent correcting cognition. Existence as presented is therefore cognized immediately; failure of the presentation is learned through another cognition. Hence the distinction: validity is apprehended intrinsically, whereas invalidity is apprehended extrinsically. The author does not set out the remaining extensive discussion because of its length. Thus concludes verse 103.
+</details>
+
 <details><summary>मूलम्</summary>
 
 संवित्तीनां यथावस्थितनिजविषयोल्लेख औत्सर्गिकः स्याद्वह्न्यादेर्दाहकत्वप्रभृतिवदुपधेरन्यथात्वं भ्रमांशे ।  

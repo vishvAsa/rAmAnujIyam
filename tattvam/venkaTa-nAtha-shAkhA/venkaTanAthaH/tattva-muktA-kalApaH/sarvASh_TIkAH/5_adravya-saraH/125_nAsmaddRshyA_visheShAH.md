@@ -1,6 +1,14 @@
 +++
 title = "125 नास्मद्दृश्या विशेषाः"
 +++
+<details><summary>GPT 6 Sol.</summary>
+
+of the verse  
+The alleged ultimate particularities are not perceived by persons like ourselves. Nor would knowing them serve any purpose for beings of disciplined insight, who can already apprehend things as they are, with or without a separate cognition of difference. They cannot cause the creator's eternally established differentiated knowledge. Accordingly their proof or disproof by inference yields no result, and revelation establishes no such entities.  
+of Vedānta Deśika's commentary  
+He now adds that the proposed ultimate particularizers have no demonstrable epistemic function. Ordinary observers do not perceive them, so they cannot assist in our discriminations. If one says that they aid yogins with concentrated minds, why would they? Yogins are said to know the objects themselves through their exceptional insight. The distinctness of those objects may be apprehended through the objects' own particular characters, their mutual absence, or their already acknowledged distinctness, without any extra constituent. The verse's dismissive “whether or not” denies the usefulness of a supplementary cognition of difference, not the reality of difference itself. Perhaps, finally, these particularizers furnish the knowledge by which the creator distinguishes things. But the Lord's determinate and differentiated knowledge is eternally established; it is not produced by additional particularities. Thus the postulated entities serve no required explanatory end for ordinary persons, yogins, or God. An inference purporting to establish them is therefore fruitless, and no corresponding scriptural statement supports them. References to distinctions of qualities, kinds, or other observed features cannot be converted into proof of the Vaiśeṣika's separately hypothesized ultimate *viśeṣa*. This concludes the criticism of that category.
+</details>
+
 <details><summary>मूलम्</summary>
 
 नास्मद्दृश्या विशेषाः प्रणिहितमनसां तद्धियां क्वोपयोगस्तत्तद्वस्तुप्रकाशस्सुलभ इह पुनर्भिन्नधीरस्तु मा वा ।  

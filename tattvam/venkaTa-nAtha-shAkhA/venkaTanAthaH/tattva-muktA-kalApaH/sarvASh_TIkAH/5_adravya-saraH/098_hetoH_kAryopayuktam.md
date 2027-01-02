@@ -1,6 +1,14 @@
 +++
 title = "098 हेतोः कार्योपयुक्तम्"
 +++
+<details><summary>GPT 6 Sol.</summary>
+
+of the verse  
+Whatever contributes to the effect of a cause is denoted here by the term *power* (*śakti*). It may be a property of that cause or something else, since the criterion is simply its necessity for the effect. Hence sages call the whole universe a power of Viṣṇu because of its many functions in relation to him. The other form described as the single ocean of all wonders is likewise not merely his unqualified essence.  
+of Vedānta Deśika's commentary  
+After enumerating attributes, Deśika examines precisely what the word *śakti* means. The collection of assisting conditions that makes a cause capable of bringing about its effect is called its power. An assisting factor may be the cause's own property or something distinct from that cause. Both can equally be spoken of as *śakti*, since both are required in the causal complex. Having established this ordinary and general meaning, he interprets the sages' declarations about Viṣṇu's power in its light, including **“विष्णुशक्तिः परा प्रोक्ता”**—“Viṣṇu's supreme power is proclaimed.” The universe can be called the Lord's power because its manifold constituents serve particular purposes in his governance and manifestation. He then cites: **“समस्ताः शक्तयश्चैता नृप यत्र प्रतिष्ठिताः । तद्विश्वरूपवैरूप्यं रूपमन्यद्धरेर्महत्”**—“O king, the great and extraordinary form of Hari, whose configuration is the form of the universe, is that in which all these powers are established.” That wondrous manifestation is also properly designated a power because it qualifies his being; it is not merely the Lord's undifferentiated essential nature. The powers associated with weapons, ornaments, and the like are established within that divine form, and Bhagavān, as qualified by that form, is the support of them all. Such is the determination of the word *śakti*.
+</details>
+
 <details><summary>मूलम्</summary>
 
 हेतोः कार्योपयुक्तं यदिह भवति तच्छक्तिशब्दाभिलप्यं तच्चामुष्य स्वधर्मस्तदितरदपि वाऽपेक्षितत्वाविशेषात् ।  

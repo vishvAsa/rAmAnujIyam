@@ -1,6 +1,14 @@
 +++
 title = "027 साविद्यं केऽपि"
 +++
+<details><summary>GPT 6 Sol.</summary>
+
+of the verse  
+Some accept Brahman accompanied by ignorance, others with limiting adjuncts, and still others with powers, and thereby interpret “one without a second” as referring to an unity that includes distinguishing qualifications. What additional fault could there be in admitting, as scripture expressly establishes, the eternality and concrete existence of matter and selves, the causal status of the Maker, and His being qualified by them?  
+of Vedānta Deśika's commentary  
+Thus it is because the Maker is qualified by other realities that He can also be their material cause. The author shows that other interpreters of Vedānta too accept some qualification with “accompanied by ignorance.” Non-dualist interpreters say, in a verse beginning:
+</details>
+
 <details><summary>मूलम्</summary>
 
 साविद्यं केऽपि सोपाधिकमथ कतिचिच्छक्तिभिर्जुष्टमन्ये स्वीकृत्यैकाद्वितीयश्रुतिमपि जगदुस्तद्विशिष्टैक्यनिष्ठाम् ।  

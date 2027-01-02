@@ -1,6 +1,14 @@
 +++
 title = "048 नात्यन्ताणोर्महत्ताऽस्त्यवयविनि हते"
 +++
+<details><summary>GPT 6 Sol.</summary>
+
+of the verse  
+An opponent says: the truly minute soul cannot possess largeness; with a separately existing whole rejected, what medium-sized magnitude remains? On your economical account, the judgment of largeness belongs only to the collections of components. If ordinary largeness is thus abandoned, must not supreme greatness also be abandoned? No; the relevant real magnitude has not been abandoned at all. It may be greater than that proposed by the opponent or may be identical with it; neither alternative is problematic.  
+of Vedānta Deśika's commentary  
+An objector maintains that our position cannot coherently accommodate greatness. The atomic individual self is not great in size, and because we reject a separate composite substance over and above its parts, we likewise do not accept the medium-sized composite magnitude attributed to triads, pots, and other wholes by the opposing school. When we judge a pot or cloth to be large, the judgment, on our preference for explanatory economy, can refer to the collection of its constituent pieces or threads without an additional whole. The opponent then argues that, if this medium greatness is discarded, “supreme greatness” must be discarded as well, since the qualification “supreme” would no longer contrast with another acknowledged kind of greatness. Deśika replies **“No, because it has not been abandoned.”** We have not rejected genuine magnitude wherever established by the appropriate means of knowledge; we reject only unnecessary supposed kinds and substrates of it. Brahman's greatness may exceed the magnitude assumed by the opponent, or it may be the same reality which the opponent calls supreme magnitude, properly interpreted. Either way, the existence and applicability of the real attribute are not relinquished. Nothing objectionable follows for our position.
+</details>
+
 <details><summary>मूलम्</summary>
 
 नात्यन्ताणोर्महत्ताऽस्त्यवयविनि हते मध्यमं क्वास्तु मानं तद्धेतुष्वेव तद्धीरपि तव घटते लाघवोत्कण्ठितस्य ।  

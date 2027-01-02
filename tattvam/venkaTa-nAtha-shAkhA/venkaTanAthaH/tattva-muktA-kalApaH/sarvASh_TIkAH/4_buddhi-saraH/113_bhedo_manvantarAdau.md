@@ -1,6 +1,17 @@
 +++
 title = "113 भेदो मन्वन्तरादौ"
 +++
+<details><summary>GPT 6 Sol.</summary>
+
+of the verse  
+A fixed variation may occur at the beginning of each Manvantara among portions of scripture that are beginningless. Statements of the birth of hymns and chants, such as those in the Puruṣa-sūkta, refer, as before, to their manifestation. Their character as commands is not lost, since the Lord intends a fixed arrangement in every cycle. He is a source of knowledge, and does not loosen the efficacious order that scripture has established.  
+of Vedānta Deśika's commentary  
+“But scripture says that a different revelation is set forth in each Manvantara.” The reply “There is variation” means that the body of Vedic passages is beginningless and boundless, while some particular portion is propagated in a particular Manvantara. The variation therefore concerns the portion manifested or put into use, not a fresh creation of scripture's essential form.  
+And what of such expressions in the Puruṣa-sūkta as “ऋचः सामानि जज्ञिरे” (“The Ṛg verses and Sāman chants came into being”)? “In the Puruṣa-sūkta” explains that their “birth” refers to becoming manifest, just as explained previously. Otherwise those words would conflict with many statements such as “यो वै वेदांश्च प्रहिणोति तस्मै” (“He who indeed imparts the Vedas to him”).  
+If the Veda is eternal, how can it be an injunction issued by the Lord? Would not a command permit the speaker to change its content from one occasion to the next? “Its command-character is not lost” answers the objection. In each cosmic cycle the Lord possesses the intention to convey the same fixed order and accordingly voices the same commands. This repetition of the same structure in all cycles is what is meant by the Veda's eternality. The words still have the character of commands because they express the Lord's intention regarding action.  
+“But since the Lord is independent, why not make the Vedas differently in each cycle?” Because there is no evidence for that supposed alteration, whereas there is evidence for the repeated formation of the world as before in the statement “यथापूर्वमकल्पयत्” (“He ordered it as before”). Accordingly the Lord does not unsettle that particular ordered body of mantras, explanatory passages, and injunctions whose connected meanings are effective in producing their appropriate results. Thus concludes the discussion of the Veda's eternality (113).
+</details>
+
 <details><summary>मूलम्</summary>
 
 भेदो मन्वन्तरादौ भवति च नियतोऽनादिसिद्धे तदंशे पुंसूक्तादौ श्रुतीनां जनिवचनमपि प्राग्वदाविष्कृतौ स्यात् ।  

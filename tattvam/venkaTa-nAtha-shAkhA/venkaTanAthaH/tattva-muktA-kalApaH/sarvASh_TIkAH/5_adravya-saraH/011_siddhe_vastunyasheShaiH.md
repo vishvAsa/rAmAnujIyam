@@ -1,6 +1,16 @@
 +++
 title = "011 सिद्धे वस्तुन्यशेषैः"
 +++
+<details><summary>GPT 6 Sol.</summary>
+
+of the verse  
+After a thing has been established, people sometimes describe it differently according to their respective positions. If one objects that its single reality cannot admit these different formulations, that is not so, because the intended meanings differ. Sometimes speech expresses the abundance of a quality; sometimes it expresses uncertainty about something not accepted. And in such cases as the man-lion form, varied configurations are explicable through the union of distinct bodily parts, not through a contradiction in one nature.  
+of Vedānta Deśika's commentary  
+The following objection is raised: “If the doctrine of *anekānta* (the coexistence of contrary determinations) is not admitted, why do disputants of every school sometimes set forth two positions within one and the same established system? Thus the Naiyāyikas speak both of the correctness and of the incorrectness of memory. In this way, divergent opinions are found stated in the various systems. Even among you, both *anvitābhidhāna* (the direct expression of connected meaning) and *abhihitānvaya* (the connection of meanings already expressed) are propounded.” The author raises this objection with the words **“When the thing has been established”** and those that follow.  
+He answers it with **“That is not so.”** He supplies the reason in **“because of statements made with different intentions.”** That is to say, the exposition of different positions is proper when the authors who expound the respective treatises have different intentions. He offers another reply to this point with **“It should be understood.”** One and the same speaker may on one occasion make a statement expressing greatness or exceptional abundance (*vaibhavokti*) and on another occasion state the matter as it actually is (*paramārthokti*).  
+He presents a third reply with **“or an expression of uncertainty.”** When the matter has not been determined, disputants may put forward two alternatives, each considered possible. Consequently, no acceptance of the doctrine of *anekānta* follows. If it is asked, “How, then, can there be apparently contrary forms in manifestations such as Narasiṃha?”, the answer is that there is no contradiction because the parts are different. This is conveyed by the expression concerning the distinction or combination of bodily parts (*bhāga*).
+</details>
+
 <details><summary>मूलम्</summary>
 
 सिद्धे वस्तुन्यशेषैः स्वमतमुभयधा वर्ण्यते तत्रतत्र स्यादर्थस्यैकरूप्ये कथमिदमिति चेत्तन्न भिन्नाशयोक्तेः ।  

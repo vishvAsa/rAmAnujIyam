@@ -1,6 +1,14 @@
 +++
 title = "086 विश्वेशाकूतभेदव्यवहितफलदे वैधघण्टापथेऽस्मिन्"
 +++
+<details><summary>GPT 6 Sol.</summary>
+
+of the verse  
+On the Vedic road, the Lord of the universe grants fruits mediated by the distinct determinations of his intention. This also explains rites of consecration, sprinkling, and the like. Just as objects designated for enjoyment are reserved through a king's will, so here the subsequent uses of ritually prepared things are regulated. Some others explain the result instead through transformations of *sattva* and the other material constituents.  
+of Vedānta Deśika's commentary  
+Having shown that divine favor mediates the fruits of principal sacrificial acts, he extends this reasoning to ancillary purificatory or preparatory rites (*saṃskāras*). Bhagavān bestows the fruits of sacrifices through his own determination when pleased by their performance. Likewise he is propitiated through recitation of mantras, sprinkling (*prokṣaṇa*), and similar preparatory procedures; through a particular resolve he renders these acts beneficial by determining the appropriate later uses and results of the things so prepared. An objector asks why the ritual requires using precisely the rice or other material that has been sprinkled. On this account, one might claim, the sprinkled grain does not acquire a separate intrinsic potency distinguishing it from unsprinkled grain, since no special state besides the Lord's understanding is admitted. The author answers by an analogy involving royal will. A king may designate a particular vehicle, weapon, garment, or ornament as reserved for a particular person or function. By virtue of that decision, its subsequent authorized use is restricted accordingly, without needing a new natural quality in the article. Similarly the Lord's will and the full set of causal accessories determine that the particular grain or other item ritually sprinkled is the proper material for the subsequent rite. The effects follow through the appropriate conjunction of supporting conditions. He also records the view of certain teachers in his own wider tradition that the sprinkling causes differentiations or transformations in the material qualities *sattva*, *rajas*, and *tamas* of the grain and similar objects, without an additional independently introduced power. This is reported as an alternative explanation out of inclusiveness; the earlier account grounded in divine determination is the more authoritative one intended here. Thus scripturally prescribed consecrations too are related to the Lord's satisfaction.
+</details>
+
 <details><summary>मूलम्</summary>
 
 विश्वेशाकूतभेदव्यवहितफलदे वैधघण्टापथेऽस्मिन् संस्काराणां गतार्था सरणिरपि तथा मन्त्रणप्रोक्षणाद्यैः ।  

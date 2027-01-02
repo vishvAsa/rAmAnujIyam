@@ -1,6 +1,14 @@
 +++
 title = "027 नैवोष्णौ नापि"
 +++
+<details><summary>GPT 6 Sol.</summary>
+
+of the verse  
+Neither earth nor ever-moving air is intrinsically hot or cold. The experience of coldness and the like in them comes from their conjunction with water and other things; it is observed only under such limiting conditions. When Āyurveda calls a wind “frosty,” that is because of the water associated with it. Statements that increase, diminution, and balance arise through the like and related factors are directed to the regulation of treatment.  
+of Vedānta Deśika's commentary  
+Having thus examined sound, he investigates distinctions concerning touch, beginning **“Neither ...”**. Earth and air, as actually apprehended in themselves, possess touch that is neither hot nor cold. The apprehension expressed by “cold ground,” “cold wind,” and the like results from their conjunction with water or other substances. He establishes this with **“under such conditions”**. Experience provides the rule in every case: when one says “the earth is hot,” “the water is hot,” and so on, it is through associated conditions, such as sunlight, that the heat is encountered. Why, then, does an Ayurvedic text describe wind as *tuṣāra* (“frosty” or “cold”)? It is cold through the moisture associated with it. But the same medical tradition teaches the increase, decrease, and balance of bodily constituents through similar and other qualities; does that not establish intrinsic properties? No: that instruction has the purpose of regulating treatment. Here is the intended point. That a given bodily constituent increases through one cause and diminishes through another is established both by medical teaching and by observation. Therapeutic procedures appropriate to the several constituents are transmitted by an established tradition. In order to prescribe particular treatments in particular conditions, medical science uses various descriptions, some literal and some conceptual or assigned for practical purposes. Such descriptions do not, merely by occurring in a medical text, conclusively determine the ultimate ontological nature of substances. Thus the rule governing the substrates of touch that is neither hot nor cold is explained.
+</details>
+
 <details><summary>मूलम्</summary>
 
 नैवोष्णौ नापि शीतौ क्षितिसततगती तत्र तोयादियोगात् शीतत्वादिप्रतीतिस्तदुपधिकतया तत्रतत्रैव दृष्टेः ।  

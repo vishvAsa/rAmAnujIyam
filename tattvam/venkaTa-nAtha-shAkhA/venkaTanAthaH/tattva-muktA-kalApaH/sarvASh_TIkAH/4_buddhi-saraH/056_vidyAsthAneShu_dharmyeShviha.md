@@ -1,6 +1,17 @@
 +++
 title = "056 विद्यास्थानेषु धर्म्येष्विह"
 +++
+<details><summary>GPT 6 Sol.</summary>
+
+of the verse  
+The elaborate enumeration of Nyāya among the authoritative branches of learning does not establish that Akṣapāda's particular system alone is the logic to be followed. What matters is *Nyāya-tattva*. Nowhere is the mere authorship of a seer decisive. A reasoned *vārttika* may be composed even upon a revered work; or the alleged contradiction may be absent altogether. Do not other interpreters resolve such matters in precisely this way?  
+of Vedānta Deśika's commentary  
+An opponent protests: “If you utter things opposed to the Nyāya teaching, why is Nyāya prominently enumerated among the authoritative branches of learning, as in the expression ‘Purāṇa and Nyāya’?” The verse restates this objection with “Among the branches of knowledge.”  
+Nyāya may certainly be an auxiliary discipline of the Veda; there is no rule, however, that the required reasoning must be the very system taught by Akṣapāda. This is “Even there.” Which Nyāya should be followed? He answers, “In *Nyāya-tattva*.” When a work composed by an eminent scholar and consonant with Vedānta is available, why adopt an interpretation of Akṣapāda opposed to the Veda? Nāthamuni composed a work called *Nyāya-tattva*, a treatise on logic harmonious with Vedānta, and Yāmunācārya and others accepted it.  
+One may object that it is improper to abandon the work of an inspired sage in favor of a human composition. The appropriate response is to accept even a human work when supported by reasoning, and to reject even a work attributed to a seer when its claims cannot be sustained. Otherwise one would also have to accept the materialist *Lokāyata*. This is “Not chiefly because it is the work of a seer.” If authorship by a seer were by itself sufficient grounds for unquestioned acceptance, one could not compose *vārttikas* on works attributed to seers: a *vārttika* investigates what was said, not said, and badly said. “If indeed” points to this difficulty.  
+So far, by way of a provisional admission of the objection, it has been argued that Akṣapāda's teaching should be abandoned insofar as it contradicts Vedānta. The author now proposes an alternative: perhaps there is no contradiction at all. “Or perhaps not in this way.” No sūtra actually composed by Akṣapāda need contradict Vedānta. Later commentators may have misinterpreted the sūtras through lack of understanding or disagreement; those competent in correct reasoning should rectify their interpretations. He supports this by “Do not others?” Commentators of every school reconcile, in this manner, apparently contradictory places in sūtras, commentaries, *vārttikas*, and related texts. Thus concludes the reconciliation of detailed Nyāya with instruction in proper usage (56).
+</details>
+
 <details><summary>मूलम्</summary>
 
 विद्यास्थानेषु धर्म्येष्विह यदगणयन् विस्तरं न्यायपूर्वं तत्रापि ह्यक्षपादस्स इति न नियतिर्न्यायतत्त्वेऽनुगम्ये ।  

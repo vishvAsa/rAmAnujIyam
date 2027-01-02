@@ -1,6 +1,17 @@
 +++
 title = "049 सर्वस्थः केवलान्वय्यघटितसरणिः"
 +++
+<details><summary>GPT 6 Sol.</summary>
+
+of the verse  
+A purely positive reason said to occur everywhere has an untenable course if its presence in itself is subjected to alternatives. Should the probandum fail to belong to itself, it would become a negative instance, for then the probandum is absent. Whether the reason does or does not belong there produces the defeat of the thesis. Let such a multiplication of alternatives demolish the contrivance, or fail to do so: in any case, concomitance is established.  
+of Vedānta Deśika's commentary  
+The opponent objects: if purely positive inference is admitted, the *mahāvidyā* argument must also be accepted, for it too is said to be purely positive. That would make the earlier rejection of it improper. Moreover, the so-called *mahāvidyā* is described as purely positive because the reason is present in all positive instances. But properties such as knowability and expressibility are supposed to occur everywhere and would then have to occur even in themselves. If they do not, their purely positive status is lost. The verse begins its response with “Present everywhere.”  
+He elaborates with “In the probandum.” Does the probandum occur in itself or not? If it does, there is self-dependence; if it does not, it becomes a negative instance, for the probandum is then absent from that locus. That is what the verse says. Does the reason then occur in that locus, which has become a negative instance, or not? If it does, its occurrence in a negative instance destroys its being a valid reason. If not, the probandum, now lacking knowability, cannot maintain the character proposed for it. This is the point of “Of the reason.”  
+Likewise, does the probandum occur in the reason, such as knowability, or not? If it does not, the reason itself becomes a negative instance. Does the reason occur in itself in that negative instance? If so, self-dependence ensues and there is deviation because the reason occurs in a negative instance. If not, how can the reason be purely positive, when its absence has been encountered somewhere? If the probandum does occur in the reason, the reason becomes a positive instance. The reason's occurrence in itself again seems to entail self-dependence; its nonoccurrence there would make the reason unestablished, through its lack of knowability. As both the reason and the probandum then stand as positive instances, their occurrence in one another threatens mutual dependence. If they do not so occur, how can the inference remain purely positive?  
+Thus the alleged *mahāvidyā* proof seems incapable of standing up under this multitude of severe alternatives. “Such alternatives” refers to the many branches of the dilemma according to circumstances. Whether this contrived differentiation is overthrown or not, pervasion remains secure in genuine positive-and-negative inference. The words “or not” intimate that the attempt to destroy the differentiation has not succeeded. For the *mahāvidyā* has already been refuted through self-contradiction and similar faults, whereas knowability, when used to establish expressibility, can genuinely be purely positive. The semblances of objection just rehearsed do not so much as give rise to a suspicion of its refutation. Thus ends verse 49.
+</details>
+
 <details><summary>मूलम्</summary>
 
 सर्वस्थः केवलान्वय्यघटितसरणिः स्यात् स्ववृत्तेर्विकल्पे साध्ये स्वस्मान्निवृत्ते भवति च स तदा साध्यहानेर्विपक्षः ।  

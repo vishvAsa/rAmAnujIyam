@@ -1,6 +1,18 @@
 +++
 title = "012 मध्यस्थोक्तिर्विरुद्धे परमहिमपरे"
 +++
+<details><summary>GPT 6 Sol.</summary>
+
+‘I am Vāsudeva,’  
+also has Vāsudeva as its subject. The word “and so forth” includes the *Nārāyaṇa Upaniṣad* and others. To say that these are “devoted to His supremacy” means that their dominant intention is to establish the supreme status of Bhagavān (verse 11).
+
+of the verse  
+Where there are conflicting accounts, the testimony of an impartial text, declarations of His superiority appearing even in works otherwise devoted to another deity, the varied accounts [of divine deeds], and the express judgments of knowers of divine reality all favour Him. The gradations stated in architecture and related sciences and the acceptance of this doctrine by authorities on the Veda constitute evidence of Bhagavān's supremacy for those whose discernment has been formed by proper instruction.  
+of Vedānta Deśika's commentary  
+To what has been said the author adds a corroborating argument, beginning “the statement of an impartial [source].” When one of the *rājasa* and other Purāṇas contradicts a *sāttvika* Purāṇa, the issue can be settled through agreement with another Purāṇa that is impartial between the contending texts. Again, even Purāṇas chiefly devoted to the glory of Brahmā, Rudra, or another god acknowledge Bhagavān's supremacy in numerous passages. People acknowledge that testimony carries conviction when someone impassioned or angered nevertheless states a person's merit or fault. “Accounts” refers to narratives summarized in such descriptions as “having strode over it, swallowed it, and then brought it forth again.”  
+Those who understand the nature of the deities—Parāśara, the son of Parāśara, and other sages—have expressed their considered positions through passages beginning:
+</details>
+
 <details><summary>मूलम्</summary>
 
 मध्यस्थोक्तिर्विरुद्धे परमहिमपरे तत्र तत्रैतदुक्तिर्वृत्तान्तास्ते विचित्राः स्वमतमभिहितं देवतातत्त्वविद्भिः ।  

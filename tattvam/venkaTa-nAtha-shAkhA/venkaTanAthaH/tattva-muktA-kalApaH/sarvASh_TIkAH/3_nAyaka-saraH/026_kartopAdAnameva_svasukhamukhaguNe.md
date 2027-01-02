@@ -1,6 +1,18 @@
 +++
 title = "026 कर्तोपादानमेव स्वसुखमुखगुणे"
 +++
+<details><summary>GPT 6 Sol.</summary>
+
+of the verse  
+A maker can himself be the material cause of qualities such as his own pleasure that arise from his exertion. Even on your theory God produces His own conjunction with embodied things and is its material substratum. Therefore it is coherent that the universal Maker is also the material cause of all things. Those who seek harmony among all Vedic texts rightly understand this through the mediation of His body.  
+of Vedānta Deśika's commentary  
+The objection is that what is an efficient cause of a given thing cannot be its material cause, either directly or through an intermediary. The author answers using the opponent's own procedure with “a maker.” You admit that an individual self, through various means, produces his own pleasure and related qualities, while also being the *samavāyi*, or inherent material substrate, of those qualities. This is precisely the combination of efficient and material causality. The opponent must admit something similar in the case of God, who voluntarily brings about His conjunction with material things and is the substrate in which that conjunction subsists. There is no reason to call the material causality in these examples figurative; on the contrary, a figurative interpretation would be the more strained.  
+Hence “the material cause of all” means that the teaching of Brahman as the material cause, established in the *Prakṛti-adhikaraṇa*, cannot be rejected. But why not interpret scriptural statements such as:
+
+‘He desired’; ‘He made Himself,’  
+as saying that Brahman's own substance, without any intervening body, directly transforms, as taught in different ways by Brahmadatta and Bhāskara? The answer is “the harmony of all revelations.” Such an interpretation would imply that individual selves are created and destroyed with every cosmic cycle, producing undeserved experiences, loss of the fruits of actions already performed, and inconsistency with karma-based inequalities of creation. It would also attach the sufferings of beginningless selves to Brahman, or to a part of the Supreme Lord, when He wills to become many. If change is placed in a part constituted by the three qualities, the Lord would still become the repository of every evil and bear mutually contradictory attributes. Therefore persons who know the whole Vedic teaching conclude that His becoming many and His other creative acts take place through sentient and insentient realities as His body (verse 26). Thus the Lord's being both efficient and material cause is reconciled.
+</details>
+
 <details><summary>मूलम्</summary>
 
 कर्तोपादानमेव स्वसुखमुखगुणे स्वप्रयत्नप्रसूते संयोगं स्वस्य मूर्तैस्स्वयमुपजनयन्नीश्वरोऽप्येवमिष्टः ।  

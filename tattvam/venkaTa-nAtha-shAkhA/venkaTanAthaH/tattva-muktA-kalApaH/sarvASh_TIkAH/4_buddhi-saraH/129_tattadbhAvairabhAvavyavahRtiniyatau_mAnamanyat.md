@@ -1,6 +1,16 @@
 +++
 title = "129 तत्तद्भावैरभावव्यवहृतिनियतौ मानमन्यत्"
 +++
+<details><summary>GPT 6 Sol.</summary>
+
+of the verse  
+When dealings concerning absence can be fixed through the presence of appropriate other realities, why seek another means of knowledge? From the failure to remember something that would have been remembered, one can infer the absence, for instance, of an elephant seen in the morning. Knowledge of an absence may also arise from the senses, just as knowledge of presence does, since it follows their positive and negative operation. A faculty capable of apprehending positive things can, with the appropriate assisting circumstances, also disclose their absence.  
+of Vedānta Deśika's commentary  
+Another opponent proposes that even if *arthāpatti* is not a separate means, a special means called **non-apprehension** or awareness of absence ought to be recognized. The author replies that the absence of one item is established through other positive states and relations, and a means already capable of apprehending what exists requires no additional counterpart merely for establishing absence.  
+Some introduce another means in order to know, for example, that a particular elephant was not present in a place during the morning. The relevant fact may instead be **inferred from the absence of a memory** which would be expected had one seen it. The inference is: “The disputed location was not experienced by me in the morning as containing an elephant, because—under conditions in which it would be remembered—it is not now remembered by me as containing one.” From the absence of the expected memory one infers the absence of the corresponding experience, and from that the absence of the supposed elephant from that place at the specified time. No separate means is required.  
+The author also supplies an inference for something widely acknowledged, namely the **sensory origin of a cognition of absence**: a cognition of absence is produced by a sense faculty because it varies with the operation or nonoperation of that sense, just as ordinary visual knowledge does. How could a faculty commonly described as apprehending positive beings also apprehend absence? A cause may produce different effects when joined with different cooperating circumstances. Similarly a cognitive instrument that discloses the presence of an object may disclose its absence when the relevant absence-apprehending conditions are present. Thus concludes the reduction of a separate means for nonexistence to the already accepted means (129).
+</details>
+
 <details><summary>मूलम्</summary>
 
 तत्तद्भावैरभावव्यवहृतिनियतौ मानमन्यत् किमर्थं स्मर्तव्यस्मृत्यभावात् परमनुमिमते प्रातरश्वाद्यभावम् ।  

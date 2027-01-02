@@ -1,6 +1,16 @@
 +++
 title = "077 नीलं किञ्चित्तदानीमरुणमिति"
 +++
+<details><summary>GPT 6 Sol.</summary>
+
+of the verse  
+“At the very same moment a thing cannot truly be both blue and red except through magic; otherwise contradiction would never arise anywhere, and what offense could be found with the Jains? Since the Lord does not bring about contradictory pairs, how can He be omnipotent?” Not so: omnipotence means His capacity to do whatever is coherent and is beyond the powers of others, not an obligation to actualize what is intrinsically contradictory.  
+of Vedānta Deśika's commentary  
+Someone wishing to deny the Lord's omnipotence first offers an unmistakable example of contradiction: one and the same thing cannot be **blue** and **red** in the same respect and at the same time. A person deluded by conjuring might believe otherwise, but such a conjunction cannot actually occur. If this principle of contradiction is denied, no logical objection or debate could have force. There would be no grounds for rejecting the sevenfold contradictory predication adopted in some Jain accounts, and one could no longer find fault with the Jains for it.  
+The objector then asks how the Lord can be all-powerful if He cannot actualize such contradictions. Power always has a **possible object**, whereas a genuinely contradictory state of affairs is not a possible object. Thus, if omnipotence meant making the impossible possible, it seems it could never be affirmed.  
+The author answers that this objection misconstrues the intended assertion. We do not say that God is omnipotent because He produces contradictions. We say that He can accomplish **every genuinely possible task**, including things that no other agent could achieve. That is the omnipotence intended by scriptural testimony. It is entirely coherent and has no need to cancel the principle of contradiction. Thus ends the establishment of omnipotence (verse 77).
+</details>
+
 <details><summary>मूलम्</summary>
 
 नीलं किंचित्तदानीमरुणमिति न खल्विन्द्रजालादृतेऽद्धा नो चेदेवं विरोधः क्वचिदपि न भवेत् कश्च जैनेऽपराधः ।  

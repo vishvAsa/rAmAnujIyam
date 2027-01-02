@@ -1,6 +1,15 @@
 +++
 title = "053 अन्त्यज्ञानस्य जीवः"
 +++
+<details><summary>GPT 6 Sol.</summary>
+
+of the mūla  
+Would your final cognition occur in the individual self or in unqualified Brahman? If in the individual, it would cancel that very self; if it did not, what would the cognition achieve while the individual remained? If in unqualified Brahman, the cognition's real location there is unacceptable; but if the location is unreal, there can be no coherent explanation of its production. Anyone who examines this position can see its defects.  
+of the author's commentary  
+The final alleged world-cancelling cognition must have a substratum. The opponent does not regard the body, senses, or mind as independently knowing, any more than other external objects. Earlier arguments likewise excluded the inner organ or ego as a genuine knower in its own right. Hence one possibility is the individual self limited by the ego; the other is pure Brahman free from adjuncts.  
+If the cognition belongs to the embodied self, does that self disappear through the cognition? If yes, nobody would labor at removing impressions of difference to obtain a cognition annihilating his own being. The destruction of the self is not the highest goal taught by the Upaniṣads. If no, how can the “I”-subject survive after the ego has allegedly been destroyed? The self precisely as “I” has already been established. One might assert that the individual character disappears while a bare knowing essence survives; but someone striving for liberation does not act on the thought “Let me disappear; let another consciousness, lacking me, remain.” A verse used to make this explicit states:
+</details>
+
 <details><summary>मूलम्</summary>
 
 अन्त्यज्ञानस्य जीवः स्थितिपदमथवा केवलं ब्रह्म ते स्यादाद्ये तेनैव बाध्यो न तदुपजनयेद्धीस्थितौ किं ततोऽस्य ।  

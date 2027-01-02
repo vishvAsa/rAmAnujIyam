@@ -1,6 +1,15 @@
 +++
 title = "013 साविद्यं ब्रह्म"
 +++
+<details><summary>GPT 6 Sol.</summary>
+
+of the mūla  
+Another view says that Brahman with ignorance is the sole individual self, that only one body is truly animated, and that the apparent multitude of living beings is like the numerous dream-persons imagined by one dreamer. On this theory nobody was liberated before, and none will be liberated afterward; only that one experiencer will reach the highest good. Bondage and release are creations of illusion. This position contradicts every means of valid knowledge.  
+of the author's commentary  
+The verse now states the thesis of one individual self with one living body. The description “Brahman qualified by ignorance is a self” is common to the preceding and present theories; the assertion that no other selves exist marks their difference. The variety of apparent persons is accounted for by the example of dream. Thus only one body has an individual soul; the others are imagined, like bodies encountered in dreams. The claim that Śuka and others have been liberated would conflict with the theory, so its defender asserts “none before.” If no one attained liberation in the past, perhaps no knower of nonduality will do so afterward; the theory accepts this consequence of “none afterward,” while granting that the one living self will somehow attain the highest good. The bondage and liberation of Brahman, eternally free, are then called products of illusion belonging to that single body.  
+The reply is “this view is false.” Real differences between selves have been established through all means of knowledge. If bodies other than the privileged one are without selves, the favored body would be equally devoid of self, since its apparent animation is also admitted to be imagined. If the defender says “there is a self in other bodies but no distinct individuality; in this one there is both,” the answer is that the substratum of superimposition must also exist wherever the other illusory selves appear. To deny it would allow illusion without a supporting locus. The very economy sought by the dream comparison favors a real dream and dreamer as ordinarily experienced; here the theory itself denies the ultimate reality of both, and so cannot draw the claimed conclusion. [End of verse 13.]
+</details>
+
 <details><summary>मूलम्</summary>
 
 साविद्यं ब्रह्म जीवस्स च न बहुतनुर्नेतरे सन्ति जीवाः स्वप्नादेकस्य लोके बहुविधपुरुषाध्यासवद्विश्वकॢप्तिः ।  

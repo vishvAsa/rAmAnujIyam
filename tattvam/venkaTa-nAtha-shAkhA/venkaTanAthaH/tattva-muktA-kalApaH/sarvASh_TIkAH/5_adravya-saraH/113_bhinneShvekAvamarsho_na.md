@@ -1,6 +1,14 @@
 +++
 title = "113 भिन्नेष्वेकावमर्शो न"
 +++
+<details><summary>GPT 6 Sol.</summary>
+
+of the verse  
+A common apprehension of diverse things cannot be without a basis; yet the distinct things are not numerically one. A mere form of cognition cannot itself be the externally perceived universal, nor can something established nowhere be arbitrarily superimposed. Thus there is something real and recurrent that grounds cognitions and expressions such as “cowhood.” Without it, inference and other forms of knowledge are impaired. So argue the followers of Kaṇāda.  
+of Vedānta Deśika's commentary  
+For students to understand the opposed teaching, Deśika rehearses the Vaiśeṣika proof of universals. When one and the same generic cognition recurs across numerically different pots or cows, it cannot be entirely without a cause. The individuals themselves are distinct, so their numerical identity cannot account for the unified apprehension. Perhaps the universal is merely the form assumed by cognition. But the purported common characteristic appears as belonging to things outside the cognition, not as the knowing act's own inner form; this explanation therefore fails to address the experience. Perhaps it is a fictitious projection upon external individuals. Yet projection normally transfers something already established elsewhere to a place where it is not present. If the universal is never real anywhere, there is nothing independently established to transfer. Thus the common object of cognitions and linguistic usage such as “cowhood” must be some real and recurrent character in the individual cows. If it were rejected, inference would suffer because the grasp of universal concomitance (*vyāpti*) would lack its recurring terms; verbal testimony too would be compromised because one could not establish a stable connection between words and what they designate. By identifying these as the arguments of Kaṇāda's adherents, Deśika makes clear that he is reporting the opponent's defense, not uncritically adopting every feature of their ontology.
+</details>
+
 <details><summary>मूलम्</summary>
 
 भिन्नेष्वेकावमर्शो न तु निरुपधिकस्तेषु चैक्यं विरुद्धं ज्ञानाकारोऽपि बाह्यो न हि भवति न चासिद्धमारोपणीयम् ।  

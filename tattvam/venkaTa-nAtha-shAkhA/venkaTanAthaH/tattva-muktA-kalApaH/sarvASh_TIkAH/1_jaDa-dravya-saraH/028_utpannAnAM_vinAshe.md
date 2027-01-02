@@ -1,6 +1,14 @@
 +++
 title = "028 उत्पन्नानां विनाशे"
 +++
+<details><summary>GPT 6 Sol.</summary>
+
+of the mūla  
+The argument “Since destruction is certain to occur to whatever has originated, it does not depend upon a further cause; thus it occurs at the very instant of birth and everything in the world is momentary” is also without substance. The alleged reason is either mere futurity [of destruction], its being devoid of origination, its occurrence at the same instant or immediately afterward, its identity [with the thing], or its being produced from that thing. These alternatives are faulty through inconstancy, nonestablishment, contradiction and other defects.  
+of the author's commentary  
+One may object that it is commonly said:
+</details>
+
 <details><summary>मूलम्</summary>
 
 उत्पन्नानां विनाशे ध्रुवभवितृतया हेत्वपेक्षाविहीने जन्मन्येवोपरोधात्क्षणिकमिह जगत्सर्वमित्यप्यसारम् ।  

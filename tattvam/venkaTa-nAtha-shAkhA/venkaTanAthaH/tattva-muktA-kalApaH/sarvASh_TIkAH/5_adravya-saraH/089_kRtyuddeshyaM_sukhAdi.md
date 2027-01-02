@@ -1,6 +1,14 @@
 +++
 title = "089 कृत्युद्देश्यं सुखादि"
 +++
+<details><summary>GPT 6 Sol.</summary>
+
+of the verse  
+Pleasure and other desired results, not a mysterious “obligatory task,” are intrinsically ends to be sought. The supposed independently significant *apūrva* is known only through reference to those ends. In obligatory observances the faultless teachers also declare results distinct from *apūrva*, which cannot be discarded. Otherwise even innumerable commands would be powerless to impel anyone toward a duty.  
+of Vedānta Deśika's commentary  
+He rejects the claimed primacy of the entity supposedly denoted by an injunction. The Prābhākara formula says: **“कृतिसाध्यं प्रधानं यत् तत्कार्यमभिधीयते”**—“What is principal and to be accomplished through action is called the task.” But pleasure, happiness, and similar desired ends are what are intrinsically sought; *apūrva* itself is never encountered as a primary goal independent of them. Indeed even the theorists who insist that the word directly signifies *apūrva* have imagined it only because they want a means for attaining heaven and other later results. Hence it is something subsidiary, inferred through a more basic end. The author has already rejected the premise that an injunction has authority only insofar as it denotes a special “task.” Another problem arises with obligatory rites. Even though the opponent describes them as unmotivated by a desired reward, reliable sages teach results such as avoiding the fault incurred through their omission and retaining eligibility for subsequent religious duties. These consequences are distinct from the supposed *apūrva*, and the opponent cannot simply dismiss them. If one refused every such beneficial end, the bare fact of injunction could not itself impel practical effort: an injunction which offers no relation to the agent's welfare, or to what is desirable, cannot motivate merely by being repeated, even thousands of times. The supposed *apūrva* is thus not established as an ultimate independent object of action.
+</details>
+
 <details><summary>मूलम्</summary>
 
 कृत्युद्देश्यं सुखादि स्वत इह न परं स्यादनन्यार्थवेद्यं कॢप्तिश्चान्यस्य हेतोरपि च परिहृतं तत्परत्वं श्रुतीनाम् ।  

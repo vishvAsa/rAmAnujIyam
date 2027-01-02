@@ -1,6 +1,14 @@
 +++
 title = "121 गन्धादौ सन्निवेशो"
 +++
+<details><summary>GPT 6 Sol.</summary>
+
+of the verse  
+It may be objected that smell and similar qualities have no arrangement of parts, while indivisible substances also lack configuration. Hence a universal must explain common cognition there. The reply is the same as before: by their own natures things possess the specific correspondences established through experience. Nor could your universals inhere in precisely their designated bearers without accepting such natural determinations.  
+of Vedānta Deśika's commentary  
+A further objection targets the reliance on configurations and close resemblance. The arrangement of constituent parts is meaningful for composites, but there is no such spatial arrangement in an odor, nor in a supposed partless self or other indivisible entity. How, then, is recurring cognition of odors or indivisible things to be explained without real universals? Deśika replies that the essential principle of the previous answer was not that everything has a configuration but that each object has its own determinate nature. Where configurations exist, they can supply the differentiating or corresponding features. In qualities and partless entities, their own distinctive intrinsic characteristics can ground the relevant comparisons and recurring use of names. Things are naturally capable of corresponding to certain other things and not to still others, in the manner disclosed by valid awareness. Even the opponent must accept this. Why should a supposed universal inhere in these particular qualities or individuals rather than others? If another universal is introduced to explain the selection, an infinite regress ensues. Finally the opponent must appeal to the natural appropriateness of certain bearers for certain universals. Thus Deśika admits just such naturally determined characters, using configuration for formed objects and intrinsic defining features for properties and indivisibles. No additional independent universal is required.
+</details>
+
 <details><summary>मूलम्</summary>
 
 गन्धादौ सन्निवेशो न हि भवति न च द्रव्यभेदे निरंशे तस्माज्जात्याऽनुवृत्तव्यवहृतिरिति चेदुक्ततुल्योत्तरं तत् ।  

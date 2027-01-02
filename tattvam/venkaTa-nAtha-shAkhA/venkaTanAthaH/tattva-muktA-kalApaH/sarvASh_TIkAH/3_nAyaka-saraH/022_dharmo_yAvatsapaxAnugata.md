@@ -1,6 +1,15 @@
 +++
 title = "022 धर्मो यावत्सपक्षानुगत"
 +++
+<details><summary>GPT 6 Sol.</summary>
+
+of the verse  
+Even you recognize as a limiting adjunct a property found throughout the positive examples but not established in the counterexamples or disputed subject. If that qualification is abandoned here, no such restrictions would apply to other inferences either. In the absence of such a property the two opposing inferences would have equal strength. No unlimited application follows from our analysis, however, since the proper relation between the subject and the relevant examples is preserved. The inference of another individual self, by contrast, can be made without the contested adjunct.  
+of Vedānta Deśika's commentary  
+To show that the inference is also dependent on an unacknowledged condition, the author says “a property ...”. “Found throughout the positive examples” means a property present throughout the accepted positive instances but not occurring in the subject or the negative instances. Here there is such a condition: *having been produced through a body*. Although that condition may be present among a class of bodily qualities and other things that the opponent places in the subject of inference, it can still be a limiting adjunct, because it need not pervade the proposed reason, while its absence can prevent the conclusion. The verse warns that rejecting such a condition here would lead to excessive conclusions. There is no principled difference between it and recognized adjuncts such as “being prohibited,” so that one could affirm the adjunct status of the latter in suitable arguments while arbitrarily refusing it in this case. Once such an adjunct is present, the disputed reason loses the required invariant relation, or else the disappearance of the wider condition requires the disappearance of the supposed pervaded condition, according to the accepted analysis.  
+If an opponent alleges that the countervailing property “not produced through a body” has equal force, the verse says “the two sides would be equal.” A further objection runs: “In proposing either an adjunct or a counter-inference, the mention of a body is useless. When one notes that selves and similar eternal realities are not produced, their absence of an agent is already understood; why introduce the special negative condition?” That is incorrect. When one infers “earth and similar things have a maker,” a mere relation to a maker cannot be what is to be proved; that is already conceded. The opponent admits conscious potters and others who make pots and, by their all-pervading selves, are in some manner related to earth and other things. We also admit sentient beings throughout insentient objects, as indicated by the traditional declarations:
+</details>
+
 <details><summary>मूलम्</summary>
 
 धर्मो यावत्सपक्षानुगत उपधिरित्यभ्युपेतस्त्वयाऽपि त्यागे तस्यात्र तद्वच्छिथिलितनियमाः क्वापि नोपाधयः स्युः ।  

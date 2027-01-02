@@ -1,6 +1,17 @@
 +++
 title = "057 अन्यस्मै स्वप्रतीतम्"
 +++
+<details><summary>GPT 6 Sol.</summary>
+
+of the verse  
+The verbal procedure by which a person makes known to another an inference already understood by himself must convey that inference fully. Mere application to the subject, even accompanied by an example, need not suffice. A suitable statement may comprise the example, application and conclusion, or begin with a thesis and contain the other elements. Those accustomed to disputation may, by agreement, state even more, as required.  
+of Vedānta Deśika's commentary  
+One may object that, in accordance with Nyāya, every inference must always be expressed through five members. Yet scholars sometimes use only three. To decide the allowable number of members, the author begins with “To another,” defining inference for the sake of someone else. Whatever is needed to communicate the inferential content should be spoken.  
+The Buddhists imagine an argument consisting merely of an example and its application to the subject. This cannot be respected as sufficient, for it does not establish the intended probandum in the subject. This is the force of “There even with an example.” How much, then, must be stated? “A suitable example,” and so forth. In the arrangement traditionally expressed as “three members ending with the example, or beginning with the example,” a three-member argument is generally complete.  
+Others maintain that without a thesis the reason should not be stated, since it is precisely the conclusion that is sought. Without a reason the example cannot be appropriately introduced, because an example displays the concomitance of reason and probandum. Without the example there can be no established application to the subject, since application presents in the subject, in the same form, the reason whose inseparability was learned from the example. Application does not merely repeat the reason: stating the reason communicates its occurrence in the subject, whereas application communicates the presence in the subject of a reason **already grasped as pervaded** by the probandum. The concluding statement is not useless either: it specifies the proposed property with emphasis—“The hill certainly possesses fire”—thereby indicating the absence of a defeating means of knowledge in the subject.  
+These logicians consequently regard a sentence containing five members as the complete form of instruction. Because their account is not incompatible with the intended purpose, it too is admitted under the phrase “Even more.” The point is that both three-member and five-member forms are accepted; one who states his position through either form is not guilty of a defect of deficiency or excess merely on that account. Thus concludes the account of the members in the verbal presentation of inference (57).
+</details>
+
 <details><summary>मूलम्</summary>
 
 अन्यस्मै स्वप्रतीतं प्रकटयति यया वाक्यवृत्त्याऽनुमानं तत्रोदाहृत्युपेताऽप्यविकलमिह तद्बोधयेन्नोपनीतिः ।  

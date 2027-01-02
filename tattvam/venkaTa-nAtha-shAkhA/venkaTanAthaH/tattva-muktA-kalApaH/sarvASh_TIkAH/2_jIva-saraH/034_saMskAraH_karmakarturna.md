@@ -1,6 +1,15 @@
 +++
 title = "034 संस्कारः कर्मकर्तुर्न"
 +++
+<details><summary>GPT 6 Sol.</summary>
+
+of the mūla  
+The liberating knowledge prescribed in scripture is not a mere refinement of the performer of rituals. It is something different, and is not a subordinate component of ritual either. Nor is it performed once: it is repeated until life's end. Sitting posture and other practices assist it, while particular places and times are appropriate to concentrated contemplation. This complete discipline is explained in aphorisms, commentaries, and related texts.  
+of the author's commentary  
+Some say the individual performing ritual is sanctified by knowledge of himself obtained through Vedic recitation, and the Upaniṣads praise only that sanctified performer and that knowledge. “Not a refinement” rejects this. “Different knowledge prescribed for liberation” provides three lines of distinction. Ordinary propositional knowledge produced by a sentence is not directly enjoined, since it may arise through investigation without an injunction and is not itself the liberating cognition, as will be shown. The injunction concerns a distinct form of knowledge, worshipful meditation, different from understanding the meaning of a sentence and directed beyond the individual self.  
+One might object that action and knowledge are mentioned together as means of attaining God; if rituals are auxiliaries of knowledge, why not conversely make knowledge an auxiliary of ritual? “Not a component of ritual” rejects the inference. Mere co-mention does not establish subordination; one must have a genuine principle assigning one to the other. “Nor once” adds that this meditative knowledge is repeatedly cultivated, unlike a single act of ritual consecration. It cannot be limited to repetition within a single day, for scriptural passages enjoin meditation up to death:
+</details>
+
 <details><summary>मूलम्</summary>
 
 संस्कारः कर्मकर्तुर्न भवति विहितं मुक्तये ज्ञानमन्यन्नाप्येतत्कर्मणोऽङ्गं न च सकृदसकृत्त्वाप्रयाणानुवृत्तम् ।  

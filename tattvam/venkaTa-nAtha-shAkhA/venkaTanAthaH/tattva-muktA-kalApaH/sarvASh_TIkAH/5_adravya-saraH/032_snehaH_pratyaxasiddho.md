@@ -1,6 +1,14 @@
 +++
 title = "032 स्नेहः प्रत्यक्षसिद्धो"
 +++
+<details><summary>GPT 6 Sol.</summary>
+
+of the verse  
+Some hold that cohesion or oiliness (*sneha*) is a distinct quality established by perception, on which the cognition of water as cohesive depends. It is different from fluidity and waterhood, for it sometimes appears in their absence. Liquefied gold and other metals do not bind particles of dust; nor are the expressions for cohesion and fluidity synonymous, and their degrees are not the same. So certain thinkers maintain.  
+of Vedānta Deśika's commentary  
+Some posit a separate quality called *sneha*—cohesion, adhesiveness, or oiliness—while others include it among color or other recognized qualities. He presents the arguments for these two positions in turn, since both occur as positions held within the broader tradition. First he invokes perception: **“Cohesion is established by perception.”** By **“on which the cognition ... depends”** he means that the cognition of water as *snigdha*, cohesive or oily, is explained by this special quality. Someone argues that cohesion is not distinct from either fluidity or waterhood. He replies **“different”**, and gives the reason **“sometimes”**: the property is encountered in cases involving earth without either fluidity or waterhood, which shows that it cannot be identified with those two. If cohesion were simply fluidity, melted gold and similar fluid substances would bind loose particles of dust, but they do not do so. Thus cohesion cannot be reduced to fluidity. Moreover, the lack of synonymy between their names indicates a difference: ordinary language does not invariably say that wherever there is smooth or oily adhesiveness there must also be fluidity. The different patterns or degrees of fluidity and cohesion provide a further ground. On the view being presented, variation in fluidity can occur without corresponding variation in cohesion and vice versa. This concludes the position that *sneha* is an additional quality.
+</details>
+
 <details><summary>मूलम्</summary>
 
 स्नेहः प्रत्यक्षसिद्धो यदुपधिरुदके स्निग्धधीस्सद्रवत्वात्तोयत्वाच्चातिरिक्तः क्वचिदिह यदसौ भाति ताभ्यां विनाऽपि ।  
@@ -64,7 +72,7 @@ title = "032 स्नेहः प्रत्यक्षसिद्धो"
 अतिरिक्तवाद अवयवि इल्लदुदरिन्दले, पट रूपशून्यवागबेकागुत्तदॆ.  
 आक्षेपक्कू, अवकाशविल्ल.  
 
-[[ఎంబ|ऎम्ब]] तथा [[स्पर्शगण्णादि|स्पर्श-गन्धादि]] [[चैत्|चेत्]]  
+[[ऎंब|ऎम्ब]] तथा [[स्पर्शगण्णादि|स्पर्श-गन्धादि]] [[चैत्|चेत्]]  
 हीगॆये अनेक विध स्पर्श, मत्तु गन्धगळन्नुळ्ळ अवयवगळिन्द हुट्टिद वस्तुविनल्लू चित्रस्पर्श चित्रगन्ध मुन्तादवुगळू सिद्धिसुवुदिल्ल.  
 वैशेषिकरु चित्रगन्धादिगळन्नु [[ऒप्पुवु विल्ल|ऒप्पुवुदिल्ल]].  
 अन्दमेलॆ चित्ररूपद आवश्यकतॆयू इरुवुदिल्ल [[१३१ ॥|॥ ३१ ॥]]  

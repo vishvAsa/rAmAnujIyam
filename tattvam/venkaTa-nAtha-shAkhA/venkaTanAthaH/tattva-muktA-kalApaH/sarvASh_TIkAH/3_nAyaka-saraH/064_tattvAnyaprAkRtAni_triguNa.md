@@ -1,6 +1,14 @@
 +++
 title = "064 तत्त्वान्यप्राकृतानि त्रिगुण"
 +++
+<details><summary>GPT 6 Sol.</summary>
+
+of the verse  
+“If nonmaterial principles arise from transformation as do the three-guṇa principles, the divine abode and the like will be noneternal; if there is no such transformation, they cannot be called elements and so forth.” Not so. Although permanent, they can receive their respective elemental names through specific regular differences of qualities, just as the elements here are named according to their ordered characteristics, without requiring the same mode of transformation.  
+of Vedānta Deśika's commentary  
+The first half of the verse raises and rejects an objection to the permanence of the divine abode and related things. If the nonmaterial entities divide into earth and similar categories through transformations analogous to those of *triguṇa* substance, how can a composite abode remain eternal when its components are not? If no transformation occurs, however, calling these entities “earth,” “water,” and the other elements would seem inappropriate. The reply begins “the elements here.” Among modifications of matter constituted by three *guṇas*, the elements and other categories possess respective properties in a fixed order, including one, two, three, or more of the perceptible qualities. In the divine, nonmaterial entities, their properties may be fixed **eternally**, without requiring the same transformative origin. Just as a particular name such as “earth” is applied to eternal or noneternal things in view of the reason that establishes its appropriate meaning, the analogous terms can be applied to divine entities in virtue of variations and gradations among the relevant qualities. Such naming does not contradict their permanence. Thus ends the defense of the eternity of the nonmaterial abode and associated things (verse 64).
+</details>
+
 <details><summary>मूलम्</summary>
 
 तत्त्वान्यप्राकृतानि त्रिगुण इव परीणामतश्चेद्भवेयुः स्थानादि स्यादनित्यं न यदि न घटते भूततादीति चेन्न ।  

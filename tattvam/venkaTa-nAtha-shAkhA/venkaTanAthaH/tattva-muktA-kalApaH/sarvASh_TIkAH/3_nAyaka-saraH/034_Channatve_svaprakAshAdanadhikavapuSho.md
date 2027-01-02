@@ -1,6 +1,23 @@
 +++
 title = "034 छन्नत्वे स्वप्रकाशादनधिकवपुषो"
 +++
+<details><summary>GPT 6 Sol.</summary>
+
+of the verse  
+If Brahman, whose essence is nothing beyond its own self-luminosity, were concealed, Brahman would cease to be. Concealment of an existent thing means either the destruction of its manifestation or prevention of manifestation from arising. If error is attributed to an illusory defect, why must the substrate alone be real? Just as you dismiss an infinite regress of ignorance, so you should not invoke an infinite regress of substrates.  
+of Vedānta Deśika's commentary  
+The author further criticizes the alleged concealment of Brahman. Pots and other objects, because their manifestation is distinguishable from their nature, may be concealed by causes that interrupt their being revealed. Brahman, however, is not so constituted. The words “concealment of existents” develop the consequence of nonexistence through a dilemma. Concealment may mean that a manifestation already arisen is destroyed or that a manifestation not yet arisen is prevented from arising. In the first case the self-luminosity of Brahman is destroyed; in the second there must be an illumination distinct from Brahman's inherent nature, which has yet to arise. Such a supposition cannot stand. If the opponent introduces an additional, cognition-dependent illumination, that too cannot be destroyed before its occurrence; only prevention of its arising could be meant. But if ignorance obstructs the arising of the very mental modification that is supposed to cancel ignorance, how could the modification arise? If ignorance has already been dispelled by something else, what is left for the modification to accomplish? To say that the mental modification comes into existence by itself removing the ignorance preventing its existence is circular: each is made the prior cause of the other.  
+Having rejected concealment, the author likewise rejects the corresponding projection of an illusory world through “illusory.” In recognized cases of error the substratum and the causes of error are real, while the falsely superimposed object is not. Thus, when confronting a Buddhist advocate of groundless illusion, how can the non-dualist insist that every illusion must possess a real substratum but at the same time declare the defective condition that produces the illusion itself illusory? If the substratum is illusory, the opponent says, another substratum would be needed for its superimposition, leading to an endless regress. Yet the same argument applies if the condition of error is itself illusory: some further defect would be required to account for imagining it, and so on. If no unacceptable regress occurs in the case of the defect because ignorance is beginningless either in its own nature or as an uninterrupted succession, the very same explanation could be offered for the substrate. The regress cannot discriminate between them.  
+The opponent might insist that Brahman's reality is not merely posited to prevent an illusion without a substrate, but is accepted because revelation declares:
+
+‘Brahman is reality, knowledge, infinity.’ But then the material cause of the world which the opponent takes as a defect must likewise be accepted as real and enduring, since scripture teaches:
+
+‘That Cow, without beginning or end, is the productive mother who brings beings forth,’  
+and:
+
+‘The unmanifest cause is eternal, consisting of existence and nonexistence [in its causal and effectual conditions].’ Such passages establish the endurance of material nature through different times. If a saying about the dissolution of the cosmic illusion at the end is cited as demonstrating its destruction, the actual point is the ending of a person's bondage to that nature, not the destruction of the nature itself. Nor does the word *māyā* mean falsity by its mere usage; it is intelligible as the cause of a marvellous creation. Otherwise statements such as:
+</details>
+
 <details><summary>मूलम्</summary>
 
 छन्नत्वे स्वप्रकाशादनधिकवपुषो ब्रह्मणः स्यादभावो भावानां छादनं हि स्फुरणविलयनं तस्य वोत्पत्तिरोधः ।  

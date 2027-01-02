@@ -1,6 +1,16 @@
 +++
 title = "075 कश्चित् कस्यापि"
 +++
+<details><summary>GPT 6 Sol.</summary>
+
+of the verse  
+Someone knows that a particular man has had a son and that the birth gives him pleasure. Seeing that father delighted upon hearing the announcement, he understands that the expression denotes the son's birth. Although there can be many causes of joy, the intended cause can be singled out from proximity and other signs. If one claims that the same evidence could leave the meaning uncertain because of the possibility of a comfortable delivery and similar events, an analogous uncertainty can be alleged even when words are learned from commands.  
+of Vedānta Deśika's commentary  
+There is another procedure. After a son has been born to Devadatta, someone approaches and says “A son has been born to you.” A child observing this scene sees the father's face light up; recognizing the pleasant mental state displayed there, he learns that the sentence conveys the favorable nearby occurrence of the son's birth. This is the meaning of “Someone.”  
+The precise construction of the verse is that a learner knows both the fact of a particular man's becoming a father and the fact that this birth is a cause of joy. Observing the father delighted by the sentence announcing that very birth, he understands that the fact of the birth is what the sentence signifies. There can of course be many possible causes of gladness. But it is possible to determine specifically that the birth was the cause through proximity in time, circumstance, and other indicators.  
+The opponent might point out that several pleasant occurrences may be close together: the delivery may have been easy or free from danger, the mother's health good, and so forth. In that case the expression's specific meaning, the opponent claims, would remain undetermined. The author replies that precisely the same objection can be made to original language-learning through imperatives. Even in a commanded activity many subordinate actions and circumstances occur, leaving numerous possible elements from which the learner could try to determine the utterance's meaning. Thus such uncertainty is not a special objection to learning words from statements of fact. This completes the defense of the first acquisition of verbal meanings in relation to existing things (75).
+</details>
+
 <details><summary>मूलम्</summary>
 
 कश्चित् कस्यापि पुंसस्सुतजनिमिह तत्प्रीतिकृत्त्वं च जानन् तज्जन्मोक्तिप्रहृष्टे पितरि सुतजनेर्वेत्ति तद्वाच्यभावम् ।  

@@ -1,6 +1,14 @@
 +++
 title = "036 त्यागत्रैविध्यमुक्त्वा स्वमतमिह"
 +++
+<details><summary>GPT 6 Sol.</summary>
+
+of the mūla  
+Having taught the three varieties of renunciation, the Lord declares *sāttvika* renunciation to be his own teaching. Hence abandonment of prescribed caste-and-stage duties is delusion-born *tāmasa* renunciation. If a yogin absorbed in meditation temporarily ceases external action, scriptural statements about the primacy of meditation tolerate this. A passage praising the discipline of those beyond ordinary stages refers to the superior liberation-discipline, not abandonment of duty.  
+of the author's commentary  
+To refute the rival's proposal, the author distinguishes kinds of renunciation. The Lord's own view is expressed in the Gītā passage beginning:
+</details>
+
 <details><summary>मूलम्</summary>
 
 त्यागत्रैविध्यमुक्त्वा स्वमतमिह जगौ सात्त्विकं त्यागमीशस्तस्माद्वर्णाश्रमादित्यजनमपदृशां तामसं मोहमूलम् ।  

@@ -1,6 +1,14 @@
 +++
 title = "029 भक्तिर्मुक्तेरुपायः श्रुतिशतविहितस्सा"
 +++
+<details><summary>GPT 6 Sol.</summary>
+
+of the mūla  
+Devotion is the means of release enjoined in hundreds of scriptural statements, and it is a form of understanding constituted by love. For its attainment, the duties of caste and stage of life must be performed without limiting motives such as desire for separate fruits. Words denoting knowledge, meditation, and the like, when directed to the same result, rightly culminate in this devotion; a general designation occurring in the same context is determined by the specific designation present there.  
+of the author's commentary  
+“The truth of dharma lies concealed in a cave”—how much more so the dharma of release! How then can anyone be liberated? “Devotion” determines the character of the means. The syntax is: devotion enjoined by hundreds of revealed statements is the means of liberation. But the accepted teaching says that Brahman-knowledge leads to release; the word “devotion” has other applications, as in statements describing eight kinds of devotion, and the verbal root *bhaj* is taught in the general sense of service. Inventing a special conventional meaning seems costly. “It too is understanding” answers that devotion's being a mode of knowledge does not conflict with its being Brahman-knowledge. “Consisting of love” gives the basis of the familiar word: love directed toward the supremely venerable is devotion, and love is a particular kind of cognition, as will be shown. The means is characterized elsewhere as:
+</details>
+
 <details><summary>मूलम्</summary>
 
 भक्तिर्मुक्तेरुपायः श्रुतिशतविहितस्सा च धीः प्रीतिरूपा तन्निष्पत्त्यै फलेच्छाद्युपधिविरहितं कर्म वर्णाश्रमादेः ।  

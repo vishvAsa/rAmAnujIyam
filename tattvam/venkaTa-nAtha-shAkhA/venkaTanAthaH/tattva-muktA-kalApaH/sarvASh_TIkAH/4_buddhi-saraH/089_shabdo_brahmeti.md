@@ -1,6 +1,18 @@
 +++
 title = "089 शब्दो ब्रह्मेति"
 +++
+<details><summary>GPT 6 Sol.</summary>
+
+of the verse  
+When sages speak of “word-Brahman,” the expression properly denotes an insentient kind of substance. Its subtle state, however, does not of itself disclose meaning, for the mere existence of a word cannot function as the cause of comprehension. And when the *Bhārata* says “You are *sphoṭa* clothed in letters,” that too may signify the letters' power of revealing meaning. Since meaning is disclosed by that power, the expression *sphoṭa* is fittingly applied to it.  
+of Vedānta Deśika's commentary  
+The author now explains expressions containing *sphoṭa* and “word-Brahman” which occur in sacred authorities, beginning with “Word.” If sages speak of *śabda-brahman*, what do they mean? It denotes a variety of unconscious substance, namely verbal sound in such forms as the Ṛgveda and the other Vedas. Alternatively it designates a subtle condition of word-sound, a distinctive causal state prior to its manifestation. But sound in that subtle state does not actually generate comprehension of meanings: the **mere existence** of a word does not make something understood, and sound in the postulated subtle state is not even present as an audible object of apprehension. This is explained by “Its subtle form.”  
+What, then, is meant by the statement in the *Bhārata*:
+
+“You are *sphoṭa*, accompanied by letters.”  
+The answer is that the expressive power of letters is called *sphoṭa* because it reveals or unfolds a meaning (*artha-sphoṭakatva*). Thus there is no independent word-Brahman beyond the special form of insentient substance that manifests through the state of sound and its production. Nor is there an entity called *sphoṭa* beyond the semantic power of the audible letters themselves. The authoritative uses of these expressions can therefore be understood without accepting the grammarians' metaphysical *sphoṭa*. Thus concludes the explanation of scriptural occurrences of *sphoṭa* and related words (89).
+</details>
+
 <details><summary>मूलम्</summary>
 
 शब्दो ब्रह्मेति यत्तन्मुनिभिरभिदधे स ह्यचिद्भेद इष्टः सूक्ष्माकारस्तु सोऽर्थं न गमयति यतस्सत्तया नैष हेतुः ।  

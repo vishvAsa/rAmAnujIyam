@@ -1,6 +1,14 @@
 +++
 title = "042 पुम्भिः सिद्धाधिकारैः"
 +++
+<details><summary>GPT 6 Sol.</summary>
+
+of the mūla  
+Although, by the hermeneutics of Vedic study, the formal Brahman-meditations are said to be suitable for the three twice-born classes, and are complete injunctions for properly qualified men like the sacrificial rites, scripture and traditions such as the Brahma-Gītā establish that persons of every class may attain the supreme destination through truthfulness, refraining from theft, surrender, service, and other duties appropriate to their position.  
+of the author's commentary  
+If sacrifice and the like are indispensable supports for knowledge, how can persons of other social or religious stations possess liberating knowledge? On the other hand, if each person may rely on the duties suitable to that person's class, then a Śūdra might also undertake the formal meditations, contradicting the reasoning in the Vedānta discussion traditionally called the *Apaśūdra* section. But if excluded, how could one reconcile the Lord's statement:
+</details>
+
 <details><summary>मूलम्</summary>
 
 पुंभिः सिद्धाधिकारैः क्रतव इव निराकाङ्क्षभावं भजन्त्यः प्रोक्तास्त्रैवर्णिकार्हाश्श्रुतिनयवशतो यद्यपि ब्रह्मविद्याः ।  

@@ -1,6 +1,14 @@
 +++
 title = "011 जीवाः पृथ्व्यादिभूतेष्वणव"
 +++
+<details><summary>GPT 6 Sol.</summary>
+
+of the mūla  
+Nor is it tenable that, like separate atoms among earth and the other elements, individual selves are inherently distinct yet are genuine parts of one Brahman that is sheer being. Identity would still stand alongside difference without reconciliation; moreover such parts would impose defects upon Brahman, whose being admits no bounds. For that reason those who know the matter have counted this position worse even than illusionism.  
+of the author's commentary  
+He now criticizes the doctrine that individual selves are naturally differing parts of Brahman, maintaining both difference and nondifference. “Identity also” names the unresolved contradiction, which is sufficient to refute this position. “Boundless Brahman” adds an objection shared by both doctrines about parts: if Brahman is sheer being and identical with everything, the descriptions of God as flawless and free from defect would become meaningless. A Lord who recognized himself as identical with suffering beings could not consistently be said to be untouched by their pain. Hence the claim that such identity and difference are both real is, in this respect, less defensible than a theory that treats distressing plurality as produced by ignorance. [End of verse 11: Refutation of naturally distinct parts of Brahman.]
+</details>
+
 <details><summary>मूलम्</summary>
 
 जीवाः पृथ्व्यादिभूतेष्वणव इव मिथो भेदवन्तः स्वतोऽमी सन्मात्रब्रह्मभागास्तदिह नियतयस्सुस्थिता इत्ययुक्तम् ।  

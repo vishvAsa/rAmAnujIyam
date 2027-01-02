@@ -1,6 +1,16 @@
 +++
 title = "033 स्वान्तध्वान्तप्रसूतं दुरितमपनुदन्"
 +++
+<details><summary>GPT 6 Sol.</summary>
+
+of the mūla  
+Every duty associated with caste and the other prescribed divisions assists the yogin directly, like tranquillity and restraint, by removing faults born of darkness in the mind and thereby purifying understanding. The words “and knowledge” in another scriptural passage teach this too. Statements apparently prescribing a combination of action and knowledge, when read alongside other passages, specify dependence on action rather than two independent coequal means.  
+of the author's commentary  
+The aphorism beginning “It also depends on everything, on account of scripture speaking of sacrifice and the like, as with a horse” establishes that duties serve spiritual knowledge. The author now explains the mode of their assistance and dismisses the proposal that rituals are separately and equally salvific. “Darkness” is a figurative designation for the quality of *tamas*. Purification of *sattva* means its freedom from admixture with other qualities. Tranquillity and sense-restraint are the example because they undeniably assist concentration of mind. “Directly assisting” means preparing the apparatus through which meditative knowledge is produced. To prevent a different reading, he construes the other revealed passage in the same way:
+
+“And knowledge ...”
+</details>
+
 <details><summary>मूलम्</summary>
 
 स्वान्तध्वान्तप्रसूतं दुरितमपनुदन् योगिनस्सत्त्वशुद्ध्यै सर्वो वर्णादिधर्मश्शमदममुखवत्सन्निपत्योपकारी ।  

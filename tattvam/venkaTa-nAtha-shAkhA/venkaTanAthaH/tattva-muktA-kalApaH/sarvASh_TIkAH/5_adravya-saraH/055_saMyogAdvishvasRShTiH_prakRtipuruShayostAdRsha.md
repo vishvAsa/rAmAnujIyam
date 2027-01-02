@@ -1,6 +1,14 @@
 +++
 title = "055 संयोगाद्विश्वसृष्टिः प्रकृतिपुरुषयोस्तादृशैस्तद्विशेषैः"
 +++
+<details><summary>GPT 6 Sol.</summary>
+
+of the verse  
+Through conjunction of primordial matter and spirit comes cosmic manifestation; different configurations of such relations explain the diversity of the world, from Brahmā down to a blade of grass. Differences among machines and instruments likewise depend on conjunction. Cognition arises through the connection of senses and objects, sprouts through seeds associated with water and other conditions, and prescribed effects through contact with pure or impure things. Thus conjunction receives extensive acknowledgment in the account of reality.  
+of Vedānta Deśika's commentary  
+He establishes that conjunction is universally indispensable to philosophical explanation, and therefore cannot be denied wholesale. The creation or manifestation of the world is understood through the association of primordial matter with the conscious subject. Different particular conjunctions and arrangements explain the world’s diversity, reaching from Brahmā down to the humblest stationary life. The familiar constructions and operations of posts, machines, instruments, and the like are clearly forms of conjunction or depend upon them. Various cognitions arise from the relevant relations between sense organs and their objects. Seeds germinate through association with water and other requisite conditions. Likewise the customary effects prescribed for contact with things regarded as pure and impure—for example, the differing consequences of contact with Kapila and with human bones—are taught and recognized in religious and practical injunctions. These differences in consequence rely on specific kinds of contact, not on a general denial that substances can be conjoined. Such diverse examples show why the *Nyāya-tattva* gives conjunction a recognized place in the account of reality. The conjunctions are varied, and that variation is practically and theoretically significant.
+</details>
+
 <details><summary>मूलम्</summary>
 
 संयोगाद्विश्वसृष्टिः प्रकृतिपुरुषयोस्तादृशैस्तद्विशेषैः ब्रह्मादिस्तम्बनिष्ठा जगति विषमता यन्त्रभेदादयश्च ।  

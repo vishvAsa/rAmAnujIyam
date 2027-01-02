@@ -1,6 +1,16 @@
 +++
 title = "031 प्रत्यक्षादित्रयं च"
 +++
+<details><summary>GPT 6 Sol.</summary>
+
+of the verse  
+Cognition is accepted in scripture as fourfold: the three beginning with perception, together with memory. Here perception is immediate apprehension; inference is knowledge of the pervader through what is pervaded; verbal cognition is understanding meaning from an utterance; and memory is cognition generated solely from a retained impression. Those who accept erroneous apprehension of something otherwise have also distinguished further varieties of cognition.  
+of Vedānta Deśika's commentary  
+In connection with dividing valid from invalid means of knowledge, the alternatives maintained by different authors concerning erroneous cognition have now been answered. The author proceeds to present the fourfold classification of cognition accepted by scripture and other authorities: “The three beginning with perception.” Scripture declares:
+
+“Memory, perception, received testimony, and inference constitute a fourfold group.” Here *aitihya* means cognition arising from words, as required by the context. The blessed Manu likewise says:
+</details>
+
 <details><summary>मूलम्</summary>
 
 प्रत्यक्षादित्रयं च स्मृतिरिति च मतिः श्रुत्यभीष्टा चतुर्धा प्रत्यक्षं त्वत्र साक्षात् प्रतिपदनुमितिर्व्याप्यतो व्यापके धीः ।  

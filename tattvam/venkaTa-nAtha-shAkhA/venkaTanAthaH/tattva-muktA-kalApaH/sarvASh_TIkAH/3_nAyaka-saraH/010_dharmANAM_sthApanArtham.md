@@ -1,6 +1,14 @@
 +++
 title = "010 धर्माणां स्थापनार्थम्"
 +++
+<details><summary>GPT 6 Sol.</summary>
+
+of the verse  
+To establish righteous conduct, the sovereign Himself follows His own commandments and even represents Himself as susceptible to adverse consequences, so as to teach human beings fear of wrongdoing. Through His pure, freely chosen descents He becomes accessible; references to His birth mean only this. Even the *Atharvaśikhā* designates Viṣṇu as that Person associated with the half-mātrā of the sacred syllable.  
+of Vedānta Deśika's commentary  
+It is objected that scripture and tradition repeatedly narrate the Lord's observance of scriptural prescriptions and His enjoyment of their results during His incarnations, suggesting that He too must be subject to karma. The reply begins “for the establishment of duties.” This is established by the declarations:
+</details>
+
 <details><summary>मूलम्</summary>
 
 धर्माणां स्थापनार्थं स्वयमपि भजते शासिता शासनं स्वं स्वस्यापि प्रत्यवायानभिनयति नृणां पापभीतिं विधित्सुः ।  

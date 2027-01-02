@@ -1,6 +1,16 @@
 +++
 title = "062 ज्ञानत्वं चेद्रहस्यागमविदितमिति"
 +++
+<details><summary>GPT 6 Sol.</summary>
+
+of the verse  
+If pure eternal manifestation is accepted as knowledge because a particular esoteric scripture describes it so, the same source also calls it constituted by six divine qualities; therefore, to avoid making it an independent conscious being, one interpretation declares it inert and understands “knowledge” figuratively through association. Others, however, on the strength of explicit testimony that it is knowledge and not inert, explain that designation in its proper sense, as in the case of the self.  
+of Vedānta Deśika's commentary  
+The author sets out the first alternative in the question whether the eternal manifestation is inert or non-inert. Established scriptures do not ordinarily tell us that pure *sattva* is conscious. If a special statement in an esoteric *āgama* is invoked to establish that it is knowledge, the same passage also describes it as consisting of **six divine qualities**; by the same reasoning that description must also be accepted. If this is welcomed, it would lead to the manifestation itself becoming a conscious entity. It will not do simply to accept that too, because the ensuing entity cannot be classified coherently as either an individual self or the supreme Lord. If the language of possessing six qualities is said to be figurative, there is no relevant difference preventing “being knowledge” from being equally figurative.  
+Consequently, on this first view, the eternal manifestation is still inert as is the manifestation constituted by the three material qualities, because its manifestation or establishment depends on something other than itself. Why, then, is it called knowledge? Some answer “because of association with knowledge”: it is completely free from ignorance, is the place in which attributive knowledge unfolds without restriction, or has some other appropriate connection with knowledge. Thus it is figuratively designated “knowledge,” just as clarified butter is called “life” because of its supporting relationship to life, though neither is literally identical with the other.  
+The verse introduces another view through “others.” In response to the question “Of what nature is this manifestation of the Lord?” revelation answers “Of the same nature as the Lord.” When further asked what the Lord's nature is, it speaks of knowledge. This need not conflict with descriptions of His power, because a thing may be understood through one of its distinctive features without literal identity with every expression applied to it. The supplementary teaching says:
+</details>
+
 <details><summary>मूलम्</summary>
 
 ज्ञानत्वं चेद्रहस्यागमविदितमिति स्वीकृतं नित्यभूतेः षाड्गुण्यात्मत्वमेवं प्रसजति सह तत्पाठतोऽतो जडा सा ।  

@@ -1,6 +1,17 @@
 +++
 title = "054 प्राणोऽक्षं प्राणशब्दादुपकरणतया"
 +++
+<details><summary>GPT 6 Sol.</summary>
+
+of the mūla  
+The claim that *prāṇa* is a sense organ because it shares the name *prāṇa* with the senses and serves the embodied self is untenable. Identity of wording does not establish identity of kind, and the senses are not primarily called *prāṇas*. The body greatly assists the self without being a sense organ, and the absence of a designation as “sense” applies to vital breath just as to the body. The characteristic of the senses is their derivation as transformations of sāttvika egoity; that does not belong to vital breath.  
+of the author's commentary  
+Some point out that discussions such as the dialogue of the vital functions enumerate vital breath alongside the senses; the word *prāṇa* is used for both, and both help the individual self. They conclude that vital breath is a sense organ. The verse repeats this argument and rejects it. Merely being enumerated together does not prove belonging to the same class. Nor does a common word prove that *prāṇa* is a sense: otherwise words with several meanings would have to be abolished. Here the word *prāṇa* applies primarily in some contexts and figuratively in others. If a common word alone established common nature, the differences between things throughout the world would disappear; hence “and the name *prāṇa* is not primary in the senses.”  
+The claim from serving the embodied self also has exceptions. The body serves the self very greatly, yet is not thereby admitted as a sense. If it is answered that the body is not a sense simply because it is never called a sense, the verse responds that this absence of a sense-designation applies equally to *prāṇa*. Accordingly vital breath too is no sense. The withdrawal of the distinctive criterion of sensehood removes the application of the term in its proper sense. The author identifies the criterion as material derivation from *sāttvika ahaṃkāra*, since the rival definitions fail.  
+Consider, for example, the definition “that which, when connected with the body, is a direct instrument of cognition.” Even setting aside that it excludes the organs of action, it improperly includes a fan and its wind, which directly make one aware of the coolness of sweat and similar effects. If one stipulates a body-connected supersensible organ, the visual fiery particles are said to diffuse like scattered powder. Their original mass, remaining connected to the body, does not perform the direct cognition; their forward part, which does so, is not connected with the body. Thus neither part satisfies both proposed conditions. Allowing merely indirect connection makes the criterion overinclusive. No evidence other than an inherited school opinion establishes that, at precisely the instant of sight extending toward the moon, a new composite organ with parts reaching from observer to moon is produced.  
+Furthermore, good qualities of the senses, as well as their defects, can be directly connected with the body and contribute to cognition; they too furnish exceptions to the proposed definition. Even if the opponent's definitions were purified, they would not prove that the present vital breath is a sense. Here ends the demonstration that vital breath is not a sense organ.
+</details>
+
 <details><summary>मूलम्</summary>
 
 प्राणोऽक्षं प्राणशब्दादुपकरणतया क्षेत्रिणश्चेत्ययुक्तं शब्दैक्यं ह्यैकजात्यं व्यभिचरति न च प्राणताऽक्षेषु मुख्या ।  

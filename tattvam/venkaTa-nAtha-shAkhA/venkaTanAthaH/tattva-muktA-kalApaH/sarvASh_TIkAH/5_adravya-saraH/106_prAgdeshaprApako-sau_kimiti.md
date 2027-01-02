@@ -1,6 +1,14 @@
 +++
 title = "106 प्राग्देशप्रापकोऽसौ किमिति"
 +++
+<details><summary>GPT 6 Sol.</summary>
+
+of the verse  
+Why should the disposition that restores an object to its previous position be confined to earth alone? If the reason is that it is not seen in water, fire, and other elements, it is not seen in every portion of earth either. If one says that its effect occurs in certain earthy bodies, comparable differences can be found elsewhere. Nor can the diversity of earthy supports decide the question; an opposing account can explain the same variation.  
+of Vedānta Deśika's commentary  
+At this point the text records a verse whose explanation is attributed in the transcript to the *Nṛsiṃharājīya*; the introductory notice says that a verse otherwise passed over is here explained. The Vaiśeṣikas maintain that the disposition called *sthitisthāpaka*, which restores a previously displaced body to its former state, exists only in earth. Deśika challenges the absence of a sufficient condition for restricting it to that element. If they appeal to failure to observe its activity in water, fire, and the rest, the reply is that the same absence of observation obtains in certain earth-products, such as stones. A bow or another earthy object may exhibit restoration, but this establishes at most the occurrence of that effect in some earthy objects, not an exclusive and universally valid connection with earth. Differences in the type of support cannot save the restriction, for corresponding differences are available in the alternative explanation. Thus even granting a distinct restoration-disposition for argument's sake, its confinement to earth alone has not been established.
+</details>
+
 <details><summary>मूलम्</summary>
 
 प्राग्देशप्रापकोऽसौ किमिति नियमितो मेदिनीमात्रनिष्ठस्तोयाग्न्यादावदृष्टेरिति यदि न पृथिव्येकदेशेऽप्यदृष्टेः ।  

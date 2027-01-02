@@ -1,6 +1,16 @@
 +++
 title = "016 स्थित्युत्पत्त्यन्तलीलाविधिषु भगवताऽधिष्ठिताः"
 +++
+<details><summary>GPT 6 Sol.</summary>
+
+of the verse  
+The qualities beginning with *sattva*, present in gross and subtle primordial matter, are known from scripture and governed by the Lord in his activities of maintenance, creation and dissolution. They are causes of happiness and its opposites. When the three are in equilibrium their transformations correspond; when they are unequal, their transformations diverge. The substantiality attributed to them by others contradicts revelation; occasional language of substance is figurative.  
+of Vedānta Deśika's commentary  
+It is established in various scriptures that the Lord specifically presides over the three properties—*sattva*, *rajas* and *tamas*—in the processes of **maintenance, creation and dissolution**. It is likewise scripturally established that these properties occur in **gross and subtle forms** of primordial matter and produce happiness, suffering and delusion respectively.  
+The states of the three are also known from scripture. At the time of cosmic dissolution they are in **equilibrium**, and their transformations are uniform. When they become unequal at creation, their transformations become **dissimilar**. The term “other” in the verse refers to the divergent transformation, and “in the other condition” means when equilibrium is disturbed.  
+The Sāṅkhyas, treating the three as not distinct from substantive reality, speak of them as **substances**. Deśika rejects that classification as contradicting the testimony of revelation, *smṛti*, *itihāsa*, and other accounts which speak of them as **qualities**. If authoritative language occasionally treats them as identical with the substance, that is a **figurative designation** arising from their intimate association with it. The remaining explanation is evident. Thus concludes the account of the functions and non-substantial status of *sattva*, *rajas*, and *tamas* (16).
+</details>
+
 <details><summary>मूलम्</summary>
 
 स्थित्युत्पत्त्यन्तलीलाविधिषु भगवताऽधिष्ठिताः शास्त्रवेद्यास्सत्त्वाद्याः स्थूलसूक्ष्मप्रकृतिगतगुणा हेतुभूतास्सुखादेः ।  

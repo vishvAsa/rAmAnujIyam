@@ -1,6 +1,14 @@
 +++
 title = "109 केचित्कर्मादिरूपं जगदुरसमवाय्याह्वयम्"
 +++
+<details><summary>GPT 6 Sol.</summary>
+
+of the verse  
+Some establish an additional kind of cause called the *non-inherent cause*, particularly in the case of motion and similar events. What is gained by this? Why not equally distinguish a cause specially proximate to an instrumental cause from other causes? If mere proximity is insufficient because it is irregular, the same objection applies to the category they invented. If explanatory reasoning supplies the required restriction in one case, it can do so in the other; then their unrestricted terminology becomes arbitrary.  
+of Vedānta Deśika's commentary  
+Having discussed the perceptibility of motion, he challenges the Vaiśeṣika convention of classifying its causal role as *asamavāyi-kāraṇa*. They distinguish the inherent cause (*samavāyi-kāraṇa*), another factor proximate to the inherent cause called the non-inherent cause, and a further instrumental cause (*nimitta*), such as God or time. Deśika uses a parallel construction to question this classification. If special proximity to the inherent cause creates an independent causal class, why should proximity to an instrumental cause not create a fourth class, provisionally termed the *non-instrumental cause*? The opponent might reply that mere proximity to an instrumental cause is too broad, since not everything proximate to it contributes to the effect. But proximity to an inherent cause is equally broad: not every quality found in its neighborhood is accepted as a non-inherent cause. If one saves the established category by restricting it, on rational grounds, to factors proved genuinely effective, precisely the same restriction could be applied to the proposed fourth class. Hence what distinguishes the convention is the chosen label, not a necessary ontological division. The closing dismissal of the opponents' unrestricted speech is deliberately ironic: they are free to invent further names if they wish, but those names establish no corresponding new kind of reality.
+</details>
+
 <details><summary>मूलम्</summary>
 
 केचित्कर्मादिरूपं जगदुरसमवाय्याह्वयं हेतुभेदं किं तैरेवं निमित्ताश्रयमिह जनकं नानिमित्तं विभक्तम् ।  

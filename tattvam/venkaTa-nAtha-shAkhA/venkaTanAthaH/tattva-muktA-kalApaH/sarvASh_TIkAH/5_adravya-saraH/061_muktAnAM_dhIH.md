@@ -1,6 +1,14 @@
 +++
 title = "061 मुक्तानां धीः"
 +++
+<details><summary>GPT 6 Sol.</summary>
+
+of the verse  
+If the knowledge of liberated souls spreads progressively, it will never reach the limit of boundless space; yet if it was previously contracted, it supposedly cannot reach both near and distant objects simultaneously. Moreover, an actual conjunction with things past and future seems impossible. Such objections cause no difficulty once the extraordinary fitness of this knowledge, established through scripture, is understood.  
+of Vedānta Deśika's commentary  
+He reports the apparent dilemma raised against the unlimited expansion of liberated knowledge, in order to expose its conflict with scripture. The objector argues that if a liberated soul's knowledge extends by traversing one place after another, it will never encompass all space, since space has no ultimate boundary. But if knowledge begins contracted, how can it immediately reach both proximate and distant regions simultaneously? This is the first difficulty. A second concerns the knowledge of past and future things: in the present it seems impossible for cognition to be in direct conjunction with what has ceased to exist or does not yet exist, and no alternative relation has been established. Therefore, says the objector, liberated beings cannot be omniscient. Deśika answers that such reasoning does not injure the special capacity of knowledge which scripture declares. Where literal, ordinary conjunction is possible, that relation may be accepted; where it is not, an appropriate form of object–cognition relation is to be understood in its place. Difficulties about successive versus simultaneous expansion have already been met by illustrations such as sunlight streaming from the sun at the summit of the eastern mountain, or the immediately opened eye taking in many things within the visible world. Given the exceptional power conferred by Bhagavān, no contradiction follows from the *simultaneous* apprehension of all things by *dharmabhūta-jñāna*. Ordinary restrictions do not automatically apply to the extraordinary cognitive state attested by scripture. Thus the objections concerning conjunction of liberated cognition with its objects are resolved.
+</details>
+
 <details><summary>मूलम्</summary>
 
 मुक्तानां धीः क्रमाच्चेत् प्रसरति न कदाऽप्यन्तमेषाऽधिगच्छेत् संक्षिप्तायाश्च दूरान्तिकपरिपतने यौगपद्यं न शक्यम् ।  

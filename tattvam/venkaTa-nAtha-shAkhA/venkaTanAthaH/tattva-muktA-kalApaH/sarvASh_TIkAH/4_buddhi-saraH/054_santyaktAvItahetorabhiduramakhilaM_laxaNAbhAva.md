@@ -1,6 +1,17 @@
 +++
 title = "054 सन्त्यक्तावीतहेतोरभिदुरमखिलं लक्षणाभावतः"
 +++
+<details><summary>GPT 6 Sol.</summary>
+
+of the verse  
+If a purely negative reason is abandoned, everything will seem undifferentiated because definitions no longer establish distinctions. Not so: the distinctive mark itself constitutes the difference; in the speech of trustworthy teachers the term “definition” is applied to what makes that mark known. Alternatively, like the inference concerning ghee and other disputed objects from the familiar cases of pots, a distinction can be established through positive concomitance where properties such as possessing smell are found in objects already recognized as other than water and the rest.  
+of Vedānta Deśika's commentary  
+An objection is raised: if purely negative inference is unavailable, every definition will be pointless. The purposes of a distinctive mark are either to establish exclusion from other things or to regulate linguistic usage, and both of these supposedly depend upon purely negative inference. This is indicated by “If abandoned.” “Undifferentiated” means that without a valid inference establishing distinction, things would be left indistinguishable.  
+He rejects this: “Not so.” The reason is “The distinctive mark itself is difference.” Difference consists in the possession of opposed properties, and distinctive marks are precisely such properties. Therefore awareness of the distinguishing mark is already awareness of the difference; nothing remains to be established by another inference. To try to establish cognition of the distinctive mark by that very cognition would entail self-dependence. The opponents themselves say that the possession of incompatible properties either is difference or constitutes its cause. The distinctive mark thus qualifies as difference on their own formulation. Although some of them admit a difference additional to the differentiating qualities, we reject that additional entity as useless.  
+How, then, can a definition itself be difference, since a definition is often a sentence and a sentence is not a difference? He answers, “What makes it known.” In calling the reliable teacher's sentence a definition, the name is used figuratively: it strictly belongs to the distinctive feature which the sentence communicates.  
+Alternatively, a definition functions as inference, but one involving positive concomitance. In pots and similar objects, already recognized as distinct from water and other things, possession of smell and related attributes is observed. Using those recognized objects as positive instances, one establishes distinction from water and the like in disputed cases such as clarified butter. This is a positive inference. Indeed, this is the preferable view. In everyday life, ordinary people and learned investigators alike receive instruction in identifying marks associated with established verbal practice and then decide the character of disputed things according to those marks. It is an occurrence acknowledged throughout the world. To use a definition to establish an exclusion is therefore a result of positive inference. Once this procedure has been recognized in one inference, throughout the employment of definitions one can account for distinguishing entities by positive inferential reasoning. “Like this” indicates the extension. Thus concludes the account of defining marks (54).
+</details>
+
 <details><summary>मूलम्</summary>
 
 संत्यक्तावीतहेतोरभिदुरमखिलं लक्षणाभावतः स्यात् मैवं लक्ष्मैव भेदस्तदवगमकमित्याप्तवाक्ये तदुक्तिः ।  

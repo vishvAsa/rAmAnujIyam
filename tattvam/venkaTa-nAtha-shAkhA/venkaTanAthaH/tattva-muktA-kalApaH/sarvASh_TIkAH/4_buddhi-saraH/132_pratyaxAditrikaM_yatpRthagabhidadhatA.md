@@ -1,6 +1,15 @@
 +++
 title = "132 प्रत्यक्षादित्रिकं यत्पृथगभिदधता"
 +++
+<details><summary>GPT 6 Sol.</summary>
+
+of the verse  
+Although a commentator names separately the three beginning with perception, his failure to reject other proposed means does not establish their independent existence, for he does not positively add them either. This is his method in treating all the proposed kinds: he leaves aside the numerical controversy while identifying the underlying functions. When some of our own fellow adherents accept a larger enumeration, they do so in accommodation to other accounts, not as the settled intention of our tradition.  
+of Vedānta Deśika's commentary  
+An opponent observes that some commentators explicitly enumerate the three accepted means but do not **expressly refute** the remaining proposed categories, and concludes that the commentators must therefore admit more than three. “Perception and the other threefold” rejects this: the absence of a rejection is matched by the absence of any independent **affirmation**. Non-rejection alone cannot establish independent authority for other categories.  
+Moreover, these commentators describe perception, inference and testimony as means of cognition bearing determinate objects and do not enter a fruitless dispute over the precise counting of every subsidiary manner of knowing. The substance of their account remains that such variations fall under the established forms. When certain authors within the same tradition speak of more means, their language may follow the opponents' enumeration for the sake of discussion or accommodation. It is not therefore to be treated as the tradition's distinctive final position. Thus ends the explanation of the customary rule governing the number of means of knowledge (132).
+</details>
+
 <details><summary>मूलम्</summary>
 
 प्रत्यक्षादित्रिकं यत्पृथगभिदधता भाष्यकारेण शेषं नैव क्षिप्तं न चोपस्कृतमिह न ततः स्यात्तदाधिक्यसिद्धिः ।  

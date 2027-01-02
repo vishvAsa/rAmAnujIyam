@@ -1,6 +1,24 @@
 +++
 title = "010 नाथैरुक्ता यथार्था"
 +++
+<details><summary>GPT 6 Sol.</summary>
+
+of the verse  
+Even a disputed cognition was declared to be true by our masters in the *Nyāya-tattva*; that position was also reported in the *Bhāṣya*. Here practical dealings are twofold: those contradicted and those not contradicted. Let the silver in nacre, water in a sunbeam, and even a dream-object be real according to scriptural reasoning; the failure to apprehend the difference between what is suitable and what is unsuitable, and analogous distinctions, is what finally accounts for failed transactions.  
+of Vedānta Deśika's commentary  
+Of the two positions just described, the author declares the second to be the position received through the lineage, beginning with “by the masters.” A “disputed cognition” is the awareness of silver in nacre and the like. In the *Nyāya-tattva*, in its treatment of erroneous cognition, the masters determine by such expressions as
+
+>  
+> “And this sixth theory of appearance is the theory of true apprehension,”  
+that such awareness is to be understood as true in the sense specified. The author of the *Bhāṣya* likewise reports this view:
+
+>  
+> “Alternatively, those who know the Veda hold that every cognition is true.”  
+How, on this account, are the distinctions between valid and invalid cognitions to be maintained? The reply is “practical dealings.” A cognition causing conduct that is subsequently frustrated is conventionally termed invalid or delusive. In the familiar case of seeing a jewel's radiance and acting as though the jewel were there, a successful transaction may depend on circumstances other than the cognition as such. A cognition giving rise to a transaction that is not defeated is called a valid cognition. Even when one sees an object correctly, practical action may sometimes fail through its removal or another intervening cause, as in examples involving birds or bubbles. The labels therefore follow the success or frustration of the relevant dealings, not the absolute absence or presence of an object.  
+The *Bhāṣya* also speaks of silver being present in a piece of nacre through similarity, of water being present in a mirage through the doctrine of the fivefold combination of elements (*pañcīkaraṇa*), and of chariots and other dream objects being genuine, specially produced objects. To explain how invalidity may still be spoken of when the object is real, the author repeats these teachings: “silver in nacre, water in the sun's rays, and what appears in a dream.” “Water in the radiance” refers to the water perceived in the shimmering light of the sun; “the dream-object” means a dream chariot and so forth.  
+In these cases there is no need to say that a cognition of one kind of thing is actually a cognition of a wholly different kind; nor does failure to discriminate something belonging to a different class as such cause the action. But within the very same recognized class, failure to discriminate what is **fit for one's purpose** from what is **unfit** may produce an unsuccessful undertaking. That is why the verse names the non-apprehension of differences such as suitability and unsuitability. Silver present in nacre is not fit for making an ornament; water present in a mirage is not fit for bathing or irrigation. Failure to recognize the distinction between the unsuitable instance and a suitable one makes the action fruitless. Similarly, dream wealth, parents, and other things resembling those seen during waking cannot fulfil the expectations directed at their waking counterparts. “And the like” includes differences between what has been lost and what has not been lost. Such non-apprehension is thus the ultimate explanation of **practical disappointment**, which gives rise to the conventional designation of invalid cognition. Thus ends the explanation of the realistic account of erroneous appearance (verse 10).
+</details>
+
 <details><summary>मूलम्</summary>
 
 नाथैरुक्ता यथार्था विमतमतिरपि न्यायतत्त्वे तदेतद्भाष्येऽनूक्तं तदत्र व्यवहृतिरुभयी बाधिताबाधिताख्या ।  

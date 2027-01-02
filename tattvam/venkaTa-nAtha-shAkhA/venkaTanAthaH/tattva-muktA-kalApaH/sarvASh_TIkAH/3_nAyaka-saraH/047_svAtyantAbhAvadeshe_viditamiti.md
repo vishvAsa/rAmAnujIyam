@@ -1,6 +1,16 @@
 +++
 title = "047 स्वात्यन्ताभावदेशे विदितमिति"
 +++
+<details><summary>GPT 6 Sol.</summary>
+
+of the verse  
+Suppose the conclusion is that a thing is apprehended where its own absolute absence obtains. Where this is meant merely of some appropriate place, it is already accepted. If it is meant that the thing is apprehended **only there**, it is impossible: no such thesis is ever established. Further, the fact of being contradicted, under conditions of ascertainment such as place, time, and circumstance, would itself be the limiting condition of the reason. Nor can contradiction itself be the conclusion here, because every means of knowledge is directed to establishing the contrary, namely the world's existence.  
+of Vedānta Deśika's commentary  
+The author next considers another possible meaning of the proposed conclusion: “It is apprehended in the locus of its own absolute nonexistence.” If “in some place” is the meaning, it only proves what is already admitted. All things, through special conjunctions of circumstances, can be superimposed in locations where they are actually absent; this very possibility allows a provisional opposing thesis to arise in any subject. Hypothetical cognition born of an assumed mark may universally evoke something undesirable where no evil actually exists. Precisely because of that dislocation it ends in mistaken apprehension. The point of the verse's “in some place” is therefore that the conclusion is already granted.  
+The opponent replies that he wishes to establish apprehension **only** in the place of a thing's absolute absence, rather than merely at some time or place. This is answered by “only there.” The exclusive particle excludes the thing's own proper locus; but that exclusion is impossible whether the thing exists in its own locus or does not exist there. The thesis amounts to declaring that its own proper place must be a place of its absolute absence. Nor is a universal concomitance supporting this exclusion found “anywhere,” as the verse continues. This holds whether one chooses some place or time, waking or dreaming, an empirically real or an apparently real condition. The example of silver seen in a shell has already been shown defective. The parallel attempt to establish that a thing “resides in the region of its own absolute absence” fails for the same reasons: removing the charge of merely proving an admitted point does nothing to remove contradiction and other objections.  
+The author also expresses the matter in a verse:
+</details>
+
 <details><summary>मूलम्</summary>
 
 स्वात्यन्ताभावदेशे विदितमिति यदि स्थाप्यमिष्टं क्वचित्तत्तत्रैवेति त्वशक्यं क्वचिदपि न तथा ह्यस्ति सिद्धान्तसिद्धिः ।  

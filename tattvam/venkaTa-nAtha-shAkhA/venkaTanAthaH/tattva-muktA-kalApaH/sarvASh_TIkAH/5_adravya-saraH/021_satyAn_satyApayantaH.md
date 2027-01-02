@@ -1,6 +1,16 @@
 +++
 title = "021 सत्यान् सत्यापयन्तः"
 +++
+<details><summary>GPT 6 Sol.</summary>
+
+of the verse  
+Some acknowledge four material elements characterized by touch, color and the rest, but say that sound, known by its own faculty of hearing, resides in those four and is not distinct from them. One must ask whether that is based on failure to perceive a difference, on stronger correcting evidence, on perception of their identity, on unrestricted stipulation, or simply on the teacher's assertion. The discerning should examine and reject the claim when these grounds fail.  
+of Vedānta Deśika's commentary  
+Certain thinkers admit the four elements recognized through **touch, color and other qualities** and place sound within those elements, while insisting that sound, although apprehended by its own appropriate faculty, is **not distinct** from those elements. The author reproduces the claim with “Establishing the reality of four.” The expression “elements” (*dhātu*) is used because it is the technical vocabulary familiar in that rival philosophical system.  
+He then divides the possible grounds for the claim. Is the denial of an additional item based on **failure to apprehend** any difference from the four admitted elements? Is it based on **positive correcting evidence** said to defeat the separate reality of sound? Does some genuinely authoritative cognition disclose the **identity** of what was first taken as different? Is it simply an arbitrary freedom to stipulate the classification? Or is it accepted solely because of the authoritative **pronouncement of the opponent's religious teacher**? None of these alternatives provides the needed proof. Non-apprehension, when the proper conditions for apprehension are absent, is not a decisive denial; no relevant stronger correction or perception of identity has been established; mere freedom to state a view and the unsupported prestige of its promulgator are not evidence.  
+Discerning persons should therefore examine the proposed grounds and relinquish the doctrine because each alleged justification suffers from non-establishment or another defect. Thus concludes the rejection of this Buddhist account of sound's relation to the four elements (21).
+</details>
+
 <details><summary>मूलम्</summary>
 
 सत्यान् सत्यापयन्तः कतिचन चतुरः स्पर्शरूपादिधातून् शब्दं स्वार्हाक्षसिद्धं चतुरधिकरणं प्राहुरेभ्यो न भिन्नम् ।  

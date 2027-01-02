@@ -1,6 +1,19 @@
 +++
 title = "059 अन्यश्चेदन्यकर्मप्रजनितफलभुक् शास्त्रवैयाकुली"
 +++
+<details><summary>GPT 6 Sol.</summary>
+
+“One who is unprotected departs taking all that one's merit; the merit acquired by one who curses passes to the person cursed.”
+
+“The sin belonging to the person cursed comes upon the one uttering the curse.” Such language resembles speaking of the spread of an eye disease; its import is corresponding harmful or favorable results, not a literal transference of the same karmic quality. [End of verse 58: The so-called transfer to friends and enemies.]
+
+of the mūla  
+“If one person experienced a reward caused by another person's karma, scripture's orderly scheme would collapse. No deeds discarded by Brahman-knowers can really migrate to others, and the creator would exceed his own rule.” This is false. The creator, characterized by impartiality, awards appropriate results to two classes—those who benefit and those who injure the knower—according to their treatment of one established in knowledge.  
+of the author's commentary  
+The objector presses the problem of scriptural consistency. If someone receives the fruit of another's deed, the rule “scripture's fruit belongs to the agent undertaking it” is broken. Rituals undertaken by priests or well-wishers on another's behalf are different, because their specific purpose is that other person's benefit. A rite intended to harm an enemy can be the means of an enemy's suffering because the enemy's own prior wrongdoing allows that result; the performer himself receives his own achievement, such as the enemy's death. But an enlightened person's past merits and faults, supposedly discarded upon liberation, do not admit of a corresponding literal transfer—either as deeds or as fruits. Moreover God would then violate his own rules, a further objection suggested by “the creator would exceed his limit.”  
+“False” replies that the two doubts both arise from forgetting that each receives the result of that person's own conduct. “Impartial” is the key: a friend who assists a Brahman-knower, or an enemy who harms that knower, performs a deed of extraordinary moral consequence. The impartial Lord assigns an appropriate result to that assistance or injury. The expressions that a knower's merits and sins “go” to friend or enemy describe the equality in reward or punishment, not the physical movement of someone else's actions. This also explains the unusually great fruits assigned to helping or hurting a knower of Brahman. [End of verse 59: The fruits allocated to friends and enemies remain fruits of their own actions.]
+</details>
+
 <details><summary>मूलम्</summary>
 
 अन्यश्चेदन्यकर्मप्रजनितफलभुक् शास्त्रवैयाकुली स्याद्ब्रह्मज्ञैरुज्झितानां क्वचिदपि न ततः कर्मणां संक्रमः स्यात् ।  

@@ -1,6 +1,16 @@
 +++
 title = "097 एकत्रार्थे समानाधिकरणवचसाम्"
 +++
+<details><summary>GPT 6 Sol.</summary>
+
+of the verse  
+Words standing in common reference have been said to apply to one thing. But, it is objected, when the grounds of applying those words are distinct, their bearer must also be distinct, as in cases where different bodily marks characterize different individuals. Not so. A defining sentence must be interpreted according to each word and to what is actually apprehended. The qualifications are established together in one bearer where usage supports that; different bearers are admitted only when incompatible qualifications require them.  
+of Vedānta Deśika's commentary  
+The opponent objects that if words in common reference denote one thing, their different qualifications should necessitate different qualified bearers. Distinctions among qualities would imply distinctions among substances, as distinctive features sometimes distinguish separate individuals such as a hornless beast from a horned one. The words “One thing” state the objection. The author rejects it with “Not so,” adding “One must understand the defining statement” as the explanation.  
+Every sentence is interpreted in accordance with its observed and learned import. A defining statement also gives cognition of a qualified object; if it did not, it would not function as a definition at all. Linguistic training supports this. As explained in the doctrine of common-reference terms, words with distinct grounds of application can convey one qualified object. The listener's apprehension must follow the previously established relation of words and their meanings. Actual experience displays numerous distinct attributes in one entity.  
+Thus where expressions such as “The lotus is blue” reveal different qualifications as belonging to one thing, their single bearer is accepted. Where incompatible properties are encountered as characterizing different things, as with two animals distinguished by the names “Khaṇḍa” and “Muṇḍa,” distinct bearers are accepted. There is no rule deriving diversity of substances from every diversity of qualifying descriptions. The verse's “somewhere” points to the second sort of case. Thus concludes verse 97.
+</details>
+
 <details><summary>मूलम्</summary>
 
 एकत्रार्थे समानाधिकरणवचसां वृत्तिरुक्ता ततोऽत्र स्थाप्ये तत्तन्निमित्ते प्रसजति हि भिदा धर्मिणोऽपीति चेन्न ।  

@@ -1,6 +1,17 @@
 +++
 title = "093 संसर्गं वाक्यवेद्यम्"
 +++
+<details><summary>GPT 6 Sol.</summary>
+
+of the verse  
+Some passages of the *Bhāṣya* expressly identify a connection as what a sentence makes known; initial learning of individual words is also described, and no essential doctrine is harmed by this. Considering these facts, some teachers of our own tradition accept that separately expressed meanings are then related. In view of the natural sense of certain passages and ordinary procedures of learning word meanings, we do not reject that account.  
+of Vedānta Deśika's commentary  
+Having presented the case for direct expression of connected meanings, the author says that adopting *abhihitānvaya* need not damage our own essential position. Certain statements of the *Bhāṣya* directly declare the sentence's object to be the relation among its constituents. Their interpretation also accords with the commentator's description of the original acquisition of separate word meanings by children through the instruction of mothers, fathers, maternal uncles and others. “First acquisition” points to this. Accepting the second account causes no loss of the principal doctrinal truth.  
+Nor is the suggested defect of three different powers necessary. One may admit that words themselves possess the power of expressing their meanings, but that those meanings have by their very nature the capacity to reveal relations once they are apprehended. People can conceive the relations of things even without present verbal instruction. Otherwise how could poets contemplate entities, form an understanding of their related significance, and only afterwards compose sentences suited to that understanding? Nor is the verbal character of a cognition lost merely because its object is indirectly presented: its arising when words occur and not otherwise is enough to explain why it counts as knowledge through language.  
+Some teachers therefore accept *abhihitānvaya* on these grounds. “In this way” reports that judgment, and “According to the natural sense of the different expressions” indicates the author's reason for not censuring it. Certain *Bhāṣya* passages more naturally suggest connection among already denoted things, and common experience of children learning separate words before comprehending full sentences also lends itself to that description.  
+The doctrinal point is this: whether one chooses direct denotation of connected meanings or subsequent connection of separately denoted meanings, no sentence could establish a Brahman utterly devoid of qualifications. On the first account the denoted content is intrinsically relational and differentiated; on the second the relation constituted by the sentence's content itself involves difference. Both positions upheld by Kumārila and Prabhākara can therefore be employed against the assertion that scripture proves an undifferentiated Absolute. Our system has no compelling need to insist upon one of these linguistic accounts where neither conflicts with its essential thesis. Firm rejection is required only when a proposed linguistic theory contradicts the principal philosophical truth. Thus concludes the admissibility of *abhihitānvaya* within those limits (93).
+</details>
+
 <details><summary>मूलम्</summary>
 
 संसर्गं वाक्यवेद्यं स्फुटमभिदधते कानिचिद्भाष्यवाक्यान्याद्यव्युत्पत्तिरुक्ता प्रतिपदमिह च क्वापि नान्यस्य हानिः ।  

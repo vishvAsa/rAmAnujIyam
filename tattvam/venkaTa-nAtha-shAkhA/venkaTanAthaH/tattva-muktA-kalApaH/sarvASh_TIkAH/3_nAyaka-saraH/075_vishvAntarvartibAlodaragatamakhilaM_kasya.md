@@ -1,6 +1,18 @@
 +++
 title = "075 विश्वान्तर्वर्तिबालोदरगतमखिलं कस्य"
 +++
+<details><summary>GPT 6 Sol.</summary>
+
+of the verse  
+“Who could believe that the entire world lies within the belly of a child who himself lives inside the world? Let such a display by Viṣṇu's child form be magical illusion, performed for pleasure.” Not so: the all-powerful Lord can accomplish this truly, as established by trustworthy testimony. Apparent contradictions are removed by distinguishing the appropriate states and by His powers to adapt their conditions.  
+of Vedānta Deśika's commentary  
+Here a follower of the doctrine of *māyā* objects that the whole world, including the three cosmic regions, cannot literally reside inside the belly of a child who is himself within that world. If one thing is located inside another, how can the containing thing at that very time be outside the contained thing and itself reside within it? Who could believe such a description? Wishing to deny the reality of the episode, the opponent proposes that Viṣṇu, in the form of a divine child, produced a magical conjuring display through His wish or for the enjoyment of playful wonder.  
+The author answers “let it not be so.” The passage is expressly intended to display the Lord's astonishing powers. Since the narration is established through testimony of persons who are trustworthy in every relevant respect, it should be accepted as **true** unless contradiction is unavoidable. By considering its context and purpose, the charge of unreality can be removed. What initially seems contradictory can then be explained through appropriate differences of states, capacities, and relations.  
+Among the relevant powers are the capacity of the divine form and its manifestations to **contract** and **expand**, the ability to produce an object resembling another object presented in a particular identification, and distinctions of subtle and gross conditions. The unlimited nature of the Lord may be manifested through a divine body of limited apparent extent. Which specific distinction is relevant should be judged from the narrative.
+
+In the same manner the descriptions of Brahman as
+</details>
+
 <details><summary>मूलम्</summary>
 
 विश्वान्तर्वर्तिबालोदरगतमखिलं कस्य विश्वासभूमिस्तस्मादौपेन्द्रमीदृग् भवतु रसवशादिन्द्रजालं प्रवृत्तम् ।  

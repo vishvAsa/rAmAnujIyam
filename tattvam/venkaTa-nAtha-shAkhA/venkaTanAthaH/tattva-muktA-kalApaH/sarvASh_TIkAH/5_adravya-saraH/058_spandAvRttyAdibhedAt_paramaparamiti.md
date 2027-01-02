@@ -1,6 +1,14 @@
 +++
 title = "058 स्पन्दावृत्त्यादिभेदात् परमपरमिति"
 +++
+<details><summary>GPT 6 Sol.</summary>
+
+of the verse  
+Judgments of remoteness and nearness arise through differing revolutions or motions and through nothing beyond a greater or lesser interval of time or distance. No further quality is perceived, and imagining one imposes needless complexity. Otherwise why not similarly posit distinct properties of superior and inferior rank among qualities, or separate qualities underlying innumerable relations of earlier and later occurrence?  
+of Vedānta Deśika's commentary  
+He denies adequate evidence for distinct qualities called *paratva* and *aparatva* (remoteness and nearness, or priority and posteriority). The opposing philosophers do not take these qualities as fixed constituents of the objects' natures, for then the same thing could not be remote relative to one point and near relative to another. They therefore attribute them to a cognition which compares, called *apekṣā-buddhi*. But a cognition cannot be objectless; nor may it concern just any arbitrary object, because then every cognition would qualify as an expectancy-cognition and one could not distinguish near from far. The opponent must admit that the comparative act apprehends particular relevant differences. Once those differences are available, no further qualities need be postulated. In judgments of temporal remoteness or nearness, the relevant differences concern intervals measured through revolutions of the sun and similar events. In judgments of spatial remoteness or nearness, they concern fewer or more connected spatial intervals. These known causes explain the cognitions and words without an additional object called “farness” or “nearness.” Such a further object has not been perceived, and its invention incurs needless theoretical weight and overextension. For example, people call one person “superior” or “prior” with respect to nobility, education, or conduct; no one needs to posit a corresponding independent quality in each case. Innumerable expressions describe what came earlier or later in time or occurs in front or behind in place. These, too, are explicable through different spatial and temporal relations, without multiplying qualities indefinitely. Even the opponent's claim that comparing cognition depends upon direction and time makes matters worse: if those relations already have to be known before comparison, the newly inferred properties are redundant; if they are not known, the relevant comparison cannot begin. This defeats the theory of separately produced qualities of remoteness and nearness.
+</details>
+
 <details><summary>मूलम्</summary>
 
 स्पन्दावृत्त्यादिभेदात् परमपरमिति प्रत्ययौ तत्तदर्थे कालाधिक्यादिमात्रान्न खलु समधिकं शक्नुयातां विधातुम् ।  

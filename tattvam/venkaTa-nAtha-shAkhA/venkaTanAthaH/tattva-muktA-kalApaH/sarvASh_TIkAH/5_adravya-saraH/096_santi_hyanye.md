@@ -1,6 +1,14 @@
 +++
 title = "096 सन्ति ह्यन्ये"
 +++
+<details><summary>GPT 6 Sol.</summary>
+
+of the verse  
+Other meanings of the optative exist, expressing differences in the intention of the person speaking. Accordingly, some say that in the present context the intention of the trustworthy, benevolent speaker is an injunction, and that this accords with the purport of the *Bhāṣya*. Since Vedic prescriptions are divine commands, their linkage with words of injunction is appropriate; and when a prohibition is disregarded, the appropriate adverse consequence comes from the sovereign Lord.  
+of Vedānta Deśika's commentary  
+Having set out his own view that the optative expresses the dependence of an intended end's realization upon performance of an action, he now separately presents an interpretation of injunction as the command of the Lord that is maintained by certain adherents of his own tradition. Grammatical discussions beginning with **“विधिनिमन्त्रणे”** enumerate such senses of the optative as injunction and invitation; an injunction understood as direction or urging is differentiated according to the intention of the speaking person. In the same manner, some understand the author of the *Bhāṣya* to mean that a Vedic injunction is specifically the command issued by an authoritative, benevolent speaker who wishes the hearer's good. Deśika does not reject this explanation. Statements such as **“श्रुतिस्मृती ममैवाज्ञा”**—“Śruti and smṛti are my own commands”—and **“शास्ता विष्णुरशेषस्य”**—“Viṣṇu is the ruler of everything”—establish the propriety of identifying Vedic directives with the Lord's commands. On this understanding the association of optative expressions with injunctions in revealed passages signifies the character of those sentences as the commands of the one who governs. The verse also includes negative prescriptions: when a prohibition marked by the negative particle is flouted, a corresponding harmful consequence follows from the independent sovereign, Bhagavān. This explains the interpretation according to which optatives and related forms convey the speaker's command.
+</details>
+
 <details><summary>मूलम्</summary>
 
 सन्ति ह्यन्ये लिङर्थाः कथयितृपुरुषाकूतभेदास्तथाऽत्राप्याप्तस्याहुर्नियोगं हितमभिलषितं केऽपि भाष्याशयस्थम् ।  

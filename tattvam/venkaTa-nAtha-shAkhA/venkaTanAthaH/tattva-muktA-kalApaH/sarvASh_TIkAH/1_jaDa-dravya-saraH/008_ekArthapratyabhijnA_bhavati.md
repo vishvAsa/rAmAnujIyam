@@ -1,6 +1,15 @@
 +++
 title = "008 एकार्थप्रत्यभिज्ञा भवति"
 +++
+<details><summary>GPT 6 Sol.</summary>
+
+of the verse  
+The firm recognition of one and the same thing through sight and touch establishes an entity distinct from colour and the other qualities, since an aggregate and similar proposed alternatives cannot account for it. Likewise, the indistinct and distinct recognition, and other experiences, of the same thing owing to distance and the like [establish a bearer of attributes]. Nor, if only one entity is admitted, can it seem differentiated merely because of differences among the senses, since this would incur mutual dependence and other faults.  
+of the *Sarvārtha-siddhi* commentary  
+Someone might say that neither *substance* nor *non-substance* can be established, either because colour and the like have no substratum, or because there exists only one thing that is variously conceived as colour and so forth. With a single verse, beginning **“एकार्थ”** (“one object”), the author rejects both these positions.  
+The Vaibhāṣikas speak as follows: there are four categories, beginning with colour, which are without substrata and without attributes of their own. Each is apprehended by just one corresponding sense, beginning with sight.
+</details>
+
 <details><summary>मूलम्</summary>
 
 एकार्थप्रत्यभिज्ञा भवति दृढतरा दर्शनस्पर्शनाभ्यां संघातादेरयोगादवगमयति सा वस्तु रूपादतोऽन्यत् ।  

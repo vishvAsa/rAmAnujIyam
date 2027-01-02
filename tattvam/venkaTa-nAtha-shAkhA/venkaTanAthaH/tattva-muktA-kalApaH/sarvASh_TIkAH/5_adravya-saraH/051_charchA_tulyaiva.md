@@ -1,6 +1,14 @@
 +++
 title = "051 चर्चा तुल्यैव"
 +++
+<details><summary>GPT 6 Sol.</summary>
+
+of the verse  
+The same analysis applies to judgments of something as different, separate, or other. Separation is merely the difference constituted by such particular characteristics as blue and yellow; why uselessly imagine yet another property? No one calls something separate without cognizing that from which it is separate. Nor do expressions meaning “separate” and “different” jointly designate distinct properties, and separateness is not cognized exclusively in substances.  
+of Vedānta Deśika's commentary  
+After examining magnitude, he examines the supposed special quality of separateness (*pṛthaktva*). Actual linguistic and cognitive usage is the starting point for distinguishing categories: what is called *bhinna* (different) is also called *pṛthak* (separate), and what is called separate is called *itara* (other). Since these words express the same distinction, there is no ground for inventing an independent quality named separateness in addition to difference. Difference itself is already understood through distinctive characteristics such as blueness and yellowness, which distinguish their subjects from others. Once this accounts for judgments of separation, an extra quality is redundant. The opponent might respond that separateness is a positive quality requiring no contrasting term, whereas difference essentially requires another thing from which something differs. The verse denies the alleged contrast. Nobody asserts “this is separate from that” without some apprehension of the contrasting term or limit. Further, if separateness and difference were genuinely separate properties, they should be jointly predicable of one subject as distinct qualifications, but speakers do not ordinarily accumulate “separate” and “different” in the required way; these are alternate expressions of the same distinction. Finally, the judgment of separateness is not confined to substances. We also cognize qualities and other categories as distinct or separate. Therefore every thing's differentiating particular characteristic supplies the basis for separateness; that characteristic is its mark of difference. Thus no additional independent quality of separateness is established.
+</details>
+
 <details><summary>मूलम्</summary>
 
 चर्चा तुल्यैव भिन्नं पृथगितरदिति प्रत्यये तत्पृथक्त्वं भेदाख्यो नीलपीतप्रभृतिरभिमतः किं मुधाऽन्यस्य कॢप्तिः ।  

@@ -1,6 +1,14 @@
 +++
 title = "043 अन्यत् गृह्णात्यभिज्ञा"
 +++
+<details><summary>GPT 6 Sol.</summary>
+
+of the verse  
+Ordinary cognition apprehends one kind of unity, as when one says “this”; recognition apprehends another, as in “this is that very thing.” It thus removes the illusion of difference arising from a change of time or place. If you say recognition must be delusive like the mistaken recognition of a flame, the inference defeats itself; by the same reasoning all ordinary cognition could likewise be deemed delusive.  
+of Vedānta Deśika's commentary  
+He next distinguishes unity as the object of initial apprehension (*abhijñā*) from unity as the object of subsequent recognition (*pratyabhijñā*). An initial cognition expressed by “this” grasps an object present in a particular time and place, as identical with itself in that situation. Recognition expressed by “this is that very thing” apprehends a unity that rules out the supposed difference suggested by a change of place or time. By cognizing the same enduring thing across two occasions, recognition eliminates the erroneous suspicion of difference. An objector argues that every recognition is an error simply because it is recognition, as in recognizing a later flame as the very flame previously seen, although individual flames may be different. Deśika answers with **“self-contradiction.”** The inference offered to establish this universal unreliability itself depends on connecting its present subject, reason, and example by acts of identification or recognition. Denying such connection indiscriminately thus undermines the inferential practice used in the argument. If no distinction is drawn between a recognized case that has been corrected and one that has not, the same kind of indiscriminate inference could make every initial cognition erroneous, on the model of mistaking mother-of-pearl for silver. Merely belonging to a broad class of cognitions that sometimes err never proves that every instance errs. Recognition and its truthful apprehension of enduring identity therefore remain defensible.
+</details>
+
 <details><summary>मूलम्</summary>
 
 अन्यत् गृह्णात्यभिज्ञा तदिदमिति पुनः प्रत्यभिज्ञाऽन्यदैक्यं कालक्षेत्रादिभेदग्रहजनितभिदाभ्रान्तिशान्तिस्ततः स्यात् ।  

@@ -1,6 +1,32 @@
 +++
 title = "060 नैल्याद्भौमं तमिस्रम्"
 +++
+<details><summary>GPT 6 Sol.</summary>
+
+“A minor specific difference does not remove membership in a class; otherwise unrestricted consequences or wholesale denial would prevail.”
+
+“Nor, against the evidence of perception, is it reasonable to imagine that words such as ‘gold’ apply to something outside the range of ordinary usage.”  
+Here ends the explanation of the authoritative statements ascribing fiery nature to gold and other metals.
+
+of the mūla  
+Darkness is earthly, since it is blue or black and exhibits movement, density, and similar features. Its colour cannot simply be denied. Although it follows other things, as a shadow does, dependence does not annul its own nature, just as iron follows a magnet. Failure to discern its touch does not destroy its visible form, any more than in the case of the radiance of a blue-green gem. Nor must sight always have light as a cooperating cause, as cases of specially empowered vision, medicinal collyrium, and creatures that see in darkness show.  
+of the author's commentary  
+After considering fire, the author finds no disputed issue requiring a corresponding treatment of water and passes to the question of darkness, classifying it under earth with “because of blackness.” Some philosophers hold:
+
+“To show the impossibility of views such as the non-substantiality of darkness, some designated darkness simply as the first form of gloom.”  
+Scripture also speaks of darkness as a body, as it does of fire; of the creation of darkness amid light; and of the dissolution of darkness and fire at the same time. These establish that darkness is an elemental, material substance. Its possession of visible colour excludes its reduction to air and the earlier elements, while its black colour distinguishes it from fire and water. Scripture says:
+
+“What is black belongs to food,” that is, to the earthly element.  
+Some compare the obscuring of objects by darkness to the ignorance supposedly veiling supreme Brahman. But the analogy fails. A supplementary verse states:
+
+“Since many objects illuminated on the far side of darkness are nevertheless seen, how can darkness cover an object when the movement of the visual faculty is unobstructed?”  
+It follows:
+
+“Thus darkness has, by its own nature, the capacity to impede the perception of humans and others even when the visual faculty makes contact with the object.”  
+Here ends the argument that darkness is of the nature of earth.  
+**Textual note:** The cited line `परा[वं]परविभागवत्` retains the transcript's uncertain reading; the translation follows the clear reference to relative positions or divisions.
+</details>
+
 <details><summary>मूलम्</summary>
 
 नैल्याद्भौमं तमिस्रं चटुलबहलताद्यन्वयात्तन्न नैल्यं छायावत्पारतन्त्र्यं त्वयस इव मणौ दृष्टिसिद्धात्स्वभावात् ।  

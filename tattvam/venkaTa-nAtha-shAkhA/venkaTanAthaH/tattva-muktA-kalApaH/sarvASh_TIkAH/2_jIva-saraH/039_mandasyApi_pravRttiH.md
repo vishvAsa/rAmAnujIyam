@@ -1,6 +1,14 @@
 +++
 title = "039 मन्दस्यापि प्रवृत्तिः"
 +++
+<details><summary>GPT 6 Sol.</summary>
+
+of the mūla  
+“Not even an unintelligent person acts without desiring some result. Since obligatory duties yield avoidance of harm and similar benefits, they too must be desire-motivated.” No. Prevention of harm is always desired, while other results are not. Moreover, the distinction between commands and permissions is intelligible here, and the separate definition of occasion-bound rites is equally straightforward.  
+of the author's commentary  
+Someone argues that since every intelligent action seeks something, duties cannot be classified into obligatory, desired-fruit, and occasion-bound types. “Avoidance of harm and the like” includes removal of sin, as in the prayer “May they protect us from sins.” The objector treats any intended benefit as making an action *kāmya*, or optional for a desired fruit; this would absorb regular and occasion-bound duties. “Prevention of harm is always desired” explains the distinction despite both possessing results. Everybody constantly seeks to avoid misfortune, so a duty serving that unavoidable interest ought always to be performed and is classed as *nitya*. “The other” refers to pleasures, which are not desired constantly: even dreamless sleep without experienced pleasure is sought. An action aiming at such a contingent pleasure is accordingly *kāmya*. More broadly, injunctions include authoritative commands and permissions, like a king's governance; the Lord's different forms of prescription establish different kinds of acts. What about two kinds of occasion-bound rites, including expiation for an incurred evil and rites whose omission is itself harmful? Are they not absorbed into the obligatory category? “Easily defined” indicates that the finer distinctions will now be given. [End of verse 39.]
+</details>
+
 <details><summary>मूलम्</summary>
 
 मन्दस्यापि प्रवृत्तिः किमपि फलमनुद्दिश्य कस्यापि न स्यात् नित्येऽनर्थोपरोधप्रभृति फलमतः काम्यतैवेति चेन्न ।  

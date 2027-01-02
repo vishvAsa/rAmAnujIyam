@@ -1,6 +1,16 @@
 +++
 title = "073 कोऽसौ पाञ्चाल"
 +++
+<details><summary>GPT 6 Sol.</summary>
+
+of the verse  
+Expressions such as “Who is that Pāñcāla?” demonstrate that speech can intend to convey what already exists. The assertion that every scriptural statement must ultimately serve an injunction is only half-pleasing. Where the knowledge itself is a human good, a sentence culminating in such knowledge is not thereby invalid; nor is it subject to the analogy of drama or entertainment. The case resembles being informed of treasure in one's house. Otherwise the validity of language itself would be endangered.  
+of Vedānta Deśika's commentary  
+It has just been explained, even on the provisional acceptance that words are first learned in action-oriented expressions, that a sentence can intend an existent entity subordinate to an action. Now the author rejects the stronger Prābhākara restriction and affirms that a sentence can have a **primarily existent object** as its very purpose. Expressions such as “Who is that Pāñcāla?” are familiar examples. He first presents the response of the proponent who is willing to admit such expressions in ordinary language but not in the Veda: “Let an ordinary sentence concern something existent; still every Vedic sentence is concerned with an action, and it mentions existing things only as subordinate to the commanded act.”  
+The verse calls this “Half-pleasing.” The twofold division into some sentences primarily concerned with facts and others concerned with prescribed acts is already observed, and the proposed wholesale limitation of the Veda is unwarranted. What matters for the validity of a sentence is that its information culminates in a human end. Such culmination can occur simply through cognition of a fact, as when someone hears “There is treasure in your house.” In a passage prescribing the *Jyotiṣṭoma* sacrifice, the human end is grasped through the promised fruit such as heaven. Thus knowledge of Brahman, being itself supremely beneficial, requires no further fruit for its status as meaningful instruction.  
+Suppose someone compares it with speech offered to pacify a child, which may be pleasing without corresponding to reality. The comparison fails: in the absence of any defeating cognition, the natural validity of knowledge should stand. Accordingly the rule for drama and other forms of representation does not apply. In theater pleasure may arise merely from the imitation of something. The pleasure in the present case does not arise from one's recognition that an imagined representation is being enjoyed. Rather it arises through apprehending the existence of real treasure in one's own home. If sentences conveying true entities and free from defeating evidence were denied validity, the same skepticism would extend to action-oriented Vedic statements. The life of Vedic authority itself would then be in jeopardy. Thus concludes the independent validity of sentences teaching established entities and realities, without making them subsidiaries of injunctions (73).
+</details>
+
 <details><summary>मूलम्</summary>
 
 कोऽसौ पाञ्चाल इत्याद्यनुभवतु वचस्सिद्धतात्पर्ययोगं शास्त्रं कार्यैकशेषं गमयति निखिलं सिद्धमित्यर्धरम्यम् ।  

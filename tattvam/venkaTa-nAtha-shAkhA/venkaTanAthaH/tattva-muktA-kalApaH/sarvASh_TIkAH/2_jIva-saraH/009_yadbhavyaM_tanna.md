@@ -1,6 +1,14 @@
 +++
 title = "009 यद्भव्यं तन्न"
 +++
+<details><summary>GPT 6 Sol.</summary>
+
+of the mūla  
+“If what is destined cannot fail, and what is not destined cannot be attained despite millions of efforts, all endeavors are equally useless.” No: this contradicts the opponent's own speech and efforts. Where a future result occurs only through trying, that trying, brought about by its own causes, is effective. When a person labors over what is genuinely impossible, the failure of that particular effort is freely conceded.  
+of the author's commentary  
+This verse repeats and answers the fatalistic doctrine “What will not happen cannot happen; what will happen will not happen otherwise.” “People” should be understood collectively. The reason for the rejection is “the opponent's own speech.” If every attempt is useless, why does one try to refute a defender of useful endeavors? What is the purpose of uttering the claim of futility? Why does the speaker himself run when afraid or hungry? Ordinary observation of concomitance and difference establishes that efforts bear results; this cannot be displaced. “And other such things” includes all three valid sources of knowing. “Where ... through endeavor” distinguishes successful and unsuccessful effort both to show the contradiction and to avoid proving what everyone already admits. “Brought about by its own causes” rejects the objection that exertion arose without exertion: it may have arisen through unseen consequences of earlier exertion. “Over what is impossible” acknowledges unsuccessful strivings due to previous bad acts. Such failure, in its proper scope, is granted; it is not a universal thesis requiring proof, nor a refutation of the successful exertion under consideration. [End of verse 9: Effectiveness of effort.]
+</details>
+
 <details><summary>मूलम्</summary>
 
 यद्भव्यं तन्न न स्याद्यदभवितृ न तद्यत्नकोट्याऽपि सिद्ध्येद्द्वेधाऽपि व्यर्थयत्ना नर इति यदि न स्वोक्तियत्नादिबाधात् ।  

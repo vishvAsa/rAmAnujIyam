@@ -1,6 +1,17 @@
 +++
 title = "061 यस्सर्वं नाभ्युपेयात्"
 +++
+<details><summary>GPT 6 Sol.</summary>
+
+of the verse  
+What is there for someone versed in both positions to establish to a man who accepts nothing whatsoever? This is the question; our answer is: how could debate be arranged with one who is not qualified to participate? If an impartial arbiter understands the same, he will not convene debate with such a person; if he does, his impartiality is lost. One should explain the opponent's disqualification to a student instead.  
+of Vedānta Deśika's commentary  
+After describing the character of sound hypothetical reasoning, he considers the disqualification from debate of someone who rejects everything by relying upon bad reasoning. A question is posed: what can any person knowing his own and another's doctrines establish for someone who refuses to acknowledge every distinction between proof and refutation, proponent and opponent, his own thesis and the other thesis? This is the import of “One who accepts nothing.” It is not itself a formal refutation, since it supplies no inferential reason. If it supplied one, the assertion that he accepts nothing would not apply to the very reason and related premises he accepts. The statement is therefore best understood as a student's question.  
+“Our answer” introduces the response: “How could debates be arranged with one unqualified?” Competent disputants do not conduct debates with infants, people incapable of speech, or those who are deranged. In declining to do so they suffer no diminution of their intellectual merit. Likewise they are in no way at fault for declining to enter into debate with one who admits no conditions of discussion.  
+If the opponent protests that this is merely one's own assertion and that the decision of the impartial arbiter alone is authoritative, the verse answers with “Even the arbiter.” If the arbiter rightly thinks that such a person, speaking confusedly like one deranged, is unqualified to debate—and the double negative in the Sanskrit makes precisely this affirmative point—he will not institute the debate. Arbiters do not ordinarily compel debate with persons incapable of rational exchange. If, out of partiality, he does institute it, then he ceases to be impartial. This is “Otherwise.”  
+A further objection says: if the disqualification is proclaimed to the very person excluded, the critic has himself granted him standing to debate, since he is addressing him in an argument. If proclaimed to another, how can the refutation of a third person's position occur? Without articulating a defect the person's right to debate cannot, it is said, be removed. The response is “Rather.” Students and others are instructed that those who, like the deranged, claim everything to be indefinable or refuse all principles of discussion are not entitled to take part in debate. One need not conduct a debate with the disqualified person to explain that disqualification. Thus concludes the account of disqualification from debate (61).
+</details>
+
 <details><summary>मूलम्</summary>
 
 यस्सर्वं नाभ्युपेयात् स्वपरमतविदा केन किं तस्य साध्यं प्रश्नोऽसावुत्तरं नः कथमनधिकृते कल्पनीयाः कथाः स्युः ।  

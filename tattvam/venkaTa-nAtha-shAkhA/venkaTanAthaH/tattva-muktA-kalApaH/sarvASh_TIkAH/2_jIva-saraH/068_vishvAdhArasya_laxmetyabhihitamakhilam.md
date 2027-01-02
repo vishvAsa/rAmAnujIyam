@@ -1,6 +1,16 @@
 +++
 title = "068 विश्वाधारस्य लक्ष्मेत्यभिहितमखिलम्"
 +++
+<details><summary>GPT 6 Sol.</summary>
+
+of the mūla  
+The marks of the support of the universe already enumerated cannot all belong to one who is released. The liberated being's subsistence in Brahman and other relationships cannot disappear, since that soul remains Brahman's body. Though dependent on Brahman, the released person is not stained by fear of renewed transmigration. We who discern the Lord's unfailing goodwill know this also from scripture declaring nonreturn.  
+of the author's commentary  
+An objector says: If the liberated person remains dependent, might not the freely acting will of the Supreme bring renewed bondage? The person would then always be disfigured by fear. We should therefore insist that all dependence cease and that complete equality with the Supreme Brahman be attained. Otherwise the word “supreme” in “He, freed from impurity, reaches supreme similarity,” would be superfluous. The answer begins, “The marks of the support of the universe.” Every defining attribute already declared to belong to the Lord would fail to define him if it belonged equally to something other than the thing defined. Scripture further establishes the single Lord as the indwelling Self of all beings. Hence, the dependent status and the other relationships of the liberated being do not end. The qualification “supreme” does not prove sameness in all respects, any more than an equality between a piece of gold and a stone measured by a balance establishes sameness in every attribute.  
+“Though dependent” rejects the resulting exaggerated fear. “Seeing such goodwill” states the reason: the Lord, though independent, is seen to be naturally and unfailingly benevolent to the liberated. How is a seeker assured that there will be no return? “We” means those instructed in Veda, tradition, and revealed knowledge; thus we too recognize the Lord's benevolence through scripture.  
+An opponent appeals to passages saying, “One has freedom of movement in all worlds,” “Moving through these worlds, assuming the form one desires,” and “If he desires the world of his fathers, his fathers arise through his intention alone.” Might not such descriptions imply a return to earthly existence? No: they describe the unrestricted activity of one in whom merit and demerit have been destroyed. To understand them as renewed bondage would conflict with the great declarations of nonreturn. Another verse speaks of “those who travel by this route do not return to this human cycle.” Does restricting the negation to this human cycle allow return elsewhere? No: recurrence without its karmic cause is impossible; innumerable scriptural statements exclude recurrence entirely. The added reference to the human cycle emphasizes its dreadful character; it does not imply indifference to other forms of rebirth. Otherwise numerous supplementary scriptural passages would be contradicted. The *Gītā* declares:
+</details>
+
 <details><summary>मूलम्</summary>
 
 विश्वाधारस्य लक्ष्मेत्यभिहितमखिलं संभवेन्नापवृत्ते तन्निष्ठत्वादि सर्वं न हि विलयमियात्तच्छरीरस्य तस्य ।  

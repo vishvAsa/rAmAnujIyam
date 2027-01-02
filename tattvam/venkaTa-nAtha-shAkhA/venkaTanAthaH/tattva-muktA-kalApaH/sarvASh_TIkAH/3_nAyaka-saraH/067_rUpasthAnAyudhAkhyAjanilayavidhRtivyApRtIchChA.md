@@ -1,6 +1,16 @@
 +++
 title = "067 रूपस्थानायुधाख्याजनिलयविधृतिव्यापृतीच्छागुणादेर्विश्वाधारे निषेधो"
 +++
+<details><summary>GPT 6 Sol.</summary>
+
+of the verse  
+Concerning the universal support, both affirmations and negations are found regarding form, location, weapons, name, abode, bearing, action, desire, qualities, and the like. Because their subjects are distinct, they are freed from mutual contradiction. When the affirmation applies in its appropriate specific sense, an unqualified negation cannot overthrow it. In a single scriptural passage He is described as united with auspicious qualities and free from their opposites.  
+of Vedānta Deśika's commentary  
+Some maintain that scriptural texts both affirm and deny Brahman's form and related attributes; on their view the negations are stronger, so affirmative declarations must be interpreted as having some other purpose. The author replies by indicating that the two classes of statement have **different subject matters**. An affirmation of divine form and a negation of a mundane or limiting form are not inconsistent when the intended properties differ. This resolves the apparent contradiction.  
+The author then explains why a negation does not override a specific affirmation. Where a form or another attribute has been established through special affirmative testimony—just as a special circumstance may specify the sense of “support” or “substrate”—a general negative expression still has its own proper scope and need not erase the more specific teaching. Otherwise a limitless range of valid specific injunctions would be nullified by broadly worded negations.  
+The passage itself makes the intended distinction explicit: “with auspicious [qualities]” and free from what is opposed to them. Thus the affirmation of auspicious qualities and the denial of their opposites occur within **the same scriptural utterance**. Their distinct reference is not a forced solution devised through independent logic but is available from the very wording of revelation. For this reason the alleged principle that a later negation overrides an earlier affirmation is even further removed from the present case. Thus ends the reconciliation of positive and negative scriptural descriptions of the divine form (verse 67).
+</details>
+
 <details><summary>मूलम्</summary>
 
 रूपस्थानायुधाख्याजनिलयविधृतिव्यापृतीच्छागुणादेर्विश्वाधारे निषेधो विधिरपि विषयद्वैतशाम्यद्विरोधौ ।  

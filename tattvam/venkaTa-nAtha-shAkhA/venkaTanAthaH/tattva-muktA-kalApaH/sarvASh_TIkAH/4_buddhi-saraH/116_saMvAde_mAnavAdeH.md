@@ -1,6 +1,17 @@
 +++
 title = "116 संवादे मानवादेः"
 +++
+<details><summary>GPT 6 Sol.</summary>
+
+of the verse  
+When texts such as Manu's agree extensively with revelation and are received on a footing comparable with it, and revelation itself attests the reliability of their teachers, it is appropriate to accept their own statement that they rest on the Veda. Perception, inference, ordinary human testimony, mistake, and a desire to deceive cannot be their source. Nor can mental cultivation independently establish an object never known. The exceptional religious insight attained in yoga likewise discovers dharma as an object established by revelation.  
+of Vedānta Deśika's commentary  
+Having argued for the Veda's authority, Deśika establishes that of remembered tradition (*smṛti*), epic history, and related texts by showing their basis in the Veda. “Such as Manu's” refers to works attributed to Manu and other ancient authorities. They exhibit extensive and broadly prevailing agreement with Vedic passages; they are accepted in a manner comparable to the Veda; and scripture itself affirms the trustworthiness of their transmitters, as in “यद्वै किंच मनुरवदत्” (“Whatever Manu has said”). These works also expressly declare their own origin in revelation. Once those factors are acknowledged, it is appropriate to accept their claimed Vedic basis.  
+Other proposed sources do not suffice. Ordinary sense perception cannot be the original means for learning the suprasensory religious duties dealt with in these texts. Inference is likewise inadequate, since establishing positive and negative concomitance for such matters depends on sensory observation, and without the required observation the inference cannot be made. Ordinary human assertions are no independent alternative, since their reliability in such matters in turn depends upon perception or inference. Nor could these works be grounded merely in mistaken imagination: that would not explain their acceptance by discerning persons. The same argument rules out conscious deception as their basis.  
+Perhaps sustained meditation or imaginative contemplation (*bhāvanā*) directly generates knowledge of previously unencountered dharma. “Not concerning something unknown” denies it. Meditation ordinarily proceeds from something already known. To say that prior knowledge comes from meditation, meditation from remembered tradition, and remembered tradition from that knowledge would involve circular dependence. If prior knowledge comes from the Veda, however, that is precisely the position being defended; if from sense perception or inference, those possibilities have already been rejected.  
+What, then, of sages who directly perceive dharma through extraordinary yogic insight? Having learned dharma from the Veda and performed it themselves, great seers may through the resulting exceptional capacities subsequently apprehend those duties directly. But even in such yogic realization they apprehend dharma in its character as something whose determination rests upon Vedic injunction, as indicated by the definition “चोदनालक्षणोऽर्थो धर्मः” (“Dharma is that object characterized by scriptural injunction”). Their subsequent perception does not annul the fact that the original knowledge behind remembered tradition is Vedic. Thus concludes the demonstration that *smṛti* and *itihāsa* have the Veda as their source (116).
+</details>
+
 <details><summary>मूलम्</summary>
 
 संवादे मानवादेः श्रुतिभिरविरले संग्रहे तत्समाने ताभिश्चाप्तत्वसिद्धौ स्वकथित उचितस्तस्य तन्मूलभावः ।  

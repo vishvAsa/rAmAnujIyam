@@ -1,6 +1,13 @@
 +++
 title = "030 अव्यक्तं त्वन्मतेऽपि"
 +++
+<details><summary>GPT 6 Sol.</summary>
+
+‘Brahman is the fishermen; Brahman is the servants,’  
+are taken to attribute those identities to Brahman Himself. To interpose the relation of body and indwelling self is said to be needlessly cumbersome. Accordingly the opponent maintains that one identical Brahman of the nature of Being persists through the conscious, unconscious, and divine states without an intervening substrate; it alone exists qualified by infinitely diverse conditions and by subdivisions of those three. The word “variegated” in the verse alludes to the example of a patterned cloth offered for this view.  
+The author answers, “this too is untenable.” How can something stated in scripture be untenable? “Perception ...” indicates the reply, beginning with scriptural statements such as:
+</details>
+
 <details><summary>मूलम्</summary>
 
 अव्यक्तं त्वन्मतेऽपि ह्यनवयवमथाप्येतदंशा विकारास्ते चान्योन्यं विचित्राः पुनरपि विलयं तत्र तत्त्वेन यान्ति ।  

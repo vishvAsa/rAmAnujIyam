@@ -1,6 +1,14 @@
 +++
 title = "092 स्वव्यापारं विशेष्ये"
 +++
+<details><summary>GPT 6 Sol.</summary>
+
+of the verse  
+Words do not themselves state their own operation upon the things they signify. Why would merely understanding the optative's verbal operation make someone act without realizing its usefulness? What produces our respective efforts is the denotation's apprehension of an act to be performed. Wise critics therefore regard the claim that the optative denotes its own “verbal prompting” as burdened with many faults and worthy of ridicule.  
+of Vedānta Deśika's commentary  
+He now rejects the Kumārila account of *śabda-bhāvanā*, an allegedly distinct verbal prompting signified by an optative or injunctive ending. According to that theory the optative names the word's own activity of instigation; knowledge of that linguistic act stimulates the agent's practical activity (*artha-bhāvanā*). Deśika finds both claims untenable. Words do not ordinarily denote their own act of denoting. Denotation is directed toward an object or state of affairs: words such as “pot” signify pots, not the word's operation as an independent referent. The optative, likewise, conveys something connected with the act or result intended, not the grammatical sign's own self-referential activity. Further, merely becoming conscious that “an optative operates” would not cause a person to undertake a sacrifice or any other task. People act when they understand how an action relates to their purposes or duties. The relevant word-meaning is therefore what helps them recognize the action to be performed, and thereby occasions actual striving. An explanation that makes the optative directly denote its own verbal prompting suffers from abandonment of the intended signified content, needless supplementation, and explanatory pointlessness. Critics regard the proposed construction as a verbal contrivance rather than an independently grounded meaning. Thus the claim that *śabda-bhāvanā* itself is the optative's denotation is rejected.
+</details>
+
 <details><summary>मूलम्</summary>
 
 स्वव्यापारं विशेष्ये स्वयमभिदधते नैव शब्दाः कदाचित् श्रुत्वा लिङ्व्यापृतिं वा कुत इह यतनं स्वोपयोगाद्यबोधे ।  

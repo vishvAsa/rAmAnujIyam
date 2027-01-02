@@ -1,6 +1,14 @@
 +++
 title = "135 निश्शेषां वस्तुवृत्तिम्"
 +++
+<details><summary>GPT 6 Sol.</summary>
+
+of the verse  
+Having carefully set forth the whole course of realities here, wherever I have merely indicated something in a corner or presented two alternatives in a difficult question, it was with the agreement of wise thinkers. No one other than one who is alert, whose understanding has been increased a hundredfold by excellent teachers, and who bears the stamp of Bhagavad Rāmānuja's teaching, can draw out what remains more suitably than I have done.  
+of Vedānta Deśika's commentary  
+The author states the principle by which his students should approach passages that were abbreviated or left in the form of alternatives. He has carefully placed the whole range of reality within this work. Where he merely hinted at a matter “in a corner,” he means a topic that was only touched upon; and where in a difficult problem he offered a twofold or alternative formulation, it was an alternative acceptable to sound-minded teachers, not something concocted through his unaided fancy. The verse speaks of the **“भगवल्लक्ष्मणाचार्यमुद्रा”**, the stamp or identifying mark of the venerable Lakṣmaṇa-ācārya, that is, Rāmānuja. An interpreter who would draw out what remains unstated must be vigilant and have an intellect strengthened many times over by the instruction of worthy teachers while preserving that distinctive doctrinal seal. Deśika's assertion about who is fit to complete those matters conveys that his students should develop the residual points consistently with the conclusions he has established; they should not manufacture interpretations contrary to the tradition under the pretext that he left details to be supplied.
+</details>
+
 <details><summary>मूलम्</summary>
 
 निश्शेषां वस्तुवृत्तिं निपुणमिह मया न्यस्यता क्वापि कोणे यत्रोदासि द्विधा वा समगणि गहने सम्मते सन्मतीनाम् ।  

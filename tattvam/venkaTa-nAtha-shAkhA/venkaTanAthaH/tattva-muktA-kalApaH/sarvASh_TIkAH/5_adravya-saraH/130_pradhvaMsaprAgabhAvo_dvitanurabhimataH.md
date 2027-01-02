@@ -1,6 +1,14 @@
 +++
 title = "130 प्रध्वंसप्रागभावो द्वितनुरभिमतः"
 +++
+<details><summary>GPT 6 Sol.</summary>
+
+of the verse  
+You describe the prior absence and subsequent destruction of a thing as having a twofold aspect: the thing and its absence. In our view an unbeginning succession of earlier states constitutes its prior nonoccurrence, and an unending succession of later states its destruction. If an additional absence were imagined, its own prior and subsequent absences would generate a new endless succession; the regress should terminate in the observed states themselves.  
+of Vedānta Deśika's commentary  
+He specifies how the notions of prior nonexistence (*prāgabhāva*) and subsequent destruction (*pradhvaṃsa*) can be retained without independently existing absences. In the opponent's account the ending of a pot's prior absence is bound up with the appearing pot, and the ending of the prior absence itself must be expressed in relation to pot and absence; conversely, the destruction of an absence of a future state leads into the state it precedes. The relation between existence and its temporal negatives thus already gives these absences a two-sided description. In Deśika's own analysis, the beginningless series of earlier states of the relevant substance serves to express that the later state called “pot” was not yet present; the subsequent succession of other states expresses the pot's cessation. These recognized successions suffice as the referents of the expressions for prior absence and destruction. If, instead, a separately existing prior absence and a separately existing destruction are introduced, one must examine the prior absence of that absence, its own destruction, and the destruction of that destruction. Successively added absences proliferate without end. If the opponent halts the regress somewhere by allowing a state to be understood without another distinct absence, the halt can and should occur at the outset, in the already recognized succession of earlier and later states. The explanation is then both faithful to experience and free from an unnecessary ontological regress.
+</details>
+
 <details><summary>मूलम्</summary>
 
 प्रध्वंसप्रागभावो द्वितनुरभिमतः प्रागभावात्ययश्च प्रागूर्ध्वानाद्यनन्तप्रतिनियतदशासन्ततिः स्यात्तथा नः ।  

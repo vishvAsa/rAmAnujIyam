@@ -1,6 +1,14 @@
 +++
 title = "005 ज्ञानत्वं वक्ति"
 +++
+<details><summary>GPT 6 Sol.</summary>
+
+of the mūla  
+Scripture predicates the nature of knowledge of the person, but does not declare that mere cognition is a person. For otherwise perception and the other means of knowledge would be contradicted. In the common application of the word “knowledge,” what is intended is the manifestation of an object. The self manifests itself, whereas its awareness manifests both itself and another; even declarations of “knowledge alone” aim to exclude insentience from the knower.  
+of the author's commentary  
+An objector cites scriptural expressions beginning “seer, hearer” and continuing “the person whose self is knowledge,” claiming that the self is essentially knowledge and therefore cannot be different from it. “Scripture predicates the nature of knowledge” replies that it does not declare the identity of substance with an attribute, which would be impossible. Rather, knowledge-nature is another property belonging to the possessor of knowledge. Could the words merely restate knowledge and enjoin that it is the self? “But not conversely”: that would be obstructed by perception and other evidence. “And the other means” includes inference and scripture. If predicating knowledge-nature also contradicted them, “in the common application” provides the answer: the expression *jñāna* applies in both cases by a common meaning, manifestation or illumination of an object, and so predication causes no conflict. “Manifestation” is divided according to the things manifested: the self is disclosed in virtue of its own peculiar essential nature; attributive consciousness has the further distinguishing character of revealing things other than itself. But does not “a mass of knowledge alone” deny a separate knower? The answer is that such formulations remove the mistaken attribution of insentience to the knower. “Alone” does not exclude all other characteristics; by reference to the preceding scriptural context about being a mass of knowledge, it instead excludes the possibility that the self lacks the nature of consciousness in any respect. [End of verse 5: Interpretation of the designation “knowledge alone.”]
+</details>
+
 <details><summary>मूलम्</summary>
 
 ज्ञानत्वं वक्ति पुंसः श्रुतिरिह न पुनर्बुद्धिमात्रस्य पुंस्त्वं प्रत्यक्षादेः प्रकोपादनुगतकथने ज्ञानमर्थप्रकाशः ।  

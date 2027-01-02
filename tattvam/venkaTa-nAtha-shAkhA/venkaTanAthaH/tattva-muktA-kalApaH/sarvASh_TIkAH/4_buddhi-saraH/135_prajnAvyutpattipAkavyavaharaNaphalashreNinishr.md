@@ -1,6 +1,16 @@
 +++
 title = "135 प्रज्ञाव्युत्पत्तिपाकव्यवहरणफलश्रेणिनिश्रेणिकायामारूढा निष्प्रकम्पा"
 +++
+<details><summary>GPT 6 Sol.</summary>
+
+of the verse  
+Sound investigation, climbing the ladder made of the stages of intelligence, instruction, maturity and practical realization, stands unshaken because it rests on the strong supports of valid cognition and its attributes. Having ascended the secure mansion of confidence in its result, it is not destroyed by the curses “illusory,” “unreal,” and the like. With its help we have recovered the genuine treasure of true knowledge, stolen away by thieves standing outside the Vedic teaching.  
+of Vedānta Deśika's commentary  
+Having investigated the objects under consideration through the accepted means of cognition, the author now draws the argument to a close with “Intelligence.” The successive developments of intelligence, sound instruction, maturity in understanding and effective practice are likened to **the steps of a ladder**. Investigation climbs that ladder and becomes steady because it rests upon knowledge correctly established, together with the distinguishing excellences that support its reliability.  
+What is achieved by this investigation? It reaches the secure mansion of trust in the attainment of its intended result. Once there, it cannot simply be destroyed by the formulas “This is unreal,” “This is illusory,” and similar expressions uttered by advocates of illusion and other opponents. Their words are likened to mere curses, because, according to Deśika, they lack an adequate foundation in reasoning. Empty utterances do not overthrow an inquiry established in a secure position.  
+With the aid of this safeguarded inquiry, we have retrieved the **real wealth of knowledge of truth**, which the author's metaphor says had been stolen by robbers outside the Vedic path. That is the particular fruit of critical examination. Thus concludes verse 135 and the **fourth sara, the Buddhi-sara**, of *Tattva-muktā-kalāpa* together with *Sarvārtha-siddhi*.
+</details>
+
 <details><summary>मूलम्</summary>
 
 प्रज्ञाव्युत्पत्तिपाकव्यवहरणफलश्रेणिनिश्रेणिकायामारूढा निष्प्रकम्पा प्रमितिगुणकरालम्बनात्सत्परीक्षा ।  

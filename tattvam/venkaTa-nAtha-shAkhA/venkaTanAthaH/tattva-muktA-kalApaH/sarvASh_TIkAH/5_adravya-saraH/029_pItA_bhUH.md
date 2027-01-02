@@ -1,6 +1,14 @@
 +++
 title = "029 पीता भूः"
 +++
+<details><summary>GPT 6 Sol.</summary>
+
+of the verse  
+One sometimes finds it taught that earth is yellow, water white, fire red, wind smoky, and the sky blue. Such teaching does not assert that these particular colors necessarily exist in each element. It is stated for meditation, as colors are prescribed in mantras. Space and air are indeed without color. The claim that earth is invariably yellow is refuted by both perception and scripture; whether yellow predominates in it or not is immaterial.  
+of Vedānta Deśika's commentary  
+He next examines color with **“Earth is yellow.”** Someone raises an objection: mantric literature distinguishes the elements by specifying that earth is yellow, water white, fire red, air smoky, and the sky blue. Such teaching is not arbitrary; therefore one should acknowledge these colors as fixed properties of their respective elements. He rejects the conclusion with **“That teaching here ...”**. Why? **“For meditation”**: the assignment of colors to the elements there is intended for the practice of meditation alone, just as particular colors are assigned to letters or syllables in mantric practice. He gives an additional reason with **“Space and air.”** Both space and air, though spoken of as colored in such instructions, are in fact devoid of visible color. Further, earth is directly perceived as possessing many colors; therefore the assertion that it is exclusively yellow is contradicted by perception. It conflicts with scripture as well, for the Upaniṣadic declaration says:
+</details>
+
 <details><summary>मूलम्</summary>
 
 पीता भूः श्वेतमम्भो हुतवहपवनौ रक्तधूम्रौ तथा द्यौर्नीलेति क्वापि शिष्टं तदिह न नियतां वर्णसत्तां ब्रवीति ।  

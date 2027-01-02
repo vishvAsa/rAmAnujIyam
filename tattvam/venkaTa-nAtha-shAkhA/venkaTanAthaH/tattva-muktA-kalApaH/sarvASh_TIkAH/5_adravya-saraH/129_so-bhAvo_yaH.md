@@ -1,6 +1,14 @@
 +++
 title = "129 सोऽभावो यः"
 +++
+<details><summary>GPT 6 Sol.</summary>
+
+of the verse  
+The distinctions of state, place, time, and other conditions that determine a thing's actual nature can equally account for statements of absence. This does not lead to abandoning qualities found in their bearers, because those qualities are established by cognitions that admit of no other explanation. An appropriate object's contrary character, apprehended under particular conditions, licenses the negative particle. Even you do not imagine a separate existence for the absence of absences.  
+of Vedānta Deśika's commentary  
+Having examined positive entities, he turns to absence (*abhāva*). Certain philosophers establish absence as an additional category separate from positive existence. Deśika regards that postulate as both unperceived and unnecessary. To say that a pot is absent at one place and present elsewhere is to understand the determinate nature of the relevant things under restrictions of place, time, and condition. These very differences can account for negative judgments and expressions. The opponent worries that this would make it possible to discard all attributes residing in things, since they too could be explained by the bearer. Deśika denies the parallel. Sensible qualities such as color and taste are disclosed through distinctive cognitions that cannot be reduced to mere differences of place and time; their acceptance is demanded by the means of knowledge. By contrast, a separate absence has no similarly independent evidential function once the actual natures and conditions of things are understood. One can also explain use of the negative particle (*nañ*): cognizing the relevant counterpositive—say, the pot—and apprehending the nature of a specified place or time as excluding its occurrence permits the statement “there is no pot here.” This capacity of the relevant conditions is itself fixed by their nature, just as the opponent must appeal to natural determinations to account for the application of negation to his proposed absences. Indeed the opponent accepts that the absence of an absence corresponds to a positive presence; he does not need to create an endlessly multiplied new category for negating each absence. If positive and negative realities are said to exclude one another, Deśika allows that different positive states may similarly exclude one another. A determinate state restricted by time and place thus performs the work for which a separate absence was introduced.
+</details>
+
 <details><summary>मूलम्</summary>
 
 सोऽभावो यः स्वभावं नियमयति दशादेशकालादिभेदो नैवं सर्वाश्रितानां त्यजनमनितरस्थाप्यधीप्रापितत्वात् ।  

@@ -1,6 +1,14 @@
 +++
 title = "093 न स्यात्"
 +++
+<details><summary>GPT 6 Sol.</summary>
+
+of the verse  
+Even learning through speech that an act is a means to one's desired end will not always induce action, since it may be impossible or excessively difficult. If the act's being practicable must also be understood, the word would have to convey two meanings, adding needless complexity. If one meaning is instead obtained by implication, that alone is enough: an act's being a means to a desired end is intelligible as an implication of its being something to do. Thus Maṇḍana's theory is refuted.  
+of Vedānta Deśika's commentary  
+Maṇḍana offers a different account: perhaps the optative does not signify verbal prompting but signifies that an action is a means to something desired (*iṣṭa-sādhanatva*). Deśika answers that knowing an act to be conducive to some desire is not in itself enough to produce effort. One may know that a difficult or unattainable task would lead to a welcome outcome without undertaking the task, because one does not regard it as practicably achievable. The opponent may add that the cognition of practicability (*sādhyatā*) assists that of usefulness. But if both “a means to what I want” and “capable of being accomplished by me” must be explicitly conveyed by the one injunctive ending, its semantic meaning becomes unnecessarily heavy. Suppose one of the two is instead known by implication. Then there is no reason to make usefulness the primary directly signified property. The ordinary relation is the other way around: from understanding that an action is to be done in pursuit of an aim, one readily apprehends its usefulness for the aim. People reason, “This is an appropriate means to my end; therefore it should be done,” and act on the resulting practical determination. The act's “being to be done” is the core meaning expressed in the injunction, while the fact that it serves the desired result is grasped through the context and the relation of means to end. Maṇḍana's attempt to substitute usefulness as the optative's direct primary signification is thereby refuted.
+</details>
+
 <details><summary>मूलम्</summary>
 
 न स्यात् पुंसः प्रवृत्त्यै विदितमपि गिरा स्वेष्टहेतुत्वमात्रं दुस्साधादावयोगादथ सहकुरुते साध्यतैकार्थयोगः ।  

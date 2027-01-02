@@ -1,6 +1,45 @@
 +++
 title = "051 व्यावृत्तं शुक्तिरूप्यम्"
 +++
+<details><summary>GPT 6 Sol.</summary>
+
+>  
+> “The relation to perception alleged for perceived things is invoked to prove their unreality; subjected to alternatives concerning its own reality, the alleged impossibility of the relation collapses.”  
+More precisely, the consciousness–object relation that is said to be impossible for a real thing must itself be real, unreal, both, or neither. It cannot simply be real, the opponent says, for then the relation to awareness possessed by a real world would still have to be recognized as real. If he replies, “No: the relation is unreal, and the inference derives its conclusion from the impossibility of such a real relation,” the dilemma remains. The opponent could reason that an object must have a relation to cognition because it is real, yet the relation is impossible because the preceding alternatives are untenable, and therefore the thing cannot be real. This supposed absurdity is one we **welcome** when accurately distinguished. Just as the opponent recognizes that true consciousness can stand in an unreal relation to what is perceived, he must allow—by his own standard—the possibility that a real object has an unreal relation to consciousness. If the relation is unreal, how can something whose existence depends upon it be real? The opponent himself repeatedly boasts that a true thing may be established from an unreal appearance; according to our theory there is not even a need for this move, because we do not accept the alleged exhaustive and defective classification of relations.  
+Other supporting verses express the same point:
+
+>  
+> “When the result of a relation is established and the nature of what is related cannot be denied, discussion whether it falls within or without some predetermined class is fruitless.”  
+>
+
+>  
+> “The defects alleged through alternatives such as conjunction for the relation between knower and known are merely verbal fears inspired by the prospect of admitting the reality of objects.”  
+>
+
+>  
+> “To say that, because relation in general is difficult to explain, every particular relation is impossible, is like handing a blind man's staff to one blind from birth.”  
+The second alternative—that the relation is unreal—does not succeed as a distinct way of eliminating the difficulty, for it had been alleged that an unreal relation cannot exist where its object is real; the same allegation overextends to Brahman, and in any case is an undesired consequence for us. Its contrary implication is still unestablished. For the same reasons, “both” and “neither” do not help; they are also internally contradictory.  
+An opponent might now ask, without animosity, “What precisely is this relation between knowing and known?” We too ask, with equal good will: what is the exact force of that question? Is the question seeking its **name**, its **nature**, whether it is one of the familiar types such as conjunction, whether it lies inside or outside that enumeration, or whether it is real or unreal? If it seeks a special name, there are indefinitely many names not yet known; the general term is already familiar from the question itself. If it demands only the bare nature, an exchange of questions and answers directed toward sheer natures could never begin anywhere. If it asks which of the kinds such as conjunction it is, there is no necessity that all relations belong to some previously fixed list; otherwise every subject of inquiry would provoke a further question about its place in some enumerated collection. If the question asks whether it lies within or outside the enumeration, both possibilities leave the relation's nature unchanged, and settling its classification serves no purpose: even without an answer one or the other must obtain. The final question, whether it is real or unreal, requires simply selecting whichever of the two incompatible alternatives survives sound examination. The alleged impossibility of the relation has already been refuted, and the difficulty that follows from denying the relation has been demonstrated.  
+If such purported *tarka* nevertheless counted as a sound auxiliary to inference, it would equally support various inferences seeking to establish the **unreality of cognition itself**: “what appears is unreal, as the perceiver and perceived are; cognition too appears,” and similar constructions. For the opponent's speculative difficulties about relating truth, self-luminosity, and other qualities to consciousness would then be as unrestricted as his present objections concerning objects.  
+The author concludes with a further observation:
+
+>  
+> “By making perceptibility an intrinsic sign of unreality, he pronounces with his own words the intrinsic establishment of the invalidity of his proof.”  
+Thus ends the rejection of the inference from perceptibility to unreality (verse 50).
+
+of the verse  
+“The shell-silver is known to disappear; why should not the world be unreal in the same way?” Not so: the proposed reason is unsuitable. Its “disappearing” must mean being distinct, being sublated, or being destroyed. The first is inconclusive; the last conflicts with your doctrine; the middle is unestablished. Further alternatives involving the interruption of cognition and the like are likewise crushed by the defects already described.  
+of Vedānta Deśika's commentary  
+To teach further defects, the author examines another inference although it suffers from the faults previously established. The proposed reasoning is that the disputed object is unreal because it “disappears” or “ceases” (*vyāvartamānatva*); whatever has that characteristic is unreal, as in the appearance of silver in a shell. Shell-silver ceases to be apprehended while the underlying shell-substance, in which silverhood had seemed to appear, remains. The distinction between a rope and a projected snake, between real earth and imagined water, and so forth is said to be secured in this way. The expression “here” can mean “where the appearance occurs”—elsewhere its absence is not in dispute—or “throughout this whole universe.”  
+The earlier criticisms of the inference must not be forgotten, and “not so” rejects the proposed conclusion. The objection concerns the reason: “disappearing” can mean (1) being different from something, (2) undergoing contradiction or sublation, or (3) perishing.  
+In the first sense, is the difference from itself, from something other than itself, or from something unspecified? Difference from itself is impossible; the opponent does not endorse an internally inconsistent amalgamation of difference and nondifference. Difference from another is inconclusive, because the opponent himself accepts that even real Brahman is distinct from what is not Brahman. Hence the unrestricted interpretation is equally untenable.  
+The third meaning, perishing, is examined next because it exposes an especially clear contradiction with the opponent's own doctrine. If perishing means that a thing exists at its own time and does not exist later, the reason already **concedes existence at its own time** to the very world the opponent is seeking to prove unreal. The words supplying the reason and conclusion thus conflict, and the opponent's doctrine is abandoned. If the opponent will not accept existence at the time of the alleged thing, the reason “perishing” is unestablished: no ordinary or learned person describes a sky-flower or another eternally nonexistent thing as “perishing.” One might instead put it this way in verse:
+
+>  
+> “The Madhyamika's instruction, ‘what is in no place does not exist in any place, as with a hare's horn,’ is defeated by the repudiation of his own affirmative claim.”  
+Thus ends the refutation of the inference from disappearance or cessation (verse 51).
+</details>
+
 <details><summary>मूलम्</summary>
 
 व्यावृत्तं शुक्तिरूप्यं विदितमिह मृषा विश्वमेवं न किं स्यात् मैवं हेतोरयुक्तेः स खलु भिदुरता बाध्यता नाशिता वा ।  

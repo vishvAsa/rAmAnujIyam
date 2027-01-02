@@ -1,6 +1,16 @@
 +++
 title = "039 सूक्ष्माण्येकादशाक्षाण्यपि न"
 +++
+<details><summary>GPT 6 Sol.</summary>
+
+of the mūla  
+All eleven senses are subtle and spatially limited; otherwise how could they leave the body and perform the other movements ascribed to them? In the case of the mind, let the succession of cognitions, even when all the senses are present, also serve as evidence of its minuteness. Through an operation or extension the eye and other organs bring about awareness of distant things: an operation is an expansion produced by elements that nourish them. Even the infinitude declared of the senses in scripture is to be understood through the extent of their respective functions.  
+of the author's commentary  
+Some have claimed that the mind, unlike the other senses, is eternal. That position is dismissed by the scriptural declaration that the senses originate. Once it is established that the mind is a transformation of a portion of primordial matter, inferential claims of its all-pervasiveness are also contradicted. Consider the arguments that mind is all-pervasive because it is an ever-touchless substance, because it is the seat of conjunction serving as a non-inherent cause of knowledge, or because, being eternal, it is a substance that does not produce another substance, as the self allegedly is. These arguments are hardly appropriate against those who maintain that the self itself is atomic.  
+Moreover, neither mind nor self is shown to be the locus of conjunction as a non-inherent cause of knowledge, since we shall establish the eternality of knowledge. In the argument resting on eternity and non-production of another substance, the qualification “eternal” is contradicted by the revealed production of the mind. The other side's “not producing a substance” means not producing a composite whole; in our system that description holds even of atoms. Nor does the argument “because mind is a substance always devoid of specific qualities, like time” apply to the followers of the Upaniṣads: they recognise the mind as a substance belonging to the three-guṇa order and therefore as possessing such specific qualities as *sattva*. If its all-pervasiveness is inferred from recollections of faraway objects, these follow adequately from the proximity of recollective impressions to earlier experience. The remaining arguments are met in a similar way.  
+Accordingly the author endorses, with the word “subtle,” the non-pervasiveness intended by the aphorism:
+</details>
+
 <details><summary>मूलम्</summary>
 
 सूक्ष्माण्येकादशाक्षाण्यपि न यदि कथं देहतो निष्क्रमादिश्चित्ताणुत्वे तु सर्वेन्द्रियसमुदयने धीक्रमोऽप्यस्तु मानम् ।  

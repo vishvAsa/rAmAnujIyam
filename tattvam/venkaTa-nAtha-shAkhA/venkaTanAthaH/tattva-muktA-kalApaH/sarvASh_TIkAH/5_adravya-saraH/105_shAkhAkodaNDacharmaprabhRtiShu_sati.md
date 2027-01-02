@@ -1,6 +1,14 @@
 +++
 title = "105 शाखाकोदण्डचर्मप्रभृतिषु सति"
 +++
+<details><summary>GPT 6 Sol.</summary>
+
+of the verse  
+Branches, bows, leather, and the like, when pulled or bent, return for some reason to their former positions. If that reason is said to be a quality called the restoration of the original state (*sthitisthāpaka*), no: let it be the object's determinate structural configuration itself. The speed, slowness, or cessation of that return can be explained by differences in the same configurations.  
+of Vedānta Deśika's commentary  
+Some thinkers posit, in addition to velocity, another *saṃskāra* or disposition called *sthitisthāpaka*, a distinct property causing restoration to a former position. A branch bent aside, a bow drawn, or a piece of leather stretched returns when released, under appropriate circumstances. Deśika grants the observed event but asks why the return requires the extra quality. The appropriate explanation is the determinate arrangement or configuration (*saṃsthāna*) of the thing itself, whose structural condition makes its restoration possible. The opponent had postulated a separate restoration-quality in precisely the objects endowed with those configurations. The proposed factor can therefore be replaced with the configurations themselves. The opponent might object that some objects return promptly, others slowly, and others cease returning. But the corresponding differences in configuration and associated conditions account for these differences as well. There is consequently no need for a distinct and independently existing restoration-quality in addition to the structural states that distinguish these bodies.
+</details>
+
 <details><summary>मूलम्</summary>
 
 शाखाकोदण्डचर्मप्रभृतिषु सति चाकर्षणादौ कुतश्चिद् भूयः स्वस्थानयानं भवति स तु गुणः स्यात् स्थितस्थापकश्चेत् ।  

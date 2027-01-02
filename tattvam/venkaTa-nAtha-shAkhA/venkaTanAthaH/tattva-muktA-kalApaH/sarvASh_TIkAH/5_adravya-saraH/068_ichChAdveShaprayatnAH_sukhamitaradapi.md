@@ -1,6 +1,14 @@
 +++
 title = "068 इच्छाद्वेषप्रयत्नाः सुखमितरदपि"
 +++
+<details><summary>GPT 6 Sol.</summary>
+
+of the verse  
+Desire, aversion, effort, pleasure, and its opposite are not realities separate from cognition. The cognition directed toward a favorable or unfavorable object already explains these designations; positing further qualities yields no gain. Their names need not be synonyms any more than the names of recognition, memory, and other kinds of cognition are synonyms. Otherwise one would have to invent still more qualities for jealousy, envy, fear, steadfastness, compassion, and innumerable other states.  
+of Vedānta Deśika's commentary  
+Other philosophers assert that desire, aversion, pleasure, pain, and the rest are qualities completely distinct from knowledge. He challenges the claim through explanatory economy. A cognition of an object as congenial, uncongenial, or conducive to some objective already supplies the conditions for the relevant experiences and uses of the words “desire,” “aversion,” and so forth. Nothing is gained by adding a separate ontological quality for each name; the sole result is increased theoretical complexity. The objector says that if all these states are kinds of cognition, the different words for knowledge and desire would become synonymous. The reply is that being kinds of knowledge does not prevent real differences of state and intention: recognition, remembrance, inference, and immediate experience are all cognitions, but those expressions are not interchangeable. In the same way a range of desirable, undesirable, pleasurable, and painful presentations may constitute distinguishable cognitive states without being distinct substances or independent qualities external to cognition. Otherwise the principle of multiplying qualities to match words would extend without check: envy, malicious jealousy, fear, determination, compassion, peace, contentment, and countless other psychological descriptions would each require a newly hypothesized quality. Their meaningful distinctions do not justify that unwarranted multiplication. Thus these experiences are distinguished as kinds or states of knowledge.
+</details>
+
 <details><summary>मूलम्</summary>
 
 इच्छाद्वेषप्रयत्नाः सुखमितरदपि ज्ञानतो नातिरिक्ता या धीस्तद्धेतुरिष्टा न तदधिकतया कल्पने कोऽपि लाभः ।  

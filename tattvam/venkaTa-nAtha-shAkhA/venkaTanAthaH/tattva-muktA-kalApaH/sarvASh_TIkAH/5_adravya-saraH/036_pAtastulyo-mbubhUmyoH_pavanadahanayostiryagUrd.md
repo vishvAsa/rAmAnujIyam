@@ -1,6 +1,14 @@
 +++
 title = "036 पातस्तुल्योऽम्बुभूम्योः पवनदहनयोस्तिर्यगूर्ध्वप्रवृत्त्या"
 +++
+<details><summary>GPT 6 Sol.</summary>
+
+of the verse  
+The falling of water and earth may be explained in the same way as the lateral movement of air and the upward movement of fire. Differences in falling, and thus the determination of weights such as the *pala*, can arise from differences in the quantity of constituent portions. Differences in the flowing and movements of water, fire, and air likewise follow their varying portions. Therefore let all this result from unseen causes; otherwise a further quality would have to be postulated in fire and the other elements also.  
+of Vedānta Deśika's commentary  
+He denies, by a counter-analogy, the claim that a quality called gravity or heaviness (*gurutva*) is inferentially established. Fire's upward blazing and wind's lateral motion are explained by the opponent as arising solely from an unseen cause (*adṛṣṭa*). Let the descent of water and earth likewise arise from such an unseen cause. Why introduce the imagined additional quality of heaviness, multiplying assumptions without need? The objection is that, without gravity, one cannot explain differences in falling or the everyday distinction between two *palas* and other measures made when weighing. **“Through differences in portions”** gives the answer. A greater amount of material produces different observable effects: ten coins or measures dropped together may produce a different effect from five, precisely because of the additional constituents. The same applies to a full and a half measure of gold. Indeed, even a defender of greater degrees of gravity must appeal to something that explains why the degree is greater; the difference in constituents is already at hand. Why posit an ineffectual extra gravity-quality, like the imaginary udder hanging from a goat's neck? In other elements as well, greater numbers or quantities of component portions account for differences in effects without a newly assumed quality. A stronger fire blazes fiercely when its fiery portions are more abundant, while a smaller one simply burns. A greater mass of air gusts forcefully, whereas a smaller one merely blows. Water likewise courses more vigorously with a larger body of moving water. Consequently the differences in movement may all be assigned to the requisite unseen causal conditions and variations in parts. If this explanation were refused, similar distinct qualities would have to be invented for fire's rising and wind's movement, which even the opponent does not do. Inferring gravity as an additional quality is therefore, he says, due to insufficient care concerning sound inference.
+</details>
+
 <details><summary>मूलम्</summary>
 
 पातस्तुल्योऽम्बुभूम्योः पवनदहनयोस्तिर्यगूर्ध्वप्रवृत्त्या पाते भेदात् पलादिप्रतिनियतिरपि ह्यंशवैषम्यतः स्यात् ।  

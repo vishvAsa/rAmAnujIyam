@@ -1,6 +1,14 @@
 +++
 title = "133 एतावन्तः पदार्था"
 +++
+<details><summary>GPT 6 Sol.</summary>
+
+of the verse  
+It is argued that one cannot say “there are only so many categories and no more,” whether the additional thing is established or unestablished. Not so: a statement denying that something already established in general is different from the categories explained incurs no such fault. The objector himself can ask whether there is something additional only if the subject of that question is in some sense apprehended. Without a proposed doubt there can be no answer; a painting requires a wall.  
+of Vedānta Deśika's commentary  
+At the conclusion of his determination of the categories, he takes up a final objection to fixing their number. How can one assert that there are these categories and no others? If a proposed additional category is already established, its denial seems to contradict evidence. If it has never been established, there is no recognized counterpositive whose difference can meaningfully be denied. Deśika answers that the objection wrongly treats all negative determinations as the denial of a wholly unknown entity. Something may be apprehended generally through valid means of knowledge; one can then deny, after investigation, that it is a category separate from what has already been examined. The statement “this, which is known, is not an additional thing beyond those established” is perfectly meaningful. Moreover the opponent's own question, “Could there be an additional category?” can be asked only if something in the inquiry is already represented as a possible subject of doubt. If no such subject is entertained, there is no question to answer. If the opponent specifies what he suspects may be additional, the evidence concerning its existence and its difference from the known categories can be examined. If he specifies nothing, Deśika has nothing to refute. Just as a painting presupposes a wall or other surface on which to place it, an answer presupposes a question that has actually been formulated. Thus the ascertainment of the categories is not invalidated by an empty demand that every conceivable further object be excluded in advance.
+</details>
+
 <details><summary>मूलम्</summary>
 
 एतावन्तः पदार्था न तु पर इति तत्सिद्ध्यसिद्ध्योरयुक्तं मैवं योऽस्त्येष सिद्धान्न पर इति वचस्येष दोषो न तु स्यात् ।  

@@ -1,6 +1,14 @@
 +++
 title = "064 नित्याया एव"
 +++
+<details><summary>GPT 6 Sol.</summary>
+
+of the verse  
+Some followers of the Bhūṣaṇa position call cognition non-substantial even while declaring it eternal; they then say that its relation to an object is newly produced. Surely they have forgotten their own definition of substance, which admits that being the substrate of a produced effect marks a substance.  
+of Vedānta Deśika's commentary  
+The followers of a position associated with the *Bhūṣaṇa* describe knowledge as beginningless or eternal while also insisting that knowledge is not a substance. Yet they assert that its relation to an object is produced, since they teach the manifestation of eternal bliss in liberation. “Manifestation” means that the preexistent knowledge comes at that time into a particular relation with its own eternal bliss. Such a relation was not present before and exists afterward, so it must count as an effect or product. The opponents have thus forgotten the definition of substance which they themselves prefer. On their accepted account, a substance is the inhering or material substrate (*samavāyi-kāraṇa*) of an effect; they also acknowledge that to be such a cause is to be the substrate of something produced. But if the cognition–object relation is a produced reality resting in knowledge and bliss, those very things would qualify as substances under the opponent's own definition. Their simultaneous insistence that cognition is non-substantial is therefore incoherent. Thus the proposal of a newly produced relation as a feature of eternal yet non-substantial knowledge fails.
+</details>
+
 <details><summary>मूलम्</summary>
 
 नित्याया एव बुद्धेस्स्वयमभिदधतः केचिदद्रव्यभावं संबन्धं धर्मतोऽस्याः कृतकमकथयन् भूषणन्यायसक्ताः ।  

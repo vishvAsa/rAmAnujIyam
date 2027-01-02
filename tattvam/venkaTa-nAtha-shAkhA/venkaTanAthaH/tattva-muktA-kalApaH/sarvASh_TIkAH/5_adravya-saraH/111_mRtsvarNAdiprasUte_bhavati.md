@@ -1,6 +1,14 @@
 +++
 title = "111 मृत्स्वर्णादिप्रसूते भवति"
 +++
+<details><summary>GPT 6 Sol.</summary>
+
+of the verse  
+A cognition of “pot” arises both from earthen and from golden vessels. Potness is not a different universal in each, nor can one common potness be rejected in either without an unequal standard. In some instances universals exclude one another, in others they coexist. Hierarchy, opposition, exclusion, and interpenetration are all found in qualifying conditions too; their occurrence does not authorize denying what is observed.  
+of Vedānta Deśika's commentary  
+The preceding discussion admitted that classifications can overlap; he now defends this in the case of universals (*jāti*). Some logicians propose a rigid rule: universals related as superior and subordinate may coexist, but mutually excluding universals do not, and an overlap contrary to that hierarchy must be eliminated. Applied to a golden pot, their convention threatens to deny potness to the golden vessel because gold belongs to the class of fiery substances whereas clay is earthy. But the evidence for a universal is recurring, uniform cognition. The awareness and expression “pot” occurs for a golden vessel as surely as for an earthen vessel. One cannot therefore say that the potness of the earthen pot is different from the potness of the golden pot, since this contradicts precisely the unified awareness offered as evidence of a universal. One cannot simply reject potness in one: rejecting it in the earthen pot would contradict the opponent's own accepted example, while rejecting it in the golden pot would conflict with the equal occurrence of the relevant cognition and ordinary designation. Prevalence of earthen pots in one country does not determine the universal's primary extension; in another land golden vessels could be the commonest. The appropriate approach is to acknowledge that earthness and potness coexist in clay pots, while potness occurs without earthness in golden pots. This does not entail that cowhood and horseness must coexist: their exclusion is likewise established by actual evidence. Thus some universals, like being and potness, occur in a superior–subordinate relation; others, like cowhood and horseness, are mutually opposed; still others overlap in some subjects and not in others, like earthness and potness. Similar overlapping of temporary or dependent qualifying conditions is already admitted by opponents on the ground of observation. The same appeal to what is observed must be allowed for universals. One should not distort established cognition to protect a preconceived taxonomy.
+</details>
+
 <details><summary>मूलम्</summary>
 
 मृत्स्वर्णादिप्रसूते भवति हि घटधीर्नान्यदन्यद् घटत्वं नैकं बाध्यं समत्वात्तदिह परिहृतिः कुत्रचित्क्वापि योगः ।  

@@ -1,6 +1,14 @@
 +++
 title = "100 शब्दादिष्वस्ति शक्तिर्यदि"
 +++
+<details><summary>GPT 6 Sol.</summary>
+
+of the verse  
+If sound and the other qualities possess power, why are they not substances, since possessing a property would make them bearers of qualities? If they have no power, how could they produce any effect? That dilemma fails. Ask whether power itself possesses another power; whatever answer rescues your account by appeal to intrinsic nature is equally available here, and the alternative reasoning becomes irrelevant.  
+of Vedānta Deśika's commentary  
+Here he establishes that non-substances such as sound can be effective through their own nature without having to possess a second attribute called *power*. The opponent argues: if sound and other qualities contain power, then power is a quality belonging to them; they are thereby property-bearers and should count as substances. Conversely, if they do not contain power, how can anything be accomplished by them? Deśika rejects the dilemma by questioning the alleged power in turn. Is power itself productive through a further power or not? If every effective item must possess another distinct productive power, the same demand will arise for that further power and continue endlessly. If power can produce its effect without having another power inhering in it, sound and the other qualities may equally act through their own nature and their assisting conditions without possessing a further separately existing power. Nor can the opponent reject power altogether as a principle applying to substances, since that would undermine the possibility of effects even in their own account. The essential distinction is between recognizing an item's actual causal efficacy and manufacturing an additional inhering quality to explain every instance of efficacy. Since the former is accepted without infinite regress even for power itself, it must be allowed for non-substances too.
+</details>
+
 <details><summary>मूलम्</summary>
 
 शब्दादिष्वस्ति शक्तिर्यदि कथमिव न द्रव्यतैषां गुणित्वे सा चेन्नास्त्येषु कार्यं किमपि कथमितः स्यादितीदं न युक्तम् ।  

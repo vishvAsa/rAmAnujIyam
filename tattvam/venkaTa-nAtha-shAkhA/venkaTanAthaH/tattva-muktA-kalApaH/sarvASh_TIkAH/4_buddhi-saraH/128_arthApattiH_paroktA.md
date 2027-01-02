@@ -1,6 +1,17 @@
 +++
 title = "128 अर्थापत्तिः परोक्ता"
 +++
+<details><summary>GPT 6 Sol.</summary>
+
+of the verse  
+The *arthāpatti* proposed by others is not separate from inference, because it too rests on knowledge of invariable concomitance and similar conditions. What has no necessary pervader does not become inexplicable through lacking one; nor can something be an explanatory necessity unless it pervades what it explains. Knowledge that a person lives somewhere does not contradict the settled judgment that he is not at home. There is therefore no clash of two means of knowledge for *arthāpatti* to resolve. Were it otherwise, the same result would follow for familiar inferences.  
+of Vedānta Deśika's commentary  
+Just as comparison has been brought under other means of knowledge, so the author now includes **postulation** (*arthāpatti*) under inference. Postulation, in the account of its advocates, is a distinct cognition of what must be posited to explain an otherwise inexplicable known fact. But it exhibits the same essential structure as inference, including apprehension of a universal relation and the presence of a property in the subject to which that relation is applied.  
+The conventional illustration is Devadatta: “Devadatta is alive, yet he is not at home; therefore he is outside.” In inferential form the subject is Devadatta and the reason is **being absent from home while still existing**. The concomitance is: a living person who is not at one particular place must be elsewhere. The rule referred to by “What has no pervader is not inexplicable” is that an alleged unexplained condition is not genuinely inexplicable unless it stands in a necessary relation to the proposed explanation. A pervaded property cannot hold without its pervader; likewise a supposed “explanatory necessity” must be the pervading condition required for the observed fact. What advocates call inexplicability (*anupapatti*) thus amounts to a relation of pervasion under another name.  
+A further claim is that postulation alone can reconcile a **conflict between two means of knowledge**. Knowledge that Devadatta is alive supposedly establishes his existence even at home, whereas perception determines that he is not there; postulation is therefore needed to resolve the contradiction. The response is that there is **no genuine contradiction** to begin with. Knowledge that Devadatta is alive or exists in some location does not assert that he is inside this particular house. The settled cognition “He is not at home” therefore remains perfectly compatible with the knowledge that he lives somewhere. If two cognitions truly contradicted each other in the same respect, how could both have the standing of means of knowledge? The point was already made in the statement “न मानयोर्विरोधेऽस्ति” (“There is no conflict between two valid means of knowledge”).  
+Since there is no contradictory cognition needing to be reconciled, a separate means called postulation is unnecessary. If one were nevertheless invented for this case, it could with equal plausibility be imposed upon ordinary inference from smoke to fire, thereby erasing the proposed distinction. This is the point of the earlier observation, “प्रसिद्धे चाप्यसौ समः” (“And the same would apply even in the familiar accepted case”). Thus concludes the subsumption of *arthāpatti* under inference (128).
+</details>
+
 <details><summary>मूलम्</summary>
 
 अर्थापत्तिः परोक्ता न पृथगनुमितेर्व्याप्तिबोधादिसाम्यादव्याप्यानामयुक्तिर्न हि भवति न चाव्यापकाः स्थापकाः स्युः ।  

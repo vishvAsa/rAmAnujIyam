@@ -1,6 +1,42 @@
 +++
 title = "031 दीपादीनां कदाचित्सदृशविसदृशाशेषसन्तत्यपेते"
 +++
+<details><summary>GPT 6 Sol.</summary>
+
+“Accordingly, a substrate is not invariably required in a negative illustration: when that [property] is absent, this other [property] is absent too; the statement of that relation is sufficient.”  
+Some others also say:
+
+“One can indeed say, 'Where impermanence is absent, the state of being an effect is also absent, as in a sky-flower.'”  
+Not the fifth interpretation, either: perception contradicts the supposed identity of time and a thing occurring in time, just as it contradicts the identity of place and the thing located there. For the same reason the sixth alternative fails. If pots and other things were by their own natures nothing but temporal delimiting conditions, no one would perceive gradations and differences in time at all. There would then be no room even for the suspicion that a thing persists, and the inference purporting to disprove that suspicion would have no subject.  
+Furthermore everyone throughout the three worlds undertakes action out of a desire for some benefit of his own. Such action would be frustrated if the one who desires the result and the one who experiences it were wholly different entities.
+
+“Even you, when engaging in undertakings, do not proceed as if there were absolute destruction without continuity; rather you act thinking, 'This is for the advancement of my own stream.'”  
+Thus the opponent's own purposes contradict his thesis. And our opposing inference takes the enduring self as its example. If the opponent complains that the example is wanting in the property at issue, that complaint must be answered in stages, just as the Buddhists themselves try to reconcile their examples of pots and other things with their thesis. But for us the recognition “I am that same person” establishes the self's endurance.  
+If it is asserted that recognition refers merely to a continuum of storehouse consciousness (*ālayavijñāna*), this is a verbal stipulation without a means of knowledge to support it. The dictum “one person does not remember what was experienced by another” remains uncontradicted. Nor does the postulation of a storehouse-consciousness stream serve a purpose: no coherent relation in all respects between it and the episodic activity-consciousness (*pravṛttivijñāna*) has been established.  
+The author now rejects the example “like a delimiter of an instant” with the words “loss of the example.” But if the thing is enduring, how can it delimit an instant? The author's underlying answer is given through “the collection of causes.” The phrase “without its effect” means associated with the antecedent absence of the effect. “Instant” here stands for the delimiting condition of an instant. One might nevertheless object that the momentariness of that condition has not been rejected. To this the author adds “this too,” namely that the whole causal combination is also enduring.  
+If the combination of causes is not different from the causes, and the causes endure according to our system, how can the combination function as the delimiting condition of an instant? If it is different, but still enduring, it appears equally unfit. The author answers with “nor is that [a distinct] cause.” The word “combination” does not denote nothing but a relation, since it is not established as a synonym for the word “relation.” Nor does it denote each related thing in isolation, for it is not used separately of each one. Therefore it denotes the very causes assembled together under some qualification. If those causes themselves are cited as a delimiter of an instant, they are enduring, as the verse declares.  
+The opponent might say instead that the condition producing their conjunction should be the example. That will not do. On our account no effect proceeds from something solely eternal or solely noneternal: it arises from an aggregate that includes relevant factors of both sorts. As regards its eternal members, there is not even a suspicion of momentariness. Among the noneternal members, too, a cause produced long beforehand and continuing until the conjunction is clearly enduring. And the final auxiliary cause is likewise enduring; it is called the delimiter of a moment insofar as it delimits a portion of time through the antecedent absence of its particular effect. Perception and other means establish such a qualification. Nothing momentary is established here, since unbounded time itself is not noneternal merely by being divided into bounded intervals.
+
+“In the same way an action and the like, though enduring [for some duration], can delimit an instant under appropriate specifications; the degree and attenuation of those specifications produce the various conventional divisions of time.”  
+This distinction is witnessed by all people: the delimiters of an instant extend to what is before and after and are therefore not themselves momentary; the portion of time delimited by them is a moment by virtue of being such a temporal portion, not a perishing thing in the Buddhist sense.  
+In the Buddhist system, by contrast, neither a delimited portion of time nor a delimiter of an instant has been established, since time itself is denied. An unestablished element cannot be taken as the very thing to be proved without conflicting with the proponent's own doctrine. Thus it is said:
+
+“When something is not established for one's opponent but is established for oneself, an answer may be possible; but what can one do about something that is not established even for oneself?” [The supplied transcript reads *स्वतोऽसिद्धे* at the end, which is required by the argument; the Sanskrit above is to be read accordingly as **स्वतोऽसिद्धे**.]  
+If the Buddhist says that a thing is called an instant simply in virtue of its own nature, without needing any external delimitation, how could that serve as an established illustration *before* his argument had proved universal momentariness?
+
+“Even you must establish the character of a middle instant by reference to one time in which the antecedent nonexistence of the next and the destruction of the preceding [occur] in the requisite relation.”  
+A further objection says that we ourselves teach a primordial nature whose condition is to undergo moment-by-moment change; the modifications which arise and cease at every instant are therefore momentary. Why should we not infer the momentariness of all other things by using these as the example? That friendly suggestion must be declined because it cannot accomplish the intended inference. How can we propose “like a momentary modification belonging to an enduring substance” as an illustration when the thesis to be proved is that *everything* is momentary? And even those modifications are not momentary in the strict sense intended by the Buddhist: the word is applied because they perish quickly, like flames, not because their existence conforms to the opponent's radically different metaphysics. This is why the verse says “as with an ordered sequence”; “being an instant” means functioning as a delimiter of an instant.
+
+“The perception of two things as nonsimultaneous, and also as simultaneous in the appropriate cases, cannot be denied. Hence the account we have presented alone accords with the facts.” Thus ends section 30.
+
+of the mūla  
+Even if one sometimes observes the extinction of lamps and similar things without any remaining succession, similar or dissimilar, this does not justify supposing annihilation without continuity in other cases. For reasons of contradiction already demonstrated, and because continuity is firmly established in pots and other such things, portions of a lamp can persist in a state difficult to observe, like salt dissolved in water.  
+of the author's commentary  
+Here the author rejects an illustration offered for the claim that both cessation through deliberative knowledge (*pratisaṃkhyānirodha*) and cessation not brought about by such deliberation (*apratisaṃkhyānirodha*) involve destruction without any persisting material continuity. The words “lamps and the like” include lightning flashes, bubbles and similar things.
+
+“Whether destruction without a remainder is regarded as a property, as the bearer of a property, or as a component of the preceding aggregate, [the issue is whether] something continues in virtue of it.”
+</details>
+
 <details><summary>मूलम्</summary>
 
 दीपादीनां कदाचित्सदृशविसदृशाशेषसन्तत्यपेते ध्वंसे दृष्टेऽप्यशक्या तदितरविषयेऽनन्वयध्वंसकॢप्तिः ।  

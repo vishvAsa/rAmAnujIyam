@@ -1,6 +1,16 @@
 +++
 title = "123 सर्वे सर्वज्ञबुद्धेर्ननु"
 +++
+<details><summary>GPT 6 Sol.</summary>
+
+of the verse  
+“All systems are eternally present as objects within the cognition of the omniscient Lord. If he is understood to promulgate them all, what special distinction can Pāñcarātra possess?” Not so. Since teachings incompatible concerning reality cannot all be authoritative in the same sense, the superiority of one is established by the grounds that decide between them. The little finger and its neighbors do not bow as equals before the higher one recognized by the discerning.  
+of Vedānta Deśika's commentary  
+Here an opponent attempts an argument by parity with other religious systems: every system is perpetually known to the omniscient Lord. Therefore, if all systems are said to be promulgated under his direction, how is Pāñcarātra distinguished from the others? The verse rejects the inference with “Not so.”  
+When several treatises offer mutually contradictory descriptions of reality, it is not possible to maintain that every contradictory doctrine is authoritative in precisely the same respect. If a judgment must be made, Pāñcarātra has the distinctive grounds already supplied: its promulgation by the Lord, the reception of its teaching by predominantly *sāttvika* and qualified authorities such as Śāṇḍilya, the absence of contradiction with the Veda, and the numerous further differences explained in the preceding discussion.  
+All religious teachings, including Buddhist scripture and other non-Vedic works, may alike be **objects of God's omniscient awareness**. It does not follow that they are alike in their truth or in God's purpose in permitting their promulgation. The distinction is that God knows the other doctrines **as doctrines that lack authority**, whereas Pāñcarātra is known to him **as authoritative**. This reasoning also distinguishes the Veda from teachings outside it. Thus concludes the rebuttal of the attempted argument by parity (123).
+</details>
+
 <details><summary>मूलम्</summary>
 
 सर्वे सर्वज्ञबुद्धेर्ननु विषयतया नित्यसिद्धाः कृतान्तास्तस्मात्तेन प्रवर्त्ये सति समयगणे कस्यचित्को विशेषः ।  

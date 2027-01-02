@@ -1,6 +1,16 @@
 +++
 title = "015 अद्रव्ये नैकरूपे"
 +++
+<details><summary>GPT 6 Sol.</summary>
+
+of the verse  
+Within the varied class of non-substances, qualities beginning with *sattva* are counted. The first is twofold: pure *sattva* belongs to the eternal manifestation, while the three comprising mixed *sattva*, *rajas* and *tamas* extend throughout the twenty-four categories of primordial matter and its evolutes. Five further qualities, beginning with sound, are distributed among the elements. Number and the remaining kinds occur among the classes of substances in the differing degrees appropriate to them.  
+of Vedānta Deśika's commentary  
+Having established the reality of difference, the author now classifies the particular qualities admitted on the authority of genuine evidence. Among non-substances the principal properties are *sattva*, *rajas* and *tamas*. *Sattva* itself admits a distinction between **pure** and **mixed**. Pure *sattva* exists in the **eternal manifestation** (*nitya-vibhūti*), as the words “That pure one in the eternal manifestation” indicate.  
+The three comprising **mixed sattva, rajas, and tamas** occur throughout the domain of the **twenty-four material principles**: the unmanifest, its evolutes, and the other categories of primordial matter. That distribution is conveyed by “the three pervade the twenty-four.”  
+The five qualities beginning with **sound** are enumerated with respect to the five elements beginning with space, in which they are encountered in a progressively increasing range or number. Then follows another class of qualities, including **number**. These are established in the several kinds of substances with lesser or greater extension according to the evidence available for each. “As appropriate” emphasizes that evidence is the deciding standard in admitting and distributing categories of properties, not the conventional technical classifications of Vaiśeṣika or other schools. Thus concludes the initial division of non-substances and their varieties (15).
+</details>
+
 <details><summary>मूलम्</summary>
 
 अद्रव्ये नैकरूपे ह्यगणिषत गुणाः सत्त्वमुख्या द्विधाऽऽद्यं शुद्धं तन्नित्यभूतौ त्रितयमिह चतुर्विंशतौ व्याप्तितः स्यात् ।  

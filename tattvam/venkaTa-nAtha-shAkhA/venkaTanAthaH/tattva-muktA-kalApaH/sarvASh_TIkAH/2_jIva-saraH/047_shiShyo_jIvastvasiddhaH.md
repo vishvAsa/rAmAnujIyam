@@ -1,6 +1,16 @@
 +++
 title = "047 शिष्यो जीवस्त्वसिद्धः"
 +++
+<details><summary>GPT 6 Sol.</summary>
+
+of the mūla  
+Is the individual who is instructed unestablished for you, or established only by illusion, or correctly known? One cannot teach someone who is not established; a merely imagined person is not a fit recipient. If correctly known as different, how can the teacher teach identity? If correctly known as identical, why should someone who already knows that identity instruct his own self as though it lacked the knowledge?  
+of the author's commentary  
+Having shown that teaching cannot produce direct perception, the author now argues that, under the opponent's assumptions, the act of teaching itself cannot be explained. Is the hearer, as apprehended by the speaker, entirely unknown, known as an illusory appearance, or known by valid cognition? In the first case, how would the speaker know whom to instruct? “Not to an unestablished person” rejects that alternative.  
+If the pupil is recognized as illusory, two further problems arise. If the speaker does not know the pupil's illusory nature, he is not a knower of reality and is unfit to teach it. If he does know it, how could he rationally teach a supposed illusion? Such a pupil is not fit to receive instruction; nor, acting in that manner, is the teacher fit to offer it. “Not a fit recipient” applies to both. The reply also refutes the idea that teaching may continue toward a sublated illusion just as an afterimage remains visible: one does not knowingly and rationally instruct a mirror reflection or an illusory person.  
+In the third alternative the pupil is correctly known. Does the teacher know the pupil as really distinct or as identical? If he truly knows difference yet teaches identity, he would be practicing deceit. If he truly knows identity, a pupil initially conceived under ignorance would already be sublated or would appear as identical to the instructor. Teaching him would then amount to continually instructing one's own self. Moreover, perceiving the pupil's identity with one's own knowing self would entail knowing the pupil to be already in possession of the requisite knowledge. What could remain to teach? [End of verse 47: The nondualist's problem of instruction.]
+</details>
+
 <details><summary>मूलम्</summary>
 
 शिष्यो जीवस्त्वसिद्धः किमु तव यदि वा भ्रान्तिसिद्धो मितो वा नासिद्धायोपदेशो भ्रमविषयमितौ नोपदेशार्हताऽस्य ।  

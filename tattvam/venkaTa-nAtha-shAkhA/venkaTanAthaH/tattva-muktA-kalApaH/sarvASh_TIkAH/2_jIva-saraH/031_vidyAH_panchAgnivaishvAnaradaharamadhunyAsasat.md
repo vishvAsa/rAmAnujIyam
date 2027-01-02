@@ -1,6 +1,15 @@
 +++
 title = "031 विद्याः पञ्चाग्निवैश्वानरदहरमधुन्याससत्पूर्वसञ्ज्ञाः"
 +++
+<details><summary>GPT 6 Sol.</summary>
+
+of the mūla  
+The meditations named Five Fires, Vaiśvānara, the Small Space, Honey, Renunciation, Being, and others are distinct because of differences of words and similar indications. As their fruits are equivalent, scripture permits choice among them. The paths called karma-yoga and knowledge-yoga prepare the aspirant for supreme devotion, the latter through insight into the self. All three yogas are described as inseparable from the duties of the various castes and stages of life.  
+of the author's commentary  
+If devotion is one means of liberation, why do the Upaniṣads distinguish different forms of higher knowledge? “Meditations” answers that these forms really differ from one another, because the set of differentiating factors includes wording, content, and other conditions discussed in the aphorisms. Could several be combined for a larger liberation, as sacrifices sometimes accumulate results? “Equal fruits” rejects this. Limited fruits such as heaven differ in degree and allow combining means to increase them. Liberation does not, since its fruit is identical. The word “liberation” is applied only figuratively to merely seeing one's own self or obtaining residence in the same realm; those who posit grades within true liberation have misunderstood liberation itself. The experience of Brahman, once every limiting karma is gone, admits no gradation due to residual karma; if some karma still remains, the situation is comparable to ordinary heavenly enjoyment. The aphorism expressly permits an alternative because the fruit is the same.  
+But are not karma-yoga, knowledge-yoga, and the more difficult bhakti-yoga all taught as separate means, allowing degrees of liberation? “Karma- and knowledge-yoga” explains that the first two prepare for fitness for devotion: knowledge-yoga does this by bringing vision of the self. The *Ātma-siddhi* characterizes the Lord as attained through intense exclusive devotion by one whose mind has been prepared by both. If karma-yoga merely gives eligibility, may a person cease duties after gaining eligibility? “By the duties” answers that karma-yoga denotes a particular discipline of action under a rule, but ceasing that special discipline does not terminate the duties of caste and stage. Statements restricting action apply elsewhere; thus all three yogas remain connected with those obligations. A summary verse reads:
+</details>
+
 <details><summary>मूलम्</summary>
 
 विद्याः पञ्चाग्निवैश्वानरदहरमधुन्याससत्पूर्वसंज्ञाः नाना शब्दादिभेदात्तुलितफलतया तद्विकल्पश्च शिष्टः ।  

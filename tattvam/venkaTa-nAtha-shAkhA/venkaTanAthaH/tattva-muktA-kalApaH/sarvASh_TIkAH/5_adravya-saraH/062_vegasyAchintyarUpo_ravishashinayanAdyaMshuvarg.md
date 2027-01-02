@@ -1,6 +1,14 @@
 +++
 title = "062 वेगस्याचिन्त्यरूपो रविशशिनयनाद्यंशुवर्गेषु"
 +++
+<details><summary>GPT 6 Sol.</summary>
+
+of the verse  
+You yourselves admit the astonishing abundance of speed in the rays of the sun, moon, eyes, and the like; some also say that atoms pass beyond one another despite the endlessness of their constituent parts. Since you accept movements that cannot be defeated by such objections, you should acknowledge simultaneous expansion and other extraordinary modes in liberated knowledge. Reflect upon what scripture teaches.  
+of Vedānta Deśika's commentary  
+He further defends the capacity of liberated cognition by examples allowed by the opponent. The opponent already admits extraordinarily swift movement among rays of sunlight, moonlight, sight, and similar phenomena. A bird or an arrow reaches a distant place through an observable succession, whereas a sunbeam appears to reach it immediately; such a phenomenon cannot, on the opponent's own framing, be handled without admitting an extraordinary manner or scale of traversing intervening regions. Some Jains, too, admit that atoms possess innumerable constituent portions and nevertheless pass by or beyond one another; their own explanation requires that indefinitely many such portions be traversed or related in a way not captured by the simplistic impossibility argument. Thus the extraordinary movements or relations posited in acknowledged examples cannot be dismissed simply by repeating that infinitely many intermediate units would have to be crossed. When, accordingly, we accept the revealed teaching that the cognition of liberated souls expands to embrace the universe, there is no obstacle to its possessing simultaneous scope and allied extraordinary capabilities. The wise who examine the meaning of scripture should recognize the force of the comparison.
+</details>
+
 <details><summary>मूलम्</summary>
 
 वेगस्याचिन्त्यरूपो रविशशिनयनाद्यंशुवर्गेषु भूमा भागानन्त्येऽप्यणूनामतिपतनमतो ह्याहुरन्योन्यमेके ।  

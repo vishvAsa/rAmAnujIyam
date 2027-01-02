@@ -1,6 +1,17 @@
 +++
 title = "009 सर्वं ज्ञानम्"
 +++
+<details><summary>GPT 6 Sol.</summary>
+
+of the verse  
+Not every cognition is valid knowledge, for that would concede victory to opposing doctrines; nor is every cognition invalid, for that would contradict itself. The distinction between valid and invalid cognition is consequently admitted by ordinary people and by investigators employing reason. Among invalid cognitions, some maintain that appearance of a thing as otherwise than it is must be accepted as the natural reading of experience. Others, seeking simplicity, hold that the causes of the experience themselves account for the corresponding practical conduct.  
+of Vedānta Deśika's commentary  
+In order to examine the means of valid knowledge that establish all the objects investigated throughout the preceding and subsequent *saras*, the author first distinguishes valid from invalid cognition in general: “Not every cognition.” The meaning is that every cognition cannot be a true ascertainment: that would require conceding the victory of one's opponents. If one answers that an opponent's cognition involves no actual awareness, there is the immediate counterevidence of one's own conscious disagreement. If opponents' words did not give rise to cognitions contrary to one's own assertions, disputation would disappear. Otherwise even reciting an opponent's statement or reading its syllables in order would count as disagreement.  
+Nor may one say that a cognition arising in the opponent is valid merely on that account. Were its object nothing but what we ourselves assert, nothing but what we leave unasserted, or merely the aggregate of both, there would be no point of disagreement. If the objects apprehended contradict one another, the invalidity of at least one cognition is unavoidable.  
+The author also denies that **all cognitions are invalid**: “Nor is every cognition invalid.” “Because of self-contradiction” refers to conflict with the opponent's own assertions, with his established teachings, and with the cognitions accepted throughout ordinary life. “The distinction between valid and invalid cognition” states the position acknowledged both by ordinary persons and by philosophical investigators.  
+After describing the division as understood by defenders of the theory that error consists in apprehending something otherwise than it is (*anyathākhyāti*), he introduces the alternative position also reported in the *Bhāṣya*. Some members of the tradition, intent on preserving the natural sense of experience, themselves accept the first view. This is the meaning of “among invalid cognitions” and “the natural reading.” Even when one tries to retreat from such interpretation, the consciousness “I apprehended this piece of shell as silver” is difficult to set aside. There is also the plain import of authoritative statements such as:
+</details>
+
 <details><summary>मूलम्</summary>
 
 सर्वं ज्ञानं न मानं परमतविजयान्नाप्रमाणं स्वबाधान्मानामानव्यवस्था तदियमनुमता लौकिकैर्योक्तिकैश्च ।  

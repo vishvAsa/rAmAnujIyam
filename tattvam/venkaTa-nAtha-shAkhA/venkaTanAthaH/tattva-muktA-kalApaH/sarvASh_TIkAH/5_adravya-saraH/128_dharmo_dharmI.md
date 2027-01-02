@@ -1,6 +1,14 @@
 +++
 title = "128 धर्मो धर्मी"
 +++
+<details><summary>GPT 6 Sol.</summary>
+
+of the verse  
+Some teach that, wherever a property, its bearer, or both are produced, the relation of inherence also arises as an effect and connects them naturally. This has already been answered. Consider whether the relation comes into being when its terms already exist, before they exist, or simultaneously with them: attentive thinkers should recognize fresh objections in each alternative, beyond those already stated.  
+of Vedānta Deśika's commentary  
+He addresses a variant attributed to the Prābhākara school, according to which inherence is not invariably eternal. In cases where the quality, its bearer, or both are newly produced, the relation of inherence is said to arise as a new effect and to bind its terms naturally. The preceding objections to a relation distinct from the connected things already apply. Deśika now adds a dilemma concerning the time of its production. Does this inherence arise after its bearer or relata have been established? That is not satisfactory, for the supposed whole or qualified entity, such as a pot with its features, cannot be established in the manner assumed without the very relation said to connect its parts or attributes. Does inherence arise before its terms are produced? Then it would have no existing terms to relate or locus in which to arise. Is it produced simultaneously with the terms? On the proponent's model an inherent relation is supposed to depend on what it connects; the simultaneous production of both it and its needed support cannot be straightforwardly modeled on the arising of a quality in an already established pot. Each temporal alternative introduces a difficulty in addition to the regress and redundancy previously demonstrated. Thus the thesis of a newly arising inherence does not rescue the category.
+</details>
+
 <details><summary>मूलम्</summary>
 
 धर्मो धर्मी द्वयं वा कृतकमभिमतं यत्र संबन्धमत्र प्राहुः कार्यं स्वभावात्तदुभयघटितं केऽपि दत्तोत्तरं तत् ।  

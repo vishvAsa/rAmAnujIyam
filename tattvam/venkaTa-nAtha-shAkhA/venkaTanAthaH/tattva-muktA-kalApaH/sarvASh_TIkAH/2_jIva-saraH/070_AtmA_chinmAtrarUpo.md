@@ -1,6 +1,19 @@
 +++
 title = "070 आत्मा चिन्मात्ररूपो"
 +++
+<details><summary>GPT 6 Sol.</summary>
+
+of the mūla  
+The Sāṅkhyas hold that the self is nothing but consciousness, reflected in the mutable, insentient principle of intellect, and that intellect is likewise reflected in the self. Failing to discriminate these two produces the person's delusion of bondage. The final modification of intellect, apprehending the difference between nature and spirit, destroys such bondage; the person, they say, was in truth always liberated.  
+of the author's commentary  
+The author now summarizes the Sāṅkhya account of distinguishing consciousness from the unconscious, of transmigration, and of the manner in which it ceases. “Nothing but consciousness” purifies, in their view, the definition of the self: it is not of the nature of the unconscious and is not a knower in the ordinary sense. “The mutable, insentient principle” indicates properties belonging to the unconscious. Their distinction is expressed in the following celebrated verses:
+
+“Root nature is not itself a transformation. Seven principles beginning with *mahat* are both causes and effects. The group of sixteen are effects alone; the conscious person is neither nature nor a transformation.”
+
+“Both what is manifest and *pradhāna* possess the three qualities, are undiscriminating, objects of experience, common to all, unconscious, and productive; the person has the opposite characteristics.”  
+“Reflected” names the special alleged cause of the reciprocal attribution of qualities between nature and the person. Because it might be asked how qualities that do not themselves shine could be mistakenly superimposed, the verse adds “and that [intellect] in this [self].” The superimposition is put thus:
+</details>
+
 <details><summary>मूलम्</summary>
 
 आत्मा चिन्मात्ररूपो विकृतिमति जडे बिम्बितो बुद्धितत्त्वे तच्चास्मिँस्तद्विवेकाग्रहणविरचितः पुंसि संसारमोहः ।  

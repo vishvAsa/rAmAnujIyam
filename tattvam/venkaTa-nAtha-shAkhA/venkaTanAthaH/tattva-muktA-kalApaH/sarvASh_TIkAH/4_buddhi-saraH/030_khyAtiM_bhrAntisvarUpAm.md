@@ -1,6 +1,16 @@
 +++
 title = "030 ख्यातिं भ्रान्तिस्वरूपाम्"
 +++
+<details><summary>GPT 6 Sol.</summary>
+
+of the verse  
+Some have declared that the cognition constituting illusion is objectless. This is contradicted by the very cognition in question, since cognition is established as a definite manifestation of something to someone, somewhere, concerning some object. If it is called objectless because the object is absent here, or because it is altogether nonexistent, the result is merely another name for apprehending one thing as another or apprehending nonexistence.  
+of Vedānta Deśika's commentary  
+Some thinkers present the following proposal. The alternative doctrines of error ultimately reduce either to non-apprehension (*akhyāti*) or to apprehension otherwise (*anyathākhyāti*). Seeking to avoid both the denial of cognition itself and the consequence of apprehending an absolutely nonexistent thing, one should instead accept that illusion has no object, by analogy with vision absorbed in something else. The author introduces that account with “Cognition constituting illusion.”  
+He answers “Contradicted by the cognition itself,” meaning that on this view the apprehension, the activity to which it gives rise, its correction, and its being an error would all become unintelligible. He says “Cognition” in order to bring out the consequence that if an erroneous apprehension lacks an object, it will not be cognition at all, any more than an ordinary pot is cognition. The intention is this: according to the Upaniṣadic teaching the self in its intrinsic nature is knowledge; and those bound to the teaching of scripture accept that it is knowledge simply because it is self-luminous. Likewise, the knowledge that is an attribute of embodied selves may have a condition in which it does not manifest objects. Nevertheless one cannot extend that account to the present case. There is no apprehension of the illusion in question *as without an object*. On the contrary, the fact that illusion has an object is stated unmistakably throughout the relevant philosophical treatises. The particle *hi* in the verse emphasizes that this is well established.  
+Because illusion here necessarily has an object, describing it as objectless must mean either that the supposed object is absent from the place where it is superimposed, or that it does not exist anywhere at all. Under the former reading one has accepted apprehension of one thing as another; under the latter one has accepted the apprehension of something unreal. Therefore the theory of objectless illusion is not a distinct, established theory. This is the import of the verse's second half beginning with “Here.” “This” refers to cognition denoted by the term “illusion.” If that cognition really lacked an object but appeared as possessing an object, that would itself concede apprehension otherwise. If it appeared as objectless, it could not cause the action and other effects which illusion actually causes. Thus ends the refutation of objectless illusion (verse 30).
+</details>
+
 <details><summary>मूलम्</summary>
 
 ख्यातिं भ्रान्तिस्वरूपां जगदुरविषयां केऽपि तद्धीविरुद्धं ख्यातिः कस्यापि पुंसः क्वचिदपि विषये सिद्धिरूपा हि सिद्धा ।  

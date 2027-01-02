@@ -1,6 +1,14 @@
 +++
 title = "052 तन्त्वादीनां पटादिव्यवहृतिनियता"
 +++
+<details><summary>GPT 6 Sol.</summary>
+
+of the verse  
+Threads and other causes are observed to acquire a state designated by the word “cloth.” If that state were nothing but the prior essence of the substance, the activity of the producing factors would be pointless. And for those who hold things to endure, how could cognition of previously unconnected things arise? If conjunction means absence of an interval, that interval too is a positive thing on our view; therefore the proposed reduction does not work.  
+of Vedānta Deśika's commentary  
+He establishes conjunction (*saṃyoga*) as indispensable by refuting a Buddhist proposal that it consists in nothing more than the absence of an intervening gap. Threads undergo an observable change of state which warrants speaking of cloth. According to the Vedāntin, the cloth is precisely a state of the threads; philosophers who posit a separate composite substance must also concede a special condition of its causal components as an instrumental or non-inherent cause. Either way the state of conjunction is recognized. If an objector says that this state is simply the original essence of the substances and no genuinely new condition, all activity of weaving and other causal operations becomes fruitless. In addition, if no previously absent condition of conjunction is admitted, how can a proponent of enduring substances explain the cognition of threads as *not yet joined* before weaving? The threads endure, and their previously unjoined state must be distinguishable from their subsequently joined state. Appealing to the production of entirely new threads at every instant would invoke the doctrine of momentariness already refuted. The objector may instead say that conjunction is mere uninterrupted adjacency, meaning the absence of something in between, and that absence is utterly void. But an absence apprehended through a valid cognition of negation is not sheer unintelligible nothingness. On our account, what is called absence can be explicated through a contrasting positive reality; uninterrupted adjacency can also be positively characterized. Nor is the intervening interval a metaphysical void: the intervening place between two positive objects is itself understood through them. Thus conjunction cannot be dismissed as a nonexistent or merely empty relation. Its objective basis remains established.
+</details>
+
 <details><summary>मूलम्</summary>
 
 तन्त्वादीनां पटादिव्यवहृतिनियता दृश्यते काऽप्यवस्था सा चेद् द्रव्यस्वरूपं भवति विफलता कारकव्यापृतीनाम् ।  

@@ -1,6 +1,14 @@
 +++
 title = "016 एकं ब्रह्मैव"
 +++
+<details><summary>GPT 6 Sol.</summary>
+
+of the mūla  
+“Only Brahman is eternal; everything else is declared to arise and pass away within it. Therefore the individual self, like insentient matter, must be produced.” This is an objection of someone who has not studied the whole teaching. Hundreds of Vedic passages with their explanatory texts establish the self's eternity, while statements of its creation refer to embodiment and similar conditions. Those who attend carefully see their agreement.  
+of the author's commentary  
+This states and rejects the claim of Brahmadatta and others that selves themselves, not merely their embodiments, are produced and dissolved. “Produced” also stands for their alleged destruction. The objector is an inadequate student of scripture or lacks insight into the purpose of the texts. The expression “with their auxiliary texts” includes scriptural elucidations, such as:
+</details>
+
 <details><summary>मूलम्</summary>
 
 एकं ब्रह्मैव नित्यं तदितरदखिलं तत्र जन्मादिभागित्याम्नातं तेन जीवोऽप्यचिदिव जनिमानित्यनध्येतृचोद्यम् ।  

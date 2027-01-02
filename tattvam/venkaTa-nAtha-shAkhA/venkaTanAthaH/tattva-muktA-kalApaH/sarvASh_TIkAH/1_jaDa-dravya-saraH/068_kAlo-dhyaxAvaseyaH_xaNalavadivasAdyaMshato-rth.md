@@ -1,6 +1,21 @@
 +++
 title = "068 कालोऽध्यक्षावसेयः क्षणलवदिवसाद्यंशतोऽर्थान्विशिंषन्"
 +++
+<details><summary>GPT 6 Sol.</summary>
+
+“Through forms associated with time one continually employs ‘was,’ ‘is,’ and ‘will be’ for different objects; time itself remains.”  
+Here ends the rejection of the creation and destruction of time as an underlying principle.
+
+of the mūla  
+Time is directly apprehended as it qualifies objects through moments, small intervals, days, and the like. Just as we have direct awareness of particular objects, we also have an immediate cognition of their relation to time. Priority, posteriority, and similar features are relations of things to time and therefore cannot be the grounds from which time itself is inferred. Otherwise time would not be an object of ordinary discourse at all, like unmanifest primordial matter.  
+of the author's commentary  
+The author earlier established that even a substance lacking colour can be perceived. He now determines, on the strength of ordinary experience, that time is perceived. The words “moments and so forth” indicate the manner of this perception: we apprehend an object as having remained for a moment, or as qualified by some other temporal measure. In a first cognition time may be determined as an instant; in recognition it may be apprehended as days or longer intervals.  
+To reject the claim that time is merely inferred, the verse says “directly.” Since time is seen as a qualifier within our immediate cognitions, making time an object known only inferentially would, by parity with the Sautrāntika argument, lead to all the other objects of those cognitions being only inferred. Moreover, there is no independent inference of time from priority and posteriority. Those who deny time explain these through particular cognitions associated with solar movements and other conditions; those who accept it explain them as relations to time conditioned by those features. As will be established in the discussion of non-substances, no further property independently observed or postulated can furnish the required inference. The verse adds an unwelcome consequence: ordinary people do not first infer that time exists from the marks of priority and posteriority and only afterward employ descriptions qualified by time. If time were such an inferred entity, it would be known only through scripture, like unmanifest matter, and not form part of the commonplace experience presupposed by daily speech.  
+An objection claims that, according to all schools, the immediate perception of ordinary people without an act of recognition is confined to what is presently existing. It cannot include the past and the future; but the opponent sees no “present” distinct from those temporal relations. How, then, can time be perceptible? The answer begins by asking whether the opponent experiences the cognition of presentness at all. If not, usages such as “I see this” become impossible. If the cognition occurs but is without an object, it opposes the ordinary functions of knowledge and the principle that cognition has a proper object. If it has only an imagined object, imagination presupposes some previously established exemplar somewhere. The present must therefore be established in some case.  
+Perhaps presentness is observed in colours and other things and is subsequently projected upon time. But a Buddhist who regards colours as only an instantaneously perishing succession has difficulty finding a “present” that is distinguishable from past and future even in that succession. If presentness can be established there, it may equally be established with time. Moreover, a denier of time cannot coherently maintain that the projection is made *onto time*. A projection without a basis would open the way to Madhyamaka arguments. On the doctrine of enduring things, however, presentness can be established in temporal relations just as it is in colours and other things.  
+An objection says that the presentness of a colour is its relation to the present time, and time cannot stand in such a relation to itself. But this answer already uses time's presentness to account for the presentness of colour. Several verses elaborate:
+</details>
+
 <details><summary>मूलम्</summary>
 
 कालोऽध्यक्षावसेयः क्षणलवदिवसाद्यंशतोऽर्थान्विशिंषन् साक्षाद्धीस्तत्तदर्थेष्विव भवति हि नः कापि कालान्वयेऽपि ।  

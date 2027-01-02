@@ -1,6 +1,16 @@
 +++
 title = "044 नित्यो व्यापी"
 +++
+<details><summary>GPT 6 Sol.</summary>
+
+of the verse  
+An upādhi cannot be eternal or all-pervading, for its character would then entail occurrence at all times and places. Nor can it simply have the nature of what is itself pervaded, since valid inferential reasons would then be undermined by conditions invariably accompanying them. Nor can it be being other than the subject or similar properties treated as pervaders, for that would lead to overextension. If a condition is coextensive with the probandum and occurs in the subject, it also pervades the reason and so is not an upādhi.  
+of Vedānta Deśika's commentary  
+The author explains more particularly the method of removing limiting conditions, beginning with “Eternal.” No one can reasonably suspect an eternal or all-pervading condition as an upādhi in an inference of fire from smoke. Why? “At all times”: if the limiting condition were eternal and universal, and the probandum were coextensive with it, then fire too would necessarily exist everywhere and always. That does not agree with observation.  
+Perhaps one suggests instead a limiting condition that is neither eternal nor all-pervading and that simply has the character of something pervaded by the probandum. Against that he says “Nor.” His reason is “Because they never separate.” If anything merely pervaded by the probandum were accepted as an upādhi, then having parts would become an upādhi in an inference of perishability from being produced. In the view of the logicians, possessing parts accompanies both being produced and being non-eternal, and the familiar inferences using those properties to prove impermanence are correct. As they say, “Destructibility is due to being produced, to being possessed of parts, and similar conditions.” The verse's “inseparable” refers to their invariable connection.  
+Against thinkers who omit the requirement of equality and demand only that the upādhi should pervade the probandum, the author next rejects such proposed conditions as “being other than the subject,” “possessing the mutual absence whose counterpositive is the subject,” “possessing the absolute absence of being the subject,” “possessing a property incompatible with being the subject,” and “possessing a property invariably accompanying the absolute absence of being the subject.” None of these can simply be treated as an upādhi. The reason is “Overextension.” The author had elsewhere expressed this:
+</details>
+
 <details><summary>मूलम्</summary>
 
 नित्यो व्यापी च न स्यादुपधिरिह सदा सर्वतस्तत्प्रसङ्गान्नाप्येष व्याप्यमात्राकृतिरवियुतितो नैकलिङ्गोपपत्तेः ।  

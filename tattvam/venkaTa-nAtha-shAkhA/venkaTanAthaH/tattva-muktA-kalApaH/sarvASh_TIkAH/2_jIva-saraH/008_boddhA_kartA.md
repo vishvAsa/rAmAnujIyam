@@ -1,6 +1,14 @@
 +++
 title = "008 बोद्धा कर्ता"
 +++
+<details><summary>GPT 6 Sol.</summary>
+
+of the mūla  
+The inward self is firmly established by valid evidence as knower, doer, and enjoyer. When agency is denied, the Blessed Lord himself explains the contrary meaning. The aphorisms proclaim the self an agent because otherwise scripture would be purposeless, while also affirming his dependence in acting. Different streams of karma account for unequal exertions, a fact not disputed among the systems.  
+of the author's commentary  
+Some philosophers make knowing and the like properties only of the internal organ, assigning the self the status of mere witness. Others allot agency to primordial nature and only enjoyment to the self; the Gītā passage beginning “With respect to effect and instruments” is offered in support. Against them the author says “knower.” The three kinds of valid evidence firmly disclose that all three characters belong to the self; one cannot deny even a single one, much less all three. False reasoning can be marshalled to deny anything whatsoever, but cannot displace the evidence. If some texts seem to deny agency, what is to be done? “When agency is denied” points out that the Lord himself explains what his apparent denial means. “Himself” means precisely the speaker of the agency-denying passage indicates its intent; “Blessed Lord” stresses his unrivaled trustworthiness. The reference covers the sequence in the Gītā beginning:
+</details>
+
 <details><summary>मूलम्</summary>
 
 बोद्धा कर्ता च भोक्ता दृढमवगमितः प्रत्यगर्थः प्रमाणैः कर्तृत्वाभाववादे स्वयमिह भगवानान्यपर्यं त्वगायत् ।  

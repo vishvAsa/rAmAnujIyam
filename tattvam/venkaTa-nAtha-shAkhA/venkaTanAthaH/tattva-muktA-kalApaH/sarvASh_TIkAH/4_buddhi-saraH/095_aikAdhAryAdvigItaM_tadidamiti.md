@@ -1,6 +1,18 @@
 +++
 title = "095 ऐकाधार्याद्विगीतं तदिदमिति"
 +++
+<details><summary>GPT 6 Sol.</summary>
+
+of the verse  
+One might infer that statements like “That is this,” because they bring terms into a common reference, indicate something without qualification. Not so: they are defeated by contrary cognition, deviation, contradiction of the speaker's own language, and the unsoundness of the example advanced. “That” and “this” do not conflict when predicated of one persisting thing, just as recognition demonstrates; otherwise everything would become momentary. Difference of place is accounted for by difference of time.  
+of Vedānta Deśika's commentary  
+Even if common reference does not establish difference-in-nondifference, the opponent may say it establishes a reality devoid of particularity. He advances an inference: “The common-reference expression ‘That thou art’ indicates an undifferentiated object, because it is a common-reference expression, just as ‘This is that Devadatta’ does.” The phrase “Because of one locus” rehearses this proposal.  
+The reply is “Not so.” If the words “that” and “thou,” both heard as conveying distinct qualifications, were held to communicate a wholly unqualified entity, the interpretation would directly contradict the experienced semantic content of the words. There is also deviation, since constructions such as “The lotus is blue” and “He has a staff and bracelet” clearly communicate qualified entities. The proposed interpretation contradicts the speaker's own language, for expressions such as “that,” “this,” and “common reference” are themselves used to distinguish determinate relations. The chosen example is also defective. “This is that Devadatta” refers not to a propertyless identity but to an individual qualified by having existed there and then and by being encountered here and now.  
+An opponent might say that being characterized as “that” and “this” is contradictory for one subject. Not so, for they refer to its different temporal and spatial situations and are not opposed to its persistence. If “That Devadatta is here today” were impossible, it would contradict ordinary recognition itself. This is expressed by “There is no opposition between that-ness and this-ness.”  
+If the opponent insists that anything associated with different times must be a different object, he is committed to universal momentariness. One enduring thing may belong to two different times; we admit that it persists. The times of its own previous nonexistence and of its subsequent destruction would, of course, be incompatible with its own existence, but successive **parts of the time of its existence** are not incompatible with it. At the earlier time it has the qualification of existing then; at the later time it has the qualification of existing now. Time, being capable of determining its own aspects without an additional time that determines it, gives no infinite regress or dependence on itself.  
+The difference of place is likewise resolved because the two spatial qualifications occur at different times: one and the same enduring individual was in the first place then and is in the other place now. There is no need to turn recognition into apprehension of a qualificationless something. To refuse persistence would lead instead to the rejected theory of momentary entities. Thus concludes the refutation of common reference as an indicator of an undifferentiated object (95).
+</details>
+
 <details><summary>मूलम्</summary>
 
 ऐकाधार्याद्विगीतं तदिदमिति नयाल्लक्षयेन्निर्विशेषं मैवं बाधातिचारस्ववचनहतिभिः स्वोक्तदृष्टान्तदौस्थ्यात् ।  

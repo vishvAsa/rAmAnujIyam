@@ -1,6 +1,16 @@
 +++
 title = "023 वर्णानां सध्वनीनामभिदधति"
 +++
+<details><summary>GPT 6 Sol.</summary>
+
+of the verse  
+The Jainas describe phonemes together with their audible sounds as material aggregates (*pudgala*). But that is not established by perception or other evidence, and the word “sound” is not conventionally applied to the aggregates as their account requires. There is an unavoidable distinction between a subtle material reality and the state of it that becomes an object of hearing. These thinkers, and others holding similar doctrines, cannot therefore escape our analysis.  
+of Vedānta Deśika's commentary  
+The *kṣapaṇakas* or Jaina ascetics assert that articulate phonemes, together with audible noises, have the nature of **material aggregates** (*pudgala*). The author alludes to their opinion using the expression “those clothed in the quarters,” a traditional polemical designation for unclothed ascetics.  
+Why is the claim rejected? It is not established by **perception or the other acknowledged means of knowledge**. Nor is it supported by ordinary language. The term “sound” (*śabda*) has not been learned as denoting **the very material aggregate** posited by their account. Grammar, lexicons, ordinary usage, and the accepted speech of learned persons do not provide the requisite basis for such a meaning. There is also no supporting inference that could establish it, and no auxiliary reasoning capable of making the proposed inference sound.  
+What is apprehended through hearing is appropriately understood as a **property or state of a subtle material bearer**, not as the bearer itself. The difference between the material reality and its audibly manifest condition cannot simply be dismissed. Thus the proposed material identity of sound is not secured by established evidence, and the authors of that position cannot supersede the examination undertaken here. The same applies to analogous attempts by other schools. Thus ends the rejection of sound as an independent *pudgala* (23).
+</details>
+
 <details><summary>मूलम्</summary>
 
 वर्णानां सध्वनीनामभिदधति हरिद्वाससः पुद्गलत्वं नाक्षादेस्सिद्धमेतन्न च तदभिमते शब्दितः शब्दशब्दः ।  

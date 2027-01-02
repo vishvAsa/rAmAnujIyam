@@ -1,6 +1,20 @@
 +++
 title = "085 निष्कर्षाकूतहानौ विमतिपदपदान्यन्तरात्मानमेकम्"
 +++
+<details><summary>GPT 6 Sol.</summary>
+
+of the verse  
+When no intention to abstract the qualification is present, words ordinarily thought to designate things in the world in fact designate the one indwelling Self, since they designate His body—just as names such as Rāma and Kṛṣṇa do. The highest trustworthy teachers have declared that every word has its eternal resting place in Him. Fools, not recognizing this, use the words for the qualifiers alone; learned speakers too may sometimes divide a word's qualified meaning for a special purpose.  
+of Vedānta Deśika's commentary  
+After proving that the world has no independent establishment apart from the Supreme Self, the author explains why words denoting the world ultimately denote that Self whenever no abstraction is intended. The reasoning is: “The disputed expressions for worldly things denote the Supreme Self because, while not abstracting away the bearer, they denote forms which are His body.” A specific instance of the pervasion is this: whatever, while not used abstractly, denotes a form of the Lord also denotes the Lord Himself, as expressions such as “Rāma” and “Kṛṣṇa” do. More generally, any word which non-abstractingly expresses the body of an embodied being denotes that embodied being, like “god” or “human.” Thus inference supports the conclusion.  
+There is scriptural testimony too, signaled by “Of all.” The highest trustworthy seers have counted the eternal Lord as the ultimate culmination of every word. Thousands of statements such as the following support this:
+
+“The supreme referent of words.”
+
+“We bow before Him in whom all words have their eternal foundation.”  
+The Lord Himself declares:
+</details>
+
 <details><summary>मूलम्</summary>
 
 निष्कर्षाकूतहानौ विमतिपदपदान्यन्तरात्मानमेकं तन्मूर्तेर्वाचकत्वादभिदधति यथा रामकृष्णादिशब्दाः ।  

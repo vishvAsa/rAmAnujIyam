@@ -1,6 +1,14 @@
 +++
 title = "067 सालोक्याद्याः प्रभेदा"
 +++
+<details><summary>GPT 6 Sol.</summary>
+
+of the mūla  
+“But are there not accounts of distinct liberations such as residence in the same world?” No: only *sāyujya* is liberation in the principal sense; the word “liberation” applied to anything else is figurative. The other three attainments are contained within it. Moreover, *sāyujya* is the condition of being conjoined, a sharing together—not absolute numerical identity. Just as similarity of residence or of association does not imply identity, the notion of oneness on this basis is the delusion of the undiscerning.  
+of the author's commentary  
+The opponent proposes: Just as we recognize degrees of heavenly reward corresponding to the differing practices of Agnihotra, the new-moon and full-moon sacrifices, and other disciplines, so there might be degrees of liberation. Otherwise, how could trustworthy religious texts sometimes describe distinct releases beginning with *sālokya*? The reply, “No,” denies that in all those cases the term “liberation” has its primary sense. “Only sāyujya” identifies its primary referent. “With respect to the others” explains the usage elsewhere as figurative. A traditional statement distinguishes them:
+</details>
+
 <details><summary>मूलम्</summary>
 
 सालोक्याद्याः प्रभेदा ननु परिपठिताः क्वापि मोक्षस्य मैवं सायुज्यस्यैव तत्त्वात्तदितरविषये मुक्तिशब्दस्तु भाक्तः ।  

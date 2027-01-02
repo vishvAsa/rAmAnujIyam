@@ -1,6 +1,14 @@
 +++
 title = "134 इत्थं श्रीवेङ्कटेशः"
 +++
+<details><summary>GPT 6 Sol.</summary>
+
+of the verse  
+Thus Śrī Veṅkaṭeśa has expounded Mukunda, the root and source of the universe, as established by stainless revelation. The universe is his manifestation, and the sacred verbal tradition also unfolds him. Nothing worth knowing lies wholly outside this exposition; the illusionists' tricks cannot prevail against it. For the attainment of every good, hold this single *Tattva-muktā-kalāpa* firmly in your hearts.  
+of Vedānta Deśika's commentary  
+As the treatise approaches its end, the author indicates its special character by reference to its speaker, its lineage, and its subject matter. **“श्रीवेङ्कटेशः”**—“Śrī Veṅkaṭeśa”—identifies the author. **“श्रुतममत”**—“established through stainless revelation”—announces its foundation in a trustworthy tradition rather than private invention. **“जगन्मूलकन्दं मुकुन्दम्”**—“Mukunda, the root of the universe”—identifies the supreme subject. These three distinguishing features show why the treatise merits acceptance. Describing the universe as Bhagavān's expansion and the sacred corpus as a further unfolding of him indicates the comprehensive range of what is presented. The expression “what is not here is nowhere” recalls the traditional maxim **“यदिहास्ति तदन्यत्र यन्नेहास्ति न तत्क्वचित्”**—“What is here may be elsewhere; what is not here is nowhere.” Deśika's intention is to emphasize the treatise's doctrinal comprehensiveness, not to deny the existence of ordinary subjects outside its pages. The artifices of rival disputants are characterized as conjuring tricks, incapable of upsetting its established conclusions. Finally the command to retain the *Tattva-muktā-kalāpa* in one's heart expresses a practical instruction to disciples: studying and preserving this auspicious work serves the attainment of the desired spiritual end.
+</details>
+
 <details><summary>मूलम्</summary>
 
 इत्थं श्रीवेङ्कटेशः श्रुतममत जगन्मूलकन्दं मुकुन्दं विस्तारो यस्य विश्वं मुनिभिरभिदधे विस्तरो वाङ्मयं च ।  

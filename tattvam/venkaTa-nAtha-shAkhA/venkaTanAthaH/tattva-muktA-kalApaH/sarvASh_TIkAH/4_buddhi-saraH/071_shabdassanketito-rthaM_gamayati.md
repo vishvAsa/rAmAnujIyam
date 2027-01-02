@@ -1,6 +1,16 @@
 +++
 title = "071 शब्दस्सङ्केतितोऽर्थं गमयति"
 +++
+<details><summary>GPT 6 Sol.</summary>
+
+of the verse  
+The assertion that even the disputed Vedic words signify their meanings by an original convention is opposed to scripture. No author of such an agreement is established now, nor could one be inferred with certainty at the time of creation. If the proposed author is inferred from scripture, scripture rather teaches that the Lord unfolds names and forms from the Veda. The observed order of exposition does not imply the production and destruction of the Vedic words; the case of lesser, ordinary languages is different.  
+of Vedānta Deśika's commentary  
+Some maintain that every word depends upon a convention: “Disputed words have a conventional association with their meanings because they are words, just as words in ordinary languages do.” The opening of the verse rehearses this assertion. “Contrary to scripture” refutes it, for it conflicts with scriptural statements such as “With speech, with the eternal Virūpa…” (*vācā virūpa nityayā*, as cited in the source). It is consequently an inference whose conclusion has already been defeated by another means of knowledge.  
+Who established the supposed convention? Someone alive now, or someone present at the first creation of the world? No present person has been observed doing so for the whole body of Vedic words. If the creator is said to be God, this was already rejected as something incapable of establishment by independent inference. That is why he says “The maker is not established.”  
+If the originator of the word-meaning convention is said to be known from scripture, the appeal has the opposite consequence. Scripture teaches that names and forms are manifested on the basis of Vedic speech already given. The text cites:
+</details>
+
 <details><summary>मूलम्</summary>
 
 शब्दस्संकेतितोऽर्थं गमयति विमतोऽपीति शास्त्रप्रतीपं तत्कर्ताऽद्य ह्यसिद्धस्स च दुरधिगमस्सृष्टिकालेऽनुमानैः ।  

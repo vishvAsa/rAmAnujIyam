@@ -1,6 +1,14 @@
 +++
 title = "124 मुक्तास्त्वत्पक्षकॢप्ता न"
 +++
+<details><summary>GPT 6 Sol.</summary>
+
+of the verse  
+The liberated beings imagined by your school are not those known to the students of the Veda, nor are your atoms established as described. Your inference invents another particularizer for supposedly similar things. But if their own distinctness is inadequate because every distinctness is included in one class, how could your additional particularizers help? They too share an equivalent common determination.  
+of Vedānta Deśika's commentary  
+The Vaiśeṣika opponent proposes an inference: atoms or liberated selves that share a universal require mutually differentiating features, because they are substances, like visibly different pots or animals. Deśika first points out that the allegedly indistinguishable liberated beings are products of the opponent's system, not the liberated selves established by Vedāntic scripture; the same caution applies to the supposed atoms. Further, the thing's own numerical distinctness (*pṛthaktva*) already serves the intended purpose, so proving that a distinct thing is distinct proves what was granted. The opponent replies that distinctnesses themselves are comprehended under the common character of being distinctness and therefore cannot differentiate their respective bearers. Deśika responds by exact parallel: the supposedly ultimate *viśeṣas* would likewise be comprehended under the common account or defining character of being particularizers. If belonging to a common kind cancels their ability to differentiate, it must cancel that ability for the proposed particularizers as well. If their sharing a description does not cancel their differentiating function, it likewise does not cancel the differentiating efficacy of distinctness itself. Thus the multiplication of particularizers supplies no solution that is unavailable without it.
+</details>
+
 <details><summary>मूलम्</summary>
 
 मुक्तास्त्वत्पक्षकॢप्ता न हि निगम(दृशां)विदां तादृशाण्वादयो वा येषामन्योन्यभेदी गजतुरगनयात्कल्प्यतेऽन्यो विशेषः ।  

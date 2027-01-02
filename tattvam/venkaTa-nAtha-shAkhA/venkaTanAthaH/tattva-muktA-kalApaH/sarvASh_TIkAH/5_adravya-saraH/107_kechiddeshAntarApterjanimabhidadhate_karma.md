@@ -1,6 +1,14 @@
 +++
 title = "107 केचिद्देशान्तराप्तेर्जनिमभिदधते कर्म"
 +++
+<details><summary>GPT 6 Sol.</summary>
+
+of the verse  
+Some call the coming into existence of contact with another place *motion*, without positing a further act which produces that contact. Others disagree: a fish remaining stationary in a current is successively related to flowing water, yet motion is not perceived in the fish. The flowing water and the region of space acquire changing mutual relations, but only the water appears to move. Accordingly, movement is more than the bare acquisition of another place or relation.  
+of Vedānta Deśika's commentary  
+He now considers the nature of action or motion (*karma*). According to one school, motion is nothing beyond the production of contact with a new spatial location: what others call the *result* of motion is itself all that is observed. There is no independent perception of an additional motion that brings this contact into being; simplicity therefore favors identifying the two. A second group rejects this reduction. Imagine a fish maintaining a steady position against a flowing current. Fresh portions of the flowing water repeatedly come into contact with it, but one does not consequently perceive the fish as moving. Movement is perceived in the water instead. Again, as a current passes through space, the change of mutual relation between a portion of space and the current can be described from either side. Yet mobility is perceived in the flowing water and not in space. Such examples suggest that the awareness of something as moving requires a factor over and above the mere occurrence of new contacts between places and bodies. The section thus reports these contrasting attempts to define motion.
+</details>
+
 <details><summary>मूलम्</summary>
 
 केचिद्देशान्तराप्तेर्जनिमभिदधते कर्म या कर्मजेष्टा नेत्येकेऽम्भःप्रवाहस्थिरवपुषि झषे तत्प्रतीतेरभावात् ।  

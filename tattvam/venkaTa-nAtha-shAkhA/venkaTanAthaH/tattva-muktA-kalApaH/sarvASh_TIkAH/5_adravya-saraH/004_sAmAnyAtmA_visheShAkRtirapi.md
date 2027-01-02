@@ -1,6 +1,17 @@
 +++
 title = "004 सामान्यात्मा विशेषाकृतिरपि"
 +++
+<details><summary>GPT 6 Sol.</summary>
+
+of the verse  
+If the class of attributes, both universal and particular, is not admitted, neither illusion nor its correction can be understood, and disputants could not establish any thesis of their own. Where a further attribute is barred by observation and infinite regress, that reasoning does not apply to a first attribute actually perceived. Otherwise the all-consuming doctrine of emptiness would rush in and could not be resisted.  
+of Vedānta Deśika's commentary  
+The author reinforces that no school can eliminate the category of properties without conflicting with every practical use of knowledge. If **universal** attributes are rejected, no common feature could be recognized and so no illusion grounded upon resemblance could occur. If **particularizing** attributes are rejected, no correction distinguishing the mistaken object from the real one would occur. Without the paired phenomena of illusion and correction, disputants could not establish even the conclusions they wish to defend.  
+A reason such as “being endowed with smoke” is a property common to the subject of an inference and favorable examples, while differentiating them from contrary examples. Thus properties support both agreement and disagreement, *sādharmya* and *vaidharmya*. Relations between reason and conclusion, and between a mistaken cognition and what corrects it, function through these distinguishable aspects. Without them every disputant would be left with silence rather than argument.  
+An objector proposes that just as one can conduct discourse without positing a **second** existence, distinction or attribute to qualify a first, one should be able to dispense with the **first** existence or distinction too. This would eliminate the entire class of attributes. The author replies: where someone introduces a second “existence of existence” or “difference of difference,” the additional entity is defeated by its **non-apprehension** and by the threat of an infinite regress. But those considerations do not apply to the **initial existence or distinction directly apprehended**. That initial characteristic is established by evidence; it is neither unseen in the relevant way nor the source of the regress that follows if a further such characteristic must be invented indefinitely.  
+The words “Where there is contradiction and regress” therefore mark a limited class of proposed additional attributes. The same refutation cannot be extended to the primary attributes established by perception. If one discards even these and relegates all properties to a merely conventional status, one may, by the very same tactic, discard the alleged bearers of properties as conventional too. Universal **emptiness** would then remain as the inevitable residue. Thus concludes the demonstration that attributes cannot be denied without endangering all discourse (4).
+</details>
+
 <details><summary>मूलम्</summary>
 
 सामान्यात्मा विशेषाकृतिरपि यदि न स्वीकृतो धर्मवर्गः स्यातां न भ्रान्तिबाधौ न किमपि कथकास्साधयेयुः स्वसाध्यम् ।  

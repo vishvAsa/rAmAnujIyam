@@ -1,6 +1,20 @@
 +++
 title = "030 मेयत्वाद्यैर्विगीतं क्षणिकमिह"
 +++
+<details><summary>GPT 6 Sol.</summary>
+
+“Within the very stream in which the latent impression of an act was deposited, its fruit becomes attached, just as redness arises in cotton.”  
+“Latent impression of an act” is intended to include traces left by experience as well. This is criticized by the phrase “nor would impressions have determinate results of their own.” One can use expressions such as “in that very stream” only after the unity of the relevant stream has been established.  
+How, then, is the cited example to be understood? This is answered by “in cotton.” Owing to the continued existence of parts of a seed or material body affected by the special dyeing substance, an appropriately differentiated stream of subsequent effects can arise. The resulting quality is established according to what is perceived. But on the opponent's theory, because no basis exists for delimiting one series rather than another, he cannot successfully prescribe that the result attaches precisely to the series in which the trace was deposited. Thus ends section 29.
+
+of the mūla  
+If it is argued that the disputed world is momentary on account of knowability and similar reasons, like a condition delimiting an instant, there is contradiction and failure of the example. For what is understood to delimit even an instant is enduring: the complete set of causes while still without its effect constitutes that instant. This aggregate of causes is not something other than the causes, and they endure. As a continuous sequence allows temporal delimitations, the function of marking an instant is possible even in something enduring.  
+of the author's commentary  
+The author first restates another proposed inference establishing the destruction of everything after a moment, in order to refute it. The disputed object, in a class of things open to selection as subject or example, is said to be momentary because it is knowable, because it exists, or because it appears. The use of “would be” in the verse suggests the Buddhist consequence that, if such a thing were not momentary, it would not exist. The Buddhist defines existence as efficacy in producing an effect; only an instant actually producing an effect is supposed to possess that efficacy. A moment in which the thing does not act would therefore, by the opponent's definition, be nonexistent. When a pot or a cloud is used as the example, its lack of the property sought to be demonstrated would have to be explained away by some additional steps. In the present instance this cannot be done; hence the wording “like a delimiter of an instant.” The connecting expression “if so” is to be understood as the context requires.  
+The contradiction referred to in the verse may be shown in several ways depending on how the thesis is formulated. What precisely is meant by momentariness? Is it arising in an instant, connection with a moment of time, existence in only one instant, absence of connection with two instants, being an instant of time itself, or serving as a delimiter of such an instant?  
+Not the first: what we already accept is merely being proved again, for an enduring thing too can come into existence at an instant through a conjunction of causes. The second is likewise already admitted. And if the opponent denies time itself, what is this moment of time, and what can its connection with an entity mean? If he accepts both, his own doctrine is violated. Consequently the third alternative also fails; and, as shown already, it is contradicted by recognition. The fourth is equally contradicted. Furthermore, if something other than a moment cannot be related to two instants, the supposed consequence that it is nonexistent like a sky-flower is unavoidable. On the opponent's own theory it is quite permissible to employ a sky-flower as the negative example, since he says:
+</details>
+
 <details><summary>मूलम्</summary>
 
 मेयत्वाद्यैर्विगीतं क्षणिकमिह जगत्स्यात्क्षणोपाधिवच्चेत् बाधो दृष्टान्तहानिः स्थिर इति विदितो यत्क्षणस्याप्युपाधिः ।  

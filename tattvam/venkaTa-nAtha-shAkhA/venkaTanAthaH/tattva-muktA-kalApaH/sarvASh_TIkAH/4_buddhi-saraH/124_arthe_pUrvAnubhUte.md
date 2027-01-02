@@ -1,6 +1,18 @@
 +++
 title = "124 अर्थे पूर्वानुभूते"
 +++
+<details><summary>GPT 6 Sol.</summary>
+
+of the verse  
+When latent impressions are awakened by something perceived together with a formerly experienced object, by something resembling it, or through unseen causes, the resulting cognition of that previously experienced object is memory. It is threefold according to such differences. In being correct, too, it follows its former experience; it is not therefore without an object. Memory can also lead to action and other effects; and even original experience, like memory, can have things now destroyed or otherwise absent as its objects.  
+of Vedānta Deśika's commentary  
+Having explained the procedures for establishing the validity of knowledge, the author next introduces the production of memory in order to refute the view that memory is invariably erroneous. The words “Of a previously experienced object” define memory as a cognition arising when an earlier impression (*saṃskāra*) is revived in relation to something that has already been experienced.  
+Impressions may be awakened by several circumstances: encountering something that was **perceived together with** the earlier object, seeing something **similar** to it, or through some **unseen influence** such as an exceptional causal condition. The text accordingly describes memory as threefold, owing to these varieties in its sources. Alternatively the threefold classification may be derived from the character of the cognition from which the latent impression arose: prior valid knowledge, prior erroneous apprehension, or prior doubt. In that case the resulting memory itself takes on the corresponding character.  
+An opponent says that **every** memory is false. Preparing to answer more fully in the next verse, the author points out that memory faithfully follows earlier experience, “Even in being true.” The force of “even” is this: just as a memory can reproduce a previous erroneous experience, it can reproduce a previous **true** experience. The mere fact that it is memory does not make it false.  
+Perhaps memory is inaccurate because its object is absent outside the mind when it occurs. “Nor without an external object” rejects this: the thing remembered existed at its own appropriate time. Memory is also capable of motivating action and bringing about other practical results, and such effectiveness supplies another reason not to dismiss it.  
+“But memory concerns objects that have perished; a perished object no longer exists, so how can a memory of it be true?” Deśika replies by parity: the opponent himself accepts inference concerning past or future matters, scriptural statements about things no longer present, and yogic awareness directed toward past objects. The absence of the object **at the moment of cognition** thus cannot establish falsehood, whether for these other kinds of knowledge or for memory. Thus concludes the classification of the causes of memory and related issues (124).
+</details>
+
 <details><summary>मूलम्</summary>
 
 अर्थे पूर्वानुभूते सहमितसदृशख्यात्यदृष्टप्रभेदैस्संस्कारानुग्रहे या परिणमति मतिस्सा स्मृतिस्त्रिप्रकारा ।  

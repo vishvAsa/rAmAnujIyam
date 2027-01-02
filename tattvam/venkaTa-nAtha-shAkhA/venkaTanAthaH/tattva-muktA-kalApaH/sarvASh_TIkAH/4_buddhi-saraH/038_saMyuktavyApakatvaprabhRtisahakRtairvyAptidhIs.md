@@ -1,3 +1,13 @@
+<details><summary>GPT 6 Sol.</summary>
+
+“If the mind is singled out as capable of apprehending dharma and the like, on what ground should the same capacity not be ascribed to the eye and other faculties?” The analogy with the restricted eye thus blocks the alleged extension of the mind to such objects.  
+Why then do great devotees say:
+
+“O Lord of the elephant, my skin and eyes thirst; my tongue, like my hearing, is overwhelmed in its longing to turn toward you; likewise my nostrils. How might I attain such a state?”  
+Such language expresses a yearning to experience everything immediately through cognition in its natural, unrestricted condition, without dependence on the usual limited operations of the senses. It does not claim that ordinary senses really begin to perform each other's particular functions. The saying “He sees without eyes and hears without ears” concerns the Supreme and his knowledge which does not depend on instruments. Uncontracted knowledge of a liberated self is also free of such instrumental dependence.  
+The conclusion is this. If yogic perception is established by a valid means of knowledge, it is established through śruti, smṛti and purāṇa, not by the proposed inference: that inference fails because the supposed universal conclusion is otherwise explainable, and because it cannot evade the parallel challenge concerning sight and the other senses. The author had already stated this. Another verse expresses the conclusion:
+</details>
+
 <details><summary>मूलम्</summary>
 
 संयुक्तव्यापकत्वप्रभृतिसहकृतैर्व्याप्तिधीसव्यपेक्षैरक्षैरेवानुमाधीर्भवतु किमितरत्कल्पयित्वेति चेन्न ।  

@@ -1,6 +1,15 @@
 +++
 title = "019 अव्यापित्वेऽपि पुंसोऽभिमतबहुवपुःप्रेरणे"
 +++
+<details><summary>GPT 6 Sol.</summary>
+
+of the mūla  
+Even without omnipresence a person with extraordinary power can control many bodies simultaneously, through the extension of his knowledge; this also explains operation in many parts of a single body. The inference that unseen merit must produce activity only in something joined to its own substratum is no real objection. The relevant merit and demerit are the omnipresent Lord's pleasure and displeasure; the conclusion therefore proves only what we accept.  
+of the author's commentary  
+An opponent argues that an accomplished yogin could not direct several bodies simultaneously if he were not omnipresent. “Even without omnipresence” replies. Does direction proceed through a second substance or through karma? In the first case there is no reason that a yogin cannot direct different bodies as an ordinary person uses his hands and feet simultaneously to wield a sword and move sandals. In the second case, how could karma assigned to the subject govern a distant body without proximity? Because knowledge extends, consciousness can operate in modes appropriate to several bodies at once even when its essential subject does not occupy all their locations. Making the essence pervade space serves no purpose beyond the governance already secured by extending knowledge.  
+Would the same extension allow control of walls and every other object? Not without the extraordinary karma appropriate to directing them. A person who had the requisite power could direct a wall as well, just as some are said to enter another's body. Exactly this explanation applies when a soul located in one small region of its body directs many bodily parts at once. The rival inference holds that merit and demerit produce effects in objects joined to their own substratum, as heaviness operates in its own locus. But “that proves what is already established” because, in our account, merit and demerit refer to the pleasure and displeasure of the Lord, who is everywhere. Scripture says:
+</details>
+
 <details><summary>मूलम्</summary>
 
 अव्यापित्वेऽपि पुंसोऽभिमतबहुवपुःप्रेरणे यौगपद्यं ज्ञानव्याप्त्योपपन्नं बहुषु च वपुषोंऽशेषु निर्वाह एषः ।  

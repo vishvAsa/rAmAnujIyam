@@ -1,6 +1,18 @@
 +++
 title = "066 कालोऽस्मीति स्वगीता"
 +++
+<details><summary>GPT 6 Sol.</summary>
+
+“Another form, O twice-born, called time.”  
+This establishes time's difference from other categories and prevents its absorption into produced ether. Likewise theories of a threefold primordial matter consisting of time, supreme ether, and the unmanifest are rejected by its proper classification.  
+One may object that the commentary on the aphorisms, in rejecting Jaina doctrines through arguments beginning “as regards time,” seems itself to reject time. Not so. The point there is that time is experienced in all ordinary cognitions as qualifying particular objects, so neither Buddhists nor others can plausibly deny its existence. The objector should not be required to establish it as an entirely separate, unsupported thing. Expressions such as “time exists” explicitly single out something otherwise present as an inseparable qualifier, just as words isolate other dependent attributes for separate discussion. If the passage were interpreted as rejecting time itself, it would conflict with scripture, with other writings of the same tradition, and with established transmission. Here ends the proof of time distinct from ether and the other entities.
+
+of the mūla  
+If it is argued that the Lord declares in his own Gītā “I am Time,” that an eminent authority calls Time divine, and that the supreme Lord, eternal, all-pervading, and the cause of everything, needs no other time, the answer is no. Such language refers to his indwelling rule over time and related modes. When distinction is expressly established, similarity of attributes does not establish identity: time, like other entities, is declared to be one of his manifestations or possessions.  
+of the author's commentary  
+Even if time has been established as independent of ether and other things, an opponent claims it need not be distinct from the supreme self. The scriptural expression “another form” might be intended merely to refer to Brahman's own essential form, and there are statements supporting identity. The verse says “I am Time”; the word “own” refers to the supreme self. The *Bhagavad Gītā* indeed declares:
+</details>
+
 <details><summary>मूलम्</summary>
 
 कालोऽस्मीति स्वगीता कथयति भगवान्काल इत्याप्तवर्यो हेतुः सर्वस्य नित्यो विभुरपि च परः किं परेणेति चेन्न ।  

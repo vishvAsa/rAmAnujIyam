@@ -1,6 +1,17 @@
 +++
 title = "076 शब्दस्यैतस्य वाच्यस्त्वयमिति"
 +++
+<details><summary>GPT 6 Sol.</summary>
+
+of the verse  
+After acquiring the powers of a few words, a learner can be instructed: “This is what that word denotes,” or “That is the word denoting this thing.” In this way, from their occurrence alongside words already understood, he learns further expressions. Words used in ordinary life are also employed in the Veda; whatever additional features occur there must be learned from the Vedic domain itself.  
+of Vedānta Deśika's commentary  
+After explaining initial acquisition of meanings from existing things, the author describes a second and further methods of learning from such things, beginning with “Of this word.” Instruction in poetry and related subjects proceeds by saying “This thing is the referent of this word,” and “This word is the expression for this thing.” Ordinary usage too supplies such information. The first half of the verse identifies this method.  
+The latter half then describes another method. A learner hears a sentence such as “A bee drinks nectar in the interior of a blossomed lotus.” Some of the words have been learned already, but the word “bee” (*madhukara*) may not have been learned. From its occurrence with words whose meanings are known, and from considerations of fitness and context, the learner grasps it as denoting a bee. In this way the meanings of previously unknown words are understood from the surrounding known words. The verse's expression “Certain expressions” refers to words denoting bees and similar things.  
+One may concede such acquisition for ordinary words but deny it for words in the Veda. The author answers “Those in the world”: the same words which occur in ordinary speech also occur in Vedic speech, in accordance with the interpretive principle of the *Lokaveda* discussion. Why then are some Vedic expressions different? The phrase “What is additional” answers: whatever is distinctive about Vedic usages and pronunciations, compared with familiar speech, must be learned through their distinctive grammatical and phonetic disciplines, such as the *Prātiśākhyas*.  
+Thus not only imperatives but factual descriptions admit numerous means of word-learning: repeated usage, the practice of ordinary communication, instruction involving synonyms, grammatical derivation, the procedures of specific Vedic branches, and their distinguishing rules. The nature of verbal learning is the same whether the reference is to something to be done or something already existing. There is no justification for confining the original acquisition of meaning to injunctions. Thus concludes the second and further ways of learning words concerning existing things (76).
+</details>
+
 <details><summary>मूलम्</summary>
 
 शब्दस्यैतस्य वाच्यस्त्वयमिति च तथा वाचकोऽसावमुष्येत्येवं शिक्ष्येत पश्चात् कतिपयवचसां पूर्वनिर्ज्ञातशक्तिः ।  

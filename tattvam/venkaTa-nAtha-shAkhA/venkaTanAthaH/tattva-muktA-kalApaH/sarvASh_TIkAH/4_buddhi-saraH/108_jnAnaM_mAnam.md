@@ -1,6 +1,16 @@
 +++
 title = "108 ज्ञानं मानम्"
 +++
+<details><summary>GPT 6 Sol.</summary>
+
+of the verse  
+If cognition is intrinsically valid, how could anyone ever doubt its validity, and why would inquiry be required? This objection is groundless, since a cognition may be suspected of bearing a distortion caused by special conditions. Just as the eye, naturally competent to apprehend visible things, nonetheless needs light and other auxiliaries, scripture needs Mīmāṃsā in ascertaining its meaning. The dependence of causes upon cooperating conditions does not destroy their being causes.  
+of Vedānta Deśika's commentary  
+The opponent asks: if cognition is valid by its very nature, there should never be doubt whether a particular cognition is valid or invalid. Systematic investigation (*Mīmāṃsā*) would thus be unnecessary. The verse rejects the inference with “Unsound.” Although validity is natural, one may legitimately suspect that a special condition has introduced an erroneous feature. Mīmāṃsā is needed to eliminate such doubts about a particular cognition, rather than to manufacture an intrinsic correctness that was otherwise absent.  
+The analogy is the eye. It is by nature a means of knowing colors and visible forms, yet its effective operation frequently depends on the presence of light and similar assisting factors. In the same manner the Veda can be naturally authoritative while the precise determination of its intended meaning still calls for interpretive investigation. Thus “The Veda too seeks Mīmāṃsā” expresses a need for assistance, not a denial of basic validity.  
+This is not peculiar to means of knowledge. Causes generally may require the cooperation of other causes for their effects to be produced. Their need for such cooperation does not remove their own causal character. The verse concludes by explicitly affirming that an assisting condition's participation in establishing the result does not negate the genuine efficacy of the principal cause. Thus ends the rebuttal of reasoning alleged to contradict the doctrine of intrinsic validity (108).
+</details>
+
 <details><summary>मूलम्</summary>
 
 ज्ञानं मानं स्वतश्चेत्कथमिव विशयः कस्यचित्क्वापि भावी मीमांसा चानपेक्ष्येत्यसदुपधिकृताकारशङ्कोपपत्तेः ।  

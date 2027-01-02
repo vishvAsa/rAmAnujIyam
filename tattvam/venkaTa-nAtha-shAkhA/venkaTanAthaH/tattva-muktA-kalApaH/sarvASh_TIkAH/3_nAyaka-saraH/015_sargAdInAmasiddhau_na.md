@@ -1,6 +1,16 @@
 +++
 title = "015 सर्गादीनामसिद्धौ न"
 +++
+<details><summary>GPT 6 Sol.</summary>
+
+of the verse  
+If creation and similar beginnings are not established, there is no break in the succession by which Vedic teaching is transmitted. If they are established, inference cannot prove them, since no contradiction excludes the alternative. If they are learned from scripture, the Maker of the world is learned from the same scripture. Consequently one can never establish Him by inference from the need for someone to transmit dharma.  
+of Vedānta Deśika's commentary  
+It has been said that the Lord is established by revelation. Those who claim He can also be proved by inference must now be answered. The alleged inferential mark of teaching is first examined with “if creation and the rest are not established.” Is God postulated to teach dharma to people such as ourselves, or to specially qualified persons believed to have existed at the beginning of a cosmic cycle? Not the first, since the tradition reaches us through the succession of parents, teachers, and others without requiring direct instruction by God. If one requires Him to prompt the earlier teachers, the inference is no longer based on instruction as such but has become the different inference based on causation.  
+Not the second either. Without proof of successive cosmic beginnings and dissolutions, there is no reason why the uninterrupted, beginningless succession of instruction could not exist, as it does for us now. Creation might be established through inference or through scripture. The author first addresses the inferential alternative with “if those are established.” For example, the inference “the continuity of the world is ultimately interrupted because it is a succession, like the succession of lamp flames” could be fulfilled, on the doctrine of universal liberation, by the eventual cessation of all products at the release of the last being. Similarly, the inference “the atoms belonging to the present cosmic egg formerly produced another succession of things of the same type, because they are eternal and serve as its constituents, like atoms producing pots” proves no specific grand beginning: the very same atoms could already have formed other successions of cosmic eggs with their growth and diminution. The alleged conclusion would thus prove a different thing from the intended one.  
+The verse points to the common fault by “no contradiction in the opposite case.” There is no impossibility in the absence of an absolute cosmic commencement. Although generated things are observed to perish, this does not conflict with their causal successions continuing without interruption. Another writer argues:
+</details>
+
 <details><summary>मूलम्</summary>
 
 सर्गादीनामसिद्धौ न हि निगमगिरां भज्यते संप्रदायस्तत्सिद्धौ नानुमानं प्रभवति यदिदं बाधशून्यं विपक्षे ।  

@@ -1,6 +1,15 @@
 +++
 title = "037 तुर्यो निष्कृष्य"
 +++
+<details><summary>GPT 6 Sol.</summary>
+
+of the mūla  
+“The fourth stage, renunciation, is distinguished as the liberation-stage; therefore liberating knowledge belongs to none of the other stages, whose duties conflict with quietism.” This is false, since scripture teaches liberation for qualified persons in every stage. It even teaches nonreturn for someone remaining a householder throughout life; tradition confirms this. The final stage may have a greater suitability, but not exclusive eligibility.  
+of the author's commentary  
+The argument under examination limits liberation and its knowledge to renunciants. An apparent special injunction for the fourth stage is used to exclude the other three. A further objection is that recitation and sacrifice are active duties, whereas tranquillity and restraint involve withdrawal and cannot coexist with them. “Qualified persons” responds by referring to the requisite virtues such as compassion toward all beings and patience. Scripture, when discussing three branches of dharma and the several stages, says that one established in Brahman reaches immortality. Anyone who has completed Vedic study can be established in Brahman, including householders; the Upaniṣads give many examples of householders, such as Uṣasti and Yājñavalkya, who are Brahman-knowers. Activity and withdrawal apply to different objects: one engages in obligatory and occasional duties while withdrawing from forbidden, self-serving, or fruitless activities. Otherwise a renunciant's own stage-duties would contradict his purported inactivity.  
+At the close of the Chāndogya, scripture first describes someone remaining in a pure place within the household, then states:
+</details>
+
 <details><summary>मूलम्</summary>
 
 तुर्यो निष्कृष्य मोक्षाश्रम इति कथितस्तेन नान्येषु विद्या शान्त्यादिव्याहतेश्चेत्यसदिह गुणिनां सर्वतो मुक्त्यधीतेः ।  

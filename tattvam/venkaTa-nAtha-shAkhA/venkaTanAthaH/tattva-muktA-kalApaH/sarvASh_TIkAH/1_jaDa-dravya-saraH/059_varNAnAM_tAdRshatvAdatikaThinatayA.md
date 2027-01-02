@@ -1,6 +1,18 @@
 +++
 title = "059 वर्णानां तादृशत्वादतिकठिनतया"
 +++
+<details><summary>GPT 6 Sol.</summary>
+
+of the mūla  
+Because of their colours, exceptional hardness, and considerable weight, metals such as gold plainly contain a predominance of earthly components. Even so, recognising their distinctive lustre and certain other properties not readily found elsewhere, knowledgeable authorities classify them as fiery for the convenience of applying prescribed rules and their corresponding prohibitions.  
+of the author's commentary  
+The assertion that gold and related metals are of the nature of fire is found in a statement to the effect that tin, lead, iron, silver, and gold are fiery, while their becoming liquid through association with fire is shared with water. This was already answered by establishing that the manifest world consists of combinations of all five elements. A more particular response is now given to the opponent's description.  
+The colours of gold, silver, and similar metals resemble those of mica, shells, and other objects admitted to be earthly. Otherwise why would people sometimes confuse them? Their hardness is especially great, and hardness intrinsically belongs to earth, as indicated by descriptions beginning “that which, being hard, supports.” Their heaviness too is especially pronounced, whereas simple fire does not exhibit it to the same degree. Water may have weight, but never in this distinctive degree in the relevant comparison; and the opponent does not classify these metals as water.  
+Accordingly, within the manifested world produced by fivefold combination, the earthly constituent in these metals must be substantial. Otherwise it would be hard to make sense of traditional expressions beginning “in a *niṣka*, a truthful statement ...” If they are substantially earthly, why are they still remembered as fiery? The verse answers “even so.” The exceptional brilliance of their colour, their natural purity, and similar features resembling fire lead those familiar with them to designate their fiery character prominently. This designation enables a convenient common treatment of materials called fiery in injunctions and prohibitions.  
+An objector notes that the liquidity produced by heat in substances such as clarified butter, lac, and beeswax is lost through intense heating, whereas gold retains liquidity. Perhaps gold is therefore not earthly. But that difference does not exclude its being watery either. No accepted example establishes that the particular liquidity of gold must make it fiery; whereas earth-character through liquefaction induced by processing has accepted examples in butter and the like. Gold's sustained liquidity is present even in the earthly component supporting its transformation: otherwise that component would remain hard at that time. Consequently the purported inference rests on a characteristic confined to disputed cases and opposing examples, and its reason is contradictory.  
+Additional verses say:
+</details>
+
 <details><summary>मूलम्</summary>
 
 वर्णानां तादृशत्वादतिकठिनतया गौरवस्यापि भूम्ना धात्रीभागैः प्रभूतैस्स्फुटमिह घटिता धातवो हाटकाद्याः ।  

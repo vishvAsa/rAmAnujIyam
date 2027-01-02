@@ -1,6 +1,17 @@
 +++
 title = "017 द्वेधा भूतानि"
 +++
+<details><summary>GPT 6 Sol.</summary>
+
+of the verse  
+Having divided each element into two, He again divides one half into four parts, and with those four parts He blends the undivided half of each of the other elements. With these elements thus made fivefold, He, the cause of the world, produces the cosmic egg and the other effects. The Vedic teaching of threefold combination states the main purport; by itself it cannot invalidate more extensive scriptural declarations.  
+of the *Sarvārtha-siddhi* commentary  
+With **“द्वेधा”** (“in two”), the author further shows that the other principles depend upon the Lord, by recounting the production of differentiated things and related creative events.  
+He, the first creator, divides each of the five elements He has created into two. He keeps one half of each intact and divides the other half into four. He then blends each preserved half with one of the four parts belonging to each of the other elements. Thus it has been said:
+
+“When the elements have thus arisen, each is divided into two. Thereafter one half of each is divided into four, while the other half remains.”
+</details>
+
 <details><summary>मूलम्</summary>
 
 द्वेधा भूतानि भित्त्वा पुनरपि च भिनत्त्यर्धमेकं चतुर्धा तैरेकैकस्य भागैः परमनुकलयत्यर्धमर्धं चतुर्भिः ।  

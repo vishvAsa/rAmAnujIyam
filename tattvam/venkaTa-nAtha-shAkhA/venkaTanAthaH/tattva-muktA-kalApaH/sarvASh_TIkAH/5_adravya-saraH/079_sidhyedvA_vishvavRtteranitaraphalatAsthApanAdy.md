@@ -1,6 +1,14 @@
 +++
 title = "079 सिध्येद्वा विश्ववृत्तेरनितरफलतास्थापनाद्यैरदृष्टम्"
 +++
+<details><summary>GPT 6 Sol.</summary>
+
+of the verse  
+Even if an unseen principle were established through the claim that the course of the world cannot be fruitless or through similar arguments, knowing merely that it exists would never determine the exact practice suited to particular results. Therefore scripture alone is our guide to the rites and disciplines producing heaven, liberation, and other ends, and it may disclose the unseen principle as something distinct from the many rival theories.  
+of Vedānta Deśika's commentary  
+Having already established that scripture determines *adṛṣṭa*, he makes a further concession for argument's sake. Let a general unseen causal factor be inferred through considerations such as “the entire activity of the world cannot be without appropriate fruits.” Knowledge that some such factor exists does not tell us which specific acts should be performed in order to obtain a given result. The infinite variety of potential fruits, including heaven, dominion, or liberation, cannot be correlated with their exact practices, accessories, and procedures by that inference alone. For determining specific observances, the distinct means to particular fruits, and their required subsidiary elements, scripture is therefore indispensable. Scripture must also be allowed to disclose the nature of the unseen factor itself, independently of the Sāṅkhya account as a modification of the inner instrument, the Buddhist account as a latent impression, and the other proposed identifications. On the author's preferred account the intermediary is the Lord's own resolve in relation to action. Thus even conceding a general inference of the unseen, its determinate form and practical application require revealed authority.
+</details>
+
 <details><summary>मूलम्</summary>
 
 सिध्येद्वा विश्ववृत्तेरनितरफलतास्थापनाद्यैरदृष्टं तत्सत्ताज्ञप्तिमात्रात्तदुचितनियतानुष्ठितिर्नैव सिध्येत् ।  

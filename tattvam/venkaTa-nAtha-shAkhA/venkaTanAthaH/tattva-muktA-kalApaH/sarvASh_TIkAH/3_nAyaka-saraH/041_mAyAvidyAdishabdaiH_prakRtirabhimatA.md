@@ -1,6 +1,22 @@
 +++
 title = "041 मायाविद्यादिशब्दैः प्रकृतिरभिमता"
 +++
+<details><summary>GPT 6 Sol.</summary>
+
+>  
+> “The supreme Self there is regarded as eternal and without the [material] qualities; He is to be known as Nārāyaṇa, the Person who is the Self of all. The fruits of action do not cling to Him, just as water does not cling to a lotus leaf. The other self, bound up with action, is joined to bondage and liberation.”  
+Thus ends the rejection of the supposed scriptural implication requiring ignorance to be postulated in Brahman (verse 40).
+
+of the verse  
+In their respective contexts it is plainly established that words such as *māyā* and *avidyā* signify primordial matter, cognition, action, and related things, not the ignorance you postulate. Moreover, one who claims that a word such as *māyā* can overrule the many explicit scriptural declarations that the Supreme is free from ignorance and other defects only demonstrates ignorance in himself.  
+of Vedānta Deśika's commentary  
+Having dealt with the attempted implication from scripture, the author now responds to the assertion that scripture itself directly establishes positive ignorance. The verse begins with “*māyā*.” Consider:
+
+>  
+> “Understand *māyā* to be primordial matter (*prakṛti*), and the possessor of *māyā* to be the great Lord.”  
+Here there is no assertion that matter is unreal. The passage properly orders what is initially mentioned and what is then supplied to explain it. The preceding references to *māyā* and its possessor invite an inquiry about the terms; the familiar terms *prakṛti* and *Maheśvara* are employed to dispel uncertainty. Otherwise the order of what requires explanation and what explains it would be reversed. Hence the grammatical observation:
+</details>
+
 <details><summary>मूलम्</summary>
 
 मायाविद्यादिशब्दैः प्रकृतिरभिम(हि)ता ज्ञानकर्मादयो वेत्येतत्तत्तत्प्रदेशे स्कुटविदितमतो न त्वदिष्टाऽस्त्यविद्या ।  

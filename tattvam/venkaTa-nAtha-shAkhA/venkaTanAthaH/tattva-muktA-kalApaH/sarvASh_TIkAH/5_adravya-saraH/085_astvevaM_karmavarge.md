@@ -1,6 +1,14 @@
 +++
 title = "085 अस्त्वेवं कर्मवर्गे"
 +++
+<details><summary>GPT 6 Sol.</summary>
+
+of the verse  
+If the one Lord gives every fruit and is the true recipient of offerings to gods and ancestors, why allow other dependent deities to intervene? The objection contradicts the accepted teaching: the Lord grants offices as deities and ancestors to those previously propitiating him and receives worship through them. Just as a ritual guest mediates an ancestral offering, the deities are his embodied modes and need not be discarded.  
+of Vedānta Deśika's commentary  
+The objector asks why subordinate gods and ancestors are needed if Bhagavān is the sovereign giver of every result and the true enjoyer of oblations offered to gods and ancestors. Why not dispense with these intermediate agents? Deśika replies that this would contradict the established teaching rather than simplify it. Scriptural language describes the Lord as recipient of sacrificial food (*havya*) when he is worshiped through the gods, and recipient of ancestral offerings (*kavya*) when worshiped through the ancestors. Thus the scriptural designation itself affirms the role of those mediating recipients. The Lord, who was propitiated by particular beings' prior deeds, bestows upon them the status of gods and ancestors in subsequent circumstances, according to those deeds. Their being immediate ritual recipients is therefore compatible with their serving as qualified modes or dependents of the Supreme. In fact worship directed to them, in whom the Lord dwells as inner ruler, is worship of Bhagavān himself. The author illustrates with a memorial offering (*śrāddha*). Feeding the invited Brahmin ritual guest is understood to gratify the ancestors; their satisfaction mediates the prescribed benefit, although the guest and the ancestral recipient play different roles. Analogously a deity may be genuinely honored while the Lord who inwardly rules and sustains that deity is the ultimate giver of its fruit. Scripture thus establishes that the gods are the Lord's bodies or modes, and their propitiation is ordered to his favor rather than competing with it.
+</details>
+
 <details><summary>मूलम्</summary>
 
 अस्त्वेवं कर्मवर्गे स्वयमिह फलदो हव्यकव्यैकभोक्ता तन्निघ्नैस्तैः किमन्तर्गडुभिरिति च न स्वोक्तिबाधप्रसक्तेः ।  

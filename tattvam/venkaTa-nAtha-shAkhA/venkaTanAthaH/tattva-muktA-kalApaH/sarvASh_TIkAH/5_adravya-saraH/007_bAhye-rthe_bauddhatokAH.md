@@ -1,6 +1,16 @@
 +++
 title = "007 बाह्येऽर्थे बौद्धतोकाः"
 +++
+<details><summary>GPT 6 Sol.</summary>
+
+of the verse  
+Some Buddhist authors assign to external things the three modifications of arising, decay and dissolution, while assigning only the first and last to minds and their associated states. Are these modifications the things' very natures or properties of them? In the first case they could not occur in succession; in the second they are attributes of a bearer, precisely what was denied. If all those modifications are declared unreal, everything would be eternally fixed—or else nothing would ever exist.  
+of Vedānta Deśika's commentary  
+Some authors resembling Buddhists assert that external things undergo three modifications—**birth, aging and destruction**—whereas mental cognition and its associated psychological states are subject to just two—**birth and destruction**. We must ask whether these various changes are the thing's **own intrinsic essence** or instead attributes pertaining to it.  
+On the first alternative birth, aging and destruction could not occur successively. Something's essence does not first exist as one essential act of birth, then as a second essential act of aging, then as a third essential act of destruction. To turn intrinsic nature into a temporal series in this way conflicts with its being the single intrinsic nature of the thing. On the second alternative the opponent himself accepts the **relation of attribute and bearer** (*dharma–dharmin-bhāva*) which was supposed to be rejected. This is the force of “In the latter case.”  
+If, to escape both alternatives, the opponent claims that birth and similar changes are **unreal**, Deśika responds that an object without birth, alteration or cessation must either be eternally present or never present at all. He cites the argument:
+</details>
+
 <details><summary>मूलम्</summary>
 
 बाह्येऽर्थे बौद्धतोकाः किल जननजराभङ्गरूपान् विकारानाद्यन्तौ चित्तचैत्तेष्वपि जगदुरमी तत्स्वरूपं न वा स्युः ।  

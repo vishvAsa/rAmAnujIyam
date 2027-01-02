@@ -1,6 +1,14 @@
 +++
 title = "018 व्याप्तास्सर्वत्र जीवास्सुखतदितरयोस्तत्रतत्रोपलम्भान्निर्वाह्ये"
 +++
+<details><summary>GPT 6 Sol.</summary>
+
+of the mūla  
+“If selves are everywhere, their being associated with pleasure and pain in different places is explained without the trouble of bodily travel, and their departures and returns would be unreal even if the body moves.” No. The teachings of the five-fires meditation and the like describe, as real events, the passage and return of living selves in their own nature; let this mistaken economy of explanation listen to scripture.  
+of the author's commentary  
+Because the scriptural statement “eternal and all-pervading” combines the two descriptions, some infer omnipresence from eternality. They support that reading by the occurrence of pleasure, pain, cognitions, wishes, and other states in different places; if selves were not pervading, these experiences, they say, could not occur everywhere. Resorting to movements of selves is, according to the objection, explanatorily cumbersome. The answer is “not so”: the all-pervading terminology can mean that members of a common kind enter places everywhere, as with descriptions of fire permeating the world or “the great all-pervading wind.” The movement of selves, moreover, is revealed by scripture and is not a gratuitous supposition. “And the like” includes such descriptions as:
+</details>
+
 <details><summary>मूलम्</summary>
 
 व्याप्तास्सर्वत्र जीवास्सुखतदितरयोस्तत्रतत्रोपलम्भान्निर्वाह्ये देहगत्या गतिरिह वितथा तद्वतोऽपीति चेन्न ।  

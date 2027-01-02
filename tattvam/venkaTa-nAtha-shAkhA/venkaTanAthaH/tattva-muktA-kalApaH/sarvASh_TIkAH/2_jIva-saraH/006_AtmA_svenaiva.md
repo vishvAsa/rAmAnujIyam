@@ -1,6 +1,15 @@
 +++
 title = "006 आत्मा स्वेनैव"
 +++
+<details><summary>GPT 6 Sol.</summary>
+
+of the mūla  
+The self is established by itself as “I,” for scripture declares it self-luminous. Its manifestation even during sleep is proved by the unimpaired recognition “I slept happily.” In that condition the mind cannot act independently of other aids. Moreover, as understood through the Vedānta, the self is of the nature of knowledge; like awareness, it is manifest without depending upon a separate cognition of itself.  
+of the author's commentary  
+The self may be proved distinct from body and senses, someone concedes; but what proves that it shines without another instrument? If through subjective experience, its attribute of knowledge could account for that. If by inference from its status as self, the inference has only a negative concomitance, not accepted by the opponent, while knowledge is an admitted similar instance. If from scriptural declarations of self-luminosity, “light” there is figurative; literally light is a special luminous substance assisting the eye. The statement “he becomes manifest in his own form” merely means the abandonment of adventitious limitations. Besides, the author himself accepts that the self appears through its quality of knowledge; why not call it self-luminous simply because it needs nothing beyond that quality, unusual though such a usage might be?  
+The reply begins “The self.” “Itself” excludes the rule that it can appear only when another cognition illumines it. This does not assimilate the self to impersonal consciousness devoid of “I,” because “as I” explicitly qualifies the self's manifestation. That the “I”-referent is the self will be established; therefore no room remains for the rival position. “By scripture” establishes the point, the plural indicating that even texts on knowledge-nature ultimately bear on this subject. “The person who is an inner light in the heart” may indeed use “light” figuratively, but that figure draws on the familiar independence of a lamp in making itself manifest. There is no reason to overturn the natural import of this comparison. If an opponent says that the relevant resemblance consists solely in illuminating others by means of the self's quality, an external light is directly recognized as luminous without depending on its own separate illuminating property. Moreover, the self's ability to illuminate others through its knowledge is already taught by the independent expression:
+</details>
+
 <details><summary>मूलम्</summary>
 
 आत्मा स्वेनैव सिध्यत्यहमिति निगमैर्यत्स्वयंज्योतिरुक्तः स्वापेऽप्यस्य स्वसिद्धावशयिषि सुखमित्यक्षता प्रत्यभिज्ञा ।  

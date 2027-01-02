@@ -1,6 +1,14 @@
 +++
 title = "071 इच्छातः कार्यसिद्धौ"
 +++
+<details><summary>GPT 6 Sol.</summary>
+
+of the verse  
+If one can accomplish things through desire, why posit a further state of effort between desire and accomplishment? Because desire is sometimes frustrated, one may answer—but effort too can be frustrated. The distinction must instead be drawn from what varies and what persists: we may wish for the wind to move or the moon to rise, yet make no effort to bring either about.  
+of Vedānta Deśika's commentary  
+Someone presses the author's preference for eliminating unnecessary categories. If aversion can be understood as a specific desire, why not similarly identify effort (*prayatna*) with desire? What function would a separate state of effort serve? The opponent may answer that desire sometimes remains ineffective, requiring effort as an additional causal condition. But efforts themselves are sometimes unsuccessful, so the mere fact of failure cannot, without further discrimination, prove the separate nature of effort. Deśika nevertheless rejects the total identification. The sound procedure is to distinguish what is constant from what occurs only on particular occasions. We may sincerely desire the rising of the moon or the movement of the wind while undertaking no action to produce either. Thus desire occurs in cases where effort is absent. Effort must therefore be recognized as a distinct state from the willing that is sometimes present without it, even if both belong to the wider domain of cognitive states. The distinct state of striving is established through this observed non-coincidence, rather than through an indiscriminate addition of a new class of non-cognitive qualities.
+</details>
+
 <details><summary>मूलम्</summary>
 
 इच्छातः कार्यसिद्धौ किमिह यतनमित्यन्तरा कल्प्यतेऽन्यत्तन्मोघत्वोपलब्धेरिति यदि यतने कल्पितेऽप्येतदेवम् ।  

@@ -1,6 +1,14 @@
 +++
 title = "008 पुंसूक्तं सर्ववेदप्रपठनमहितम्"
 +++
+<details><summary>GPT 6 Sol.</summary>
+
+of the verse  
+The *Puruṣasūkta*, widely recited throughout the Vedas, is wholly devoted to the Supreme Person. The following anuvāka explicitly says that He is the Lord of Śrī. Moreover that One is repeatedly named Nārāyaṇa, to be known through every meditation on Brahman, by recognizing in their respective contexts the many expressions employed for Him.  
+of Vedānta Deśika's commentary  
+Even after it is established through its particular ritual employment that the *Puruṣasūkta* concerns Nārāyaṇa, some doubt remains because individual names can be shared. The author resolves this by pointing to contextual evidence uniquely identifying the intended subject, saying “the *Puruṣasūkta* ...”. The phrase “honoured by recitation in all the Vedas” indicates its exceptional strength through widespread acceptance when the different sources concerning the supreme reality are thought to conflict and their relative authority must be weighed. This is stated in the *Mahābhārata*:
+</details>
+
 <details><summary>मूलम्</summary>
 
 पुंसूक्तं सर्ववेदप्रपठनमहितं यत्परत्वैकतानं तस्यैव श्रीपतित्वं विशदमभिदधे ह्युत्तरत्रानुवाके ।  

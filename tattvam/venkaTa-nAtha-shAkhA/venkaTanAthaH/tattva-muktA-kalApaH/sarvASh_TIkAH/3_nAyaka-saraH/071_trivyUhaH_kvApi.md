@@ -1,6 +1,16 @@
 +++
 title = "071 त्रिव्यूहः क्वापि"
 +++
+<details><summary>GPT 6 Sol.</summary>
+
+of the verse  
+“In some passages the deity is said to have three emanations, in others four; because the assertions conflict and invalidate each other, both must be merely imaginary arrangements.” Not so. In the threefold enumeration, the first form is contemplated as the Supreme possessed of the six divine qualities, without a separate division from that Supreme. If such contextual enumeration were forbidden, the established counts of the principles and other categories would collapse.  
+of Vedānta Deśika's commentary  
+Those who would rob valid evidence of its objects object that statements about three and four divine emanations contradict one another. Their proposal is that the entire account be understood merely as imaginary figures for the sake of meditation. The author restates it with “in some passages ... three emanations,” and rejects it with “not so.”  
+The apparent contradiction is dissolved by attending to the first form. Although there are **four** emanations in the complete account, the original Vāsudeva-form is meditated on as characterized by all six qualities and as nondifferent from the Supreme. When the count of **three** is given, it prescinds from that original form as separately numbered. Hence the two numbers do not invalidate each other.  
+If differing enumerations themselves entailed contradiction, anything left unstated in one passage could never be learned from another. Combining attributes taught in distinct meditations on a single subject would become impossible. The *Chāndogya* speaks of three elements, the *Taittirīya* of five, and other scriptures count principles differently according to their respective purposes. Under the opponent's rule all coherent classification of the principles would disappear. The particle “and the like” includes enumerations of the divine conductors along the way to liberation (*ātivāhikas*) and similar matters. The same interpretive principle also preserves enumerations of five divine forms and other arrangements. Thus ends the reconciliation of the differing numbers of emanations (verse 71).
+</details>
+
 <details><summary>मूलम्</summary>
 
 त्रिव्यूहः क्वापि देवः क्वचिदपि हि चतुर्व्यूह उक्तस्तदेवं व्याघातेऽन्योन्यबाधादुभयमिदमसत्कल्पनामात्रमस्तु ।  

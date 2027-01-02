@@ -1,6 +1,17 @@
 +++
 title = "055 प्रायश्चित्तं न"
 +++
+<details><summary>GPT 6 Sol.</summary>
+
+of the mūla  
+“There is no expiation for merit, nor is it said that good action can be cancelled by dharma; a duty prescribed in scripture cannot be irreligious; and if it were, it could not assist knowledge.” Not so. An action called dharma may have the character of adharma relative to particular persons, circumstances, or eligibility. Scripture itself places acts directed toward the three ordinary goals of life within the category of what is to be removed as sin.  
+of the author's commentary  
+An objector says the expression “sin” cannot cover meritorious acts because the two are opposed. Perhaps, as in speaking of “umbrella-bearers” for a group not all carrying umbrellas, a single term is extended collectively—but it cannot be literally true. Expiation is never prescribed for merit as merit; scripture says “through dharma one removes sin,” not “through dharma one removes dharma.” If even a desired-fruit rite were unrighteous and could be cancelled through dharma, its explicit scriptural authorization for a fruit would be inexplicable. It is not like the rite of the hawk and other harmful practices, since its procedure or result has not been specifically forbidden. And if merit were itself adharma, it could not serve as a limb of liberating knowledge. These are the four reasons raised.  
+“Not so” shows they rely on an undiscriminating use of ethical categories. For a person ineligible to perform an act or acting under contrary conditions, the very act may be harmful, so an expiation can reasonably be prescribed for that person. “Through dharma one removes sin” can use the word sin in the broad sense appropriate to such cases. Prescription confers righteousness upon an act in relation to a properly qualified performer but does not prevent it from being wrong for a different person or in a different context. Moreover, the same practices, when done without attachment to fruits, can become forms of renunciatory duty and aid meditation. A traditional verse says:
+
+“The same thing can be dharma or adharma for different persons, according to the person, the deed, the place, and the time.” Thus the grouping of merit under sin in scripture need not be merely figurative when the merit is aimed at limited purposes. Hence one seeking liberation is told to abandon duties directed solely to the three worldly ends. [End of verse 55: Merit for worldly ends may itself be removed by knowledge.]
+</details>
+
 <details><summary>मूलम्</summary>
 
 प्रायश्चित्तं न पुण्ये न च सुकृतमनुश्रूयते धर्मबाध्यं नाधर्मत्वं विधानान्न यदि सुचरितं त्वङ्गमस्याश्च न स्यात् ।  

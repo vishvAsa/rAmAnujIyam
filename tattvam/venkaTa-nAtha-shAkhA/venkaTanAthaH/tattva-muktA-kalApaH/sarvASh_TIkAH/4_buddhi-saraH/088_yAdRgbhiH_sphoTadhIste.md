@@ -1,6 +1,16 @@
 +++
 title = "088 यादृग्भिः स्फोटधीस्ते"
 +++
+<details><summary>GPT 6 Sol.</summary>
+
+of the verse  
+Whatever audible letters are supposed to generate cognition of the *sphoṭa* may simply generate cognition of meaning itself. Every dilemma posed concerning letters applies equally to the opponent's manifestation of *sphoṭa*: simultaneity, succession, and the rest. The same is true of sentence-*sphoṭa*. Moreover, if *sphoṭa* is supposed to become known through words or letters, it is inconsistent to invent successive superimpositions upon it.  
+of Vedānta Deśika's commentary  
+Having rejected direct perception of *sphoṭa*, he now refutes the very need to posit it through a parallel difficulty, beginning with “Whatever letters.” The same letters that, on the opponent's theory, make a *sphoṭa* known can make the intended meaning known directly. The alternative questions posed against conveying meaning by individual letters or by their collection apply without change to their supposed manifestation of *sphoṭa*. “For both” refers either to proponent and opponent or to the two competing accounts. The problems involving simultaneity and sequence remain the same.  
+The objections made against word-*sphoṭa* also apply to sentence-*sphoṭa*, as “With sentence-*sphoṭa*” declares. There is an additional problem. According to the opponent, the sentence-*sphoṭa* is manifested by its words, and the word-*sphoṭa* by its letters; *sphoṭa* is then apprehended by the cognition that grasps it. If that entity is genuinely known, why suppose that the various sounds are superimposed upon it, or that the distinctions of all audible words must be explained as imaginary overlays? Such a construction is incongruous: an entity clearly experienced should not be made the ground of arbitrary superimpositions.  
+Perhaps the *sphoṭa* is itself only a conceptual construction. On what is this construction imposed? If on a “word-Brahman,” what is this word-Brahman supposed to be apart from the audible letters? The things apprehended by hearing as words are the letters themselves; and *sphoṭa* has been rejected for lack of apprehension. No further substrate remains. Thus concludes the refutation of *sphoṭa* as a postulated entity (88).
+</details>
+
 <details><summary>मूलम्</summary>
 
 यादृग्भिः स्फोटधीस्ते भवति भवतु तैरर्थधीरेव वर्णैः वर्णेषूक्तो विकल्पस्समगतिरुभयोर्यौगपद्यक्रमादिः ।  

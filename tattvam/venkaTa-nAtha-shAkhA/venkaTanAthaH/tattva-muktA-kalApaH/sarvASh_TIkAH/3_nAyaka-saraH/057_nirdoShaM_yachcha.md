@@ -1,6 +1,15 @@
 +++
 title = "057 निर्दोषं यच्च"
 +++
+<details><summary>GPT 6 Sol.</summary>
+
+of the verse  
+The very scripture which is faultless itself teaches numerous real differences. In sentences belonging to the instruction about reality, we do not find those teachings subordinate to some other purpose. The rule of supersession by a later provision cannot apply, because here a fixed order exists and the principle of an introductory provision governs. If scripture were to negate something which it had first made known, its utterance would become like a wedding formula addressed to a person ineligible for the rite.  
+of Vedānta Deśika's commentary  
+The author adopts, as though reciprocating the opponent's argument, the claim that faultless scriptural instruction establishes real difference. “Numerous differences” here embraces the distinction between Lord and what He governs through relations such as substrate and dependent; the threefold division of the conscious enjoyer, the material object enjoyed, and the supreme controller; the distinction between the individual and the Lord through atomicity and all-pervasiveness respectively; distinctions among bound, liberated, and eternally free selves and within those classes; and the various conditions of these entities at different times. The emphatic particle *eva* indicates that even the proponent of universal negation cannot deny the cognition of difference which his negation presupposes.  
+Perhaps the scriptural sentences introducing such differences merely serve some unrelated injunction and do not independently prescribe the distinctions. The author answers “in a sentence.” Even the opponent acknowledges that passages such as the *Sat-vidyā* do not necessarily contain an instruction to perform a ritual or an injunction to meditate which would reduce all surrounding statements to subordinate descriptions. Passages of this kind include:
+</details>
+
 <details><summary>मूलम्</summary>
 
 निर्दोषं यच्च शास्त्रं तदपि बहुविधं बोधयत्येव भेदं वाक्ये तत्त्वोपदेशप्रकरणपठिते नान्यपर्यं प्रतीमः ।  

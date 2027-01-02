@@ -1,6 +1,17 @@
 +++
 title = "023 नात्मा देहानुरूपम्"
 +++
+<details><summary>GPT 6 Sol.</summary>
+
+of the mūla  
+The self does not undergo varying enlargement and contraction to fit its body, because scripture calls it unchanging. “I am fat” and “pleasure arose in my head” depend on confusion between body and self. A yogin appearing in many bodies at once would have to split into several selves if soul-size followed body-size; and with no body in liberation, the released self would lose magnitude altogether.  
+of the author's commentary  
+Jain philosophers hold that all substances have changing modes. Since the self is a substance, they say, it adopts larger or smaller modes fitting the bodies in which it experiences pleasure and pain. “The self does not” rejects this: nowhere is it established that an inhabitant of a body must have the same magnitude as that body, nor can an unfounded restriction be invented. The affirmative reason is scriptural descriptions of the self as unchanging. Growth and diminution are predicated of the body but not of the self; scripture rather teaches the opposite.  
+Does not one say “I am fat,” “I am thin,” and “there is pleasure in my head,” implying that the subject extends through the body and changes size? “I am fat” replies that similar predication appears in “I am fair-skinned,” which does not prove that skin color is the soul's intrinsic character. Such statements depend on the body as an intermediary or on confusion of self with body. The localization of pleasures in members likewise results from that confusion. Even a person's actual proximity to the body allows mistaken localization through imagined presence everywhere in it.  
+The Chāndogya passage “the living self leaves one branch” does not assert that the self grows and contracts with branches of a tree; abandoning identification with a region suffices, just as with leaving a field. Such identification is governed by karma. A branch cut and grafted onto another tree may sprout again through identification by another living self at that time. Twitching of a cut-off part of an animal is simply disturbance of remaining vital forces; there is no evidence for a distinct sentient experiencer in it.  
+“Many bodies” supplies another refutation. A yogin manifesting in several bodies at once would incur conflicting magnitudes and shapes, and so the one self would have to become numerically different selves. “In liberation” adds that, if bodily extent establishes the person's magnitude, loss of body in liberation would mean absence of all magnitude, destroying its status as a substance that possesses attributes. If the opponent allows an entirely immeasurable substance, the self would then be all-pervading, which is also not the intended conclusion. [End of verse 23.]
+</details>
+
 <details><summary>मूलम्</summary>
 
 नात्मा देहानुरूपं विविधपरिणतिर्निर्विकारोक्तिबाधात् स्थूलोऽहं मूर्ध्नि जातं सुखमिति च मतिस्तस्य देहात्ममोहात् ।  

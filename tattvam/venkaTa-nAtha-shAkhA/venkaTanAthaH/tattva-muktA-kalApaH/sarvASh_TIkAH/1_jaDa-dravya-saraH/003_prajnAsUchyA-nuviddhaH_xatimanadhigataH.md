@@ -1,6 +1,19 @@
 +++
 title = "003 प्रज्ञासूच्याऽनुविद्धः क्षतिमनधिगतः"
 +++
+<details><summary>GPT 6 Sol.</summary>
+
+of the verse  
+The *Tattva-muktā-kalāpa* is threaded by the needle of discerning intelligence, remains uninjured by the harsh whetstone of reasoning, is purified through many examinations, and is strung upon the firmly fashioned thread of valid knowledge. Diffusing a manifold radiance, free from every defect and fear, and a cause of victory and other attainments, this garland of pearls deserves to be worn in their hearts by persons of discernment.  
+of the *Sarvārtha-siddhi* commentary  
+The author says, beginning with **“प्रज्ञा”** (“discerning intelligence”), that wise people ought to accept the treatise also on account of the excellence of its own nature. *Prajñā* is intelligence that gives a special excellence to what is already known.  
+The descriptions “pierced through” and the others apply individually to the **garland** and to the **principles of reality**. The latter are “pierced through by discernment” in the sense that they have been correctly determined. Other gems may be damaged by a whetstone, whereas pearls do not suffer that kind of damage.  
+An **examination** is an investigation of the true nature of a thing through valid means of knowledge and reasoning. The examinations are various because the forms of reasoning, and the other means employed, are various.  
+In the case of pearls, the “measuring thread” is a thread appropriately proportioned to them. In the other application, the thread is valid cognition itself. Its being firmly fashioned means that it is specially established in the understanding, free from refutation.  
+**“प्रकाशम्”** (“light”) means both visible radiance and knowledge. **“बहुमुखम्”** (“many-sided”) means both extending in all directions and concerning every subject. **“त्रास”** denotes a defect in a precious stone and also fear of an opponent.  
+In the expression **“जयादेः”** (“of victory and so forth”), “and so forth” sometimes includes lordship or similar accomplishments and, in the other application, the ascertainment of truth. The word “heart” denotes both the chest and the mind. **“सहृदयैः”** means those whose hearts are capable of discriminating the essential from the inessential. **“धार्यः”** (“to be worn” or “to be held”) means, in one application, to be worn as an ornament and, in the other, to be retained without allowing it to slip from memory. Thus ends the third section.
+</details>
+
 <details><summary>मूलम्</summary>
 
 प्रज्ञासूच्याऽनुविद्धः क्षतिमनधिगतः कर्कशात्तर्कशाणाच्छुद्धो नानापरीक्षास्वशिथिलविहिते मानसूत्रे निबद्धः ।  

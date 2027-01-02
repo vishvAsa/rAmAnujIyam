@@ -1,6 +1,17 @@
 +++
 title = "022 आत्मख्यातौ मतीनाम्"
 +++
+<details><summary>GPT 6 Sol.</summary>
+
+of the verse  
+On the doctrine that cognition apprehends only itself, another cognition could not be established as different from the first. How could cognitions ignorant of one another's objects engage in debate, argument, and similar practices? No distinction between valid means of knowledge and semblances of such means could remain, since all their supposed objects would be alike in being unreal. If it is said that convention regulates everything, that convention too cannot be other than cognition, and so cannot regulate the distinctions.  
+of Vedānta Deśika's commentary  
+Having defended the possibility of external appearance, the author now shows why the position that **only cognition itself appears** is untenable: “On self-appearance.” The earlier argument showed that, if an apprehended object is literally identical with the cognition apprehending it, then a different cognition cannot be established; or else the doctrine is forced into the assertion of a single consciousness, contrary to what the Yogācāra seeks to affirm.  
+“Being ignorant of one another's objects” exposes the conflict with the opponent's own activity. How could a cognition belonging to the respondent initiate a rejection of what is apprehended in a cognition belonging to the proponent, if it never cognizes the proponent's cognition or its object? The same argument extends to the exchanges between teacher and student and every other form of communication.  
+“Limits of valid knowledge and its semblances” gives a second unacceptable consequence. “And the like” includes genuine and defective reasoning, sound and unsound statements, and related distinctions. If the object in every such case is unreal simply because the only genuine entity is the cognition itself, no principled difference between a valid means of knowledge and something merely appearing to be one can be maintained.  
+The author anticipates the general answer “everything is governed by convention” and rejects it through a dilemma, signalled by “surely not.” Is the supposed convention different from consciousness itself, or identical with it? If different, how can that separate thing be apprehended on a doctrine that excludes every object distinct from its cognition? If it is not apprehended, it cannot be established as depending for its existence upon awareness, nor can it function as the regulating condition that distinguishes true and seeming proofs. If it is **identical** with consciousness, a distinction established through convention is simply one established by consciousness itself. The opponent must then abandon the assertion that these distinctive cognitions and their objects are unreal, or else he also denies the reality of the very consciousness of which convention is alleged to be no more than a form. Thus the appeal to convention cannot rescue the doctrine (verse 22).
+</details>
+
 <details><summary>मूलम्</summary>
 
 आत्मख्यातौ मतीनां मिथ इतरतया संविदन्या न सिध्येदन्योन्यार्थानभिज्ञाः कथमिव च धियो वादजल्पादि कुर्युः ।  

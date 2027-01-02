@@ -1,6 +1,17 @@
 +++
 title = "060 तर्को व्याप्याभ्युपेतावनभिमतिपदव्यापकस्य"
 +++
+<details><summary>GPT 6 Sol.</summary>
+
+of the verse  
+Hypothetical reasoning (*tarka*) consists in drawing out an unwelcome consequence that would follow upon accepting what is pervaded, by appealing to a pervading property the opponent cannot accept. It removes obstacles to knowledge, concerns two opposed alternatives, and is fivefold, beginning with self-dependence. Its components include reaching the contrary result, absence of counter-refutation, undesirability, absence of support for the opposing position, and concomitance. Some regard reasoning of this kind as a variety of inference.  
+of Vedānta Deśika's commentary  
+Having described inference, the author now explains the nature of *tarka*, which supports it, the work it performs, its varieties, and its constituent requirements. The definition given in the verse is: when someone accepts a pervaded property, to force upon that acceptance a pervading consequence which he does not desire is *tarka*. Its purpose is stated by “Destroying obstacles to knowledge”: it cuts off doubt about the competing alternative.  
+The phrase “Concerning two” indicates its fields of application. Reasoning concerns two opposed acts: abandoning something established through the means of knowledge, and accepting something not established thereby. It is fivefold: self-dependence (*ātmāśraya*), mutual dependence (*anyonyāśraya*), circular dependence (*cakraka*), infinite regress (*anavasthā*), and the consequence of something simply unacceptable (*kevalāniṣṭaprasaṅga*). Some describe the parallel or retaliatory argument called *pratibandī* as an additional kind; others classify it as a subtype of the fifth. That is the intention of “Fivefold.”  
+Its further components are these: “Resting in the reverse” means that the consequence terminates in the contrary result; “absence of obstruction” means that the reasoning is not defeated by a counter-reasoning; “undesirability” means that what is derived must be unacceptable to the person addressed. “Not favorable” means that the hypothetical consequence must not exclusively support the opponent's position, as a contradictory inferential reason might. Something acceptable to both one's own and the other's side is held in common, while something exclusively supporting the other side favors it. A proper *tarka* is neither of these: it is neither an inconclusive reason common to both nor a contradictory reason supporting only the opposing view. Its necessary pervasion is the previously explained *vyāpti*.  
+Some take this *tarka* to be a variety of inference. Among Nyāya proponents, for example, there are those who cast the argument “This living body is not devoid of a self, because otherwise it would possess breathing and similar functions” as an inferential form. Thus concludes the definition, purpose, varieties, and requirements of hypothetical reasoning (60).
+</details>
+
 <details><summary>मूलम्</summary>
 
 तर्को व्याप्याभ्युपेतावनभिमतिपदव्यापकस्य प्रसक्तिर्मानप्रत्यूहघातिद्विविषय उदितः पञ्चधाऽऽत्माश्रयादिः ।  

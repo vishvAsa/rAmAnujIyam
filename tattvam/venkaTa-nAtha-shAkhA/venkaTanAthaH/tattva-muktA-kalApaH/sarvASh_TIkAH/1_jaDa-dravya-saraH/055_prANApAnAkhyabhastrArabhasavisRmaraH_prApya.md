@@ -1,6 +1,14 @@
 +++
 title = "055 प्राणापानाख्यभस्त्रारभसविसृमरः प्राप्य"
 +++
+<details><summary>GPT 6 Sol.</summary>
+
+of the mūla  
+Fire, fanned vigorously by the bellows called *prāṇa* and *apāna*, takes the name Vaiśvānara and dwells in the body's midst, consuming food as the submarine fire dwells in the ocean. Taught in particular meditations, it is, like vital breath, a manifestation of the supreme Light. Yet neither is the self, since both are insentient and subject to origination, dissolution, and other differentiating characteristics explicitly taught in scripture.  
+of the author's commentary  
+After air, the next element is fire. Since vital breath was just discussed, the author first explains the connection between it and Vaiśvānara, the internal digestive fire. Scriptural passages such as:
+</details>
+
 <details><summary>मूलम्</summary>
 
 प्राणापानाख्यभस्त्रारभसविसृमरः प्राप्य वैश्वानराख्यां मध्येदेहं हुताशो वसति जलनिधावौर्ववत्सर्वभक्षः ।  

@@ -1,6 +1,15 @@
 +++
 title = "001 यो मे"
 +++
+<details><summary>GPT 6 Sol.</summary>
+
+“Vital breath is constituted of water,”  
+this concerns nourishment, as in:
+
+“Indeed, dear one, the mind is sustained by food,”  
+and:
+</details>
+
 <details><summary>मूलम्</summary>
 
 यो मे हस्तादिवर्ष्मेत्यवयवनिवहाद्भाति भिन्नस्स एकः प्रत्येकं चेतनत्वे बहुरिह कलहो वीतरागो न जातः ।  

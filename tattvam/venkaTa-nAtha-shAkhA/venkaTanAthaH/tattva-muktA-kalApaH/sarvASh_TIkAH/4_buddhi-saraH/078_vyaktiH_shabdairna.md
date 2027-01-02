@@ -1,6 +1,16 @@
 +++
 title = "078 व्यक्तिः शब्दैर्न"
 +++
+<details><summary>GPT 6 Sol.</summary>
+
+of the verse  
+If words did not convey individuals, comprehension of qualified relationships could never occur. Yet words cannot have their power directed toward bare individuals alone, since this is defeated by apprehension and established usage. Property and bearer are not simply one, nor, though distinct, are they possessed of a mysterious identity-in-difference. Therefore words signify individuals qualified by the relevant properties: there is no other tenable account.  
+of Vedānta Deśika's commentary  
+The opponent asks whether, if a word denotes a universal, it can still communicate a qualified object. The opening words “If the individual” give that objection, and “There would be no” provides the reply. A meaningful relation among things cannot be grasped without apprehension of individuals, since it is individuals that enter into such connections. If words communicated no individuals, comprehension of those relations would be impossible. Yet one cannot place a word's signifying power solely in the individual without its common property. Such a proposal contradicts the observed repeated application of a single expression to numerous individuals, among other facts of linguistic apprehension.  
+The opponent may propose that property and property-bearer are a single thing, or that they are at once different and nondifferent. The verse separately rejects these options in “Property and bearer are not one” and “Nor is there identity of the two distinct things.” The conclusion is that the object of a word such as “cow” is an individual qualified by the universal of cowhood, because no other position accounts for linguistic practice.  
+The meaning is that some expressions denote universals considered in isolation, for example “universal” and “generality.” Others designate individuals in abstraction, such as “individual” or “own nature.” A third class, including “cow” and “horse,” expresses individuals qualified by universals. Words of the third class must not be assimilated to the first two: their referents are qualified individuals. Thus concludes the determination that words for natural kinds signify qualified entities (78).
+</details>
+
 <details><summary>मूलम्</summary>
 
 व्यक्तिः शब्दैर्न बोध्या यदि न खलु भवेदन्वितज्ञप्तिसिद्धिस्तच्छक्तिर्व्यक्तिमात्रे न च भवति यतः स्वोपलम्भादिबाधः ।  

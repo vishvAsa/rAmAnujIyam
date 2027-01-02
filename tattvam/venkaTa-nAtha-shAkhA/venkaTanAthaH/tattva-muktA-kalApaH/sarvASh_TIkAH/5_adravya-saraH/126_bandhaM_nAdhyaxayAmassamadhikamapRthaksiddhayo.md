@@ -1,6 +1,14 @@
 +++
 title = "126 बन्धं नाध्यक्षयामस्समधिकमपृथक्सिद्धयोस्तत्स्वरूपात्"
 +++
+<details><summary>GPT 6 Sol.</summary>
+
+of the verse  
+We do not perceive an additional relation, beyond the natures of the two things that cannot be established separately. If one is postulated, another will be needed to connect that relation to its terms, producing an unavoidable regress. If the relation is held to connect its terms by its own nature, allow the two terms themselves to be connected by their natures. Otherwise an additional relation would have to be imagined even between cognition and its object.  
+of Vedānta Deśika's commentary  
+Having rejected the Vaiśeṣika category of ultimate particularity, Deśika proceeds to the category of inherence (*samavāya*). When a quality and its bearer, a whole and its parts, or a universal and its instances are not established separately, no distinct relation called inherence is perceived in addition to the two relata. Therefore the claim that inherence is directly perceived fails. If one argues that a distinct inherence must be inferred because otherwise qualified cognition and usage would be inexplicable, the same difficulty arises again: inherence must itself be related to the quality and its bearer, and another inherence will have to be imagined for that connection. Yet a further one will connect this second relation, and the series has no terminus. To arrest the regress the opponent may say that inherence connects its two terms by its own essential nature, without a fresh relation. Deśika replies that precisely the same allowance can be made at the outset for the quality and its bearer, the parts and whole, or the universal and particular: their definite relationship follows from their respective natures. There is then no work left for a separate entity called inherence. If this natural connection is refused for the original terms, it cannot consistently be granted to the alleged relation. Moreover the same reasoning would demand further relations between knowledge and its object to account for the relation of subject and object (*viṣayin–viṣaya*). Thus treating inherence as an additional existent is unnecessary and generates an infinite regress.
+</details>
+
 <details><summary>मूलम्</summary>
 
 बन्धं नाध्यक्षयामस्समधिकमपृथक्सिद्धयोस्तत्स्वरूपात् कल्प्ये तस्यातिरेके तदुपरि च तथेत्यप्रकम्प्याऽनवस्था ।  

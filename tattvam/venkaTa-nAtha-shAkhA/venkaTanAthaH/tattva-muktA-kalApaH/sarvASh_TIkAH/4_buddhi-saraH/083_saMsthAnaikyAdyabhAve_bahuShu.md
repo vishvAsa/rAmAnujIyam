@@ -1,6 +1,15 @@
 +++
 title = "083 संस्थानैक्याद्यभावे बहुषु"
 +++
+<details><summary>GPT 6 Sol.</summary>
+
+of the verse  
+Although identity of configuration, natural kind, cause, function, and other such features is absent among many objects, the designation “body” applies to all of them without a special restriction. A definition must therefore be derived that accords with ordinary and scriptural usage. The definition offered by rival schools is afflicted with failures of extension and other faults. Hence a body is a substance which, in dependence upon a conscious self, shares the conditions of the self's cognition and is inseparably established in relation to that self.  
+of Vedānta Deśika's commentary  
+Having explained that words such as “god” can reach the Supreme Self who is the embodied possessor of all, the author seeks to establish the Lord's embodiment of the universe by determining the defining mark of a body. He begins with “Although no identity of configuration.” His intention is as follows. The established use of “body” is found across gods, human beings, domesticated and wild animals, birds, creeping creatures, trees, shrubs, creepers and other entities. Yet these do not share a single configuration, natural kind, origin or function, or any one such feature that would regulate the use of the word. Consequently one should determine a general definition that conforms to the usage established in the world and in sacred tradition. This is a methodological principle applicable broadly to the construction of definitions.  
+The rival definition, “A body is the locus of effort, the senses and their objects,” is afflicted by nonpervasion and other errors. Consider first the element “effort” or movement (*ceṣṭā*). The opponents understand movement as action whose non-inherent cause is conjunction with a self possessing volition. Their own statement describes it as a motion intended to obtain what is beneficial or avoid what is harmful:
+</details>
+
 <details><summary>मूलम्</summary>
 
 संस्थानैक्याद्यभावे बहुषु निरुपधिर्देहशब्दस्य रूढिर्लोकाम्नायप्रयोगानुगतमिह ततो लक्ष्म निष्कर्षणीयम् ।  

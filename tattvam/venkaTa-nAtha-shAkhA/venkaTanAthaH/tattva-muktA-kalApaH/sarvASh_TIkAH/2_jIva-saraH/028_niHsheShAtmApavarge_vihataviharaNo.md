@@ -1,6 +1,14 @@
 +++
 title = "028 निःशेषात्मापवर्गे विहतविहरणो"
 +++
+<details><summary>GPT 6 Sol.</summary>
+
+of the mūla  
+“If every self were liberated, the creator would lose his divine sport; if even one eternally suffered, his unconditional compassion would be compromised.” Neither objection succeeds. In the former case, cessation of sport through the Lord's own choice would not be a fault; in the latter, let there be an eternal restraint of compassion in some case through intervening causes.  
+of the author's commentary  
+The first half raises difficulties for both positions, and the second removes them. Loss of divine sport would be objectionable only if imposed against God's will, as by another person's obstruction; freely ending an activity is as voluntary as undertaking it. On the other position, a soul's own karma could continually obstruct one particular exercise of compassion. The divine mercy remains free to operate wherever the obstruction is absent, and the Lord's endurance of limitless offenses for the smallest occasion for favor itself manifests extraordinary kindness. [End of verse 28.]
+</details>
+
 <details><summary>मूलम्</summary>
 
 निःशेषात्मापवर्गे विहतविहरणो विश्वकर्ता तदा स्यात् नित्यं चेत्कोऽपि दुःख्येन्निरुपधिकदयाहानिरस्येति चेन्न ।  

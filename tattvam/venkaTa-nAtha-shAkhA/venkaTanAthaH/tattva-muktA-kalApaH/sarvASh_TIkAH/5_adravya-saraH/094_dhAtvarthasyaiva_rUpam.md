@@ -1,6 +1,14 @@
 +++
 title = "094 धात्वर्थस्यैव रूपम्"
 +++
+<details><summary>GPT 6 Sol.</summary>
+
+of the verse  
+All tense and mood endings describe some condition of the action expressed by the verbal root; the optative and similar injunctive endings specify that the action is to be accomplished through the agent's effort. The seeming difficulty concerning later results is resolved through the established intermediary, and ordinary usages support the analysis. Grammarians and commentators have established this as the fitting interpretation.  
+of Vedānta Deśika's commentary  
+He formulates his own account of the optative's meaning. The intended meaning of a word is determined through two sources: the patterns of accepted usage and the rules of grammar. Both, he says, support this view. The ordinary tense and mood endings, including past and present forms, qualify the action denoted by the verbal root by such conditions as pastness or presentness. The optative and allied injunctive forms likewise qualify the root-meaning, but specifically as an action to be brought about by the agent's practical activity. In a prescription to sacrifice, what is immediately commanded is that sacrifice be accomplished through effort. A question remains: how could a short-lived sacrifice be a means to heaven achieved later? This is answered by the previously established intermediary of divine favor, displeasure, or determination. With that connection understood, the grammatical analysis encounters no contradiction. Ordinary language about serving a king and obtaining a reward provides parallel examples of how a present act is connected with a later benefit mediated by someone's response. The position rests not merely on selected parallels from colloquial speech but also on consistent grammar and the understanding accepted by the traditional commentators. Thus the appropriate signification of the injunctive ending is established.
+</details>
+
 <details><summary>मूलम्</summary>
 
 धात्वर्थस्यैव रूपं किमपि हि कथयन्त्यत्र सर्वे लकाराः कर्तृव्यापारसाध्यं त्वभिदधति विधिप्रत्ययास्तल्लिङाद्याः ।  

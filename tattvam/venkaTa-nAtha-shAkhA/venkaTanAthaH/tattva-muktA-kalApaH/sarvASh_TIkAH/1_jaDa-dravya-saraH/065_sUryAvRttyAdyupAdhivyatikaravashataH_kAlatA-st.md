@@ -1,6 +1,16 @@
 +++
 title = "065 सूर्यावृत्त्याद्युपाधिव्यतिकरवशतः कालताऽस्त्वम्बरादेरन्यस्मिन्नन्यधर्मोपनयननियमः"
 +++
+<details><summary>GPT 6 Sol.</summary>
+
+of the mūla  
+If someone says that ether or another established substance can account for temporal relations through limiting conditions such as the sun's revolution, since we earlier allowed one thing to mediate properties in another, the answer is no. Scripture teaches a single time even at the end of a cosmic cycle, beginningless and endless, as another form of Brahman's manifestation distinct as primordial matter and the individual self are. This also refutes its being a product.  
+of the author's commentary  
+After naming and defining the triple-guṇa substance, the text proceeds to examine time. An opponent, misled by Sāṅkhya, Buddhist, or materialist doctrines, denies its independent existence. The opposing tradition speaks of signs of time such as priority, posteriority, simultaneity, non-simultaneity, long duration, and quickness. But why, the objector asks, postulate time separately? Ether or some other all-pervading substance, qualified by the sun's revolutions and other conditions, may explain these distinctions. The term “and so forth” includes another pervasive substance or a particular cognition qualified by such conditions.  
+For comparisons of older and younger people, for instance, time is introduced to connect differing numbers of solar movements with the relevant cognitions. But those very movements, their relations to an already admitted ether, or the special cognitions arising from them, could seemingly perform the task. If time is posited apart from cognitions because otherwise everything would become indiscriminately prior or posterior, the same unrestricted consequence faces the postulation of time and must still be settled by observed restrictions. Here “timehood” means the capacity to account for relations such as before and after. The author recalls the earlier reply concerning direction: a capacity postulated in one established entity may mediate the arising of a particular relation in another, without overextension.  
+Nevertheless the proposed elimination of time is rejected with “no,” because scripture cannot be overruled by an argument for lighter hypotheses. The verse asks how scripture teaches time and answers “even at the end of a cycle.” The *Viṣṇu Purāṇa* begins a passage:
+</details>
+
 <details><summary>मूलम्</summary>
 
 सूर्यावृत्त्याद्युपाधिव्यतिकरवशतः कालताऽस्त्वम्बरादेरन्यस्मिन्नन्यधर्मोपनयननियमः प्राग्वदत्रेति चेन्न ।  

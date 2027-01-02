@@ -1,6 +1,21 @@
 +++
 title = "029 विश्वं चित्तद्गुणानुद्भव"
 +++
+<details><summary>GPT 6 Sol.</summary>
+
+of the verse  
+It is proposed that the whole universe is conscious, with the manifestation of consciousness and its qualities suppressed here, as smell is unmanifest in a jewel; that scripture declares “all is Brahman,” that Brahman is threefold, and that Brahman is also a fisherman and the like. Hence, it is said, the one all-pervasive Being appears in limitless and varied states. This too is untenable, for it contradicts direct perception and all the many scriptural declarations of differences and of Brahman's inaccessibility to sense perception.  
+of Vedānta Deśika's commentary  
+The author introduces and refutes the doctrine that Brahman, whose nature is being, consciousness, and bliss, is present everywhere as a substance identical in nature with every existent thing. In “conscious” (*cit*), both self-luminosity and conscious agency are intended together. To meet the objection from non-perception, the opponent says “its qualities are unmanifest” and uses the example of fragrance in a precious stone. Although no fragrance is ever observed in a particular gem, people may still admit that it is made of earth. The opponent claims the same possibility for the world at large.  
+The opponent's reasoning is this: one cannot disprove the self-luminosity of the universe merely from other persons' inability to detect it, since even in the case of individual selves it is acknowledged that one person cannot directly apprehend another's self-luminosity. Nor should perception be invoked to deny consciousness to pots and similar things, since the consciousness of another subject is generally not an object whose absence perception could establish. Consciousness cannot be disproved solely by the absence of its usual effects either, since deep sleep illustrates the nonappearance of such effects; differences of intrinsic character could account for their permanent nonmanifestation in other things.  
+But one might object that nonmanifestation of consciousness can be considered only after it has first been established that the thing in question is conscious. How is the latter shown? The author presents the opponent's appeal to scripture in “everything.” The revelation:
+
+‘All this is indeed Brahman,’  
+prescribes regarding all things as Brahman, which is intrinsically characterized by knowledge and related properties. After speaking of the enjoyer, the object of enjoyment, and similar divisions, another passage declares:
+
+‘All this has been called the threefold Brahman.’ Here the opponent considers the threefoldness of actual nature the straightforward meaning. Statements concerning the fisherman, servants, and similar beings, beginning:
+</details>
+
 <details><summary>मूलम्</summary>
 
 विश्वं चित्तद्गुणानुद्भव इह घटते रत्नगन्धादिनीत्या सर्वं ब्रह्मेत्यधीतं त्रिविधमिति च तद्दाशताद्यस्य चोक्तम् ।  

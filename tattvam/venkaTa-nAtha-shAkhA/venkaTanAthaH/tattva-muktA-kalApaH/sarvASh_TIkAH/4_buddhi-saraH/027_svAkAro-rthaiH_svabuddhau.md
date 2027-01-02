@@ -1,6 +1,15 @@
 +++
 title = "027 स्वाकारोऽर्थैः स्वबुद्धौ"
 +++
+<details><summary>GPT 6 Sol.</summary>
+
+*Textual note:* The manuscript transcription in the fourth quarter is damaged around `नैकाका[रेण रक्तं]रोपरक्तं`. The reading is retained with brackets rather than silently normalized.  
+of the verse  
+It cannot be maintained that objects deposit their own form in the cognition they cause, for this would require the loss of a substratum and encounter other impossibilities. Nor does an image of another thing appear in something transparent in this way; in any case, such an image cannot arise in what is without visible form. Nor can one account for the failure to apprehend the difference between object and cognizer, since resemblance, proximity and other such conditions are inapplicable. One and the same form cannot colour both alike; moreover, on your theory that form is not distinct from what is apprehended.  
+of Vedānta Deśika's commentary  
+The author now refutes accounts devised by those Buddhists who admit external objects. The Sautrāntikas first maintain the following. Cognition, being self-manifest, is established by perception, and it is momentary, since it does not manifest as existing at earlier or later moments. Yet it cannot be wholly without an object; otherwise a series of cognitions of blue could not be distinguished causally from a series of cognitions of yellow. Nevertheless the object itself is not perceived: by the time the cognition which it conditions occurs, the causally predominant and connected instant of the object has ceased. If a later instant, unconnected with that cognition, were to be perceived, unacceptable overextension would follow. Thus a moment of the object which produces cognition is figuratively termed its “object” solely insofar as it serves as a cause that communicates its own form. This has been expressed as follows:
+</details>
+
 <details><summary>मूलम्</summary>
 
 स्वाकारोऽर्थैः स्वबुद्धौ निहित इति च नाऽऽधारहानाद्ययोगात् स्वच्छे च्छाया परस्मिन्न च भवति न च स्यादसौ रूपशून्ये ।  

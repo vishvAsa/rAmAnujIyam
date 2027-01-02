@@ -1,6 +1,16 @@
 +++
 title = "017 बुद्धित्वादिः प्रधाने"
 +++
+<details><summary>GPT 6 Sol.</summary>
+
+of the verse  
+Properties such as the state of being *buddhi* in primordial matter and its equilibrium are adventitious characteristics. Other substances also bear various properties, some taught in scripture and some established by perception. Because their varieties are endless, because enumerating each would yield little, and because minute distinctions are difficult to discern, the wise, having ascertained what is needed, do not undertake a separate examination of every one.  
+of Vedānta Deśika's commentary  
+The author has named several modes of *pradhāna*, including that of being *buddhi*, and now points out that **many more cannot be individually enumerated** on account of their number. Yet they are not therefore unreal: insofar as appropriate evidence establishes them, they are to be admitted in primordial matter in both its **causal** and **effect** conditions.  
+In primordial matter the conditions designated as *buddhi* and so on belong to the **unequal transformations** associated with manifestation, whereas the **equilibrated** condition pertains to cosmic dissolution. Other substances likewise have particular properties, some determined by scripture and some by direct perception. Thus the range of possible qualities is not confined to a short theoretical list.  
+Nor does a merely inferential challenge have authority to overturn these determinations contrary to the manner in which scriptural evidence establishes them. For instance, an inference purporting to establish the ritual purity of the human head, if in conflict with the relevant scriptural teaching, cannot simply override it. But must **every** property in every substance be separately described? No: the internal kinds of non-substances are indefinitely numerous, and a full item-by-item account would be of limited practical value. Fine distinctions between nearly similar properties may also be exceedingly hard to understand. Persons of sound judgment therefore establish the required fundamental truths without undertaking an exhaustive survey of every individual property. Their restraint does not imply that unenumerated properties lack reality or evidence. Thus concludes the statement about the infinity of varied states (17).
+</details>
+
 <details><summary>मूलम्</summary>
 
 बुद्धित्वादिः प्रधाने समपरिणतिरित्येवमागन्तुधर्माः द्रव्येष्वन्येषु चान्ये कतिचन कथिताः केचिदध्यक्षसिद्धाः ।  

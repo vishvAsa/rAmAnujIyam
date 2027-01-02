@@ -1,6 +1,14 @@
 +++
 title = "040 कर्तव्यं यन्निमित्ते"
 +++
+<details><summary>GPT 6 Sol.</summary>
+
+of the mūla  
+A rite prescribed when a particular occasion arises is of two kinds. One is performed to remove sin and resembles an optional undertaking; the other incurs a fault when neglected and so resembles an obligatory duty. Even an occasional rite can, where scripture assigns a desired benefit, acquire an additional fruit-seeking character. The fault in neglecting it is to be understood in each context, including loss of eligibility.  
+of the author's commentary  
+The question is precisely how to define the subdivisions of an occasion-bound action. “One” means an expiatory rite, *prāyaścitta*. Omitting the particular expiation, over and above the existing fault to be expiated, does not necessarily create the independent fault characteristic of a mandatory occasional duty; thus it resembles a rite voluntarily undertaken for a desired result. “The other” means a purely occasion-bound duty, whose neglect itself incurs blame and so resembles a regular obligation. The birth-sacrifice provides an example of an occasional rite with combined forms of eligibility, because it is associated with the desired purification or sanctification of the child. “Where a desire is declared” means that an explicit text can give an additional fruit even to what is otherwise occasion-bound. For obligatory and strictly occasional rites, the form of default or fault from nonperformance—such as disqualification—must be determined from the specific applicable teaching. [End of verse 40.]
+</details>
+
 <details><summary>मूलम्</summary>
 
 कर्तव्यं यन्निमित्ते सति तदुभयधा पापशान्त्यर्थमेकं तत्स्यात्काम्येन तुल्यं परमकरणतो दोषकृन्नित्यतुल्यम् ।  

@@ -1,6 +1,17 @@
 +++
 title = "120 भागे वेदाविरुद्धे"
 +++
+<details><summary>GPT 6 Sol.</summary>
+
+of the verse  
+The teachings of Paśupati, Kapila and others may be authoritative in portions not opposed to the Veda; their remaining teachings may have been declared by sages for purposes such as delusion, in which the immature become submerged. Where a major and essential part is contradictory, even thoughtful people should hesitate to trust the remainder. Being named beside the Veda does not prevent contradiction, nor does the claim that a system is immune to refutation by reasoning.  
+of Vedānta Deśika's commentary  
+An opponent proposes that just as one accepts Purāṇic passages consistent with the Veda, the teachings of Paśupati, Kapila and others should be accepted in the portions that do not oppose revelation. If so, why are these systems rejected in the *Tarka-pāda* of the Brahma-sūtras? The verse opens with the possible partial acceptance and then considers the objection.  
+From the objector's standpoint, the Veda-opposed portions may be explained as teachings intentionally promulgated for misleading the *asuras* or others, passages in which the immature become confused. One could then accept the remaining parts by analogy with selected Purāṇic texts. But “In a major portion” provides the answer: the Purāṇas that are predominantly *sāttvika*, according to Deśika's classification, do not exhibit widespread contradiction in their principal message; they broadly follow what the Veda teaches. Passages he judges *tāmasa* and contrary to the Veda are not accepted as authoritative merely because they occur in a Purāṇa.  
+By contrast, systems identified with Kapila and the Pāśupatas are, he argues, pervasively opposed to scripture on major issues. They cannot therefore be assimilated to predominantly concordant texts; at best, they may be compared with the contradictory *smṛti* and Purāṇic passages already rejected. A few isolated correct statements within a system whose main teaching is opposed to the accepted standard do not make **the whole system** trustworthy; the predominance of conflict must at least cause serious doubt even where an apparently sound passage occurs.  
+“But Sāṅkhya, Yoga, and Pāñcarātra are mentioned beside the Vedas; are these systems not also described as beyond overthrow by reasoning?” The author replies that an explicitly demonstrated contradiction with the Veda still counts as a defeating consideration. Mere juxtaposition under one heading does not eliminate relevant differences between the things juxtaposed. Thus concludes the discussion of the mixture of consonant and contradictory teaching ascribed to Pāśupata and related systems (120).
+</details>
+
 <details><summary>मूलम्</summary>
 
 भागे वेदाविरुद्धे पशुपतिकपिलाद्यागमास्स्युः प्रमाणं मोहाद्यर्थं तु शेषं मुनिभिरभिहितं यत्र मज्जन्ति डिम्भाः ।  

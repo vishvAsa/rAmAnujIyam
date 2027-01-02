@@ -1,6 +1,14 @@
 +++
 title = "022 शब्दोऽवस्थाविशेषः श्रुतिभिरभिहितस्तेन"
 +++
+<details><summary>GPT 6 Sol.</summary>
+
+of the verse  
+Scripture teaches sound as a particular state, so it is not an independent substance. Since space and the other supporting realities do not reach every place in the relevant manner, their absence elsewhere explains why the corresponding sound is absent there. The inference “Sound is a substance like a pot because it is directly apprehended by a sense” is also unsound: the proposed reason is not established before the conclusion, for we do not accept the opponent's theory that the ear itself is space.  
+of Vedānta Deśika's commentary  
+Other philosophers deny that sound is a **quality** at all and maintain that it is a **substance** in its own right. Deśika cites their opinion:
+</details>
+
 <details><summary>मूलम्</summary>
 
 शब्दोऽवस्थाविशेषः श्रुतिभिरभिहितस्तेन नैष स्वनिष्ठो व्योमादेश्चाविभुत्वात् क्वचिदपि न तु तत्सन्निधिस्तद्विदूरे ।  

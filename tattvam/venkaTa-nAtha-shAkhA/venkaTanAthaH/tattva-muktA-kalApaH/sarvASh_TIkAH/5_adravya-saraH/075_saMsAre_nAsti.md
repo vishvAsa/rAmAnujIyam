@@ -1,6 +1,14 @@
 +++
 title = "075 संसारे नास्ति"
 +++
+<details><summary>GPT 6 Sol.</summary>
+
+of the verse  
+Some declare that there is no pleasure whatsoever in transmigratory existence. That must be understood figuratively; otherwise the word “pleasure” would never have acquired its familiar meaning and could not designate the extraordinary pleasure of liberation either. The wise therefore call worldly pleasure “pain” because it is followed and attended by suffering. Do we not commonly call honey mixed with poison “poison”?  
+of Vedānta Deśika's commentary  
+Some authorities say that there is no pleasure at all in embodied life. Deśika explains this as an intentional, secondary manner of speaking. If there were literally no recognizable experience of pleasure in the world, people could never have acquired the ordinary linguistic understanding of the word “pleasure.” In that case the word could not subsequently be used to designate the supramundane bliss of liberation, since its meaning would lack an established basis. Why, then, do reliable spiritual teachers repeatedly describe mundane existence as consisting of suffering? Because its apparent pleasures are followed by, accompanied by, or enveloped in pain, and are therefore spoken of as pain for their practical and spiritual consequences. The illustration is honey contaminated by poison: even though it remains sweet honey in one respect, one calls the mixture “poison” because its harmful component governs its effect. Likewise the reality of ordinary pleasurable experience is not denied, but its fragility and subordination to suffering justify the stronger language employed by teachers. Thus the description of worldly pleasure as pain is properly interpreted.
+</details>
+
 <details><summary>मूलम्</summary>
 
 संसारे नास्ति किञ्चित् सुखमिति कतिचित्तद्घटेतोपचारान्नो चेद्व्युत्पत्तिहीनं सुखपदमधिकं तत्सुखं नाभिदध्यात् ।  

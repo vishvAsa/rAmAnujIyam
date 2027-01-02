@@ -1,6 +1,14 @@
 +++
 title = "054 नैरन्तर्यं विभूनामपि"
 +++
+<details><summary>GPT 6 Sol.</summary>
+
+of the verse  
+Even all-pervasive entities may have no interval between them, and therefore their conjunction is possible. Some deny their conjunction for want of a producing cause; but this reasoning conflicts with their own acceptance of eternal cognition. Even if an inference for beginningless conjunction were inconclusive, its contrary is not established. Scripture establishes the supreme all-pervasive reality as the support of other things, and their inseparable dependence on it is thereby known.  
+of Vedānta Deśika's commentary  
+Kaṇāda and his followers admit conjunction in general but deny conjunction between all-pervasive entities. The author challenges this exclusion. When things are without an interval, their mutual conjunction is intelligible; all-pervasive entities likewise have no intervening gap and are therefore fit for conjunction. The opponents deny it because, they say, no causal source exists: conjunction is normally produced by movement of one relatum, movement of both, or another conjunction, none of which is available for two all-pervasive things. Deśika answers through the parallel of the opponents' own theory of eternal divine cognition. When rival thinkers object that the Lord's cognition cannot exist without a producing cause, they reply that only a *produced* cognition needs a cause; eternal cognition does not. The same answer is available for a beginningless conjunction. Absence of the causes of generated conjunction can exclude a generated conjunction, not an eternal conjunction which requires no originating event. Supposing someone asks what independently proves such a conjunction, the author permits for argument's sake that the proposed inference from uninterrupted adjacency may or may not be conclusive: without a compelling proof to the contrary, impossibility has not been established. More importantly scripture speaks of the all-supporting supreme abode known as Viṣṇu, as in **“सर्वाधारं धाम विष्णुसंज्ञम्”**—“the abode called Viṣṇu, the support of all.” Being the support of the entire universe signifies the world's existence inseparably dependent upon the Supreme. Thus scriptural testimony establishes a genuine relation even among what is all-pervasive. A beginningless connection of this kind is not contradicted by the absence of a separate produced cause.
+</details>
+
 <details><summary>मूलम्</summary>
 
 नैरन्तर्यं विभूनामपि भवति ततोऽन्योन्ययोगोऽपि योग्यः केचित्तं हेत्वभावाज्जहति विहतिकृन्नित्यधीकल्पने तत् ।  

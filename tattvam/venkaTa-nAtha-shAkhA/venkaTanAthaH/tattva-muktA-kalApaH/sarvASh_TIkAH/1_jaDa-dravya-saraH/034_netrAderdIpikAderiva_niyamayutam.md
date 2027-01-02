@@ -1,6 +1,17 @@
 +++
 title = "034 नेत्रादेर्दीपिकादेरिव नियमयुतम्"
 +++
+<details><summary>GPT 6 Sol.</summary>
+
+of the mūla  
+If one tries to establish that sight and the other senses are made of fire and the other elements, as lamps and similar things supposedly are, on the ground that each apprehends colour and its own specific objects under a definite restriction, then if the ground means being an instrument of cognition it is peculiar to the subject and absent from the example. If it means mere assistance, that is not established; and mere indication or disclosure is inconclusive even in the case of collyrium and the like. The teaching of those thoroughly acquainted with scripture, that the senses arise from *ahaṃkāra*, is therefore not overturned.  
+of the author's commentary  
+The opponents of the material-causal account of primordial matter and its transformations have been refuted. Now the author answers those who maintain that the sense organs themselves are made directly of the physical elements, like bodily parts. “With restriction” means exclusively: each sense is specified as not apprehending the other sensory objects. Thus the proposed inference is: “The eye is made of fire, because it is a substance that apprehends colour but not taste and other objects, like a lamp.” Similarly the tactile organ is inferred to be made of air because it perceives touch alone among the sensory objects, as air brings out the coolness of water adhering to the body. The organ of taste is inferred to be watery because it apprehends taste alone, by comparison with water between the teeth. The sense of smell is inferred to be earthy because it alone perceives smell, by comparison with neem bark and other agents bringing out the scent of sandalwood, saffron and similar substances.  
+For the ear the proposed inference to an origin in ether takes further forms: “The ear apprehends a quality belonging to the same subordinate class of quality as its own quality, because it is an external sense, like the eye.” Or: “Sound is grasped by a sense possessing a homogeneous quality belonging to the same subordinate class, because sound is the qualifying object which determines an external sense, like colour.” Or simply: “Sound is grasped by an elemental sense, because it is an object defining an external sense.” Again: “The ear is elemental because it is an external sense, like the eye”; “ether can produce a sense because it is an element, like other elements”; or “apprehension of sound employs an elemental sense, because it is apprehension of the object determining an external sense, like apprehension of colour.”  
+The author first examines the alternatives for the reasons in the first four inferences, and criticizes them through “if as an instrument” and subsequent words. An instrument in the strict sense is that in whose presence the effect definitely takes place; a sense organ fulfils this function under its particular conjunction or contact with the object.  
+One might cite the verse:
+</details>
+
 <details><summary>मूलम्</summary>
 
 नेत्रादेर्दीपिकादेरिव नियमयुतं तैजसत्वादिसाध्ये रूपादिग्राहकत्वं यदि करणतया स्यादसाधारणत्वम् ।  

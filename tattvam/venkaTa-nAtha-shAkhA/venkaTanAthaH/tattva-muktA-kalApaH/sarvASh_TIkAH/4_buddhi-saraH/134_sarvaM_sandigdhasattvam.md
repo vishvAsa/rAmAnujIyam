@@ -1,6 +1,17 @@
 +++
 title = "134 सर्वं सन्दिग्धसत्त्वम्"
 +++
+<details><summary>GPT 6 Sol.</summary>
+
+of the verse  
+“Everything has doubtful existence”; “everything is momentary”; “things are without qualities”; “everything is eternal”; “things arise without cause”; “all cognition is invalid”; “everything is false”; “consciousness alone exists”; “there is something beyond every appearance and description”; “fixed names and forms do not apply”—the distinction among means of knowledge has been set forth to expose the emptiness of such excessive and mutually conflicting pronouncements.  
+of Vedānta Deśika's commentary  
+The preceding investigation is not aimed solely at uprooting the theory that the perceived world is false. It is also intended to reject the numerous erroneous views affiliated with such denials. The verse enumerates them briefly and the commentary identifies their proponents.  
+“Everything has doubtful existence” is assigned to the universal skeptic who attempts to break down all established things. “Everything is momentary” refers to the Vaibhāṣika, Sautrāntika and Yogācāra Buddhists. “Everything lacks qualities” can also be attributed to these schools, or in another sense to an illusionist rejecting real attributes. “Everything is eternal” refers to the Sāṅkhya account, insofar as it takes even the states of things not to be genuinely new arrivals. “Things are without cause” refers to the Cārvāka.  
+“All cognition is invalid” is assigned to the skeptical destroyer of every thesis. “Everything therefore is false” is linked to his teacher, the Mādhyamika. “Only consciousness exists” is attributed to the advocate of a consciousness-only doctrine. The statement about something beyond all **appearance and designation** is referred again to the Mādhyamika: *prakhyā* denotes cognitive appearance or awareness; *upākhyā* denotes linguistic or practical designation. Other students within those lines of transmission can be understood as included in the allusion.  
+The assertion that there can be no unqualified fixed description by name and form is attributed to the advocates of *anekānta*, who use an unrestricted pattern of multiple, sometimes sevenfold, qualifications. The author calls such claims extravagant and unrestrained formulations. His examination of perception, inference, testimony and other proposed means is intended to expose their logical defects. Thus concludes his account of the purpose of distinguishing the means of knowledge (134).
+</details>
+
 <details><summary>मूलम्</summary>
 
 सर्वं संदिग्धसत्त्वं क्षणिकमगुणकं नित्यमाकस्मिकं वा बुद्धिः कृत्स्ना न मानं निखिलमपि ततः स्यान्मृषा धीतरद्वा ।  

@@ -1,6 +1,14 @@
 +++
 title = "063 यत्सूक्ष्मं विप्रकृष्टम्"
 +++
+<details><summary>GPT 6 Sol.</summary>
+
+of the verse  
+Yogic knowledge may apprehend subtle, remote, or concealed things through the exceptional operation of its instruments, empowered by the great accumulation of unseen merit. If one asks how cognition arising through a sense faculty can concern vanished things, there is no impossibility: recognition itself provides the precedent, and the relations between cognition's instrument and its object vary in different cases.  
+of Vedānta Deśika's commentary  
+He takes up the claim that yogic knowledge cannot apprehend past and no-longer-existing objects. An opponent concedes that a yogin might apprehend objects too small, remote, or concealed for ordinary perception, because these objects presently exist and exceptionally powerful sense operations, assisted by great *adṛṣṭa* (unseen merit), may become capable of perceiving them. In such cases one may conceive some relation between the cognitive instrument and the object. But, asks the opponent, how could a cognition arising through a sense apprehend an object that has already been destroyed? Deśika replies **“No, because of the case of recognition.”** Recognition genuinely apprehends a former state of a thing, even though that particular previous state has ceased; thus an unqualified ban on cognition of what belongs to the past cannot stand. Someone might explain recognition through *saṃskāra*, the residual impression which links cognition to the former state. In the same way, the extraordinary unseen causal power of yogins may provide the appropriate relation for their apprehension of past or other exceptional objects. The operative relation between means of cognition and its object need not have just one ordinary form. Even the opponent accepts distinct forms of relation in distinct cognitive circumstances, and the same allowance must be made here. Thus the possibility of yogic knowledge of past and other unusual objects is defended.
+</details>
+
 <details><summary>मूलम्</summary>
 
 यत्सूक्ष्मं विप्रकृष्टं व्यवहितमपि तद् गृह्णती योगिबुद्धिर्भूयिष्ठादृष्टलब्धातिशयकरणवृत्त्यानुगुण्येन सिद्धा ।  

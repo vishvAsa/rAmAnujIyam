@@ -1,6 +1,15 @@
 +++
 title = "052 साध्या वस्सर्वमायाविरतिरपि"
 +++
+<details><summary>GPT 6 Sol.</summary>
+
+of the mūla  
+Is the complete cessation of illusion that you seek identical with supreme Brahman, or different from it? If identical, it would already exist before and could not be produced. If different, an additional reality would remain after liberation. If the cessation itself is then destroyed, the earlier appearance could recur; if not destroyed, it is real and Brahman is no longer without a second.  
+of the author's commentary  
+The author tests what is actually brought about by the proposed cancelling cognition. If the cessation of all māyā is the nature of Brahman, it is beginningless and cannot newly be accomplished. If it differs from Brahman, the projected world has not disappeared into complete nonduality. The opponent may accept difference temporarily and say that cessation itself will subsequently be cancelled. “If that too is destroyed” replies that if an established thing is no longer destroyed, it continues in its former nature; but destroying its destruction restores the positive thing it negated. When a prior absence ceases, a positive presence appears, and when the subsequent destruction of a thing ceases, that thing likewise reappears, since the two have analogous relations to their temporal limits. The converse relations of presence and prior absence cause the same problem.  
+If the opponent posits a destruction of that destruction, yet another destruction must be posited in turn, along with cognitions producing them, and the series has no endpoint. In our doctrine successive states of actually existing things are accepted only where they have evidential support; no contradiction arises. If the cessation remains uncancelled, however, its reality is conceded, making it an enduring second beside Brahman. The suggestion that a real absence alongside Brahman does not violate nonduality has already been refuted. [End of verse 52: Impossibility of the proposed cessation of the world.]
+</details>
+
 <details><summary>मूलम्</summary>
 
 साध्या वस्सर्वमायाविरतिरपि परं ब्रह्म तस्मात्परा वा पूर्वत्र प्रागपि स्यात्परमपि न भवेदुत्तरत्राभ्युपेते ।  

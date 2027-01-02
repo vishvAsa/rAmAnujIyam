@@ -1,6 +1,17 @@
 +++
 title = "018 शब्दाद्यास्तत्तदक्षप्रतिनियतिजुषस्सर्वतन्त्रप्रसिद्धास्तैरेकद्व्यादिसङ्ख्यैर्द्युपवनहुतभुग्वारिभूम्यस्समेताः पञ्चीकारादिनैषाम्"
 +++
+<details><summary>GPT 6 Sol.</summary>
+
+of the verse  
+Sound and the other sensible qualities, each determined by its own sense faculty, are acknowledged by all schools. Space, air, fire, water, and earth bear them in successively greater numbers. Through the processes of fivefold combination and the like, one element can present qualities associated with others. The appearance of blue in the sky does not require an intrinsic blue property to arise there merely through contact with another element; it has a different adequate explanation.  
+of Vedānta Deśika's commentary  
+The author next establishes the regular relations between the qualities beginning with **sound**, the senses that apprehend them, and their substantive supports; he also indicates how apparently foreign qualities may be experienced under adventitious conditions.  
+All schools acknowledge that **sound is apprehended by hearing**, and the remaining sensible qualities by their corresponding faculties. The five elements beginning with space and ending with earth bear successively increasing numbers of those qualities; this distribution is supported by scripture and by observation. Where an elementary component appears to have a quality ordinarily associated with another, **fivefold combination** (*pañcīkaraṇa*) and related processes account for its presence in compounded bodies.  
+As an example, the **blue appearance of the sky** can arise because of the association of the perceived region with gross material elements such as compounded earth. One should similarly analyze expressions such as “warm water” or “fragrant air”: they describe a special association with something that actually carries the heat or fragrance. There is no reason in these instances to invent a **new intrinsic property of the other element** supposedly produced there merely because of the association. That would multiply causal assumptions without necessity.  
+Consequently ordinary expressions such as “red sky” or “smoky directions” are **conditioned** or dependent upon adjuncts (*aupādhika*), not straightforward accounts of fundamental elemental properties. A supplied illustration compares the expression “dirty cloth” with the perception “yellow conch”: a conch that is not yellow in itself may appear yellow because of a distorting condition. Likewise the apparent heat of water or the apparent color of a region does not automatically establish the new intrinsic property attributed to it. Thus concludes the regular distribution of sensible qualities and their instruments of perception (18).
+</details>
+
 <details><summary>मूलम्</summary>
 
 शब्दाद्यास्तत्तदक्षप्रतिनियतिजुषस्सर्वतन्त्रप्रसिद्धास्तैरेकद्व्यादिसंख्यैर्द्युपवनहुतभुग्वारिभूम्यस्समेताः ।  

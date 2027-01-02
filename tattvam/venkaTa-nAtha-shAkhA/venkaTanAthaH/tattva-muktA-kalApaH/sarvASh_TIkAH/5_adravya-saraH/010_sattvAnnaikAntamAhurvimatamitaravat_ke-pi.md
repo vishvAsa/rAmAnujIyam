@@ -1,6 +1,17 @@
 +++
 title = "010 सत्त्वान्नैकान्तमाहुर्विमतमितरवत् केऽपि"
 +++
+<details><summary>GPT 6 Sol.</summary>
+
+of the verse  
+Some infer that every disputed entity is many-sided because it exists, as with space contained in a pot and space without it. Yet this contradicts the cognition of distinct realities. Distinguishing forms or aspects does not resolve the contradiction, for the proposed distinction generates an infinite regress. The regularities governing their own acts, speech and principles would also collapse. Even in the illustrative case, the qualifications are distinct, while the space qualified remains the same, so that descriptions such as large and small are explained without contradiction.  
+of Vedānta Deśika's commentary  
+Here an advocate of *anekānta* objects: every entity is **many-sided**, because it exists, just as the space apparently enclosed by a pot is both distinguishable from and not different from the greater space beyond it. The author replies that the proposed universal identity-and-difference is contrary to the actual cognition of the things concerned.  
+The opponent tries to remove the contradiction by saying that at the level of the **universal** things are identical, whereas in their **individual forms** they are different. The reply is that this merely transfers the difficulty to the relation between universal and individual. The universal has been introduced to account for the identity of distinct individuals. To establish in turn that the universal is itself identical with the individuals, despite their conflicting characteristics, one would need to invent another differentiating or reconciling property. That new property would call for another in its turn, leading to an **infinite regress**. Without such a property, how can two realities appearing under incompatible forms be pronounced identical in precisely the disputed respect?  
+Other unacceptable consequences follow. If being both identical and different in all respects were affirmed without a coherent limitation, no settled distinction could be maintained regarding **appropriate action**, **correct speech**, or **the established principles of a school**. The opponent's own regulated conduct and doctrinal claims would become indeterminate, for each would also admit its own contrary in the same respect.  
+The analogy of space in a pot does not save the theory. Different containing conditions—pots, water vessels and the like—give rise to descriptions such as “large” and “small” when speaking of regions of space. In that example the **limiting adjuncts** are distinct, while space regarded as their underlying reality is not thereby transformed into a thing intrinsically both identical and different from itself. A difference belonging to a conditioning adjunct may be spoken of in reference to what it conditions, without converting the conditioned reality into an internally contradictory substance. Therefore the many-sided inference fails to prove its conclusion (10).
+</details>
+
 <details><summary>मूलम्</summary>
 
 सत्त्वान्नैकान्तमाहुर्विमतमितरवत् केऽपि तद्धीविरुद्धं न ह्यत्राकारभेदात् परिहृतिरनवस्थानदोषप्रसङ्गात् ।  

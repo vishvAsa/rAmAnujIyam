@@ -1,3 +1,14 @@
+<details><summary>GPT 6 Sol.</summary>
+
+of the verse  
+Everyone knows that each sense has its own determinate class of objects. Even in crows, owls and the like, superior sight is observed only within the proper sphere of sight. In creatures such as the mānyāla and the serpent, apparent confusion of sensory functions arises merely from senses and their locations being united in unusual ways; their objects remain fixed. Expressions such as “the skin thirsts” must be understood accordingly.  
+of Vedānta Deśika's commentary  
+The author elaborates the preceding point with “Each.” The eyes and the other faculties are recognized by the definite ranges of their respective objects, and their activity is likewise so regulated. The mind must also be accepted as concerned with its own determinate sphere; that is in fact observed. Its independent capacity is found in relation to the self and related inner contents, while in dealing with external things it functions with the assistance of other senses. In regard to atoms, unseen merit and demerit, and similar super-sensuous matters, even such assistance is unavailable, since these are beyond the senses. The mind's autonomous competence regarding the self and its cognitions consequently cannot be extended without argument to external objects. The author adduces evidence for this with “Known to everyone.”  
+The opponent replies that senses sometimes exceed their usual range. A crow sees at a great distance; an owl and similar animals perceive things even in darkness. A sufficiently perfected mind might therefore come to apprehend things normally outside its sphere. The answer is “Crows.” Even the heightened power of the eyes of crows and other animals does not transgress the eyes' proper objects: it apprehends colour and things possessing colour, or what inheres in one and the same object along with colour. A crow does not taste through its eyes, nor does an owl smell through its eyes.  
+What, then, of creatures in which the functions of sense organs seem mingled? It is said that the *mānyāla* takes in and expels material through the mouth, while a serpent apparently sees and hears by the same organ. The author replies “In mānyālas.” Here the organs or functions are differently co-located, as taste and touch may occupy the same bodily site or as speech and excretion, sight and hearing can exhibit a location shared in an unusual way. It is not a case of one sense performing the distinctive task of another. The respective ranges of sensory operations are therefore not crossed.  
+The point is summarized in a verse:
+</details>
+
 <details><summary>मूलम्</summary>
 
 प्रत्येकं ह्यक्षवेद्यं प्रतिनियततया सर्वलोकप्रसिद्धं काकोलूकादिकानामपि निजविषये ह्यैक्षि चक्षुःप्रकर्षः ।  

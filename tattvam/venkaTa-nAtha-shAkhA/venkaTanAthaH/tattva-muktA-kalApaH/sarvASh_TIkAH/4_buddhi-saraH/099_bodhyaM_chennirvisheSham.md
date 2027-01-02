@@ -1,6 +1,18 @@
 +++
 title = "099 बोध्यं चेन्निर्विशेषम्"
 +++
+<details><summary>GPT 6 Sol.</summary>
+
+of the verse  
+If the single object taught by many words such as “truth” and “knowledge” were wholly without distinctions, all but one of those words would be purposeless. If each word served to exclude something different, the resulting plurality of exclusions would overthrow indivisibility. If exclusion were identical with Brahman's own essence, illusion concerning the excluded world would be impossible while that essence shines forth. Therefore, once the several words' primary meanings are abandoned, mere indirect indication is all that remains to the opponent.  
+of Vedānta Deśika's commentary  
+He now rejects by another set of alternatives the assertion that several qualifying terms communicate one entirely unqualified thing. If all the words “truth,” “knowledge,” and the rest denote the same simple, featureless reality, one term is enough; every additional word becomes pointless. The opponent may say that these terms do not affirm qualities but serve only to exclude their opposites. Yet if each supplies a distinct exclusion, Brahman is qualified by multiple exclusionary determinations and the alleged indivisible content is destroyed. This is the point of “Because the exclusions differ.”  
+Perhaps each exclusion is not an additional determination but Brahman's very essence. The diversity of negations may then seem compatible with the unity of the single essence. But that is also impossible. If Brahman in its essential nature were the exclusion of the world and were eternally self-luminous, the false appearance of that very world could not occur when its negating ground is manifest. This is expressed by “Then there would be no illusion.”  
+Someone may compare whiteness and other properties, saying that a property's own essence constitutes its difference from incompatible properties. Indeed, when whiteness itself is clearly apprehended, blackness is not superimposed upon it. Such properties can determine their own exclusion without needing a further property. But Brahman on the illusionist's account is not itself one property among others; moreover, according to that account even when Brahman is in some way manifest, the appearance of the world is not thereby removed. Brahman therefore cannot be treated simply as the exclusion of the world in the way whiteness excludes blackness.  
+The consequence is ironic. If the opponent says that the very essence of Brahman is exclusion, he becomes in this respect a follower of the Prābhākara, who treats the nature of an entity as its distinction; the threat of destroying all natural distinctions is no longer available to him. If he instead admits that a special property of Brahman constitutes its exclusion, he takes refuge in the view of Kaṇabhakṣa, Akṣapāda and other defenders of real properties; the boast that all differentiating attributes have been refuted is then abandoned. Either way the supposed indivisible sentence meaning collapses.  
+The author does not restate other arguments, which are to be examined at length in the *Bhāṣya*. The result is that, after relinquishing the genuine meanings of all the component words, the illusionist is left only with an unsupported claim of indirect indication; he cannot establish a positive indivisible meaning. Thus concludes the refutation of indivisible sentence meaning (99).
+</details>
+
 <details><summary>मूलम्</summary>
 
 बोध्यं चेन्निर्विशेषं बहुभिरपि पदैरेकतोऽन्यद्वृथा स्यादन्यव्यावृत्तिभेदात् फलमभिदधतः स्यादखण्डत्वहानिः ।  

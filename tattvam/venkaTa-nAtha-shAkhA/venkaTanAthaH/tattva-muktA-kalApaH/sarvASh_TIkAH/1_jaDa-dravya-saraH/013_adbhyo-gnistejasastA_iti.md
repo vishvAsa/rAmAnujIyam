@@ -1,6 +1,12 @@
 +++
 title = "013 अद्भ्योऽग्निस्तेजसस्ता इति"
 +++
+<details><summary>GPT 6 Sol.</summary>
+
+“There would be no contradiction concerning the principal doctrine if a matter of this kind were left undetermined. In order to teach their disciples this, earlier masters sometimes refrained from settling a question.”  
+Thus ends section fifteen: the examination of the division between causes and modifications.
+</details>
+
 <details><summary>मूलम्</summary>
 
 अद्भ्योऽग्निस्तेजसस्ता इति न हि वचसोर्बाधितुं युक्तमेकं निर्वाहः कल्पभेदाद्यदि न दृढमितात्तत्त्वसृष्ट्यैकरूप्यात् ।  

@@ -1,6 +1,15 @@
 +++
 title = "002 नानासिद्धान्तनीतिश्रमविमलधियोऽनन्तसूरेस्तनूजो वैश्वामित्रस्य"
 +++
+<details><summary>GPT 6 Sol.</summary>
+
+of the verse  
+Veṅkaṭeśa, son of Anantasūri, whose understanding was purified through diligent study of the methods of many systems; grandson of Puṇḍarīkākṣasūri, of the Viśvāmitra lineage and performer of extensive sacrifices; having heard from the venerable Rāmānuja what is sound and what is unsound, and having acquired extraordinary greatness through the grace of his teacher Varada, composed the *Tattva-muktā-kalāpa*.  
+of the *Sarvārtha-siddhi* commentary  
+In order to establish that the proposed composition deserves confidence, the author demonstrates the distinctive excellence of his lineage of teachers by beginning with the word **“नाना”** (“various”).  
+The **sound** (*sat*) is that which is established by valid means of knowledge and deserves acceptance by a person seeking liberation. What is other than this is the **unsound** (*asat*). What is intended here is to hear and understand the sound as sound and the unsound as unsound. The word “from that” signifies that hearing itself is the cause [of the knowledge and accomplishment just mentioned]. Thus ends the second section.
+</details>
+
 <details><summary>मूलम्</summary>
 
 नानासिद्धान्तनीतिश्रमविमलधियोऽनन्तसूरेस्तनूजो वैश्वामित्रस्य पौत्रो विततमखविधेः पुण्डरीकाक्षसूरेः ।  

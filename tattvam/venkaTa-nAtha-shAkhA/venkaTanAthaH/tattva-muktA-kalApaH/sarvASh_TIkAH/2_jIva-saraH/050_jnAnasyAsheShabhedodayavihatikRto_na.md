@@ -1,6 +1,16 @@
 +++
 title = "050 ज्ञानस्याशेषभेदोदयविहतिकृतो न"
 +++
+<details><summary>GPT 6 Sol.</summary>
+
+of the mūla  
+It is not reasonable that a final cognition canceling every apparent difference should destroy itself. Fire, even after consuming its fuel, can be extinguished by wind and other causes. If another cognition destroys the last, another must destroy that one, producing infinite regress. But if the last cognition is not extinguished, how can every form of difference finally cease?  
+of the author's commentary  
+The claimed final nondual cognition that destroys the world was already rejected because no appropriate means could produce it. There is another defect: nothing can explain its own subsequent disappearance. What destroys the cognition that annihilates ignorance? Not pure Brahman as its object, because the opponent refuses any causal role to pure Brahman; nor impure Brahman, since all impurity is supposed to have been eliminated. For the same reason it cannot be destroyed by another indefinable appearance. Its destruction also cannot be accomplished simply by the prior destruction of something else, since the opponent's own analyses would raise insoluble questions whether destruction is identical with or different from being, real or false, and so forth.  
+If the cessation of the final cognition had no cause, its beginning at a particular time would be inexplicable. If that cessation were beginningless, how could the cognition it negates ever occur? The remaining claim would be that the cognition destroys itself. But mere presence of an existing thing never produces its own absence without another relevant condition. “Fire” rejects the analogy of a fire dying with the fuel it burns: even there an additional process is visible. A lamp may be extinguished by wind or by moths and other things. What appears to be spontaneous extinguishing is the loosening of an aggregate through the movement and separation of parts, activated by unseen causes. No underlying substance is thereby annihilated; its change of state makes it invisible.  
+The example of clearing muddy water with the powder of the clearing-nut (*kataka*) is no better. The powder does not annihilate mud but separates and collects it; the powder itself does not simply vanish either, but ceases to be mixed with the water. If another cognition ends the final cognition, another cognition must in turn end that second cognition, without a principled stopping point. Perhaps the final counteracting cognition need not perish by itself or another. “If it does not cease” replies that its continued existence would leave enduring links to the “I” and the bodily identifications that are allegedly to disappear completely. [End of verse 50: No cause for cessation of the cancelling cognition.]
+</details>
+
 <details><summary>मूलम्</summary>
 
 ज्ञानस्याशेषभेदोदयविहतिकृतो न स्वनाश्यत्वयुक्तिर्वाताद्यैरेव सद्यश्शममधिकुरुते दग्धदाह्योऽपि वह्निः ।  

@@ -1,6 +1,38 @@
 +++
 title = "070 वायुर्दोधूयते यद्यदयमुडुगणो"
 +++
+<details><summary>GPT 6 Sol.</summary>
+
+>  
+> “The Person alone is all this.”  
+>
+
+>  
+> “You pervade everything; therefore You are everything.”  
+>
+
+>  
+> “Since the Infinite is all-pervasive, I abide as He,” [under the intended relation, not through numerical identity].  
+For the same reason emphatic expressions such as  
+> ब्रह्मैवेदं सर्वम् । — “All this is Brahman itself,”  
+>  
+> आत्मैवेदं सर्वम् । — “All this is the Self itself,”  
+>  
+> यत्र त्वस्य सर्वमात्मैवाभूत् । — “But where everything has become the Self for him,”  
+intend to exclude the idea that things exist without Brahman as their inner Self. The text
+
+>  
+> “Here there is no multiplicity whatsoever,”  
+is to be handled in the same way. If it only negates multiplicity **in Brahman**, then, given Brahman's unity, still less can it straightforwardly negate its qualities and manifestations. If, to avoid strained verbal interpretation and redundancy of “whatsoever,” the opponent instead reads it as “nothing multiple exists **in** Brahman,” the world is not thereby negated. A thing absent from Brahman may exist in its own substratum or independently in the way that impermanent, dissolving waves exist in theirs. If the opponent says the intention must be to negate the world because Brahman is known as the omnipresent substrate of all, the passage should simply have said “nothing exists”; the locative expression “here” would otherwise be useless, like the proverbial udder on a goat's neck.  
+If the passage instead states that multiplicity does not exist **in the world**, or that nothing multiple exists there, it again need not invalidate the nature of the world: it expressly concerns the denial of multiplicity under a given description. To avoid conflict with what is observed and heard, one may understand it as prescribing contemplation of everything through its similarity in having Brahman as its inner Self, or as prohibiting a merely external awareness that contrasts dull and intelligent, friends and enemies, and other distinctions. Such interpretations are supported by statements including:  
+> एकधैवानुद्रष्टव्यः । — “It is to be contemplated as one.”  
+>  
+> विद्याविनयसंपन्ने । — “In a person endowed with learning and humility ...”  
+>  
+> सुहृन्मित्रार्युदासीने । — “Toward well-wishers, friends, enemies, and the indifferent ...”  
+Thus every such statement must be assigned an interpretation compatible with all the evidence. The verse takes as an example:
+</details>
+
 <details><summary>मूलम्</summary>
 
 वायुर्दोधूयते यद्यदयमुडुगणो बम्भ्रमीति द्रुतं खे तेजो जाज्वल्यते यद्यदपि (जलनिधि)न जलधिर्माधवीं दोधवीति ।  

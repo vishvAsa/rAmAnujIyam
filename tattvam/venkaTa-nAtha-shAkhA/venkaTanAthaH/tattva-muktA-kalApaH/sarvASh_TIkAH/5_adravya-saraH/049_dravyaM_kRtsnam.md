@@ -1,6 +1,15 @@
 +++
 title = "049 द्रव्यं कृत्स्नम्"
 +++
+<details><summary>GPT 6 Sol.</summary>
+
+of the verse  
+A theorist may claim that all matter, being fundamentally one and all-pervasive, has by nature no bounded magnitude. The conception of parts is due to limiting conditions, as portions of space are distinguished by pots; here the conditions are states of matter itself. The boundedness of a pot's shape, and the language of its sides, would then attach to those states, not to separate substances. Not so, because limited things are established as such independently of the proposed external boundary.  
+of Vedānta Deśika's commentary  
+He reports a theory that matter does not genuinely differ in magnitude as atomic, great, and so forth; all distinctions are merely differences of state. Its proponents hold that primordial matter is one all-pervasive substance, citing descriptions of primordial matter as unconscious and existing for another's sake. Since a single underlying substance can assume numerous states, they regard this account as simpler than a plurality of distinct bounded substances. Asked how one can then divide it into parts, they answer: parts are attributed through limiting conditions, just as the spaces inside different pots are conceived as portions of one space. In the case of matter, the condition is the particular state which matter assumes. These different states ground the language of plurality. Nor, they continue, need we admit separately bounded objects to explain a pot's bounded shape. What appears enclosed is the shape or configuration which primordial matter has assumed, and it is to this shape that people ascribe sides and surrounding edges. There is no need, on the proposal, for independently fixed magnitudes in matter itself.  
+Deśika rejects the universal conclusion at **“Not so.”** The evidence of actual experience is decisive: pots, cloths, and other familiar things are perceived as having determinate spatial extents. The perceived boundedness is not established solely through reference to an independently apprehended limit or surrounding condition, as though the object first had no size of its own. If the proposed surrounding boundary were required to possess a determinate extent, that boundary in turn would need an extent that is not merely borrowed from another; thus somewhere intrinsic magnitude has to be accepted. One cannot explain away every magnitude as purely adjunct-dependent while still using bounded adjuncts in the explanation.
+</details>
+
 <details><summary>मूलम्</summary>
 
 द्रव्यं कृत्स्नं स्वभावात् परिमितिरहितं व्यापकैकत्वयुक्तेरौपाधिक्यंशकॢप्तिर्घटगगननयात्स्यादवस्था ह्युपाधिः ।  

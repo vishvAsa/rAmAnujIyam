@@ -1,6 +1,14 @@
 +++
 title = "087 कृष्यादौ मर्दनादावपि"
 +++
+<details><summary>GPT 6 Sol.</summary>
+
+of the verse  
+One may object that farming and grinding produce results without anyone else's favor and that ritual acts should do likewise. This is not sound: a mere analogy cannot overthrow an established truth. Counterexamples are available in ordinary life, where obedience to a ruler's commands brings favor or displeasure and their consequent results. The established explanation is therefore preferable; to reject it would also undermine other accepted knowledge.  
+of Vedānta Deśika's commentary  
+An opponent argues that ordinary activities such as cultivation and grinding produce their results through their own intrinsic causal powers, without having first to secure the pleasure of another person. Why should Vedic works not produce their promised effects in the same fashion? Deśika replies that an analogy drawn from selected ordinary cases is never by itself sufficient to cancel what an independent authoritative means of knowledge has established. Otherwise any well-grounded distinction could be attacked with a poorly matched example. The author also offers an analogy on the other side. When subjects obey or disobey a king's commands, they encounter his favor or anger, and those states of the ruler are recognized as determining rewards and penalties. This is evident in ordinary experience. Scripture likewise establishes the Lord's favor and displeasure as mediating the results of prescribed and prohibited conduct. Since both authoritative instruction and the relevant ordinary comparison support the latter explanation, it is reasonable for the opponent to acknowledge it. Rejecting something jointly upheld by an appropriate authority and analogy merely because some other acts operate differently would, by the same reasoning, force the rejection of many other realities that the opponent accepts as established. Thus self-sufficient intrinsic result-production by all ritual acts has not been proved.
+</details>
+
 <details><summary>मूलम्</summary>
 
 कृष्यादौ मर्दनादावपि च न हि परप्रीतिमूला फलाप्तिस्तद्वत् स्याच्छास्त्रसिद्धेष्विति न सदफलं ह्यत्र दृष्टान्तमात्रम् ।  

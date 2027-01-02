@@ -1,6 +1,14 @@
 +++
 title = "007 प्रत्यक्त्वं पुंसि"
 +++
+<details><summary>GPT 6 Sol.</summary>
+
+of the mūla  
+Some define the self's inwardness merely as its being the substratum of awareness directed toward itself. It is more fitting to understand inwardness as its shining to itself through itself, since its self-manifestation is established. In relation to himself he is inward; to others he is apprehended as “you” or “this.” Whatever always shines only to another is outward, whether it be insentient or even conscious.  
+of the author's commentary  
+The statement “Some wise person beheld the inward self” teaches the self's inward nature. When its meaning is examined, certain scholars say it consists simply in the knower's not differing from the object known. “Shining to itself,” however, distinguishes two senses of inwardness on the basis of self-manifestation. If inwardness is intrinsic to the self, why is another observer's cognition not also expressed as “I”? “Inward” gives the reply: being known by someone else's thought is not appearing to oneself. To the other's awareness, the self facing that person is indicated as “you” or, elsewhere, “this.” In relation to its own awareness, or its own nature, it shines as the subjective “I.” Thus, considered under the aspect that makes it an “I,” every self is inward, even though to another it is “you.” To what, then, does “outward” properly apply? “What appears” answers: whether insentient or sentient, anything whose manifestation is consistently to another subject is an outward object under that relation; it is not thereby manifested to itself. This accounts for the corresponding rule of linguistic designation. [End of verse 7: The meanings of inward and outward.]
+</details>
+
 <details><summary>मूलम्</summary>
 
 प्रत्यक्त्वं पुंसि केचित् स्वविषयधिषणाधारतामात्रमाहुः स्वस्मै स्वेनैव भानं तदिति समुचितं तत्स्वतस्सिद्धिसिद्धेः ।  

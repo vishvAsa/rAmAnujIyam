@@ -1,6 +1,14 @@
 +++
 title = "066 अन्ये चानादिशुद्धाः"
 +++
+<details><summary>GPT 6 Sol.</summary>
+
+of the mūla  
+There are also countless other exalted beings, known from scripture, eternally pure. As they have been without karma from beginningless time, they have never entered the bondage of transmigration. Both those who exist to serve and their Lord perceive all realities as delightful at every time; the creator of the worlds confers the same enjoyment in this respect upon the eternally free and the liberated.  
+of the author's commentary  
+Some followers of other systems say:
+</details>
+
 <details><summary>मूलम्</summary>
 
 अन्ये चानादिशुद्धाः श्रुतिसमधिगतास्सूरयस्सन्त्यसङ्ख्याः कर्माभावादनादेर्न तु भवति कदाऽप्येषु संसारबन्धः ।  

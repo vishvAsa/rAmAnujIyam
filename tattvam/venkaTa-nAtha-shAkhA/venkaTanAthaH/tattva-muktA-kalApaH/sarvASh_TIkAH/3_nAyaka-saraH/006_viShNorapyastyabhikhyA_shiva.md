@@ -1,6 +1,14 @@
 +++
 title = "006 विष्णोरप्यस्त्यभिख्या शिव"
 +++
+<details><summary>GPT 6 Sol.</summary>
+
+of the verse  
+“Śiva” is also a name of Viṣṇu, for the established sense of supreme auspiciousness applies here without qualification. Thus the one declared to be meditated upon as Śiva is that very Lord. The statement “Śiva alone” does not refute this: its darkness has already been said to be governed by Nārāyaṇa, and otherwise many texts would contradict it. In the Great Upaniṣad, moreover, the arising and dissolution of Brahmā, Īśāna, and others are stated; the darkness passage says nothing comparable.  
+of Vedānta Deśika's commentary  
+The word *śiva* does not apply to Nārāyaṇa merely because He possesses auspicious qualities in abundance; it is also actually one of His names. Thus the author says “Viṣṇu also has the designation,” since the thousand names include:
+</details>
+
 <details><summary>मूलम्</summary>
 
 विष्णोरप्यस्त्यभिख्या शिव इति शुभतारूढिरत्रानुपाधिस्तस्माद्ध्येयः श्रुतोऽसौ शिव इति शिव एवेति वाक्यं त्वनुक्तिः ।  

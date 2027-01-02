@@ -1,6 +1,17 @@
 +++
 title = "080 जातौ शक्तिर्लघुत्वात्"
 +++
+<details><summary>GPT 6 Sol.</summary>
+
+of the verse  
+Some say that restricting a word's primary power to the universal is simpler, and that the individual is then indicated by the established secondary usage of a term not expressly abstracted; in this manner a word such as “cow” differs from “cowhood.” If so, the same explanation would apply to expressions for relationally conditioned properties. The supposed distinction is weak. Let ordinary training determine where implication is required and where it is not.  
+of Vedānta Deśika's commentary  
+Failing to appreciate the objection already stated, the proponent of indirect indication again defends his view by appealing to economy. “In the universal” introduces his claim: to assign primary denotative power only to the universal requires fewer distinct objects of signification, so words primarily signify the universal alone.  
+What, then, distinguishes “cow” from “cowhood,” if both primarily designate cowhood? The opponent says “By difference from abstracting expressions.” The word “cowhood” presents the universal as the principal referent, while “cow,” being non-abstracting, has an established secondary indication which does not abandon the universal (*ajahallakṣaṇā*): while retaining cowhood, it makes known the cow which bears it. That, he maintains, is precisely the difference between abstracting and non-abstracting expressions.  
+The author restates this position with “Some have said,” and rejects it by a parallel case in “If so.” The same method would have to be followed with words designating conditioned attributes (*upādhi*): one would say that their primary power rests only in the condition and their reference to the conditioned bearer is due to established indirect signification. The opponent may respond that terms for natural universals differ from those based upon conditions. That is a weak distinction, for when the underlying reasoning is the same, mere difference in the class of property is not explanatory. Just as an expression based on a conditioning property directly communicates the bearer where usage requires it, an expression based upon a natural kind need not abandon the bearer.  
+How, then, are fixed cases of secondary indication, as in “A settlement on the Ganges,” explained? The verse says “Let the rule be fixed through learning.” Everywhere we must rely on actual comprehension. That comprehension depends on learned usage, and learned usage is regulated through the succession of instructors. The teachers impart “cow” as denoting an entity that is the locus of cowhood, while “cowhood” is taught as expressing the abstract state itself. This explains the distinction between abstracting and non-abstracting expressions without treating the direct qualified reference of “cow” as secondary. Thus concludes the rejection of the view that reference to an individual depends upon implication alone (80).
+</details>
+
 <details><summary>मूलम्</summary>
 
 जातौ शक्तिर्लघुत्वात् भवति च वचसां भाषणं जातिमात्रे भेदो निष्कर्षकेभ्यस्त्विह परमजहल्लक्षणाया निरूढिः ।  

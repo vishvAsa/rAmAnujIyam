@@ -1,6 +1,16 @@
 +++
 title = "102 मानं वेदोऽपि"
 +++
+<details><summary>GPT 6 Sol.</summary>
+
+of the verse  
+A logician seeking to prove that even the Veda is valid because of the merit of its speaker reasons from a generic cause of cognition to an additional cause of its being correct. Let him explain why he introduces the qualification “being produced” into the reason “being a kind of cognition.” If an eternal omniscient Lord is established, or if He is not, the qualification serves no sound purpose.  
+of Vedānta Deśika's commentary  
+Those who maintain that validity arises from something external say that the Veda is valid because its speaker possesses excellence. Their intended inference is: “Valid cognition depends on an additional cause beyond the cause of cognition as such, because, being produced, it is a particular kind of cognition, like invalid cognition.” This argument proceeds from the generic causes of cognition to an alleged special cause of its validity. It employs an additional condition, the supposed trustworthy utterance of a person possessing the requisite qualities. The analogy is that invalid cognition is supposed to arise from an additional cause, the utterance of someone untrustworthy, and valid cognition similarly from the utterance of someone trustworthy. The verse summarizes this with “By another procedure.”  
+The author answers with “Produced.” Why include “being produced” as a qualification to the reason “being a particular kind of cognition”? The opponent cannot justify this addition whether an eternal Lord who possesses valid cognition is established or not. Suppose He is established. His cognition is eternal and therefore has no originating cause; its validity, likewise, cannot be produced by an additional cause. Intrinsic validity is thus admitted in at least that case. If eternal divine cognition falls within the subject class “cognition,” it lacks the added requirement of being produced. If it is excluded from that class, the opponent has conceded that at least one valid cognition possesses validity without an external special cause.  
+Suppose instead that no eternal Lord with eternal valid cognition is established. The adjective “produced” then serves no necessary purpose, because the putative counterexample of eternal cognition to be excluded by it has not been established. In either case the added qualification fails to prove that validity must be generated from something beyond cognition's own cause. Thus concludes the refutation of the inference intended to establish extrinsic production of validity (102).
+</details>
+
 <details><summary>मूलम्</summary>
 
 मानं वेदोऽपि वक्तुर्गुणत इति परं न्यायवित्साधयिष्यन् सामान्याद् बुद्धिहेतोः प्रमितिमधिकतस्साधयत्यन्यनीत्या ।  

@@ -1,6 +1,14 @@
 +++
 title = "081 द्वारं तत्तत्फलाप्तेः"
 +++
+<details><summary>GPT 6 Sol.</summary>
+
+of the verse  
+Scripture determines that the favor and displeasure of the deity are the means whereby each fruit is obtained. Sacrifice means worship of the deity, as those versed in words know. When scripture itself teaches the required intermediary, an expert interpreter should not imagine another unmentioned one. Otherwise established interpretive examples, including the night-sacrifice, would be abandoned.  
+of Vedānta Deśika's commentary  
+He defends the understanding of *adṛṣṭa* through divine favor or displeasure, which was earlier put forward. Hundreds of texts teach that results follow the Lord's gracious or adverse response. He cites statements such as **“स एवैनं भूतिं गमयति”**—“He indeed brings this person to prosperity”; **“स एनं प्रीतः प्रीणाति”**—“Being pleased, he gives that person satisfaction”; **“एष एव साधु कर्म कारयति तम्”**—“He himself makes that person perform good action”; and **“क्षिपाम्यजस्रमशुभान्”**—“I continually cast down the wicked.” The verbal root *yaj* is understood in the sense of worshiping a deity, and worship is well known as a distinctive form of service that produces favor. Therefore the Vedic view is that Bhagavān, propitiated through sacrifice and other duties, gives the appropriate fruit. There is no justification for postulating an additional mysterious medium once scripture has already disclosed the needed causal factor as the Lord's resolve or favor. Mīmāṃsā itself recognizes that matter necessary to understanding an injunction may be supplied by explanatory or laudatory passages (*arthavāda*). For example, in the *rātri-satra* discussions the statement **“प्रतितिष्ठन्ति ह वा एते य एता रात्रीरुपयन्ति”**—“Those who undertake these nights become established”—is used to identify the promised result as establishment or stability. Similarly, while an injunction specifies heaven as the desired result, texts describing it as **“दुःखेन यन्न संभिन्नम्”**—“that which is not mingled with sorrow”—help determine what heaven means. Since such statements fill in what the injunction requires, their factual bearing is recognized. By the same interpretive principle, scriptural declarations concerning divine favor should be accepted as revealing the intermediary through which deeds receive their fruits. Thus the unseen is understood in relation to the deity's favor and displeasure.
+</details>
+
 <details><summary>मूलम्</summary>
 
 द्वारं तत्तत्फलाप्तेः श्रुतिभिरवधृतौ देवताप्रीतिकोपौ व्याचक्रे देवपूजा यजनमिति न तन्न श्रुतं वाक्यविद्भिः ।  

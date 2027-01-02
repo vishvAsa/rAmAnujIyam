@@ -1,6 +1,19 @@
 +++
 title = "005 आवापोद्वापतस्स्युः कतिकति"
 +++
+<details><summary>GPT 6 Sol.</summary>
+
+of the verse  
+Through the endless assertions and denials concerning different matters, how many doctrines may there not arise by addition and omission, like the countless creations of poets' minds, made attractive by unlimited specious arguments! Yet the light of reality can at once efface every one of these doctrines, however unrivalled it may seem. Once a person's humanity has been correctly recognized, mistaken perceptions such as his being a tree stump do not spring up again.  
+of the *Sarvārtha-siddhi* commentary  
+A further doubt is raised: **The claim “I shall establish every relevant truth after removing all the disagreements produced by every opposing doctrine” appears impossible, since the varieties of doctrinal positions arising in the past, present, and future are without limit.** Taking up this objection, the author establishes, by instructing the person concerned in the decisive principle, that it is nevertheless possible to remove the entire class of undesirable consequences and secure everything desired. He begins with **“आवाप”** (“addition”).  
+Even within a single philosophical system, different commentators may add certain objects of knowledge or omit them; this is why there are designations for adherents who accept only a part of a doctrine.  
+**“कविधीचित्रवत्”** (“like the creations of poets' minds”): poetry and similar compositions produced by the intellects of poets constitute such creations; likewise, varieties of doctrines can arise in endless numbers. The construction is: “because the assertions that things exist and that they do not exist concerning this and that object are limitless.” The words **“अस्ति”** (“it exists”) and **“नास्ति”** (“it does not exist”) refer to assertions or usages.  
+**“कुहना”** means pretence or deception. The **specious arguments** associated with it take the forms of fallacious reasons (*hetvābhāsa*), quibbling (*chala*), and futile rejoinders (*jāti*). To say that philosophical conclusions are “adorned” by these arguments is to say that they appear to be correct.  
+**“तत्त्वालोकः”** (“the light of reality”) signifies a true and determinate cognition of things. The word **“सहसा”** (“at once”) is used because no further condition is required to dispel the doubt under discussion. **“निस्सम”** (“without equal”) also suggests unsurpassed strength: something unobstructed and incapable of being defeated or contradicted.  
+The author then adds a further illustration, one that supports his statement and conveys a special meaning of the conclusion of the Vedas, beginning with **“पुंस्त्वे”** (“when the state of being a human being is recognized”). **“पुनर्न प्राणिता”** (“are not brought to life again”) means that the erroneous appearances do not reappear, because the conditions that produce doubt and mistaken judgment have ceased. Thus ends the fifth section: the purpose of knowledge of reality.
+</details>
+
 <details><summary>मूलम्</summary>
 
 आवापोद्वापतस्स्युः कतिकति कविधीचित्रवत्तत्तदर्थेष्वानन्त्यादस्तिनास्त्योरनवधिकुहनायुक्तिकान्ताः कृतान्ताः ।  

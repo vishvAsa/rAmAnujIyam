@@ -1,6 +1,91 @@
 +++
 title = "061 शुद्धस्याशुद्धसृष्टिक्रम इति"
 +++
+<details><summary>GPT 6 Sol.</summary>
+
+of the verse  
+The Vedas and Buddhist scriptures alike would themselves be unreal; so too their authority, their knower, the cognition they produce, its result, and the very opposition between permanence and impermanence in cognition. Thus, to swallow the immature students of the three Vedas, clever proponents of a counterfeit nonduality seem to have concealed their own hostility to the Veda beneath a breastplate of Upaniṣadic expressions.  
+of Vedānta Deśika's commentary  
+Those who contend that distinctions among valid means, their objects, and related categories are established only through illusion have no substantive reason to adopt the teaching of the Upaniṣads instead of the doctrines of Yogācāra Buddhism and similar schools. Their adoption of Vedic language serves only to entice the uncritical. This is the purport of the verse beginning “the Vedas.” “Themselves” means their own nature; the particle “also” includes their functions and assisting causes. Their *mānatā* means their status as valid means of knowledge, and “in this manner” means that even the authority of both Veda and Buddhist scriptures is declared unreal.  
+The Buddhist denies any enduring knower, so according to that school the knower is unreal. The nondualist likewise ends with an unreal knower: his self is pure experience and cannot in that condition be a distinct **knowing agent**, while the “I” experienced as the support of awareness is attributed to a transformation of ignorance. All cognition is declared unreal by the Madhyamika. For the *māyāvādin*, any cognition whose truth is to be **established by scripture** is distinguishable from the sole absolutely real thing precisely because it requires establishment.  
+Further, the permanence which the nondualist ascribes to consciousness becomes imaginary if consciousness is held devoid of distinguishing characteristics; the momentariness proposed by Yogācāra Buddhism is equally imaginary on the nondualist account, because it makes the distinctive features of momentary cognitions, their objects, and their knowers unreal. “Result” includes speech, rejection and adoption of objects, and the other practical products of knowing. Thus the two positions approach the same outcome on every side.  
+The author then speaks as though asking what reason remains for one to prefer the one doctrine over the other when so many consequences are alike. This is the force of the reference to people “concealed beneath the breastplate of the Upaniṣads.” The intended critique requires no additional technical gloss. An earlier formulation attributed to Yādavaprakāśa summarizes the parallel:
+
+>  
+> “The Veda is unreal; scripture composed by the Buddha is unreal; the authority of each is unreal. The knower is unreal, and so are cognition and its fruit: you and the Buddhists stand in the same assembly.”  
+Thus concludes the comparison of proponents of the world's unreality with Buddhists (verse 59).
+
+of the verse  
+Whether your own doctrine is established or unestablished, the contrary doctrine of others attains establishment. If the Veda lacks authority, your desired conclusion falls; if it has authority, it falls likewise. Whether liberation is to be accomplished or cannot be accomplished, your position is undone, and other matters are affected in the same way. Thus this arrow of Rāma, dispatched against the demons, is directed toward those who practise a Rāhu-like, head-only interpretation of the Veda.  
+of Vedānta Deśika's commentary  
+The author now gives various examples of the indefensible alternatives in the position of those who would rob the world of reality. “Your doctrine” means what a person ultimately settles upon as the conclusion of inquiry. Is that conclusion unestablished, merely established in error, or genuinely established? If unestablished or erroneously established, the opposite position affirmed by another school would remain the one genuinely established. If genuinely established, what kind of valid cognition establishes it—empirical or absolute? The appeal to merely empirical validity has already been answered. If such cognition could establish the Advaitin's position, why would it not equally establish rival positions? If the Advaitin invokes his alleged counterarguments to distinguish them, the opponents will invoke counterarguments against his doctrine. If he calls theirs mere semblances, they will return the same charge against his. The added defects of self-contradiction remain in his own theory.  
+This dilemma is summarized by the verses:
+
+>  
+> “If the conclusion of one's own scripture is established, ordinary conclusions are established; if the conclusion of one's own scripture is not established, ordinary conclusions are still established.”  
+Next: are the Vedas authoritative or not? If not, how can their proposed subject matter be established through them? Otherwise why could the contents of non-Vedic scriptures not be established by precisely the same procedure? The opponent asks how a nonauthoritative report nevertheless produces fear, amazement, or similar effects. The reply is that we do not deny that an invalid cognition can produce practical consequences **of its own kind**. We deny only that the actual truth of its object is established through it.  
+If the Veda **is** authoritative, is that authority real or unreal? Is it Brahman's own nature or something additional? It cannot be simply Brahman's nature, for Brahman cannot become a property of linguistic words in that fashion. If it is another real entity, real nonduality fails. If it is unreal, the previous answer applies and it cannot establish the objective conclusion.  
+The author turns to liberation. Is liberation something Brahman must accomplish by a means, or something that cannot be accomplished because it is Brahman's very nature? If accomplished, is it a positive condition or an absence? A positive condition introduces a second real entity and destroys nonduality. An absence forces us to distinguish between an absence opposed to something real and one opposed to something unreal. The former opposes the opponent's acknowledged conclusions. The latter establishes the unreality even of destruction itself, for the cessation of something with no established existence cannot acquire an existence of its own. If liberation is instead eternally incapable of being accomplished, the prescribed means to attain it lose their function. Equal dilemmas confront the claims that Brahman is self-luminous, that one thing is established by itself or by another, and similar assertions.  
+The verse concludes with the image of Rāma's irresistible arrow. The arrow, like these arguments, is intended to be irresistible wherever directed; calling it “dispatched against demons” points to the opposition's propagation of a *māyā* that contradicts its own affirmations. Calling the opponents “Rāhu-like interpreters” alludes to the mythic head without a body: a discipline of Vedic interpretation that originally investigates the whole body of scriptural testimony has been reduced to retaining only an isolated head, a collection of interpretations stripped of their connected limbs. Thus ends the enumeration of dilemmas facing the assertion that the world is unreal (verse 60).
+
+of the verse  
+The account of how impurity-bearing creation proceeds from the pure Lord has been given. Yet scripture also teaches His eternal realm in the principle of pure *sattva*; tradition remembers it likewise, although bodies and other particular manifestations there may have their conditions. The Vedic statement “One alone existed before creation” concerns what was **going to be created**. Otherwise, if the opponent's own *māyā*, limiting factors, and the like dissolved completely, farewell to the production of the universe!  
+of Vedānta Deśika's commentary  
+Having concluded the discussion of objections which had arisen in sequence, the author returns to the principal subject, the particular kinds of creation connected with the Supreme. The eternal manifestation (*nitya-vibhūti*) had been mentioned and characterized at the outset of the work. Since its exposition is comparatively limited in length and because of the order proper to the subject matter, it is now examined after consideration of the supreme reality who is both the principal goal to be attained and the means of attainment. This is introduced by “of the pure Lord.”  
+The renewed mention of the Lord's **purity** rules out the suspicion that, although autonomous, He might be defiled because inert and impure substances enter into His manifestations or because He creates and governs those substances. The sentence “the mode of impure creation has been stated” implies that the account of **pure** creation remains to be given. “In the principle of pure *sattva*” recalls what has already been established and at the same time indicates that there is evidence for such a principle.  
+The author establishes that the Lord's realm is not constituted by ordinary matter through the word “abode.” Scripture says:
+
+>  
+> “The enlightened ones always behold that supreme abode of Viṣṇu.”  
+As explained in the *Vedārtha-saṃgraha*, this teaches a **place characterized by the sages' perpetual vision**. Related passages say:  
+> आदित्यवर्णं तमसः परस्तात् । — “Radiant like the sun, beyond darkness.”  
+>  
+> क्षयन्तमस्य रजसः पराके । — “Dwelling far beyond this realm of passion and matter.”  
+The Śāṭyāyanins likewise recite:
+
+>  
+> “In that mighty, firm, widely extended hall of a thousand pillars, where the God of gods resides.”  
+The description in the **Throne Teaching** (*paryaṅka-vidyā*) of the Kauṣītakins should also be read here. This evidence is summarized in the *Ṣaḍartha-saṃkṣepa* under expressions signifying distinctness, locus, dwelling, and verbal revelation. The demonstrative in “that supreme abode” signals the recognized place referred to also in:
+
+>  
+> “That supreme abode of Viṣṇu which discerning, wakeful sages kindle or illuminate in contemplation.”  
+The verse's “remembered also” states that this scriptural meaning is securely confirmed by explanatory tradition. The *Uttara-rāmāyaṇa* speaks of  
+> तं च ... आकाशं सनातनम् । — “And that eternal expanse,”  
+and the *Mahābhārata* of  
+> दिव्यं स्थानमजरं चाप्रमेयम् । — “The divine abode, undecaying and immeasurable.”  
+The *Bhagavat-śāstra* and its *saṃhitās* give extended descriptions.  
+A view attributed to Yādavaprakāśa is then considered. Since scripture speaks of “the supreme sky in the Imperishable,” perhaps the Lord's abode, enjoyed also by liberated souls, is only a special transformation of the three-guṇa substance located between the eternal manifest and darkness. The recurrence of the word *akṣara* (imperishable) appears to support this; the designation “pure *sattva*” might merely indicate suppression of *rajas* and *tamas*. A separate, nonmaterial substance would needlessly multiply categories. Further, the description of earth and other differentiations even within that realm could be thought to show materiality.  
+The reply is as follows. Identifying substances merely because the same word *akṣara* occurs would lead to excessive consequences. Here there is an additional designation, “in the supreme sky,” which obstructs the proposed identity. The *akṣara* next to darkness is not an expanse or a sky. Figurative speech cannot be invoked without necessity. Our account understands “imperishable” and “supreme” as distinguishing the region from the familiar sky. There is no unnecessary multiplication in accepting another abode: the evidence is simply being received as heard. The designations “earth” and the like may reflect resemblance through graduated sound and other qualities. In the intermediate *akṣara* proposed by the opponent, ordinary earthly elements are no more present than they are in primordial matter itself.  
+Nor does adding another *tattva* constitute a fault; time is likewise rightly accepted as a distinct principle. Some texts enumerate the principles differently:
+
+>  
+> “Some call that the twenty-sixth principle; others call it the twenty-seventh.”  
+This does not oblige acceptance of every enumeration of thirty-six principles. Doctrines founded on unauthoritative revelation need not be followed. When a trustworthy tradition enumerates additional categories, such enumeration can be interpreted as describing more immediate intermediate transformations rather than genuinely independent root substances.  
+An explanatory tradition first announces “the world called Vaikuṇṭha” and then specifically calls it
+
+>  
+> “Nonmaterial and revered by the gods.”  
+This expressly dismisses the suggestion that it is merely a distinguished world within a cosmic egg. Likewise
+
+>  
+> “His form is not constituted by primordial matter,”  
+establishes a substance different from the material. No contrary evidence exists. The pair of manifestations—pure and impure—is therefore securely established.  
+Another objection asks why they should be called respectively **eternal** and **noneternal**. There are eternal realities here too, such as the nature of the individual self; and in the eternal realm the particular bodies assumed by will may not all be eternal. The response is “according to predominance”: the distinction reflects a predominance of what is eternal or noneternal. Earth-like entities and divine embodiments in the eternal realm are not subject to creation and cosmic dissolution in the manner of those here. The *Mahābhārata* says:
+
+>  
+> “In the world no produced moving or unmoving being is eternal, except that one eternal Person, Vāsudeva.”  
+Here “being” refers to the **produced aspect** of a composite. Statements about the individual self's dissolution are therefore figurative; the word *Vāsudeva* denotes the Supreme distinguished by His transcendent divine body. The bare self-nature of individuals is also eternal, so the passage cannot mean that only Vāsudeva's unqualified self-substance endures. Since the dissolution of a composite is applicable even to Vāsudeva as characterized by the universe, the assertion of His eternal divine embodiment also indicates the lasting reality of what accompanies that embodiment.  
+The opponents insist that the causal passages first say “one alone,” then describe a will to become many; thus even the celestial abode should be called “eternal” only conventionally, as gods are called immortal though their bodies pass away. The reply is “before creation.” The assertion of unity at the time of dissolution is relative to the **world to be created** in the subsequent act of creation and designated “this” at the time of the instruction. At dissolution it has unseparated names and forms. This is precisely the difference between unity and multiplicity indicated in:
+
+>  
+> “At that time this was undifferentiated; it became differentiated by names and forms.”  
+But what if the opponent insists on the literal identity of all individual selves and everything else with Brahman before creation? The author asks “otherwise ... farewell to creation.” Leaving aside such direct texts as
+
+>  
+> “Know that both material nature and the person are beginningless,”  
+this reading defeats the opponent's own doctrine. Those who explain the world through *māyā* do not accept that *māyā* perishes at dissolution. Those who explain difference through conditioning factors do not accept the destruction of the condition that produces distinction. “And the like” includes those who speak of three powers—conscious, unconscious, and divine—under a doctrine of inherent difference-and-nondifference. If they were all to accept that their *māyā*, limitations, and powers utterly disappear, Brahman accompanied by them could never again produce the world; and Brahman entirely without them is not admitted by the opponents to produce such effects. Scriptural passages on causation, beginning with the will to become many, would become barren and useless. The ironic benediction “farewell!” brings out this consequence. Thus ends the demonstration of the existence of the eternal manifestation (verse 61).
+</details>
+
 <details><summary>मूलम्</summary>
 
 शुद्धस्याशुद्धसृष्टिक्रम इति कथितश्शुद्धसत्त्वे तु तत्त्वे स्थानं नित्यं श्रुतं तत्स्मृतमपि कलया तत्र देहाद्यवस्थाः ।  

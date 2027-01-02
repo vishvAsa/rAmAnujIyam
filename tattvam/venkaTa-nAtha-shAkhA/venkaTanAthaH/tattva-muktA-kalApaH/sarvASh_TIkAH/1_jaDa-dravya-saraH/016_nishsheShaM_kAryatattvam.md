@@ -1,6 +1,14 @@
 +++
 title = "016 निश्शेषं कार्यतत्त्वम्"
 +++
+<details><summary>GPT 6 Sol.</summary>
+
+of the verse  
+The Supreme Person, who possesses the causal principles as His body, brings into being the entirety of the world of effects. He becomes the inner Self of each created product and is therefore celebrated as having the universe for His form. In the entities called fire, water, and food, scripture describes the resolve to become many and the marks of conscious intention. Consequently, primordial causes and their modifications depend upon the Lord in producing their respective effects.  
+of the *Sarvārtha-siddhi* commentary  
+The Sāṅkhya says concerning the causes beginning with primordial matter, already under consideration, that the benefit of the puruṣa alone is the motive and **no one makes an instrument act**. The author shows, with **“निश्शेषम्”** (“the entirety”), that unambiguously applicable passages of śruti and other authorities defeat this doctrine. The point is established by passages such as:
+</details>
+
 <details><summary>मूलम्</summary>
 
 निश्शेषं कार्यतत्त्वं जनयति स परो हेतुतत्त्वैश्शरीरी तत्तत्कार्यान्तरात्मा भवति च तदसौ विश्रुतो विश्वरूपः ।  

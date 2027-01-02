@@ -1,6 +1,22 @@
 +++
 title = "038 एकं तत्तत्प्रदेशप्रतिनियततया"
 +++
+<details><summary>GPT 6 Sol.</summary>
+
+of the mūla  
+If it is maintained that there is one sense organ pervading the body, whose different powers are assigned to its respective bodily regions, the first objection is that revelation itself contradicts this view. Otherwise one might equally make it a single sense organ common to all creatures, its powers being restricted according to their different bodies. Because scripture teaches a distinction, and because the proposed reduction is not established, the body itself cannot be treated as the organ.  
+of the author's commentary  
+An objector says: By this reasoning the distinction among the external instruments too could be rejected. Just as diverse operations of one mind justify separate descriptions of its activities, the different functions assigned to the external organs might be operations of only one instrument. Indeed, some who accept only one external organ say:
+
+“In each individual body there is only one sense organ.” Its capacities to reveal colour and the other objects are determined by differences of bodily location. Even the scriptural teaching concerning the six sense-bases could be understood in this manner, since distinct underlying substances would serve no purpose. Nor, they say, may one argue:
+
+“If separate capacities are postulated, let those capacities themselves be the senses.” For postulating different properties is preferable to postulating different possessors of properties.  
+It might be objected that if the relevant bodily parts themselves can function as instruments, it is pointless to postulate any organ attached to those parts. Not so: both sides admit a tactile sense extending through the body, yet observe differences in its power of detecting contact in the palm, forearm, mouth, eyes and elsewhere. Consequently this one thing might be tactile throughout the body, while also serving as sight and the other senses at its respective locations. This is the position repeated in the verse beginning “one.”  
+The question is whether the diversification of powers is assigned to a *single sense established by scripture* or to one merely imagined. With “first” the verse rejects the former: the contradiction is already furnished by scripture itself, the very means of knowledge that establishes the alleged entity. “First” indicates how forceful this defect is even before further objections arise. The fault of cumbersome postulation must be directed against the hypothetical view, not against ours. The separate postulation of the senses has already been defended.  
+To show that imagining only one sense would have unacceptable consequences, he says “otherwise.” The Vaiśeṣikas and others imagine a single ether serving different individuals through delimitations formed by their ear cavities, which arise through each person's unseen merit and demerit. In precisely the same manner, the opponent could invent a single sense organ common to everybody, its service restricted by the different bodily seats of enjoyment. Saying “let it be so” is not permissible, since it contradicts the opponent's own position.  
+One may ask how a single organ can occupy many separate bodies. But then how, on the opponent's assumption, do the different parts of an alleged single organ occupy regions bounded by the eyeball and the other seats? If the opponent admits that they cannot, he has already embraced many organs. If he says they constitute a single aggregate, what has been gained? The components which perform the acts of apprehension remain separated from one another. A further suggestion that the totality is both distinct from, and nondistinct from, its parts falls under the Jaina manner of assertion and opposes every valid means of knowledge. In the words of the supplementary verse:
+</details>
+
 <details><summary>मूलम्</summary>
 
 एकं तत्तत्प्रदेशप्रतिनियततया शक्तिभेदं प्रपन्नं देहव्यापीन्द्रियं चेत्प्रथममिह भवेदागमेनैव बाधः ।  

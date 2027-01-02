@@ -1,6 +1,17 @@
 +++
 title = "008 आदावैक्येन बुद्धिर्द्वयमपि"
 +++
+<details><summary>GPT 6 Sol.</summary>
+
+of the verse  
+If a primary cognition of unity is alleged to apprehend the individual and the universal together and thereby to establish their simultaneous difference and identity, that does not follow. It is simply a cognition of one thing qualified by the other. Even a child never apprehends anything utterly devoid of the distinction between “this” and “thus.” The perception of qualification is adequately secured by natural inseparability, without an intervening relation.  
+of Vedānta Deśika's commentary  
+Having established the existence of non-substances, the author rejects the theory that substance and attribute are **both different and identical** in the same respect. The theory is defended by several arguments: at a first encounter with a lump or individual, the universal and the individual are not apprehended as separate things; they share an expression without requiring a possessive suffix; they are invariably apprehended together; and cognitions concerning them are permeated by a single word. These observations, it is said, establish identity-and-difference.  
+But is the alleged simultaneous identity and difference known through **perception** or through **inference**? The present verse examines the perceptual claim. The opponent reasons that when one sees “This is a cow” the cognition presents both the **individual cow** and the **universal cowhood** as a united whole, and that the resulting cognition of unity resolves any conflict between acknowledging their difference and their identity.  
+The author rejects that move. The apprehension is of **an individual qualified by a universal**, not of two things known to be numerically identical while also really different. The distinction is evident in the structure of all cognition: “This is thus.” The “this” aspect refers to the **bearer** (*dharmin*), and the “thus” aspect to its **attribute** (*dharma*). Even a very young or unreflective person does not apprehend a completely unqualified object that lacks every contrast between the presented thing and its presented character. The author's mention of a child ironically stresses the obviousness of the point.  
+But if bearer and attribute are really distinct, how can a single cognition apprehend them together as a qualified whole? Must one accept the additional entity of *samavāya* and thereby depart from the present doctrine? The last line answers no. Their **natural inseparability** (*apṛthaksiddhi*) is fully sufficient to explain qualified cognition. A superadded relation imagined as a connecting condition is not required. Thus ends the rejection of a perceived identity-and-difference between substance and property (8).
+</details>
+
 <details><summary>मूलम्</summary>
 
 आदावैक्येन बुद्धिर्द्वयमपि मिलितं गृह्णती व्यक्तिजात्योर्भेदाभेदाविरोधं दिशति यदि न तत्तद्विशिष्टैक्यबुद्धेः ।  

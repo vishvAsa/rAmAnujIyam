@@ -1,6 +1,14 @@
 +++
 title = "090 व्युत्पत्तिश्चेल्लिङादेः स्वयमवगमिते"
 +++
+<details><summary>GPT 6 Sol.</summary>
+
+of the verse  
+If the optative and related forms are learned as denoting *apūrva*, how is that entity known before the meaning is learned? Learning it through the same forms causes mutual dependence. Other kinds of direct experience cannot reveal it, nor can memory or reasoning independently do so. If it is inferred by postulation, the Prābhākara's special view is abandoned; accepting the Kumārila theory would make it merely an instrument, not a directly expressed meaning.  
+of Vedānta Deśika's commentary  
+Having rejected the supposed primacy of *apūrva*, he examines how a speaker could ever learn that the optative denotes it. Does learning the word's meaning occur before or after acquaintance with *apūrva*? If before, the allegedly signified object is unknown and provides no basis for learning the meaning. If afterward, by what independent means has it become known? Not through the very optative whose meaning is under investigation, for one would then need to know what the word meant to apprehend *apūrva* and to apprehend *apūrva* in order to understand the word. This is mutual dependence; elaborated further, it becomes a circle involving prior knowledge, semantic learning, verbal expression, and the acquisition of knowledge through the expression. Nor can other ordinary perception establish this unseen *apūrva*, which the theorist expressly considers inaccessible to those means. Memory is impossible without a preceding apprehension, and a distinct act of reflection or deliberation cannot be shown to reveal the thing in independence of memory and experience. The opponent may resort to *arthāpatti*, postulation from explanatory necessity. But that is the line of the Kumārila theorist, whom the Prābhākara expressly opposes. If he adopts it, the postulated *apūrva* is again merely an instrumental medium, not the principal entity directly denoted by the optative. The claim of an independently intelligible *vācya-apūrva* collapses whichever route is chosen.
+</details>
+
 <details><summary>मूलम्</summary>
 
 व्युत्पत्तिश्चेल्लिङादेः स्वयमवगमिते स्यान्मिथस्संश्रयादिर्नान्यैरत्रानुभूतिः स्मृतिरपि न च वस्तद्द्वयान्यो विमर्शः ।  

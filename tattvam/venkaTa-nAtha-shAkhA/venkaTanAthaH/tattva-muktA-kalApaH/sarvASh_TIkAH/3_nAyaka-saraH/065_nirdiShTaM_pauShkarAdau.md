@@ -1,6 +1,26 @@
 +++
 title = "065 निर्दिष्टं पौष्करादौ"
 +++
+<details><summary>GPT 6 Sol.</summary>
+
+of the verse  
+In the *Pauṣkara* and other scriptures, the creator of all Himself declares His own body eternally established. Those versed in the *Ekāyana* Veda describe it as eternally free from material marks, and scriptural statements and commentaries agree. The great sage teaches the eternity of the form called Vāsudeva in the *Mokṣadharma*. Even where it is assumed by will, that form proceeds from an eternal will; arguments from having parts, birth, and the like are contradicted by the evidence.  
+of Vedānta Deśika's commentary  
+The author now establishes through evidence that the Supreme's divine embodiment is eternal. The revered *Pauṣkara-saṃhitā* says:
+
+>  
+> “O Pauṣkara, in that form eternally established, and in its supreme character ...”  
+The revered *Sāttvata* likewise says:
+
+>  
+> “[The Lord] eternal, bearing an eternal form.”  
+After introducing the form of the Blessed Lord, the esoteric Veda describes it as
+
+>  
+> “Eternal, without material signs, perfected by its own nature.”  
+By “statements and commentaries” the author refers to the traditions handed down by Brahmā, Nandin, and others. He then invokes an exceptionally trustworthy explanatory authority, the *Mokṣadharma*:
+</details>
+
 <details><summary>मूलम्</summary>
 
 निर्दिष्टं पौष्करादौ स्वयमखिलकृता स्वं वपुर्नित्यसिद्धं नित्याऽलिङ्गेति चैकायननिगमविदो वाक्यभाष्यादि चैवम् ।  

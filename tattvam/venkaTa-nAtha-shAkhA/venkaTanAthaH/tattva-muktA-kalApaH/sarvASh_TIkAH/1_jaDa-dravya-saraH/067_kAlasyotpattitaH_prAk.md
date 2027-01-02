@@ -1,6 +1,15 @@
 +++
 title = "067 कालस्योत्पत्तितः प्राक्"
 +++
+<details><summary>GPT 6 Sol.</summary>
+
+of the mūla  
+The person who says that time did not exist before its production or after its destruction contradicts himself by those very words. If he declines to make that assertion, who remains to assert the creation of time? Trustworthy accounts of time's creation may be interpreted as describing the production or transformation of its determining conditions; otherwise the contradiction inherent in speaking of what was before or after would be unavoidable even for those texts.  
+of the author's commentary  
+Some followers of other systems hold that the principle of time, like intellect and the subsequent categories, is produced and destroyed. The verse rejects their claim. When someone says “time does not exist before its birth or after its destruction,” does he take the words “before” and “after” to be meaningless or meaningful? If meaningless, his assertion incurs the recognised disputational fault of speech without meaning. If meaningful, their meaning necessarily invokes time, and the assertion that there is no time on either side contradicts itself.  
+Should the opponent say that it is only *within time* that there is no time, then the period between creation and dissolution would also become a time without time, and time could never be established at all. Suppose he avoids the words “before” and “after” and remains silent: he has not thereby denied our position, and no reply is required. If another person supplies the assertion on his behalf, the same defect applies. That is the meaning of “who then would speak of time's production?” The passages beginning:
+</details>
+
 <details><summary>मूलम्</summary>
 
 कालस्योत्पत्तितः प्राक् परमपि च लयात् कालनास्तित्ववादी स्वोक्तिव्याघातभग्नो न वदति यदि तत्को वदेत्कालसृष्टिम् ।  

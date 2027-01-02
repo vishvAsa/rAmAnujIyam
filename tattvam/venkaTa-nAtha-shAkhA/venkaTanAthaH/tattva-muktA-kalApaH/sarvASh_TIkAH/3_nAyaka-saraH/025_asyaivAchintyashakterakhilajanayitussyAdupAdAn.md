@@ -1,6 +1,14 @@
 +++
 title = "025 अस्यैवाचिन्त्यशक्तेरखिलजनयितुस्स्यादुपादानभावस्सूक्ष्माव्यक्तादिदेहः परिणमति"
 +++
+<details><summary>GPT 6 Sol.</summary>
+
+of the verse  
+The very Maker of all, whose power is beyond thought, may also be the material cause: the subtle, unmanifest, and other conditions forming His body develop in many ways into manifest gross states. When the embodied Lord Himself is distinguished from those states—He whose blissful nature is adorned by a multitude of flawless qualities—all scriptural declarations that He is changeless and the like receive their appropriate meaning.  
+of Vedānta Deśika's commentary  
+Having established the universal Maker through scripture, the author introduces the further scriptural doctrine that He is the material cause as well, with “of this very One.” The expression “this very Maker of all” calls attention to the apparent difficulty of assigning both kinds of causality to one Being; “whose power is inconceivable” already contains the basis for answering it. To avoid conflict with scriptural passages denying change and subjection to an undesirable result in Brahman, the Lord's material causality must be understood through what constitutes His body, just as the same individual in his boyhood and youth is said to undergo transformation without thereby confusing the self with bodily modifications. Hence “whose body is subtle ...”: the subtle and gross conditions are mentioned to account for the relation of cause and effect. “In manifold forms” marks the difference of the developed state from the prior causal condition spoken of in sayings beginning:
+</details>
+
 <details><summary>मूलम्</summary>
 
 अस्यैवाचिन्त्यशक्तेरखिलजनयितुस्स्यादुपादानभावस्सूक्ष्माव्यक्तादिदेहः परिणमति यतोऽनेकधा स्थूलवृत्त्या ।  

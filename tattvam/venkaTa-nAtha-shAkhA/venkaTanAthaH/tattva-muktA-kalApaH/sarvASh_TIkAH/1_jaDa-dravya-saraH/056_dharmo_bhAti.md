@@ -1,6 +1,17 @@
 +++
 title = "056 धर्मो भाति"
 +++
+<details><summary>GPT 6 Sol.</summary>
+
+of the mūla  
+Radiance appears as one attribute of its bearer, despite variations of density and sparsity, as experience shows. If it is claimed to be scattered particles of the lamp, the account demands multiple cumbersome suppositions; it would also deprive enduring jewels and similar things of radiance, since their parts do not scatter away. Fire therefore exists along with its radiance, and radiance itself is a special form of fire insofar as it dispels darkness.  
+of the author's commentary  
+The author now introduces an account of radiance given in the commentary on the aphorisms, consonant with ordinary experience. It provides an example of a bearer and its attribute being of the same elemental class. Radiance belongs to a lamp or another luminous thing and appears to everyone as one continuous spread, like a piece of fine cloth intricately woven from small threads. Differences of thickness, thinness, heat, or lesser heat at its base and outer parts do not by themselves overthrow this unity: otherwise variations between the broad base and slender tip of a flame would likewise destroy the identity of the flame.  
+The proposed alternative is that radiance consists of lamp-particles scattering outward. The verse answers that this involves burdensome assumptions. One must imagine quickly moving particles of fire assembled from formerly moving particles into a lamp-composite, the assembly of some particles into what seems the lamp, their immediate scattering in the next moment, their tendency to rise but also to spread sideways and downward in differing quantities, and special variations of speed and dispersal to explain relative density. These are numerous kinds of unobserved entities and processes gratuitously invented. “And so forth” includes contradiction with universal experience and scripture.  
+Another difficulty is supplied by “jewels and the like.” Stones and gems are well-known cases of comparatively enduring, recognisable things. It is not reasonable to suppose their destruction and the scattering of their parts at every moment. If radiance arose only through such scattering, these durable things could not have any shine. The author therefore states his own view: the fiery substance of a lamp arises as qualified by radiance. A further objection claims that radiance is not separately counted among the principles and therefore cannot be a substance beyond the dispersed fire-particles; it cannot belong among the elements up to air, since it has colour; not to water or earth, since it lacks taste and smell; and not to fire, since we have identified it as fire's attribute. The verse replies “because it removes darkness.” Removing darkness through its manifest luminosity establishes its fire-character, and “a special form” acknowledges the distinguishing features evident to perception.  
+The inference is not circular: the relevant reason is being endowed with manifest luminous colour, not merely being called fire. Another reason would be that radiance has colour while being without taste. Thus radiance is of the fiery class, though distinguishable as an attribute of a fiery source. Here ends the account of radiance as fire, distinct from the physical parts composing its luminous source.
+</details>
+
 <details><summary>मूलम्</summary>
 
 धर्मो भाति प्रभैका बहलविरलताद्यत्र दृष्टानुसारात् सा दीपांशा विशीर्णा इति यदि बहुधा कल्पनागौरवादिः ।  

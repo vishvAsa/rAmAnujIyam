@@ -1,6 +1,17 @@
 +++
 title = "096 सत्याद्युक्तिः प्रकृष्टद्युतिरुडुपतिरित्यादिवद्वस्तुमात्रम्"
 +++
+<details><summary>GPT 6 Sol.</summary>
+
+of the verse  
+The opponent may say that statements beginning “Truth…” merely state an entity without distinctions, since they are definitions, like “The brilliantly shining one is the moon.” Not so: the proposal contradicts itself and is exposed to other objections. It is opposed by valid affirmations of qualified meaning, while the alleged example does not possess the property to be proved. Nor can the opponent complain that the reply describes what was never asked: the original question itself concerns a differentiated object.  
+of Vedānta Deśika's commentary  
+Unable to accept the preceding reasoning, the illusionist opposes it by an inference: “The scriptural expression beginning with ‘Truth’ conveys an indivisible, undifferentiated thing, because it is a defining sentence, just as ‘The brilliantly shining one is the moon’ is a defining sentence.” He adds that the latter cannot fail to refer to the very essence of the moon, because brilliance belongs to that very thing. Furthermore, if someone asks “Which is the moon?” the answer must be to the question actually asked; otherwise one would commit the fault exemplified by “Asked about mangoes, he speaks about *kovidāra* trees.” The opening of the verse, through “If,” reports this argument.  
+The response is “Not so,” because of the contradiction between the opponent's own expressions. To call an utterance a **definition** is to admit that it teaches a distinctive property, whereas to claim that it communicates a mere entity devoid of features denies distinctive properties. A definition makes known an uncommon identifying character; how could an expression communicating that character signify something without any characteristics whatsoever? The expression “and the rest” includes contradictions with the opponent's own teachers and with scripture.  
+There are also opposing inferences, such as “The statement beginning with ‘Truth’ communicates a qualified entity because it is a meaningful sentence,” and related arguments. These enjoy the support of appropriate reasoning and accordingly either obstruct the proposed inference or directly defeat it. The alleged example is itself without the proposed property: “The brilliantly shining one is the moon” certainly communicates an entity qualified by its distinctive luminosity. Otherwise the relation of an identifying mark would not operate and the hearer would never come to know which object is meant by “moon.”  
+What about the allegation of answering an unasked question? The answer is that no such fault occurs. The questioner already understands generally what the term “moon” signifies and seeks the **distinctive property** that identifies the moon among other things. The speaker supplies that very property. Both question and answer therefore concern a qualified entity. The same holds of explanatory statements about Brahman: they do not communicate a contentless entity by enumerating the marks through which it is known. Thus concludes verse 96.
+</details>
+
 <details><summary>मूलम्</summary>
 
 सत्याद्युक्तिः प्रकृष्टद्युतिरुडुपतिरित्यादिवद्वस्तुमात्रं ब्रूते लक्ष्मोक्तिभावादिति यदि न तथा स्वोक्तिबाधादिदोषात् ।  

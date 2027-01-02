@@ -1,6 +1,14 @@
 +++
 title = "119 सादृश्यस्यानुवृत्तौ भवति"
 +++
+<details><summary>GPT 6 Sol.</summary>
+
+of the verse  
+If resemblance itself is a single recurring thing, the opponent says, it is just a universal; if it is not one, uniform usage cannot rest upon it. This objection has already been answered. Each feature in its own object is naturally related by a determinate correspondence to features in other objects. This ordering, like our determinate cognitions of the absence of particular properties, must be acknowledged.  
+of Vedānta Deśika's commentary  
+An objector demands to know how separate configurations can have a fixed resemblance without a common universal. Is resemblance one numerically identical character in all of them? Then it would simply be the opponent's universal. Is resemblance itself different in every individual? Then how could it ground common linguistic usage? Deśika replies that the features belonging to each individual may, through their own determinate natures, correspond to certain features in other individuals. A dewlap and the other characteristic structures found in cows have this mutual correspondence with the respective structures in other cows, rather than with a horse's mane. This particular, directly ascertained correspondence is what the word “resemblance” names. Asking for yet another cause fixing the correspondence merely denies that the nature of a thing may be as knowledge establishes it. The accepted principle is to recognize whatever character is disclosed by valid cognition. Heat is properly connected with fire and coldness with water according to their natures; no new qualifier is needed at every stage to establish this relation. Similarly, the absence of a pot is the absence of a pot, while the absence of a cloth is the absence of a cloth. Their determinate counterpositives are accepted according to apprehension, not fixed by an infinite succession of further relationships. The opponents themselves must acknowledge that certain pot-individuals, rather than cloth-individuals, manifest their supposed potness; this is likewise a particular fact of determination. Therefore the mutually corresponding features of cows naturally occasion the cognition of close resemblance and stable class usage. Their distinct numerical existence does not prevent that operation.
+</details>
+
 <details><summary>मूलम्</summary>
 
 सादृश्यस्यानुवृत्तौ भवति परमता जातिरेवान्यथा चेत्तन्मूला नानुवृत्तव्यवहृतिरुचितेत्येतदप्यात्तसारम् ।  
@@ -144,7 +152,7 @@ title = "119 सादृश्यस्यानुवृत्तौ भवत
 'ऎल्लदरल्लू ऒन्दे जाति इदॆ' ऎम्ब अनुभव बरुवुदक्कू आकारगळ साम्यस्मरणॆये कारण ऎन्दे हेळबेकु.  
 हागादरॆ आकारगळ सादृश्यवे अनुगतव्यवहारक्कॆ कारणवागलि, अतिरिक्तजाति अनावश्यक [[# ११८ ।|॥ ११८ ॥]]
 
-[[ఆ|आ]] सदृशवाद आकारगळल्लि ऐक्यस्मृति बरुत्तदॆ ऎन्दरॆ, आ स्मृतियल्लि विषयवागुवुदे जाति ऎम्ब आक्षेपवन्नु परिहरिसुत्तारॆ-  
+[[आ|आ]] सदृशवाद आकारगळल्लि ऐक्यस्मृति बरुत्तदॆ ऎन्दरॆ, आ स्मृतियल्लि विषयवागुवुदे जाति ऎम्ब आक्षेपवन्नु परिहरिसुत्तारॆ-  
 सादृश्यस्य [[आनुवृत्‌|आनुवृत्तौ]] पर-मता जातिर् एव भवति  
 अनेक आकृतिगळल्लि ऒन्दे सादृश्य अनुवृत्तवागिदॆ ऎन्दरॆ, अदे बेरॆयवरु हेळुव जातिगॆ मत्तॊन्दु हॆसरागुत्तदॆ.  
 अन्यथा चेत्, तन्-मूला अनुवृत्त-व्यवहृतिः उचिता  

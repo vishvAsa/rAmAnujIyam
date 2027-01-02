@@ -1,6 +1,14 @@
 +++
 title = "117 जातेर्यद्व्यञ्जकं ते"
 +++
+<details><summary>GPT 6 Sol.</summary>
+
+of the verse  
+If that which manifests a universal is itself gathered under a further universal, the second universal will require its own manifester, and so on without end. If the manifesting feature recurs by its own nature, what need is there for the first universal? If distinct individual features can naturally make one universal manifest, they can just as readily account for the common cognition by themselves; the redundant hypothesis is defeated.  
+of Vedānta Deśika's commentary  
+Suppose for argument's sake that a separate universal has been accepted. The proposed means by which it becomes manifest is still problematic. The character that manifests a universal must either itself be united by a further universal or not. If not, how are the many alleged manifesters recognized as instances of one and the same sort of manifesting condition? If a second universal is admitted to unite them, that universal too will require manifestation through another recurrent characteristic, and the same question will arise again. An endless series of universals and their manifesters results. To escape the regress the opponent may allow the manifesting characteristic to exhibit recurrence naturally, without another universal. But then that characteristic can already account for the common cognition for which the original universal was posited. Alternatively the opponent may say that diverse, non-recurrent particular features reveal the one universal through their natural efficacy. Those very diverse features may instead themselves be held responsible, by their own natures, for the recurring cognition and usage. Deśika further explains the Naiyāyika distinction: when a genuine universal is admitted, it supposedly produces the common cognition directly; with a qualifying feature such as shape, the universal is reached indirectly through a property or activity. Yet a qualifier unknown to the cognizer cannot disclose a universal, while knowing it requires distinguishing it in turn through another qualifier. If that further qualifier is itself established through a universal that must be disclosed by another condition, the regress reappears. Thus the proposed theory of manifestation does not establish the separate entity it is designed to support.
+</details>
+
 <details><summary>मूलम्</summary>
 
 जातेर्यद्व्यञ्जकं ते तदपि यदि मतं जातितस्संगृहीतं साऽपि व्यङ्ग्यान्यतस्स्यात्तदुपरि च भवेज्जातिसंस्थानमाला ।  

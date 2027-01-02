@@ -1,6 +1,15 @@
 +++
 title = "040 शुद्धे ब्रह्मण्यविद्या"
 +++
+<details><summary>GPT 6 Sol.</summary>
+
+of the verse  
+“If ignorance cannot reside in stainless Brahman, the teaching that Brahman is identical with the individual self would fail; therefore the declaration of flawlessness must apply only to Brahman in its unconditioned state”—this is untenable. Numerous scriptural teachings, in harmony with perception and other means of knowledge, allow identity statements and the like to be interpreted without contradiction. Yet you bear resentment against Brahman, the treasure-house of innumerable auspicious qualities.  
+of Vedānta Deśika's commentary  
+The objection is introduced by “in stainless Brahman.” If there were never any ignorance in the Brahman declared completely free from defect, the scriptural instruction identifying it with the individual self could not be explained. Therefore, the opponent proposes, the assertion of flawlessness must refer to that nature of Brahman in which ignorance has been removed, as the opponent imagines to be the case with the liberated individual self.  
+The reply is “this is untenable.” Scriptural texts represent the supreme Brahman as always distinct from the self subject to karma, even when the latter undergoes the conditions of bondage and liberation. For example:
+</details>
+
 <details><summary>मूलम्</summary>
 
 शुद्धे ब्रह्मण्यविद्या न यदि न घटते तस्य जीवैक्यवादस्तस्मान्निर्दोषतोक्तिर्निरुपधिदशया निर्वहेदित्ययुक्तम् ।  
@@ -88,7 +97,7 @@ title = "040 शुद्धे ब्रह्मण्यविद्या"
 विशुद्धवाद ब्रह्मदल्लि मिथ्याभूत अविद्यॆ सम्बन्धिसुवुदे [[इल्ल वॆन्दरॆ|इल्लवॆन्दरॆ]], आ ब्रह्मक्कॆ जीवनॊन्दिगॆ ऐक्यवन्नु हेळुव 'तत्त्वम् असि' इत्यादि वाक्य हॊन्ददे होगुत्तदॆ.  
 तस्मात् निर्दोषतोक्तिः निरुपधि-दशया निर्वहेत् -  
 आद्दरिन्द 'निरवद्यं' इत्यादि श्रुति उपाधि-रहित ब्रह्मद विशुद्धावस्थॆय दृष्टियिन्द समर्थनीयवे आगुत्तदॆ.  
-[[ఆ|आ]] जीवनिगू ब्रह्मक्कू अभेदवन्नु 'तत्त्वम् असि' इत्यादि श्रुति [[हेळु तदॆ|हेळुत्तदॆ]].  
+[[आ|आ]] जीवनिगू ब्रह्मक्कू अभेदवन्नु 'तत्त्वम् असि' इत्यादि श्रुति [[हेळु तदॆ|हेळुत्तदॆ]].  
 वास्तविकवागि जीव बेरॆयागिद्दरॆ ई ऐक्य सम्भविसुवुदे इल्ल.  
 इदक्कागि ब्रह्मवे यावुदो ऒन्दु उपाधियिन्द जीववॆन्दॆनिसिकॊळ्ळुत्तदॆ, उपाधि निवृत्तियादरॆ जीववे ब्रह्मवागुत्तदॆ ऎन्दु हेळबेकु.  
 उपाधिये 'अविद्यॆ'.  

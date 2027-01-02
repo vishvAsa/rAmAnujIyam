@@ -1,6 +1,17 @@
 +++
 title = "106 अप्रामाण्यं स्वभावो"
 +++
+<details><summary>GPT 6 Sol.</summary>
+
+of the verse  
+There is no sufficient reason to say that invalidity is natural while validity arises from excellent conditions. Nor is absence necessarily independent of causes; otherwise unacceptable consequences follow. If absence is itself understood as another positive state, the opponent's case also collapses. You speak of pure cognition in liberation: if it were naturally erroneous, either liberation's knowledge would itself be delusion or such knowledge could not exist.  
+of Vedānta Deśika's commentary  
+An opponent asks: even if one admits that correctness may be natural, why could incorrectness not also be natural, or even be the sole natural state with validity arising from a special excellence? The author replies with “No reason exists.” Validity characterizes cognition generally, whereas invalidity is not found everywhere. Its distribution in selected circumstances shows that it depends on a special condition, like the redness apparently belonging to a clear crystal because of a nearby red hibiscus. There is no reason to treat invalidity, which is not universal, as a necessary intrinsic constituent of cognition.  
+The opponent says that invalidity is an absence and, because absence is void, it requires no cause. But there is no universal rule that absence is causally independent. A pot's destruction follows the blow of a hammer and similar conditions in a fixed causal order; the corresponding absence is not encountered before the destruction-producing event. If absence could occur without any cause despite the causal succession just observed, positive entities could likewise arise without causes even when their occurrence follows causes regularly. That would destroy the distinction on which the opponent's own theory relies.  
+This answer considers absence as something distinguishable from positive existence. Another answer is available for the theory that every absence is actually another positive state. On that view the absence of cowhood is horsehood or another incompatible feature, and the absence of whiteness is blackness or something comparable. If absence is itself positive in this fashion, it can no longer be used as a ground for treating invalidity as naturally causeless **because it is an absence**. Thus the proposed reason fails on the opponent's other account of absence as well.  
+The general rule is instead this: what is attached to the nature of something, whether construed as presence or absence, is natural; what depends upon a further conditioning factor is adventitious. Correctness belongs to cognition's own nature, for even doubt and error are not erroneous concerning the mere substratum or character of the cognized subject. In presenting existence, manifestation and the common grounding of cognition, they possess an element of validity difficult to deny. Doubt or falsity lies in a particular attribute wrongly presented, or in uncertainty about such an attribute. Hence validity is intrinsic while invalidity depends on additional conditions. Thus concludes the rejection of invalidity as cognition's natural state (106).
+</details>
+
 <details><summary>मूलम्</summary>
 
 अप्रामाण्यं स्वभावो गुणत इतरदित्यत्र न ह्यस्ति हेतुर्नाभावो हेत्वपेक्षस्त्विति च न नियमादन्यथाऽतिप्रसङ्गात् ।  

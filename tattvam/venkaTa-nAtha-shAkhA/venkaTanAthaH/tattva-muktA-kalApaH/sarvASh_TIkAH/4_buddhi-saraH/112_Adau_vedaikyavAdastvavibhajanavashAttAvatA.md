@@ -1,6 +1,16 @@
 +++
 title = "112 आदौ वेदैक्यवादस्त्वविभजनवशात्तावता"
 +++
+<details><summary>GPT 6 Sol.</summary>
+
+of the verse  
+The assertion that there was one Veda in the beginning means that it had not yet been divided; it does not imply repeated new creations of the Vedas. The affiliation of all branches with one Veda is itself explained through differences of time. The division into branches, names such as Kāṭhaka arising from their transmission, and the description of a seer as a maker of mantras must all be understood accordingly. The connection of the eternal with the non-eternal is explained by beginningless series.  
+of Vedānta Deśika's commentary  
+The opponent objects that the Veda is described as one at the beginning of a cosmic age, which suggests that different Vedas are newly created at various times. “At the beginning” replies that unity then means the branches had not yet been differentiated. It does not show that the Veda itself was newly produced.  
+Why then is every Veda described as deriving from one Veda? That, too, can be explained by the temporal arrangement under which recitation and divisions become established. The same explains statements concerning the later division into Vedic branches. Similarly, a designation such as *Kāṭhaka* is connected with a particular teacher's promulgation or teaching; it does not imply that the teacher originally composed those statements. An ancient seer's being called the “maker” of a mantra is likewise to be interpreted in the light of his being its **seer**, the one to whom it became manifest.  
+How, however, can an eternal Veda refer to transient persons and objects? “By series” answers that the identity of the arrangement of Vedic sentences has no beginning, and the series of non-eternal things associated with those statements is likewise beginningless in terms of recurring kinds. Items such as sacrificial implements, potsherds, and rice cakes recur in uninterrupted successions of comparable objects. So the eternal stream of Vedic expressions can speak of otherwise impermanent referents through their recurring kinds. Thus concludes verse 112.
+</details>
+
 <details><summary>मूलम्</summary>
 
 आदौ वेदैक्यवादस्त्वविभजनवशात्तावता नान्यसृष्टिस्सर्वेषामेकवेदान्वयमपि जगदुः कालभेदप्रतिष्ठम् ।  

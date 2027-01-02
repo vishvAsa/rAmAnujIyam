@@ -1,6 +1,16 @@
 +++
 title = "033 नापि ब्रह्मण्यविद्यास्थगितनिजतनौ"
 +++
+<details><summary>GPT 6 Sol.</summary>
+
+of the verse  
+Nor can this universe be an apparent transformation of Brahman whose own nature is concealed by ignorance. How could ignorance cling to the self-luminous Brahman when that very luminosity alone is said to destroy it? There is no additional feature of Brahman, accessible through a mental modification, that could make ignorance cease. If the mental modification destroys ignorance by its own nature rather than by cognition, ignorance would no longer be removed by knowledge.  
+of Vedānta Deśika's commentary  
+Thus the assertions resembling the doctrine of the Jainas have been rejected. The author next examines assertions resembling Buddhist doctrines, beginning with the thesis that changeless Brahman, consisting solely in undifferentiated consciousness after all distinctions are abolished, has its nature concealed by beginningless, indefinable ignorance and appears as the manifold world. The verse says “nor ...”. The expression “in self-luminous Brahman” questions not merely concealment but whether ignorance could even come into existence in the presence of eternally self-revealing Brahman, just as darkness cannot arise in the presence of light. To counter the analogy of soot arising from a lamp, “destroyed by that very illumination” makes explicit the contradiction between ignorance and the light said to remove it.  
+The non-dualist might reply that Brahman's intrinsic illumination does not dispel ignorance, but establishes ignorance as an object of witness-consciousness; only a mental modification produced by a sentence revealing the truth removes it. The author then asks whether the mental modification destroys ignorance by illuminating some distinguishing feature in its object or by a power intrinsic to its own occurrence. The first alternative is dismissed by “there is no additional feature.” Brahman has no feature distinct from its own nature that, when illuminated by cognition, could serve as the condition for ignorance to disappear. And if the mental modification is supposed to dispel ignorance by presenting an imaginary characteristic of Brahman, that ignorance is not in fact being destroyed by cognition of reality.  
+The second alternative is stated in “if the destruction is produced by the mental modification itself.” In that event the modification would function like a lamp, flame, or hammer through a power independent of illuminating a reality. But then ignorance would not be removed *by knowledge* as the opponent insists, and it would not possess the defining feature assigned to what is false, namely being removable by true cognition. Thus ends the rejection of the theory that Brahman, concealed by ignorance, apparently becomes the world (verse 33).
+</details>
+
 <details><summary>मूलम्</summary>
 
 नापि ब्रह्मण्यविद्यास्थगितनिजतनौ विश्वमेतद्विवृत्तं तस्मिन् सा स्वप्रकाशे कथमिव विलगेत्तत्प्रकाशैकबाध्या ।  

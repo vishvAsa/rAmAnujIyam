@@ -1,6 +1,16 @@
 +++
 title = "026 तत्त्वेदन्त्वे हि"
 +++
+<details><summary>GPT 6 Sol.</summary>
+
+of the mūla  
+If it is said: “The determination ‘that’ and the determination ‘this’ refer to different times and cannot occur at one time; if they belong to two times, an infinite regress and similar faults arise; therefore recognition here is not valid knowledge,” we answer: No. Contradiction is restricted to a thing's being present in the time opposed to its own; yet its association with each time occurs in that time itself. Since time does not require another time, neither regress nor contradiction can properly be asserted.  
+of the author's commentary  
+Once again the opponent imagines the attribution of contrary properties as a defect invalidating recognition, this time giving it the form of a special counterargument introduced by the words “thatness and thisness.” “Thatness” means connection with the past; “thisness” means connection with the present. That which is past cannot literally be present—otherwise everything would have to be eternal. Conversely, if what is present is past, how could it be perceived by persons such as ourselves?  
+Further, when the conditions of thatness and thisness are understood as association with two times, does one thing possess both of them at a single time or at different times? The first alternative is contradictory. No time—whether the earlier, the later, one preceding both, or one succeeding both—can admit the simultaneous intermingling of another time with itself. Otherwise past, present and future would all occur simultaneously. Consequently, the qualifier “not subject to mutually opposed properties,” used in the preceding discussion, would fail. The second alternative, the appeal to different times to explain connection with two times, would demand two further times to explain the first pair; and the same requirement would recur without end. Such a regress is neither observed nor accepted. An analogy with two places cannot be invoked, says the opponent, because he does not admit a corresponding identity involving two places.  
+He concludes: every recognition referring to one thing qualified by two times is invalid, because it concerns a contradictory object, like the cognition of silver in mother-of-pearl; alternatively, it is invalid simply because it is recognition, like the apparent recognition of one continuous lamp-flame. The author replies with “No,” intending that association with two times is not in itself contradictory: only association with mutually incompatible temporal conditions in the same respect would be contradictory.
+</details>
+
 <details><summary>मूलम्</summary>
 
 तत्त्वेदंत्वे हि कालान्तरघटनमये नैककाले घटेतां कालद्वैतेऽनवस्थाद्यत इह न मितिः प्रत्यभिज्ञेति चेन्न ।  

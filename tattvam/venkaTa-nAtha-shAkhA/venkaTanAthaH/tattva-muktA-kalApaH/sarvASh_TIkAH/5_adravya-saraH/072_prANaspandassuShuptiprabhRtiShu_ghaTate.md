@@ -1,6 +1,14 @@
 +++
 title = "072 प्राणस्पन्दस्सुषुप्तिप्रभृतिषु घटते"
 +++
+<details><summary>GPT 6 Sol.</summary>
+
+of the verse  
+The movement of breath during deep sleep and similar states can be explained by unseen causes. If the unseen cause you posit as producing effort is already admitted, let it produce respiration directly, for that is simpler. Effort is a mode of cognition; how can such a mode occur in one sleeping like a log? Otherwise even the rising flame of an external fire would have to be explained by effort rather than unseen causality.  
+of Vedānta Deśika's commentary  
+Some philosophers add to consciously initiated effort another kind of effort supposed to be preceded merely by life, in order to account for respiration during deep sleep. Deśika denies the need. The movement of breath in sleep can arise through *adṛṣṭa*, an unseen causal factor. The opponent already admits just such a factor as the producer of the alleged special effort; by explanatory economy that very cause should account directly for respiration without an intervening cognitive act. Furthermore effort, as already determined, is a kind of mental or cognitive operation. It is incoherent to attribute such an operation to a person in dreamless sleep who lies unconscious like a block of wood. If one refuses this principle, the opponent might as well posit effort to explain fire's upward blazing and other motions ordinarily explained through unseen causal conditions, rather than by anyone's deliberate striving. A separate, unconscious “life-maintaining effort” therefore lacks warrant. Respiration in deep sleep does not establish an additional mental state.
+</details>
+
 <details><summary>मूलम्</summary>
 
 प्राणस्पन्दस्सुषुप्तिप्रभृतिषु घटते तादृशादृष्टमात्रात् यत्त्वं यत्ने निदानं वदसि भव(तु)ति तल्लाघवात् प्राणवृत्तौ ।  

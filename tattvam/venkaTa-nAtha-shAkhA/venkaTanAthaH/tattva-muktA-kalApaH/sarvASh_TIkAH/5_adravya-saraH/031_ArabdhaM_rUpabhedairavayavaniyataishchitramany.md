@@ -1,6 +1,14 @@
 +++
 title = "031 आरब्धं रूपभेदैरवयवनियतैश्चित्रमन्यत्तु"
 +++
+<details><summary>GPT 6 Sol.</summary>
+
+of the verse  
+The followers of Kaṇāda imagine a further “variegated color” produced from different colors individually fixed in the parts. Let them say where it resides. If they locate it in the parts, it is neither present there nor acceptable to their own doctrine; nor, as already shown, is there a separate whole to bear it. The pervasion of its own basis by each color is easy to explain; the same applies to variegation in touch, smell, and other qualities.  
+of Vedānta Deśika's commentary  
+Some philosophers suppose that, besides the white, black, and other colors already recognized, there is an additional kind of color called “variegated.” He reports their theory with **“Produced from different colors.”** Then he presents a dilemma: **“Where does it exist?”** Does the variegated color supposedly produced by the colors of the component parts exist in those parts themselves or in the possessor of those parts, a separate composite whole? He refutes the options with **“Not in the parts.”** The Kaṇāda school does not itself accept that the variegated color is present in the constituent parts; those parts already possess their own colors, which do not cease to exist. Their account must therefore locate the new variegated color in the supposed whole. But that will not work either, because the supposed whole over and above its parts has already been refuted. If one asks how the different colors grounded in component portions of cloth can extend throughout their bearers, that difficulty is easily resolved on our account: there is no separately existing cloth over and above its portions, and each color pervades the particular portion in which it resides. **“Likewise”** extends the reasoning to touch, taste, and smell. Ordinary statements that something has a variegated touch, taste, or smell refer to the diversity of such qualities in its component portions. There is no justification for inventing an unprecedented additional touch, taste, smell, or color. Thus the extra category of variegated color and similar alleged qualities is rejected.
+</details>
+
 <details><summary>मूलम्</summary>
 
 आरब्धं रूपभेदैरवयवनियतैश्चित्रमन्यत्तु रूपं काणादाः कल्पयन्तः क्व तदिति कथयन्त्वंशतस्तद्विकल्पे ।  

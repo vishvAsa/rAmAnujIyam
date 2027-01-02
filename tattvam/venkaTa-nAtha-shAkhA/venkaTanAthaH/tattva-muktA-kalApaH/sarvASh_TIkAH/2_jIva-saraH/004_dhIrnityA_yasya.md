@@ -1,6 +1,14 @@
 +++
 title = "004 धीर्नित्या यस्य"
 +++
+<details><summary>GPT 6 Sol.</summary>
+
+of the mūla  
+“If, in your system, an eternal cognition itself extends into different objects through the senses and other channels, why recognize a self in addition, like the useless teat on a goat's neck?” Not so. If the self must be postulated, economy in postulation is appropriate; but one who admits that knowledge is eternal on scriptural testimony should not find it burdensome to admit its eternal possessor also.  
+of the author's commentary  
+The objection is this: perhaps unstable cognitions cannot be the self because they cannot account for recognition and recollection. But suppose the self possesses an eternal knowledge as an attribute; that knowledge, spreading in various ways, reveals different objects. What purpose is served by an additional enduring substratum, the self? The author restates and rejects this under “knowledge.” Knowledge and its possessor are indeed not separately observed at first; yet for someone whose scriptures teach the eternity of both, there is no unreasonable multiplication of entities. Compare the declaration:
+</details>
+
 <details><summary>मूलम्</summary>
 
 धीर्नित्या यस्य पक्षे प्रसरति बहुधाऽर्थेषु सैवेन्द्रियाद्यैस्तेनाऽऽत्माऽजागलस्थस्तन इव किमिह स्वीक्रियेतेति चेन्न ।  

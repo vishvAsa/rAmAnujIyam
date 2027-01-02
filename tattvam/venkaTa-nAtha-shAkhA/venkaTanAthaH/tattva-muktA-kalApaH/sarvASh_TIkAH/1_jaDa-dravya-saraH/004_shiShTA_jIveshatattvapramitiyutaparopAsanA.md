@@ -1,6 +1,22 @@
 +++
 title = "004 शिष्टा जीवेशतत्त्वप्रमितियुतपरोपासना"
 +++
+<details><summary>GPT 6 Sol.</summary>
+
+of the verse  
+The enjoined worship of the Supreme, accompanied by true knowledge of the individual self and the Lord, is the cause of liberation. Those who lack knowledge of the respective distinguishing characteristics cannot attain an understanding of things as they really are. Moreover, the various conceptions devised by mistaken thinkers would obstruct the knowledge of reality. Therefore I shall establish every relevant truth by removing the disagreements raised by all opposing schools.  
+of the *Sarvārtha-siddhi* commentary  
+An objection is raised: **Surely one who seeks liberation should understand clearly only what is immediately relevant to securing liberation. That alone should be taught to pupils and others. Why, then, discuss all these additional subjects here?**  
+In answer, the author begins with **“शिष्टा”** (“enjoined”). *Śiṣṭā* here means “prescribed.” The individual self and the Lord are the two realities meant by the expression “the reality of the individual self and the Lord.” The correct cognition of these two, in the present context, is cognition originating in scripture.  
+Knowledge of reality forms an **auxiliary requirement** (*itikartavyatā*) of the worship of the Supreme; it is not itself the independent means [to liberation]. **“Accompanied by correct cognition”** means preceded by recollection produced by that cognition. This is the purport of the expression **“जीवपरमात्मयाथात्म्यज्ञानपूर्विक”** (“preceded by knowledge of the true nature of the individual self and of the Supreme Self”) and similar statements.  
+The term **“परोपासना”** (“worship of the Supreme”) is meant to embrace all the relevant forms of knowledge or contemplative disciplines; alternatively it means worship directed to the Supreme Brahman.  
+As for the words beginning **“शक्यः”** (“possible”), without the distinction of substance from non-substance, the knowledge of reality underlying the prescribed worship could not be established. Without an investigation of reality, the invariable concomitance (*vyāpti*) required by reasoning and inference useful for deciding philosophical truth would become tainted by doubt.  
+How, moreover, could we disclose such defects as an unestablished term (*asiddhi*) or inconclusiveness (*anaikāntikatva*) in the inferences advanced by others? How could an opponent, ignorant of our own established doctrine, properly engage with us in philosophical debate? Refuting the propositions imagined by opponents and thereby breaking down their conceit also serves to protect a firm ascertainment of reality.  
+The words **“तत्तत्”** (“this and that,” or “their respective”) can, in the present context, be understood as referring to the individual self and the Lord. Alternatively, without understanding the various characteristics, such as primordial matter and the rest, one could not understand their true natures even in relation to those corresponding objects.  
+**“ते ते चार्थाः”** (“those various entities or conceptions”) refers to such doctrines as the apparent transformation of Brahman (*vivarta*), real transformation (*pariṇāma*), difference-cum-non-difference, and the like. **“कुमतिविरचिताः”** (“constructed by mistaken thinkers”) means conceived by holders of erroneous views, or products of the elaboration of delusion. Consequently these are *artha* only in the sense that people holding erroneous views intend or posit them; they are not ultimately real objects (*paramārtha*).  
+**“विमतिः”**, when connected with the opposing doctrines, may mean controversy or the conflicting judgment arising from such doctrines. **“Every relevant truth”** means everything that a seeker of liberation needs to understand—whether directly or through an intervening connection. Thus ends the fourth section.
+</details>
+
 <details><summary>मूलम्</summary>
 
 शिष्टा जीवेशतत्त्वप्रमितियुतपरोपासना मुक्तिहेतुः शक्यस्तत्तत्प्रकारावगतिविरहिभिर्नैव याथात्म्यबोधः ।  

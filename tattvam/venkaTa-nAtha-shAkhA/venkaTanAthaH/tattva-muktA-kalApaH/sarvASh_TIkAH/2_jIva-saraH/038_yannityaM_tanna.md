@@ -1,6 +1,14 @@
 +++
 title = "038 यन्नित्यं तन्न"
 +++
+<details><summary>GPT 6 Sol.</summary>
+
+of the mūla  
+Although obligatory action and action for desired fruits are separately defined, a single rite can be an auxiliary both of meditation and of the stage of life through different assignments. For a knower the one performance serves both, since agent, occasion, and other requisites coincide. It may likewise have another intended fruit, such as Prajāpati's world; for the person seeking neither, it still averts misfortune.  
+of the author's commentary  
+An objection asks how obligatory action can assist meditation. Failure to perform an obligatory duty is blameworthy, but failure to undertake a desire-motivated auxiliary is not; how then can one rite simultaneously be obligatory and optional? “Though there is a difference” replies that distinct ritual assignments allow this. The particle “indeed” marks an established possibility. Two mnemonic verses explain:
+</details>
+
 <details><summary>मूलम्</summary>
 
 यन्नित्यं तन्न कार्यं तदपि न तदिति स्थापिते कर्मभेदेऽप्येकं विद्याश्रमाङ्गं भवति हि विनियुक्त्यन्तरेणोपपत्तेः ।  

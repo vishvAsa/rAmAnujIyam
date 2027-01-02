@@ -1,6 +1,14 @@
 +++
 title = "013 इन्द्रेशानाद्यभिख्या स्वयमिह"
 +++
+<details><summary>GPT 6 Sol.</summary>
+
+of the verse  
+The names Indra, Īśāna, and the like, even when qualified by words such as “great” or “supreme,” do not prove the independent supremacy of their bearers, because stronger evidence concerning their subjects stands against that inference. Otherwise there would be many supreme Lords—or none, because the claims cancel one another. Even ordinary names such as “great tree” do not necessarily carry the full literal implication of their derivation.  
+of Vedānta Deśika's commentary  
+An opponent says: “The bare word *īśvara* and its forms qualified by ‘great’ and ‘supreme’ are names of one deity, while the word *puruṣa* occurs in three similar forms as the name of another. We can therefore determine that one is higher and another lower.” The author replies with “Indra, Īśāna,” indicating by a counterexample concerning Indra that the same reasoning is untenable. The name *Indra* itself derives from a root indicating supreme lordship and, even without a qualifier, signifies the highest sovereignty; all the more so when preceded by *mahat*. Nevertheless the reason restricting its meaning in Indra's case applies equally to Rudra, since their status as products and their subjection to karma are open to the same argument. “Stronger [evidence]” indicates that revelation and other authoritative testimony outweigh mere naming. The words “otherwise” show two unacceptable results: if names alone suffice, Rudra, Indra, and many others become independent Supreme Lords; alternatively none does, because the equal claims cancel one another. That a name alone does not prove its literal implication is evident in common speech. “And the like” after “great tree” also covers expressions such as “great herb” and “great river” (verse 13). Here ends the argument establishing Bhagavān's supremacy.
+</details>
+
 <details><summary>मूलम्</summary>
 
 इन्द्रेशानाद्यभिख्या स्वयमिह महदाद्युक्तिभिर्वा विशिष्टा तत्तत्पारम्यमानं न भवति बलवद्धर्भिमानोपरोधात् ।  

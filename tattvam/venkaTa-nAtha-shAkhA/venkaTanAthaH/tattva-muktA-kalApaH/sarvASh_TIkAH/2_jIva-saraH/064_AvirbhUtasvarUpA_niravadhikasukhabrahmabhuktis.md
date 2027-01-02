@@ -1,6 +1,14 @@
 +++
 title = "064 आविर्भूतस्वरूपा निरवधिकसुखब्रह्मभुक्तिस्तु"
 +++
+<details><summary>GPT 6 Sol.</summary>
+
+of the mūla  
+Liberation is manifestation of the soul's true nature and the enjoyment of Brahman in unlimited happiness. “Since it is service, it must be painful work.” Not so: scripture describing its subject defeats that inference. Pain has sin as an auxiliary condition, and such sin is absent after the disappearance of both merit and demerit. The selves exist for Viṣṇu; such service, appropriate to their essence, is itself blissful.  
+of the author's commentary  
+An opponent first states the position he intends to fault. “Manifestation of true nature” means revealing the self whose essence is wholly characterized by belonging to the Supreme as the one to be served. He then objects from common experience: service presupposes a master-servant relationship, and serving is usually painful in itself or accompanied by distress. Therefore divine service in liberation must also involve pain. The author replies that the alleged causal rule lacks an established subject in the case at issue; the liberated service whose painful nature is to be proved is not independently known to possess the relevant faults. Scripture directly describing it as blissful supplies contrary evidence. It says:
+</details>
+
 <details><summary>मूलम्</summary>
 
 आविर्भूतस्वरूपा निरवधिकसुखब्रह्मभुक्तिस्तु मुक्तिः सेवात्वाद्दुःखकृत्सा भवति यदि न तद्धर्मिमानेन बाधात् ।  

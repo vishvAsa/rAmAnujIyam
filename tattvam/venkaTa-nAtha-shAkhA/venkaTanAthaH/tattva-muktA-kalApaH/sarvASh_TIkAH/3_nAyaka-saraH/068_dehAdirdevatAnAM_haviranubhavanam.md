@@ -1,6 +1,16 @@
 +++
 title = "068 देहादिर्देवतानां हविरनुभवनम्"
 +++
+<details><summary>GPT 6 Sol.</summary>
+
+of the verse  
+Those who stand halfway toward materialism declare unreal the gods' bodies and other attributes, their experience of offerings, their simultaneous presence, their satisfaction, and their bestowal of results. But the learned teachers understood all these particular features, suited to divine greatness and beyond ordinary perception, from the respective injunctions, explanatory declarations, and other texts concerned with them.  
+of Vedānta Deśika's commentary  
+In this connection the author considers and rejects the denial of five features of deities. The series “body and so forth” includes sense organs, objects enjoyed, and implements of enjoyment; the other features named concern experiencing ritual offerings, being present for simultaneous offerings, satisfaction, and giving results. The position denying these things is called “half-materialism” because it denies the reality of the divine persons who are the objects of ritual worship, even while accepting other elements of ritual performance.  
+“Beyond perception and the like” is important: unlike a figurative statement that the sacrificial post is the sun, these divine attributes do not conflict with independent perception or inference; they concern suprasensible things. “Appropriate to their greatness” points to their ability to obtain means and effects useful both to themselves and to worshippers. “All their particular attributes” embraces the distinctive form and the connected divine weapons or ornaments associated with each deity.  
+“Explanatory statements and the like” includes the mantras, remembered teachings, epics, and Purāṇas, as well as the ritual injunctions and their explanations. A statement may genuinely intend to convey an ancillary but useful fact, even when the principal object of the broader passage is something else. The section of the *Brahma-sūtras* concerning deities does not deny their bodies and other properties; it concerns which factors count as decisive in particular ritual questions, a determination independent of their bodily existence. In a general choice between offering and deity, an offering may have priority because of differences in the conditions warranting the two; special and alternative names of deities serve to distinguish the intended recipients of offerings. The detailed discussion belongs elsewhere. By “the learned” the author means authorities such as Bodhāyana, Ṭaṅka, and Dramiḍa. Thus ends the answer to those who reject the five divine attributes (verse 68).
+</details>
+
 <details><summary>मूलम्</summary>
 
 देहादिर्देवतानां हविरनुभवनं सन्निधेर्योगपद्यं प्रीतिर्दानं फलस्याप्यसदिति कथयन्त्यर्धलोकायतस्थाः ।  

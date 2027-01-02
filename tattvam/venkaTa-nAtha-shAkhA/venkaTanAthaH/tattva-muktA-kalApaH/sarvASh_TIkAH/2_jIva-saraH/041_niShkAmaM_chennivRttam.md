@@ -1,6 +1,14 @@
 +++
 title = "041 निष्कामं चेन्निवृत्तम्"
 +++
+<details><summary>GPT 6 Sol.</summary>
+
+of the mūla  
+“If action undertaken without desire is called renunciatory, the distinction fails, since even the seeker of liberation desires liberation, while delighting another cannot be wholly separate from one's own satisfaction.” No. Withdrawal is rightly defined as withdrawal from desire mixed with numerous fears and harms. The action that causes a desired but harmful result is fruit-seeking action; the other is renunciatory action.  
+of the author's commentary  
+Manu and other authorities distinguish *pravṛtta* duty, undertaken with a desire for results here or hereafter, from *nivṛtta* duty, performed with knowledge without selfish desire. The opponent asks how this works if every injunction addresses someone seeking some result. Even one who performs action without wishing for ordinary reward aims at the pleasure of the Supreme Self and therefore desires an end. Moreover, someone choosing the Lord's pleasure as an aim may also regard it as culminating in his own delight. How can anyone entirely avoid desire for satisfaction? The verse answers that *niṣkāma*, “desireless,” does not mean total absence of will or all aspiration. Rather, *nivṛtta* denotes withdrawal from craving for pleasures inseparable from harms; actions not directed to such dangerous pleasures are renunciatory. Actions springing from such craving, by contrast, are classified as *pravṛtta* or desire-driven. [End of verse 41.]
+</details>
+
 <details><summary>मूलम्</summary>
 
 निष्कामं चेन्निवृत्तं तदिह न घटते मुक्तिकामाधिकारात् स्वप्रीतिस्पर्शहीना न च भवति परप्रीतिरिष्टेति चेन्न ।  

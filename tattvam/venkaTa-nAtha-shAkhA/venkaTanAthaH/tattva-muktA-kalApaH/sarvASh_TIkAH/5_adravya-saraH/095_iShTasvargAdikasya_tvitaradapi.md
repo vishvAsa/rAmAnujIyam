@@ -1,6 +1,14 @@
 +++
 title = "095 इष्टस्वर्गादिकस्य त्वितरदपि"
 +++
+<details><summary>GPT 6 Sol.</summary>
+
+of the verse  
+When sacrifice or another act is prescribed as something to be accomplished by one desiring heaven or another result, its being the means to that end follows by implication. Likewise the harmful consequence associated with a prohibited act is readily understood. In obligatory acts the harm caused by omission is similarly inferred. These are general principles; the exact fruit of each prescribed act is specified by its particular scriptural statement.  
+of Vedānta Deśika's commentary  
+The objector asks how a sacrifice can be known to bring the desired heaven if the optative expressly conveys only that the sacrifice is to be performed, not the relation “is a means to heaven.” Likewise, how can a prohibition reveal that some forbidden deed leads to an undesirable effect? Deśika replies that the relation of means and end is grasped through implication from the full prescription and its context. The act's being to be accomplished is directly conveyed by the injunctive form; its usefulness for the desired end, designated elsewhere in the statement, is understood through their meaningful connection. Correspondingly, in a prohibition the injunction expresses that the prohibited act is not to be done, while its tendency toward an unwanted outcome is inferred from that prohibition and its context. Nor is only the commission of prohibited acts linked to harm. Obligatory daily practices are taught as duties, and one likewise understands that omitting them leads to an undesirable consequence. In that case the command to perform the obligatory act is directly expressed, whereas the harm of failing to do so is grasped by implication. These are general explanations of the relation between expression and inference. Which particular performance yields which result, and which omission has which consequence, is determined by the individual scriptural prescriptions rather than by a blanket assumption. This concludes the detailed examination of the optative and related forms.
+</details>
+
 <details><summary>मूलम्</summary>
 
 इष्टस्वर्गादिकस्य त्वितरदपि यदा साध्यमुक्तं तदाऽर्थात् सिद्धं तत्साधनत्वं सुगममिह तदाऽनर्थकत्वं निषेध्ये ।  

@@ -1,6 +1,14 @@
 +++
 title = "130 ऐतिह्यं वृद्धवाक्यम्"
 +++
+<details><summary>GPT 6 Sol.</summary>
+
+of the verse  
+An ancient report whose original source has become untraceable through the passage of time is, if valid, verbal testimony; otherwise it is only the appearance of such a means. Knowledge of a hundred or another smaller number through knowledge of a hundred thousand and similar larger numbers is inference, since inclusion and pervasion are unimpaired. Gestures, writing, and like signs are inferential marks; the intelligent should understand the remaining examples on the same pattern.  
+of Vedānta Deśika's commentary  
+**Traditional report** (*aitihya*) is likewise included under verbal testimony if it is authoritative and is merely the semblance of testimony if it is not. This is the meaning of “If it is a means, it is testimony; otherwise it is only its appearance.” An oft-repeated observation expresses the point:
+</details>
+
 <details><summary>मूलम्</summary>
 
 ऐतिह्यं वृद्धवाक्यं बहुदिवसगतेर्यत्त्वनिर्द्धार्यमूलं मानं चेदागमस्तत्तदितरदपि च स्यात्तदाभास एव ।  

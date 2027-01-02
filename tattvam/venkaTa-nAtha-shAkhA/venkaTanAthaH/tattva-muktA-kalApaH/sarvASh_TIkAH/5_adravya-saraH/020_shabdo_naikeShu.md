@@ -1,6 +1,16 @@
 +++
 title = "020 शब्दो नैकेषु"
 +++
+<details><summary>GPT 6 Sol.</summary>
+
+of the verse  
+Sound cannot reasonably be restricted to space alone. An inference that eliminates all other bearers is feeble; revelation itself speaks of air as having the nature of sound, and remembered teaching says the same of sound or musical notes. Yāmuna and other teachers explain the matter through analogies with odor and light. The sound distinctly associated with a drum and similar sources can be said to “travel” by reason of the spreading of its supporting medium, as with fragrance.  
+of Vedānta Deśika's commentary  
+Some hold that **sound belongs exclusively to space** (*ākāśa*). The author denies that claim: it does not agree even with reasoning based on **concomitant occurrence and non-occurrence**. Sound is observed together with conditions involving earth, water and other material bearers. The mere observation that sound must have **some** support does not eliminate all supports except space; such an eliminative proof is inconclusive. A sophistical argument can be devised to exclude space just as one was devised to exclude the other elements. Hence “elimination by remainder” (*pariśeṣa*) has insufficient force in this case.  
+The word “even” in the phrase “even by reasoning” indicates the further support supplied by perception and ordinary usage. We commonly experience or say, “The cloud thunders,” “The conch resounds,” and “The drum sounds.” Even if these cognitions are interpreted as inferential rather than immediately perceptual, they still present the sound as belonging to its source, such as the drum, rather than as existing in space alone.  
+Scripture too shows that sound can have a bearer other than space. In the invocation “शं नो मित्रः” (“May Mitra be auspicious to us”), the teaching addressed to air contains:
+</details>
+
 <details><summary>मूलम्</summary>
 
 शब्दो नैकेषु युक्त्याऽप्युचित इह पुनः पारिशेष्यं तु मन्दं वायुश्शब्दस्वभावश्श्रुतिशिरसि यतः स्मर्यते च स्वरात्मा ।  

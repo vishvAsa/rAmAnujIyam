@@ -1,6 +1,15 @@
 +++
 title = "027 कश्चिच्चेन्नित्यबद्धः किमयमहमिति"
 +++
+<details><summary>GPT 6 Sol.</summary>
+
+of the mūla  
+“If someone remains bound forever, might an aspirant think, ‘Could that be I?’ and abandon the quest?” No, for he acts from the conviction that one possessing the necessary qualifications will certainly be released. Otherwise someone might likewise ask, “Could I be the last one ever released?” and no one would strive for liberation today. Some scholars thus maintain an unbroken succession of cosmic creation and maintenance; others take a different view.  
+of the author's commentary  
+Some philosophers within and outside our community hold that, as in the past, certain souls will fail to obtain the conditions for liberation and so will never be released. They appeal to scriptural and traditional declarations, including a phrase about not lifting one foot for the sake of divine play, a passage concerning continuous death and birth, and the Lord's statement about repeatedly casting wicked persons into lower births without reaching him. “If someone” raises the possible objection to this position. “No” responds that even under uncertainty about which subjects will eventually be freed, endeavor remains rational.  
+One may doubt whether the needed conditions will occur although one's nature is suited to liberation:
+</details>
+
 <details><summary>मूलम्</summary>
 
 कश्चिच्चेन्नित्यबद्धः किमयमहमिति स्यान्मुमुक्षोरुपेक्षा मैवं युक्तस्य मुक्तिर्भवति दृढमिति प्रत्ययात्तत्प्रवृत्तेः ।  

@@ -1,6 +1,17 @@
 +++
 title = "063 निस्सङ्कोचा समस्तम्"
 +++
+<details><summary>GPT 6 Sol.</summary>
+
+of the verse  
+The cognition of eternally free, liberated, and divine selves, being unrestricted, embraces everything. Yet the eternal manifestation does not appear to the bound. For whom, then, could it be self-luminous? Not so: even in the presence of the knowledge of the eternals and of the Lord, it may manifest itself independently of that knowledge, just as cognition does; it need not shine to the bound, just as cognition does not shine when it has no occasion to present its object to them.  
+of Vedānta Deśika's commentary  
+An objection claims that only the **inert** alternative is tenable. No entity can manifest without reference to some conscious person. The supreme Lord, the eternally free, and the liberated are omniscient and directly behold everything through their unrestricted attributive consciousness. The bound, however, do not behold the eternal manifestation. How, then, could that manifestation be self-luminous? This is the difficulty introduced by “unrestricted.”  
+The reply, “not so,” favors the straightforward interpretation of the esoteric testimony. The point is explained by “the eternals and the Lord.” The natures of individual selves are eternally self-manifest even when they are also apprehended through someone's attributive knowledge. Likewise the pure *sattva* directly apprehended by the omniscient through their knowledge can remain intrinsically self-luminous. Apprehension through another's cognition does not eliminate a substance's own power of manifestation.  
+The objection continues: “If it is intrinsically manifest, why does it not shine for the bound too?” The answer is “when it illuminates no object.” Attributive knowledge illuminates itself to its **own** substrate when it apprehends its object; its manifestation is regulated by circumstances and by the particular persons concerned. Correspondingly, pure *sattva* may illuminate itself for the very persons who directly apprehend it, without illuminating itself to people in bondage. Dependence on the knower's circumstances does not inhibit the intrinsic nature of the object.  
+It may be asked whether this luminosity is a property of a cognition having the manifestation as object or a property of the manifestation itself. If the former, self-luminosity is surrendered. If the latter, is the property beginningless or newly arising? If beginningless, the opponent argues, it should manifest to the bound from beginningless time. If newly arising, what explains its production? The author replies that not every special cause of a contingent condition must be identified in every detail by us. The fact that we have not identified a cause does not establish that none exists. Its general cause is the will and related agency of the creator of the world, which scripture already establishes. The same will accounts for the variable sequences of voluntary actions and purposes among the eternal and liberated beings. Thus the doctrine that eternal manifestation is non-inert remains possible (verse 63).
+</details>
+
 <details><summary>मूलम्</summary>
 
 निस्संकोचा समस्तं चुलकयति मतिर्नित्यमुक्तेश्वराणां बद्धानां नित्यभूतिर्न विलसति ततः कस्य सा स्वप्रकाशा ।  

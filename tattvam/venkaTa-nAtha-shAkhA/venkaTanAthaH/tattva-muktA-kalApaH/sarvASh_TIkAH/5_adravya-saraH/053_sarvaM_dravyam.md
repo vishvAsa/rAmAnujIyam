@@ -1,6 +1,14 @@
 +++
 title = "053 सर्वं द्रव्यम्"
 +++
+<details><summary>GPT 6 Sol.</summary>
+
+of the verse  
+The Jain argues that every substance must have parts: otherwise how could limiting conditions affect one portion rather than another? If such conditions joined an indivisible thing completely, how could minuteness and all-pervasiveness remain distinct? The reply is that distinct causal complexes produce different forms of connection with adjuncts. A conception of conditioned parts is therefore legitimate, since a relation involving two terms is actually observed.  
+of Vedānta Deśika's commentary  
+Having established conjunction, he recounts and answers the Jain argument that conjunction requires intrinsic parts in every substance. Their reasoning is that every atom, and indeed every entity, must have parts or sides; otherwise it could not be associated with different neighbors. An atom surrounded on six sides, for example, seems to require six real surfaces for its six contacts. If one answers that such sides are only created by adjuncts, the Jain replies that even the relation to an adjunct cannot be particularized unless its substrate has genuine distinguishable sides. One could instead claim that the indivisible thing is joined wholly to whatever it contacts, but then the complete conjunction of an atom with all-pervading space might appear to make the atom all-pervasive or the space atomic. Deśika replies by attending to the variety of relations actually established in experience. Conjunction is observed, and it is observed as occurring in specifically differentiated circumstances. If the conjunction were assigned only to an independently existing *part*, one would have to inquire how the conjunction relates to that part; the difficulty would merely recur without ever reaching the real substrate. The thing itself, as established by cognition, must therefore be accepted as the actual bearer of the relation. If it is indivisible, the variety of conjunctions is explained through the differing powers of the causal complexes and limiting conditions. Since a relation involving two terms is independently established, a conditioned attribution of sides may be accepted without positing intrinsic physical parts in the atomic object. The atomic thing remains minute, and the all-pervasive one remains pervasive, by the respective proofs of their natures. **Textual note:** a short bracketed sentence in the transcript explicitly reiterates that both things remain indivisible despite these conditional distinctions; its wording is editorially uncertain, but the argument is clear. This explains the conjunction of partless things as restricted through differing adjuncts.
+</details>
+
 <details><summary>मूलम्</summary>
 
 सर्वं द्रव्यं सभागं न यदि कथमुपाध्यन्वयो भागतः स्थात् कार्त्स्न्येनोपाधियोगे कथमणुविभुनोस्सूक्ष्मतादीति जैनाः ।  

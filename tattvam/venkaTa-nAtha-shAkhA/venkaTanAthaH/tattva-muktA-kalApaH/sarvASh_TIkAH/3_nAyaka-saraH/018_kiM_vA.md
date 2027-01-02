@@ -1,6 +1,16 @@
 +++
 title = "018 किं वा"
 +++
+<details><summary>GPT 6 Sol.</summary>
+
+of the verse  
+Even if cognition and desire are admitted, why must effort depend on them to determine its object? Let effort itself be directed to objects independently, just as your opponent's causeless divine cognition is said to be. Where has it ever been seen that effort, possessing an object by its own nature, depends on cognition for being so directed? Moreover your divine cognition, being eternal, does not produce effort: how then can it regulate what effort is about?  
+of Vedānta Deśika's commentary  
+The critic says, “Anyone who admits causeless conjunction cannot reject causeless cognition, and doing so would sacrifice his position.” The answer begins “why ...”. Even if an agent is to be inferred, let him be inferred merely as the bearer of effort; one may suggest that cognition and desire must follow because they invariably accompany effort. No: for a party whose familiar examples concern efforts preceded by life-functions and bodily conditions, that alleged invariability fails when extended to an eternal, ungenerated effort. Thus the verse declares the independence of effort from knowledge and volition for its being directed to objects. Effort concerning all possible works does not require the fixation of an individual object; hence there is no necessity for desire and the rest to select its object.  
+The author develops the counter-example with “without a cause.” Opponents who insist that every cognition observed elsewhere arises from causes and that its truth depends on qualities of those causes nevertheless imagine divine knowledge and divine cognitive validity to be causeless, contrary to what is observed. Instead of adding two further substrates or states called cognition and desire, it is more reasonable, on their own hypothesis, to admit that effort alone, independently of anything else, can be directed at objects.  
+The supplementary verses read:
+</details>
+
 <details><summary>मूलम्</summary>
 
 किं वा धीच्छे गृहीते विषयनियतये ते हि यत्नोऽत्र नेच्छेन्निर्हेतुस्तत्प्रमेष्टा भवतु विषयवानेष तद्वत्स्वतस्ते ।  

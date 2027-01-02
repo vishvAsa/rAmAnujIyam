@@ -1,6 +1,16 @@
 +++
 title = "043 मिथ्याभूतस्य सत्यम्"
 +++
+<details><summary>GPT 6 Sol.</summary>
+
+of the verse  
+An unconditioned reality cannot itself be the material cause of what is unreal, and its alleged conditioning factor is likewise said to be unreal; yet that factor cannot coherently exist without a substrate. Therefore the proposed pairing of truth and untruth fails. The world's existence is not invalidated; and in the teaching of Being the production of a real effect from sheer nonbeing is explicitly rejected: “How could being arise from nonbeing?”  
+of Vedānta Deśika's commentary  
+The author repeats the opponent's assertion that an unreal world can only have an equally unreal material cause. The proposed argument runs thus: all effects have indeed been declared to arise materially from Brahman, yet Brahman, considered in its own nature, cannot be the material cause, for it is immutable and unlike the effects. If therefore some conditioning factor (*upādhi*) is required to make its material causality possible, that factor too must be unreal, like the effects that result. But, being unreal in its own nature, it cannot stand without a substratum. Accordingly, creation is explained by accepting a coupled mixture of reality and unreality (*satya-anṛta-mithuna*): their mutual interpenetration is thought both to allow Brahman's material causality and to establish the conditioning factor.  
+The author answers “this is not valid,” with ordinary experience of material causes and their transformations in view. The relation between material source and changed product is observed between real things. A thing imagined as silver does not gain the practical efficacy of actual silver because a real substrate is imagined under that description. Hence adding something unreal as a condition cannot explain how Brahman acquires the status of material cause.  
+He next rejects the assumption that the world's material source must be unreal: “The existence of the universe ...” Even the opponent admits the reality of the world under the designation “empirical”; the alleged later contradiction or cancellation of its reality will be refuted. Further, scriptural testimony is opposed to the assertion that effects are unreal. In the teaching of Being (*Sat-vidyā*), the view of others is first recalled:
+</details>
+
 <details><summary>मूलम्</summary>
 
 मिथ्याभूतस्य सत्यं निरुपधि भजते न ह्युपादानभावं तस्योपाधिश्च मिथ्यात्मक इति निरधिष्ठानता नास्य युक्ता ।  

@@ -1,6 +1,15 @@
 +++
 title = "030 ध्यानाद्युक्त्या ध्रुवानुस्मृतिरिह"
 +++
+<details><summary>GPT 6 Sol.</summary>
+
+of the mūla  
+The term “meditation” prescribes continuous recollection for the severing of the heart's knot. In its vivid form that recollection is “seeing,” and it is “worship” because it serves the one whose attainment scripture promises. Sometimes knowledge and worship are expressly interchanged in one context; the Gītā calls precisely this devotion. Mere momentary comprehension cannot accomplish everything ascribed to it; accordingly the relevant cognition must possess all these qualifications.  
+of the author's commentary  
+Some contend that passages such as “knowing him thus” and “the knower of Brahman reaches the highest” should be interpreted literally as prescribing mere knowledge, acquired at one occasion, as sufficient for liberation. They reject specification of a sustained meditative form. The author develops the implication of the requirement for effective knowledge: “meditation and so forth.” The word “meditation” itself conveys recurring mental activity, eliminating the interpretation that a single cognition suffices. Philosophical argument may assist interpretation but may not override explicit wording. “And so forth” covers expressions for knowing and understanding. “Constant recollection” makes clear that the required thought is uninterrupted remembered attention. “To sever the knot” identifies the promised result and therefore the unity of the intended means.  
+Where a result-bearing passage speaks of “sight,” it specifies that this same recollection should be vivid. Why not regard the word as ocular perception or direct knowledge as such? “In that way” ties the term to vivid, continuous recollection established by the context. “Because of serving” explains the name *upāsanā*: it is worship in the sense of sustained service to the Lord. Moreover certain texts open by talking of “knowing” and conclude by talking of “worshiping” the very same object, or reverse those terms; this shows that the general knowing is specified as worship. If those passages do not themselves name devotion explicitly, the Gītā expresses the meaning intended by the scriptural saying “He is attained by the one whom he chooses.” The unwanted consequence for the opponent's reading is that mere knowledge is insufficient to perform all these specified functions. “Thus” concludes that liberation-bringing knowledge must be qualified by being loving, unbroken, vivid meditation: devotion. [End of verse 30: Nature of liberating devotion.]
+</details>
+
 <details><summary>मूलम्</summary>
 
 ध्यानाद्युक्त्या ध्रुवानुस्मृतिरिह विहिता ग्रन्यिमोक्षाय सैव स्पष्टा दृष्टिस्तथैव श्रुतफलविषया सेवनत्वादुपास्तिः ।  

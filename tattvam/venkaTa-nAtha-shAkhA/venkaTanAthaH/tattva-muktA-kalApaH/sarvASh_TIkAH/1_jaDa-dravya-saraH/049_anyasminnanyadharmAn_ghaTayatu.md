@@ -1,6 +1,17 @@
 +++
 title = "049 अन्यस्मिन्नन्यधर्मान् घटयतु"
 +++
+<details><summary>GPT 6 Sol.</summary>
+
+of the mūla  
+Let ether and such known things produce, in another object, qualities determined by another relation; there is no unrestricted consequence here, because only the power required to mediate an actually established effect is postulated. You must limit undesirable consequences in the very same way even when you imagine direction as an additional substance. In your theory both a bearer and its attribute must be postulated; in ours only an attribute of a known bearer. Time, however, is different, since its existence is established by its own means of knowledge.  
+of the author's commentary  
+An opponent raises the following excessive consequence: if ether and other things could produce a quality in a different object, a hibiscus in the Pāṇḍya country could impart its red colour to a crystal in Pāṭaliputra. The whole world would then become one confused mixture of every quality. The author repeats the objection in “in another” and answers through “the effect that is established.” For instance, in attributing to a rice-seed the power to produce a rice-sprout we do not attribute to it the power to produce a millet-sprout; a causal capacity is postulated solely as required by its observed effect. The same applies to the particular capacity of ether and other admitted things to mediate nearness, remoteness, and similar relations.  
+The verse adds “in just the same way,” pointing out a symmetrical obligation. Even someone who posits direction as an independent substance must similarly limit its causal powers to avoid indiscriminate results. One might reply that the new substance direction is established together with its nature by the very means that establishes it, whereas ether is already independently known. This is precisely the reverse of a successful defence, as the expression “the bearer and the attribute” indicates. It is unnecessary that all causal capacities be established together with a substance by a single means of knowledge. In recognised substances, definite powers are regularly inferred from their particular effects; this is why the unacceptable overextension does not follow, as can also be seen with a magnet. Whatever principle prevents an unrestricted consequence in a newly imagined substance is available for a known substance too. It is better to postulate a single additional property than both a new bearer and a property.  
+The opponent might say that power cannot be postulated without a bearer, so a power supported by a known bearer and a newly imagined bearer endowed with a power require equally many suppositions. Not so. Even though power and its bearer mutually delimit their identification, one cannot postulate afresh a part of the explanation already established. The hypothesis is restricted to what is not yet established, and that makes the accounts unequal in complexity.  
+“But if ether could mediate such relational properties,” an objector asks, “could it not likewise mediate the motion of the sun? Would not this abolish the separate principle of time?” The verse says “time is different.” We do not infer something beyond ether from marks such as remoteness and nearness in order to establish time; we accept time on the strength of scriptural testimony proper to it. Therefore time is not removed by the present argument.
+</details>
+
 <details><summary>मूलम्</summary>
 
 अन्यस्मिन्नन्यधर्मान् घटयतु वियदाद्यत्र नातिप्रसक्तिः सिध्यत्कार्योपयुक्तोपनयननियमोपेततच्छक्तिकॢप्तेः ।  

@@ -1,6 +1,18 @@
 +++
 title = "050 सङ्ख्यानं तत्त्वपङ्क्तौ"
 +++
+<details><summary>GPT 6 Sol.</summary>
+
+of the mūla  
+Direction is nowhere numbered among the fundamental principles, nor is its difference explicitly declared as time's is. Its treatment in grammar and similar disciplines has another explanation. Its origination from the ear, and any dissolution into it, may concern a particular cosmic manifestation, as with the creation of worlds and other things. Such declarations do not establish direction as another fundamental principle; nor can direction be a material product of hearing, since the context has a different intention.  
+of the author's commentary  
+One may object that if direction, acknowledged separately in popular and Vedic usage, is denied as a fundamental substance, air can equally be denied. What is the touch apprehended in air—hot, cold, or neither? Whichever alternative is taken, why not regard the relevant phenomenon as merely a form of fire, water, or food taught in the Chāndogya? Sideways blowing could be produced in those elements through unseen causes. Sound, support, and vibration do not compel the inference of a further element, because those effects can be attributed to what is already admitted. Just as wind carries particles of other elements, air could be invisible because its colour remains unmanifest.  
+The author replies with “the enumeration.” We do not insist that air is established by inferring it from touch, sound, support, and vibration; hence explaining those effects otherwise does not dislodge our position. Air is enumerated among the fundamental principles in authoritative scriptural accounts. Direction is not similarly enumerated. If time is raised as a counterexample, the verse replies “not as time,” since scripture speaks explicitly of another form:
+
+“That, O twice-born, is another form bearing the designation ‘time.’”  
+An objector observes that grammar and other disciplines refer separately to direction, place, and time, as in:
+</details>
+
 <details><summary>मूलम्</summary>
 
 संख्यानं तत्त्वपङ्क्तौ क्वचिदपि न दिशः कालवद्वा न भेदः कण्ठोक्तो व्याक्रियादिव्यवहरणमपि ह्यन्यथैवोपपन्नम् ।  

@@ -1,6 +1,14 @@
 +++
 title = "072 व्यापिन्येकाऽपि साङ्ख्यैः"
 +++
+<details><summary>GPT 6 Sol.</summary>
+
+of the mūla  
+The Sāṅkhyas affirm one nature, all-pervading and shared in common by everyone. All individual souls likewise pervade everything, and enjoyment is the modification of nature. Consequently every soul would have to enjoy everything, because proximity and related conditions are alike in all. Cognition, desire, and all other states belong to nature as well; thus no division of individual experience can be maintained from them either.  
+of the author's commentary  
+The preceding phrase “why would it not always remain deluded?” established that no definite distinction between bound and liberated souls was possible. The author now argues that the separate differentiation of persons likewise fails—the very differentiation invoked by the Sāṅkhya verse:
+</details>
+
 <details><summary>मूलम्</summary>
 
 व्यापिन्येकाऽपि साङ्ख्यैः प्रकृतिरभिहिता सर्वसाधारणी सा व्याप्ता जीवाश्च सर्वे प्रकृतिपरिणतिर्भोग एषामभीष्टः ।  

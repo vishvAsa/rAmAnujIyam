@@ -1,6 +1,15 @@
 +++
 title = "001 व्याप्त्याद्यव्याकुलाभिः श्रुतिभिरधिगतो"
 +++
+<details><summary>GPT 6 Sol.</summary>
+
+of the verse  
+He who governs the universe is known from Vedic revelations untroubled by defects such as uncertainty about invariable concomitance. Governing His action by play and compassion, He creates the world equitably, in accordance with the actions of individual selves. Even His anger, directed at objects perfectly within His power to chastise, can serve His enjoyment rather than His suffering. The declaration that the Lord has all His desires fulfilled means that whatever He freely wills is accomplished.  
+of Vedānta Deśika's commentary  
+Thus, of the two inward or conscious realities under discussion, the individual self, mentioned first, has been examined. The Lord is now to be examined. To begin with, the author proposes that He is established through a distinctive means of knowledge, in the words “through the revelations untroubled by invariable concomitance and the like.” This means that those revelations, being operative in all places and times in connection with the undertaking of duties, are not open to the suspicion of being otherwise. Alternatively, it means that, unlike inference, they are free from possible deviations and similar difficulties that arise when trying to establish invariable concomitance and the presence of the inferential mark in a subject. The word “revelations” makes known that these do not originate in illusion or the like. It will be proved that words can be conventionally understood in respect of an already existing object and that they can intend such an object. “Governor of the universe” means one who assigns everything its functions as He wishes.  
+One may object: “How is He known through revelation? In the sentences teaching the universal cause, expressions such as ‘Being’ denote the primordial matter (*pradhāna*), otherwise called the unmanifest, which is pointed out in such statements as:
+</details>
+
 <details><summary>मूलम्</summary>
 
 व्याप्त्याद्यव्याकुलाभिः श्रुतिभिरधिगतो विश्वनेता स विश्वं क्रीडाकारुण्यतन्त्रः सृजति समतया जीवकर्मानुरूपम् ।  

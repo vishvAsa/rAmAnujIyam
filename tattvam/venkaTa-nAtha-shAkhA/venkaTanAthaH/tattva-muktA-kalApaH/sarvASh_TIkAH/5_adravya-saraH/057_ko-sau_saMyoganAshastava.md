@@ -1,6 +1,14 @@
 +++
 title = "057 कोऽसौ संयोगनाशस्तव"
 +++
+<details><summary>GPT 6 Sol.</summary>
+
+of the verse  
+If you ask what the destruction of conjunction is on our view, it is the relation established somewhere else, because that later relation is incompatible with the earlier one. When considered as incompatible with the former conjunction, it appears as that conjunction's destruction; considered simply in itself, the same thing is apprehended positively. All absences are similarly intelligible; no independent absent entity is actually observed.  
+of Vedānta Deśika's commentary  
+Having defended separation as the cessation of conjunction, he examines the nature of such cessation itself. Asked “What exactly is the destruction of connection?”, he answers: a thing's new conjunction with a different place constitutes the destruction of its earlier conjunction with the former place, for the two specific relations are incompatible. When that newly established conjunction is understood by contrast with the earlier one it is apprehended under the aspect “the former conjunction no longer exists.” When it is considered on its own, without explicit attention to the earlier connection, it is apprehended simply as a positive connection in a new place. Thus one and the same real occurrence supports two sorts of cognition: a negative judgment for someone who considers its opposition to the previous state, and a positive judgment for someone who apprehends only its present character. The author extends this treatment to absences generally. Those who maintain that the absence of one positive thing is understood through another positive thing need not invent a further independent entity called “absence.” This does not mean that all positive realities are to be denied. Wherever something is clearly perceived as positive, it must be accepted as such; where an absence is adequately understood through incompatibility with another positively established reality, the negative usage is explained in that way. Philosophers of every school must distinguish positive and negative predications by the available evidence. Thus the destruction of conjunction is made intelligible without an independently existing destruction-substance or disjunction-quality.
+</details>
+
 <details><summary>मूलम्</summary>
 
 कोऽसौ संयोगनाशस्तव मत इति चेत् सोऽयमन्यत्र योगस्तस्य प्राचा विरोधात् स तु मिषति तथाऽऽलोचितस्त(स्य)द्विनाशः ।  

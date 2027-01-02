@@ -1,6 +1,14 @@
 +++
 title = "037 त्वक्संवेद्यं गुरुत्वम्"
 +++
+<details><summary>GPT 6 Sol.</summary>
+
+of the verse  
+Some say that gravity is apprehended by touch. But we do not apprehend their gravity when touching the upper side of an object, nor even when touching underneath something held up by another person. An externally supported object does not become lighter, nor is our sense of touch obstructed. What is discerned through holding and weighing is the difference in the pressure exerted when the hand is pressed down by a heavy object.  
+of Vedānta Deśika's commentary  
+Having rejected gravity as an inference, he also rejects the assertion that gravity is directly perceptible. With **“Some say gravity is apprehended by touch”** he somewhat ironically refers to *their* supposed gravity. His first reason is **“not on the upper side.”** If the skin apprehended gravity as such, one should experience the heaviness of an ornament or other object by touching its upper surface just as much as by contacting its underside; that does not happen. Moreover, even on the underside one may fail to experience heaviness. When someone else supports an object, another person touching it from below does not thereby perceive its weight. It would be absurd to say that an object becomes objectively lighter simply because another person supports it; otherwise the effort required to support it would disappear. Nor can the opponent claim that touch has somehow become obstructed merely because the thing rests on someone else's support: obstruction of the tactile faculty would entail failure to perceive its other tangible properties as well. How then are degrees of heaviness recognized by one's hand in ordinary practice? **“Through weighing”** answers: when an object bears upon a hand or presses it downward, one experiences and compares patterns and degrees of pressure, resistance, or displacement. Such an experience can be explained either by the agency of a distinct heaviness-property, *if* that property is established on other grounds, or simply by differences in the quantities of the objects alleged to possess it. In neither account does it follow that heaviness itself is directly perceived by the skin. Thus the claim of direct tactile perception of gravity is defeated.
+</details>
+
 <details><summary>मूलम्</summary>
 
 त्वक्संवेद्यं गुरुत्वं कतिचिदभिदधुस्तत्तु तेषां गुरुत्वं नोर्ध्वं स्पृष्ट्वा प्रतीमस्तदिह परधृते नाप्यधस्तात्स्पृशन्तः ।  

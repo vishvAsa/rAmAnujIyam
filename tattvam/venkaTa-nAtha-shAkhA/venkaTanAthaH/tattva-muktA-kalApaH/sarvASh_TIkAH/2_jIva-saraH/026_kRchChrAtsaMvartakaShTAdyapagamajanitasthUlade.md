@@ -1,6 +1,14 @@
 +++
 title = "026 कृच्छ्रात्संवर्तकष्टाद्यपगमजनितस्थूलदेहस्य जन्तोर्जाग्रत्स्वप्नस्सुषुप्तिर्मरणमथ"
 +++
+<details><summary>GPT 6 Sol.</summary>
+
+of the mūla  
+A creature that with difficulty receives a gross body after the misery of universal dissolution and other states passes through waking, dreaming, deep sleep, death, and the half-death of fainting. All apparent happiness here lies veiled in darkness of suffering; worldly pleasures are but fireflies. The purified in heart reject such enjoyments and seek entrance into liberation, whose bliss knows no limit.  
+of the author's commentary  
+To deepen disillusionment with worldly existence, the author explains how the desire for liberation arises. “Half-death” refers to swooning or fainting. Compare the aphorism:
+</details>
+
 <details><summary>मूलम्</summary>
 
 कृच्छ्रात्संवर्तकष्टाद्यपगमजनितस्थूलदेहस्य जन्तोर्जाग्रत्स्वप्नस्सुषुप्तिर्मरणमथ मृतेरर्धसंपद्दशास्स्युः ।  

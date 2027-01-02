@@ -1,6 +1,23 @@
 +++
 title = "011 स्वच्छन्देनागमेन प्रकृतिमहदहङ्कारमात्राक्षसिद्धिर्नाध्यक्षेणाप्रतीतेर्न"
 +++
+<details><summary>GPT 6 Sol.</summary>
+
+“If the quality were different [from its bearer], as a pot is different from a wall, or if it were not different, as something is not different from itself, it could not be a quality.” This is false, because it is defeated by the speaker's own formulation.
+
+“An objection, whether different from the thing it seeks to refute or not different from it, cannot be an objection: if different, it is like a donkey [unrelated to the point]; if not different, it is just like what is to be refuted.”  
+In the same way, intelligent readers should understand the refutations of, and replies to, disjunctive attacks framed in terms of being connected or unconnected, existing at the same or different times, being apprehended simultaneously or nonsimultaneously, and similar alternatives. For when those attacks are turned upon the very thing the opponent seeks to establish, the difficulties about connection and so forth apply equally to it. Thus ends section ten: **the relation between quality and bearer**.
+
+of the verse  
+Primordial matter, *mahat*, egoity, the subtle elements, and the senses are established by scripture, which independently reveals matters within its competence—not by perception, since these categories are not perceived, and not by inference, since the necessary invariable concomitance, inferential marks, and other conditions remain unestablished. In this account, *mahat* is differentiated according to the predominance of sattva and the other guṇas, and the divisions of egoity are similarly differentiated. The first produces the senses; the last produces the subtle elements; the middle serves both productions.  
+of the *Sarvārtha-siddhi* commentary  
+Having established substance and non-substance in general terms, the author now first investigates the three-guṇa substance, which was named first among substances.  
+Someone objects: Bṛhaspati, the preceptor of the gods and a recognized example of intelligence, composed the Lokāyata teaching and asserted that there are only four principles, earth and the other elements. The mention and classification of these alone, together with the denial of a conscious principle distinct from them, exclude additional principles. Is the objector citing the Lokāyata aphorisms as independently authoritative, or only as a means of presenting that teaching? Not the former, since we do not accept their authority; the preceptor's words, like the instruction to Virocana, were intended to delude the demons. Nor the latter, since there is no disagreement regarding the acknowledged elements, while the denial of further principles lacks evidence.  
+**Objection:** The further principles are denied because they are not perceived. **Reply:** No, since they are not entities for which appropriate non-perception is established; the non-perception of something not fit for perception cannot negate it. If perception is your ground for accepting the four elements, what offence has space committed? Space too is apprehended throughout ordinary experience. Its lack of tangible contact and similar features is no objection: otherwise, on account of their lack of visible form or other features, you would also have to deny air and the remaining elements. More will be said below.  
+If, on the strength of apprehension, you grant space as well, you must likewise accept a subject that brings together into connected awareness objects experienced as different and nondifferent. **Objection:** Let there then be six constituent principles, as studied by the Adhvaryu priests. **Reply:** The study of four by the Udgātṛ priests would by the same reasoning yield a four-principle doctrine. **Objection:** What is not mentioned in one passage, provided it does not contradict it, can be learned from another. **Reply:** Exactly the same principle applies on our side, where the preponderance of texts and the abundance of supporting explanations add further weight. Nor does an apparent disagreement require dismissing the texts as empty passages of mere praise: when they are properly assisted by reasoning, relative strength resolves the apparent contradiction.  
+Some say that terms such as *prakṛti* stand for the unseen causal potency (*adṛṣṭa*) and similar things. Udayana, for example, says in a verse [quoted in part]:
+</details>
+
 <details><summary>मूलम्</summary>
 
 स्वच्छन्देनागमेन प्रकृतिमहदहङ्कारमात्राक्षसिद्धिर्नाध्यक्षेणाप्रतीतेर्न पुनरनुमया व्याप्तिलिङ्गाद्यसिद्धेः ।  

@@ -1,6 +1,16 @@
 +++
 title = "005 चादीनां वृत्तियोग्यम्"
 +++
+<details><summary>GPT 6 Sol.</summary>
+
+of the verse  
+Grammarians describe the sense capable of being associated with particles such as *ca* (“and”) as “non-existent” or “non-substance.” Yet that expression alone does not establish that such meanings are unreal; nothing defeats their existence. Their intended distinction is plainly of another sort. Hence the negative word has a meaning here other than non-being; the precise functions of indication, direct signification, and related classifications should be examined by the learned.  
+of Vedānta Deśika's commentary  
+Someone may reason as follows: grammarians have spoken of substance as “existence” and non-substance as “non-existence”; therefore all non-substances must be false. The verse first states and then rejects that inference, with reference to the meanings associated with particles such as *ca*, “and.”  
+The reason is simple: what would establish the falsity of these meanings? It is an actual **correction or defeat** (*bādha*) that renders a purported object unreal, yet no such correcting evidence has been produced against addition, conjunction, and the other functions of such particles. If an expression were enough by itself to make all these meanings false, the same procedure could be applied arbitrarily to all categories of things.  
+What then do grammarians intend by the word suggesting “non-existence” (*asattva*)? Their intended distinction is clearly **not** between things that exist and things that are unreal. On the strength of the evidence, the word must be taken to designate a different feature of the meanings of particles as contrasted with nouns and related expressions. One should therefore investigate the more precise distinction: some expressions serve as **indicators** (*dyotaka*) of a meaning while other words **directly express** (*vācaka*) one; meanings made known by indication may not function as qualified substantive objects in exactly the same manner as meanings directly expressed. The extent of these distinctions is to be determined by valid linguistic inquiry, not by converting the grammarians' use of *asattva* into a denial of reality. Thus concludes verse 5.
+</details>
+
 <details><summary>मूलम्</summary>
 
 चादीनां वृत्तियोग्यं यदुत पदविदोऽसत्त्वमद्रव्यमाहुर्नैतावत्तन्मृषात्वं गमयति न च तद्बाधकं किंचिदस्ति ।  

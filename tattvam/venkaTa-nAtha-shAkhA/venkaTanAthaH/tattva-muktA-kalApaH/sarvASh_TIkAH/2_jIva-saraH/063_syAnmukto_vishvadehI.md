@@ -1,6 +1,19 @@
 +++
 title = "063 स्यान्मुक्तो विश्वदेही"
 +++
+<details><summary>GPT 6 Sol.</summary>
+
+of the mūla  
+“If a liberated soul has power to direct the world, it would be the soul of the entire universe. If it cannot do so, its freedom is diminished, although scripture calls it self-governing.” Such reasoning binds the opponent from both sides like a rope that cannot be cut. Not so. The Lord never thwarts a liberated soul's wishes; in that sense it truly is self-governing.  
+of the author's commentary  
+It has been said that the liberated self may voluntarily take bodies and is like God. Yet the end of the Vedānta treatise establishes that its lordly powers exclude the work of creating, maintaining, and dissolving the universe. Does the liberated person have that power but refrain from exercising it, or lack that power? The first alternative seems to demand that it possess the universe as body; how else could it enact a cosmic will like “May I become many”? But granting many liberated persons the same position as cosmic indwellers is unsupported by evidence and resisted by scripture and reasoning. Hence even a soul capable of exercising some such power could be unable to undertake it because its necessary conditions were absent. This undermines the first horn.  
+On the second, “freedom” appears endangered. Tradition says:
+
+“Released from bondage and having attained dependence on the Supreme Person, he gains incomparable freedom and rejoices with him.” Scripture likewise says:
+
+“He becomes self-ruling.” If the soul is powerless in one respect, does that not contradict its extraordinary freedom? “The rope of reasoning” describes the resulting apparently inescapable dilemma. “Not so” accepts the second alternative in the relevant respect while distinguishing meanings of freedom. For a being no longer subject to karma, freedom is that its intention is never frustrated in the legitimate field of its action. The Lord sometimes restricts the desires of bound persons according to karma; he never restrains the liberated person's desire for an appropriate act such as manifesting a body for itself. The liberated person need not be the independent world-creator to enjoy unrestricted freedom of this kind. [End of verse 63: The soul's nonfrustrated freedom despite dependence on God.]
+</details>
+
 <details><summary>मूलम्</summary>
 
 स्यान्मुक्तो विश्वदेही यदि भवति जगद्व्यापृतौ तस्य शक्तिः स्वातन्त्र्यं क्वाप्यशक्तौ विगलति स च नः स स्वराडित्यधीतः ।  

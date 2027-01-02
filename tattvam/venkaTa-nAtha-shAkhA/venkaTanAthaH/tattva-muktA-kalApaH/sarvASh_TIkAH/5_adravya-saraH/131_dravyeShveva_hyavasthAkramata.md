@@ -1,6 +1,14 @@
 +++
 title = "131 द्रव्येष्वेव ह्यवस्थाक्रमत"
 +++
+<details><summary>GPT 6 Sol.</summary>
+
+of the verse  
+Birth, destruction, and related conditions are understood through successive states of substances. It is objected that states themselves have no further succession of states and therefore cannot be produced or destroyed. But the very states, by excluding and opposing one another, constitute the cessation and appearance of one another. Accordingly the six transformations beginning with birth should be understood in each relevant case.  
+of Vedānta Deśika's commentary  
+An objector asks how Deśika's doctrine of successive conditions can account for production and destruction of those very conditions. A substance is said to be born, to change, or to perish through the occurrence of a new state. But a state cannot in turn acquire another state in the same manner, lest one imagine an endless hierarchy of states of states. Would this not make it improper to say that a state arises or ceases? Deśika replies that successive states are themselves mutually opposed: the later state has a nature incompatible with the preceding state, and so, in the proper context, the presence of the later amounts to the preceding state's cessation. When a substance reaches another state, the older condition is no longer there; the new, opposed condition itself is what gives sense to the word “destruction” with reference to the former one. Likewise arising and the other traditionally enumerated transformations may be understood by examining the relations and mutual exclusions of the particular states concerned. One should interpret the standard six transformations—including birth and destruction—as appropriate to each subject, not insist that each condition must become the bearer of an additional independently existing condition in order to admit such usage. This resolves the objection without separately positing absences.
+</details>
+
 <details><summary>मूलम्</summary>
 
 द्रव्येष्वेव ह्यवस्थाक्रमत उपनता जन्मभङ्गादिरूपा नावस्थानामवस्थान्वय इति न भवेत् कार्यतादीति चेन्न ।  

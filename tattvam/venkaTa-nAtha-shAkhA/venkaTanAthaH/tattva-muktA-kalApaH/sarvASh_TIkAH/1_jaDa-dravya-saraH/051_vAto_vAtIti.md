@@ -1,6 +1,16 @@
 +++
 title = "051 वातो वातीति"
 +++
+<details><summary>GPT 6 Sol.</summary>
+
+of the mūla  
+The judgment “the wind blows” is an immediate cognition, like other such cognitions, and not an inference from touch. Otherwise the same claim would improperly apply to a blind person's apprehension of other elements. Touch is not incapable of revealing something devoid of colour: absence of a quality apprehended by another sense does not prevent apprehension through the present sense. Fire, though without smell and taste, is apprehended through sight and touch.  
+of the author's commentary  
+Having examined ether and incidentally subsumed direction under already recognised entities, the author proceeds to air, the next element. While its existence is admitted in principle, there is disagreement about the means by which it is known. He rejects that disagreement through “the wind blows.” When wind comes into contact with the skin and one attends to it, the cognition “the wind blows” cannot reasonably be denied. It is immediate, like the apprehension of earth and other material objects.  
+Some maintain that a substance is here inferred from its quality, touch. The author rejects this with “not by inference from touch”: unlike the experience of a smell detached from direct knowledge of its source, this is not a cognition of a bare quality. He indicates the undesirable extension in “in a blind person and in other things.” For a blind person, apprehensions of the touch of earth and the other elements would likewise be merely perceptions of touch followed by inferences of their supporting substances. The example of a blind person excludes independent visual apprehension of the bearer; it also covers someone in complete darkness or with the eyes closed even in daylight. Such a view contradicts the accepted apprehension of one and the same object by seeing and touching, and ultimately threatens the apprehension of substances altogether.  
+“But how can something without colour be perceptible?” Consider the self and other cases. “How can it be apprehended by an external sense?” Consider colour and other qualities. “More particularly, how can it be apprehended by touch?” Consider touch itself. Such questions are answered by “nor is touch incapable.” If the objection is formulated more narrowly—how could a colourless *substance* be apprehended by the external tactile sense?—the verse replies “the absence of a quality proper to another sense.” On the opponent's own theory, an organ apprehends a substance through its possession of the distinguishing quality proper to that organ. The absence in air of distinctive qualities apprehended by *other* organs therefore cannot interfere with its apprehension by touch. If air were imperceptible just because it lacks colour, fire should equally be imperceptible for lacking taste or smell. That is absurd. The familiar counterexample is fire, which is without smell and taste yet is known through both sight and touch.
+</details>
+
 <details><summary>मूलम्</summary>
 
 वातो वातीति साक्षान्मतिरितरसमा स्पर्शतो नानुमाऽसावन्धेऽन्येषु प्रसङ्गान्न पुनरगमकं स्पर्शनं रूपशून्ये ।  

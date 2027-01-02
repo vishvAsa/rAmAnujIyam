@@ -1,6 +1,14 @@
 +++
 title = "035 तोये दृष्टम्"
 +++
+<details><summary>GPT 6 Sol.</summary>
+
+of the verse  
+Fluidity is observed as natural in water, but in ghee, gold, and similar substances it arises through heating. In oil and certain other substances it is not dependent on heating; their particular composition must be understood accordingly. Kaṇāda's claim that things such as gold, which do not turn to ash, are essentially fiery is unconvincing to those who recognize earthly particles conjoined with gold and the like.  
+of Vedānta Deśika's commentary  
+He explains the distinction between natural and acquired fluidity with **“In water.”** Fluidity is perceived as belonging naturally to water. In ghee, gold, and other such materials fluidity is observed to arise through heating or cooking. Both cases should be acknowledged just as they appear. In the case of oil and certain other things, no such dependence upon heating is observed; their own particular constitution therefore must be allowed for. After recounting these observable facts, he reports and criticizes a further thesis accepted by Kaṇāda. Kaṇāda treats gold and similar substances as belonging to the fiery element because their fluid condition survives even intensive contact with fire and they do not turn to ash in the expected way. This inference is unstable: particles of earthly material associated with gold likewise remain without turning to ash under intense heating. If those adhering components are nonetheless regarded as earthly, their behavior provides no conclusive reason to classify gold itself as intrinsically fiery. The inference fails because the proposed mark occurs in a class the proponent does not regard as fiery. Further discussion of the matter has been given extensively by the author in his *Nyāya-pariśuddhi*, and is therefore not repeated here. Thus the distribution of naturally inherent and heat-produced fluidity is explained.
+</details>
+
 <details><summary>मूलम्</summary>
 
 तोये दृष्टं स्वभावाद् घृतकनकमुखे पाकजन्यं द्रवत्वं तैलादौ नैव पाकानुगम इति भवेत्तादृशाबंशकॢप्तिः ।  

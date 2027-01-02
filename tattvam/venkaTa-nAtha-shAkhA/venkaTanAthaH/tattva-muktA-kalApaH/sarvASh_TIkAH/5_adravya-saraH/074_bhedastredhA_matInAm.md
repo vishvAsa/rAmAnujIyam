@@ -1,6 +1,14 @@
 +++
 title = "074 भेदस्त्रेधा मतीनाम्"
 +++
+<details><summary>GPT 6 Sol.</summary>
+
+of the verse  
+Cognitions take three forms through the limiting conditions that make them agreeable, disagreeable, or neutral. When such conditioned states are completely removed, knowledge expands in a form that is unconditioned bliss. In the milk-ocean of immense delight born from experiencing boundless Brahman, the entire enjoyment of worldly sovereignty and even the individual self's independent experience amounts to a mere drop.  
+of Vedānta Deśika's commentary  
+He now describes a special form of knowledge in liberation, free from the limitations found in embodied experience. Ordinary cognitions become agreeable, painful, or neutral under differing circumstances, and even their agreeable forms are associated with limiting conditions and possible suffering. In the liberated state all such compromised or mixed cognitive conditions are wholly removed. The resulting expansion of *dharmabhūta-jñāna* is itself an exceptionally blissful and unconditioned state. Relative to the limitless delight produced by direct experience of the unlimited reality that is Brahman, all kinds of worldly or cosmic dominion—including the sovereignty of the four-faced Brahmā—and the satisfaction of experiencing the individual self alone are insignificant. The image of a vast ocean of milk and a single drop expresses their disparity. The individual words of the verse, says the author, should be contemplated directly in their evident sense. Thus knowledge's distinctive state of unconditioned bliss in liberation is explained.
+</details>
+
 <details><summary>मूलम्</summary>
 
 भेदस्त्रेधा मतीनां ह्युपधिनियमितैरानुकूल्यादिधर्मैस्तस्यैवात्यन्तहानेर्निरुपधिकसुखस्तादृशो धीविकासः ।  

@@ -1,6 +1,16 @@
 +++
 title = "079 जातिं व्यक्त्या"
 +++
+<details><summary>GPT 6 Sol.</summary>
+
+of the verse  
+Thought never touches a universal wholly without an individual. Therefore a word's power, even when directed toward a universal, reaches the individual also; this establishes that language encompasses the qualified entity. Apprehension of the universal arises from its own causes, while its existence is invariably in some locus, as the usage of “cowhood” illustrates. If the universal's dependence on its bearer is conveyed by the word, this cannot happen without communicating the bearer.  
+of Vedānta Deśika's commentary  
+Kumārila's followers maintain that words directly signify universals and indicate individuals only indirectly, by secondary implication. The author says this is untenable, beginning with “A universal.” Cognition never encounters a universal separated from all individuals. Consequently, if the word's signifying power operates upon the universal, one must recognize that it also reaches the individual; words then already communicate an individual qualified by the universal. This admits directly what the opponent had hoped to avoid by resorting to implication. The words “The cognition of the universal” elaborate the matter.  
+Cognition of a universal arises from its own appropriate causes, but the universal exists in a particular substratum. “Cowhood” provides an illustration. One cannot understand the derived expression “cowhood”—the state of being a cow—without understanding “cow”; the suffix conveying the abstract state cannot independently produce the intended content without the base word. Likewise the apprehension and existence of cowhood depend upon its bearer, the cow or things of that kind.  
+But perhaps the dependence of cowhood on the individual is admitted without supposing the word to signify that individual. The verse replies with “From the word.” If speech makes known the dependence of cowhood upon an individual, it cannot communicate that dependence while leaving the individual—the other relatum of the dependence—uncommunicated. The word's denotative reach therefore extends to its bearer, and words such as “cow” express the qualified individual. Thus concludes the impossibility of restricting the primary power of words signifying qualified entities to their qualifying universal alone (79).
+</details>
+
 <details><summary>मूलम्</summary>
 
 जातिं व्यक्त्या विहीनां स्पृशति न धिषणा तेन जातौ प्रवृत्ता शक्तिर्व्यक्तिं स्पृशेच्चेत् स्थित इह वचसां तद्विशिष्टावगाहः ।  

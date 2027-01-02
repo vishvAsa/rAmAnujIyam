@@ -1,6 +1,54 @@
 +++
 title = "069 कालस्योपाधिभेदात्कतिचिदभिदधत्यब्दमासादिभेदं तत्तद्रूपेण"
 +++
+<details><summary>GPT 6 Sol.</summary>
+
+“If presentness is denied, the whole world will be denied; what is past or future is not an ordinary object of direct perception for us.”
+
+“For that very reason the appearance of presentness cannot simply be classed as erroneous. Presentness, different from mere earlier and later, cannot be discarded.”
+
+“If the cognition of presentness were simply a cognition of past and future, their indiscriminate assimilation would prevent the arising of grief and similar experiences.”
+
+“If present cognition consisted in combining earlier and later, that combination could apply even to what exists in all three times; where, then, would pastness and futurity remain?”
+
+“When an activity is said to be present because it has begun but is not finished, it is a complex of operations considered up to its intended result.”
+
+“Even there, through the distinction of instants and the alternatives of cessation and the like, a further context-dependent sense of presentness remains valid.”  
+Another suggestion identifies presentness with the *prior absence of destruction* of an existent thing. If objects qualified by such a condition are visible, why should time, whether existent or nonexistent, itself be seen? The reply is that time's nonexistence has already been excluded. Once time is admitted, the ordinary treatment of before, after, and simultaneously naturally proceeds from perceiving objects in relation to it.  
+Moreover, if “existence” in the proposed definition already means presentness, saying that presentness is the prior absence of destruction of something existent merely repeats presentness in the definition. If “existence” instead means being established by a means of knowledge, the prior absence of destruction is just the corresponding counterpositive's condition: persons with special knowledge could then apprehend even things of all three times as present through that aspect. Presentness must consequently be another feature, known in association with time.  
+Nor may one define it as mere relation to the conditions that delimit present time; then the condition itself would lack presentness and be classified as nonpresent. If the conditions alone account for every usage, there would be no need for the rival's unperceived time. Here ends the proof that time is directly apprehended.
+
+of the mūla  
+Some explain years, months, and other divisions of time by differences in its limiting conditions; others say time itself transforms into those successive forms. On this latter account, the relevant conditions and their associated features also undergo transformation. Time is eternal and pervasive, and through transformations of this kind is an instrumental cause in the production of every effect.  
+of the author's commentary  
+If time is one eternal thing, an objector asks, how can it have many limited forms such as months and years? The author first records a familiar explanation: differences of condition, including those determining past and future, account for the varied designations. An eternal time may have distinct states as other enduring substances do. On the simpler view, the states consist only in connections with limiting conditions.  
+He then records another account: time itself changes into momentary and other temporal forms. This was also accepted by Yādavaprakāśa, who describes time as beginningless and endless, continuously transforming through moments, divided into *muhūrtas*, days and nights, and serving as a cause of the transformations and movements of everything. On this interpretation, time continually develops momentary states, whose numbers and increasing magnitudes determine *muhūrtas* and other measures. The beginnings and endings of years and similar units are explained by those series, avoiding the objection that the very first instant of their production would require a prior instant. Different individuals may begin their reckoning of years at different chosen instants.  
+The proponent of this theory asks how relations to external conditions could distinguish parts of time if no distinctions were already present in time itself. If conditions relate to time as one undivided whole, they could not qualify this part rather than another. If they relate only to its parts, divisions have already been admitted. An objection to the transformation theory invokes the problem of whether a new form belongs to the whole or one part of the substrate, together with a regress if each transformation requires a preceding one. The answer is that a quality may occupy one portion of its underlying bearer, and a series of transformations can be explained on the same principle. Supporters of the mere-qualification theory maintain that the same reply is equally available to them.  
+Further verses reject a different suggestion that time must be atomic to support a succession of movements:
+
+“The postulation that time is atomic to establish a sequence of motions is merely the vain hope of those whose resources are exhausted.”
+
+“As there is a succession of actions, why should there not be in time a succession of transformations whose varying degrees establish before and after?”
+
+“The authoritative saying that time is a count of actions having one bearer is an indication of the entire class of distinguishing conditions of time.”  
+Returning to the verse, “then, however” explains that, even if time itself transforms, its determining conditions also vary. “Associated features” includes seasonal signs and similar phenomena. The sequence of such conditions establishes their connection with successive effects. Seasonal signs, however, do not stand as uniformly indispensable causes of particular things merely because the temporal series occurs.  
+Against Śaivas and others who deny its eternity, pervasiveness, or universal causal role, the verse says “eternal.” The particular momentary state may newly arise, but time as underlying entity does not perish. In this context eternity means absence of final destruction, not existence throughout a separate higher-order time, for no independent time beyond time is admitted. Pervasiveness belongs even to the momentary order, because some simultaneous effects occur everywhere. Scripture has already supported time's eternality. Its extent is also indicated by passages to the effect:
+
+“There the Lord governs time; time does not govern him there.”  
+The passage concerns the absence, in that state, of transformations governed by time such as those associated with the three-guṇa manifestation. Time is the material basis of its own changes and an instrumental condition of other transformations, as declarations such as:
+
+“Time ripens beings,”  
+indicate. It is present wherever those effects occur.  
+An objection draws on statements:
+
+“Nārāyaṇa remains pervading all that, within and without.”  
+And:
+
+“All-pervading, the inner self of all beings.”  
+Since one supreme self is said to pervade everything, how could time, which is pervaded by him, also be pervasive? The answer is that being pervaded does not necessarily mean occupying less space than the pervader. Otherwise two entities could not have an equal extent. If the opponent says they might pervade one another in that case, what fault would result? We do not imagine that either literally enters the other through motion. Nothing conflicts with two entities being in contact with everything. The sense in which Brahman pervades time is that wherever time exists, the supreme self is present. An analogous point applies to the Lord's attributive knowledge. Statements about the world existing in one portion of the supreme self concern particular relations and cannot be generalized to his intrinsic knowledge and bliss, lest these too become confined to parts. Individual selves, however, cannot be declared all-pervasive by such an argument, since scriptural teachings of their minuteness forbid it.  
+Finally, some object that if time is eternal and omnipresent, one cannot observe its presence and absence at different locations or moments; therefore even its causal status, much less its causality regarding all effects, is unproved. But this objection has already been resolved by the very authority establishing its relevant nature. Even in ordinary life people learn the causal roles of things from reliable instruction. If being a cause is defined as being present regularly before an effect, one might insist that this entails the absence of the cause wherever and whenever the effect is absent, impossible for an eternal omnipresent thing. Yet the intended restriction can be established through a hypothetical dependence: “If this cause were absent, none of these effects would arise.” It does not mean “At a place or time where this cause is absent, nothing exists there,” since such places and times are not admitted. Thus the statement that eternal pervasive time is a condition of all effects is properly understood.
+</details>
+
 <details><summary>मूलम्</summary>
 
 कालस्योपाधिभेदात्कतिचिदभिदधत्यब्दमासादिभेदं तत्तद्रूपेण कालः परिणमत इति प्राहुरेके तदा तु ।  

@@ -1,6 +1,15 @@
 +++
 title = "009 रुद्रेन्द्रादिश्च यत्र"
 +++
+<details><summary>GPT 6 Sol.</summary>
+
+of the verse  
+Where Rudra, Indra, or another appears as supreme, the reality known through those meditations is Hari, whose body is the universe, qualified by the entities in question, as shown by marks that cannot otherwise be explained. Hymnic praise such as “none indeed ...” does not establish independent supremacy; nor do repeated salutations and similar expressions uttered with other intentions, because such proofs fail through their inconclusiveness.  
+of Vedānta Deśika's commentary  
+One might ask about meditations conducive to liberation that, through such signs as the slaying of Tvaṣṭṛ's son, seem directed to the familiar Indra or another deity. The author answers “Rudra, Indra, and others.” Where signs of a well-known deity and signs of the Supreme Self are equally definite and admit no other explanation, one must interpret the instruction as worship of Brahman qualified by that deity, whether the deity is included through an intervening relation or directly as a mode of Brahman. This respects both kinds of sign.  
+In passages belonging to ritual injunctions, praises such as:
+</details>
+
 <details><summary>मूलम्</summary>
 
 रुद्रेन्द्रादिश्च यत्र स्फुरति परतयाऽनन्यथासिद्धलिङ्गैस्तत्तत्तत्त्वैर्विशिष्टो हरिरखिलतनुस्तासु विद्यासु वेद्यः ।  

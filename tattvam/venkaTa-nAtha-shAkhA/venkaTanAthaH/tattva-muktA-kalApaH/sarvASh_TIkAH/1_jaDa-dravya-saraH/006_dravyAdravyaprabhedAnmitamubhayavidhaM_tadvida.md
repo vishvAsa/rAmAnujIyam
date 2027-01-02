@@ -1,6 +1,19 @@
 +++
 title = "006 द्रव्याद्रव्यप्रभेदान्मितमुभयविधं तद्विदस्तत्त्वमाहुर्द्रव्यम्"
 +++
+<details><summary>GPT 6 Sol.</summary>
+
+of the verse  
+Those who know reality say that the knowable falls into two kinds, distinguished as substance and non-substance. Substance is divided into the insentient and the non-insentient. The former comprises primordial matter and time; the latter is divided into that which is inwardly manifest and that which is manifest to another. The inwardly manifest is twofold, as the individual self and the Lord. The other category comprises eternal manifestation and cognition. Some here regard the first of these [eternal manifestation] as insentient.  
+of the *Sarvārtha-siddhi* commentary  
+The author now describes the whole collection of things to be investigated by gathering them together and distinguishing them through likeness and difference. He begins with **“द्रव्य”** (“substance”). Here the word **“तत्त्व”** (“reality”) simply denotes an object or category (*padārtha*). **“मितम्”** means “known through valid cognition.” This characteristic belongs to all things alike, since the fact of being known is itself known in a general way. There is no infinite regress, because ultimately one item can establish both itself and what is other than itself.  
+Some maintain that this is merely a statement of a common characteristic, not a proper definition, since nothing remains to be excluded by it. Others say it can also count as a definition: it pervades everything indicated and does not occur outside the indicated domain. **“Those who know it”** refers to persons distinguished from erroneous thinkers outside this tradition.  
+When the categories are divided by saying that one is other than another, no further alternative is left open, as there might be in a division into blue, yellow, and so forth. The intended **otherness** here is the possession of the absolute absence of substanceness. The definition of substance will be given subsequently.  
+In this context **“जड”** (“insentient”) is that which is manifested only by a cognition that has it for its object. The term **“अव्यक्त”** (“unmanifest”) also includes what is manifest, in order to teach that the latter is not a distinct substance apart from the former.  
+**“प्रत्यक्”** (“inwardly manifest”) means manifest to itself. **“पराक्”** (“outwardly manifest”) means manifest only to another. **“भूति”** means *vibhūti*: a substance that is to be governed for the sake of enhancing the excellence of its controller. The expression **“नित्या भूति”** (“eternal manifestation”) indicates pure sattva through its everlasting abundance.  
+Here **“the first”** means eternal manifestation. The assertion that some hold it to be insentient records a difference of opinion among adherents of the same school. Thus ends the sixth section: the division of substances.
+</details>
+
 <details><summary>मूलम्</summary>
 
 द्रव्याद्रव्यप्रभेदान्मितमुभयविधं तद्विदस्तत्त्वमाहुर्द्रव्यं द्वेधा विभक्तं जडमजडमिति प्राच्यमव्यक्तकालौ ।  

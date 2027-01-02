@@ -1,6 +1,15 @@
 +++
 title = "061 बुद्धेर्योऽसौ विकासः"
 +++
+<details><summary>GPT 6 Sol.</summary>
+
+of the mūla  
+“If the expansion of knowledge embracing Brahman with every perfection already existed before liberation, liberation would have existed eternally. If it begins then, how can it escape destruction?” Not so. Even your doctrine recognizes destruction as beginning at a time without subsequently ending. In ours, as taught by Śaunaka and others, once every offense is appeased no further cause remains to constrict the expanded knowledge.  
+of the author's commentary  
+The soul travels the divine path and experiences Brahman qualified by every perfection through the fully expanded state of its knowledge. An objector asks whether that expansion is beginningless or newly attained. If beginningless, it would never have been bound. If newly attained, whatever begins must perish and the supposed release would be temporary. “Not so” replies that this confuses the opponent's premises with our doctrine. The opponent himself accepts that a destruction begins at a given time but has no end; why, then, may a positive condition not also begin and continue? If the opponent claims that only destruction can have that temporal character by logical necessity, the contrary scripture that would be violated by perishable liberation supplies a corresponding necessity in our account. We also understand what is called absence in terms of distinct positive states rather than an independent annihilating entity.  
+“Śaunaka and others” refers to tradition that knowledge, once every opposing factor is removed, remains permanently manifest with the capacity to know everything according to the Lord's intention. Scripture about the liberated declares that he beholds the highest Person and sees all things; no limiting clause restricts the duration of that vision. Cognition's continuous exercise follows naturally when no contracting obstruction remains. Could the freed person generate fresh actions that again contract knowledge? “Every offense appeased” replies that action producing a new contraction presupposes karma; someone from whom all karma has ceased cannot create such an obstruction. [End of verse 61: Permanence of the liberated soul's expanded knowledge.]
+</details>
+
 <details><summary>मूलम्</summary>
 
 बुद्धेर्योऽसौ विकासः कबलितनिखिलोपस्कृतब्रह्मतत्त्वः स प्राक्चेन्नित्यमुक्तिर्न यदि कथमसौ नश्वरत्वं न गच्छेत् ।  
@@ -494,7 +503,7 @@ title = "061 बुद्धेर्योऽसौ विकासः"
 इदु मॊदले इद्दिद्दरॆ संसार प्रसक्तिये इल्लदॆ ऎल्लरू सदा मुक्तरे [[आगुत्ति द्दरु|आगुत्तिद्दरु]].  
 इदु अनुभव विरुद्ध.  
 अदु मॊदलु इरलिल्ल, हॊसदागि [[बन्दि रुवुदु|बन्दिरुवुदु]] ऎन्दरॆ  
-“हॊसदागि बन्दिद्दॆल्ल ऒन्दु दिन कळॆदु होगलेबेकु” [[ఎంబ|ऎम्ब]] नियम लोकसिद्धवाद्दरिन्द  
+“हॊसदागि बन्दिद्दॆल्ल ऒन्दु दिन कळॆदु होगलेबेकु” [[ऎंब|ऎम्ब]] नियम लोकसिद्धवाद्दरिन्द  
 ई मुक्तियू ऒन्दुदिन कॊनॆ गाणले बेकागुत्तदॆ.  
 हीगादरॆ मुक्ति हेगॆ परमपुरुषार्थवागुवुदु?
 

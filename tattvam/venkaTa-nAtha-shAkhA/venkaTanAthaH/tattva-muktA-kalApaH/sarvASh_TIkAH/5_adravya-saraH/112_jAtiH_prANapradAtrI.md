@@ -1,6 +1,14 @@
 +++
 title = "112 जातिः प्राणप्रदात्री"
 +++
+<details><summary>GPT 6 Sol.</summary>
+
+of the verse  
+Some say that a universal is what first establishes an object's identity, while a quality subsequently differentiates the object so established. There is no invariable order of this kind: especially in darkness, objects may be noticed first through a quality and subsequently through their kind. Therefore a universal should be determined through the distinctive criterion used to identify the nature of a thing; the order of particular acts of recognition follows the circumstances.  
+of Vedānta Deśika's commentary  
+Some distinguish *jāti* from *guṇa* by the order of cognition. A universal allegedly gives the thing its initial intelligible identity; only afterwards is a quality noticed as distinguishing the already recognized bearer. This fails as a necessary rule. Sometimes we first apprehend that a thing is a cow and only afterwards notice its whiteness or other features. At other times, especially under obscured conditions, one first apprehends something qualified by a sensible feature—something white, for example—and only later discovers its particular class. The sequence therefore depends on the circumstances of knowing and cannot define a universal. Rather, for determining a category of things such as earth, one must consider the appropriate essential or discriminating characteristic—for example, the quality of having smell in the traditional classification. Earthness and comparable universals are tied to the identity of their respective sorts, whereas accidental colors and other qualities provide further discrimination. In ordinary cognitions of different kinds, what appears earlier or later varies as it is actually experienced. Cowhood and other universals are accordingly understood as the established grounds for applying generic terms, not as entities distinguished solely by the temporal order in which qualities and kinds are apprehended.
+</details>
+
 <details><summary>मूलम्</summary>
 
 जातिः प्राणप्रदात्री गुण इह तदनुप्राणिते भेद(कः)कं स्यादित्याहुः केऽपि नेत्थं नियतिरुभयथाऽप्यर्थदृष्टेर्निशादौ ।  

@@ -1,6 +1,16 @@
 +++
 title = "075 स्वातन्त्र्यं ब्रह्मणैक्यम्"
 +++
+<details><summary>GPT 6 Sol.</summary>
+
+of the mūla  
+Independence, identity with Brahman, equality with Paśupati, the mere destruction of latent impressions, the ending of the stream of cognitions, union of one's own eternal cognition and bliss, experiencing the self's own happiness through the mind, the state of being like a stone, upward travel, and the nonduality of emptiness—may revelation prove beneficial to you who speak of these as liberation!  
+of the author's commentary  
+The author briefly collects the assertions of various disputants about liberation, leaving his readers to apply to each the particular defects established earlier; he immediately draws attention to the common defect of conflict with revelation. Thus he begins with “independence.” Independence is sought by persons whose minds are colored by impressions of spiritual accomplishments, whether auspicious or inauspicious. But the assertion is untenable, because it is impossible for every individual to become the independent governor of every other.  
+Some interpreters of portions of Vedānta declare “identity with Brahman.” That doctrine is opposed by the scriptural teachings of similarity, likeness of attributes, association with, and other expressions preserving a distinction between the liberated individual and Brahman. For those who consider identity to be eternal—whether they also admit difference or not, or declare absolute indistinguishability—what further identity remains to be achieved now? The theory of a power or condition that differentiates unity from plurality, or division from nondivision, is also not one that people relying on valid knowledge can accept. If it is said instead that souls originate at the beginning of a cosmic aeon and achieve identity with Brahman at its close, a further problem arises: consequences would arrive without deeds to warrant them, while performed deeds would be lost without yielding their due results.  
+“Equality with Paśupati” is asserted by followers of that Lord. Distinctions among the branches of those schools must be examined as appropriate. Their doctrine has already been refuted under the aphoristic objection concerning the inconsistency of the alleged Lord:
+</details>
+
 <details><summary>मूलम्</summary>
 
 स्वातन्त्र्यं ब्रह्मणैक्यं पशुपतिसमतां वासनोच्छेदमात्रं धीसन्तानप्रणाशं निजमतिसुखयोर्नित्ययोस्सन्निकर्षम् ।  

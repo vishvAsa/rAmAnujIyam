@@ -1,6 +1,18 @@
 +++
 title = "009 व्यक्त्या जातेरभेदम्"
 +++
+<details><summary>GPT 6 Sol.</summary>
+
+of the verse  
+If you infer that a universal is identical with its individual bearer from inseparability and similar marks, the denial of their difference is contradicted by perception, and even your own view does not really admit it. Otherwise those marks would not be able to function. A single expression can apply because of unity of the qualified bearer; it does not follow that attribute and bearer are apprehended as identical. A supposedly qualifying cognition of identity is absent here, although you accept both terms as perceptible.  
+of Vedānta Deśika's commentary  
+The author now denies that identity-and-difference can be established by **inference** either. The opponent infers the identity of the universal with its individual instance by appealing to their inability to be established separately, or their constant joint apprehension, and similar marks.  
+The alleged absence of difference is already contradicted by perceptual cognition, which presents the bearer and its attribute in distinct roles. Consequently the inference is defeated by stronger evidence. The opponent's proposed ground is also unacceptable even on his own account: a relation of **togetherness** or constant joint apprehension can be asserted only where there are distinguishable terms. If the universal and the individual were wholly identical in the relevant respect, the notion of **their being apprehended together** would lack the distinction upon which that argument rests. Jointness is thus consistent with difference, not with the elimination of every trace of difference.  
+What, then, explains the shared grammatical case of expressions such as “This is a cow,” without an additional possessive ending? The author's answer appeals to the very definition of **co-reference** (*sāmānādhikaraṇya*). The words refer to the **same qualified individual** under different descriptive aspects. Their application to one qualified bearer does not entail a cognition in which the **property itself** is numerically identical with the bearer.  
+Where a genuine identity is apprehended, the cognition of that identity serves as the required special condition for an identity judgment. Here, however, no such cognition of identity between universal and individual exists. One cannot evade this by saying that things sometimes exist without being cognized: the opponent himself takes the universal and individual as **perceptible**, and his argument concerns the content of the perception he actually cites. If their identity were a perceptible reality of the kind claimed, it would be apprehended; it is not.  
+The same consideration refutes the argument based on a cognition permeated by a single expression. A statement such as “He is one staff-bearer” uses a unitary expression while nevertheless referring to a subject qualified by a distinguishable staff. A single expression is not evidence of numerical identity between attribute and bearer. Thus ends the refutation of an inferential identity-and-difference (9).
+</details>
+
 <details><summary>मूलम्</summary>
 
 व्यक्त्या जातेरभेदं यदि वदसि पृथक्सिद्ध्यभावादिलिङ्गैर्भेदाभावोऽक्षबाध्यस्तव च न हि मतो नान्यथाऽत्रास्य युक्तिः ।  

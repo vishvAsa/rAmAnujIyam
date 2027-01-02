@@ -1,6 +1,16 @@
 +++
 title = "114 प्रेक्षावन्तो महान्तः"
 +++
+<details><summary>GPT 6 Sol.</summary>
+
+of the verse  
+Reflective and eminent persons have accepted this meaningful Veda, vast and furnished with its ancillary sciences. The spread of teachings external to it does not rest on an equally unconditioned acceptance, because their reception has other motives. Lack of alternatives, easier rules, deception, confusion from reasoning, and convenience in livelihood are observed among the causes of accepting them. With the opposite pattern found in accepting the Veda, one should distinguish the two.  
+of Vedānta Deśika's commentary  
+An opponent observes that defenders of the Veda infer its authority from acceptance by great people, and argues that other religious scriptures are accepted by their adherents too. The verse establishes the difference with “Reflective and eminent persons.” **Acceptance by great persons** is not identical to acceptance by a large number of people. It means acceptance by people of exceptional discernment, and Deśika holds that this kind of reception belongs to the Veda.  
+How does the acceptance of non-Vedic teachings differ? Their manner of dissemination and the reasons for their reception must be examined. There are two sorts of acceptance: one arising from genuine conviction concerning the teaching, and another motivated by a desire for some limited or immediate advantage. Acceptance of the Veda is located in the former class; acceptance of external teachings, he argues, is often conditioned by particular external purposes. The “condition” meant here is a practical benefit that can be seen.  
+He enumerates such possible motives: the absence of a viable alternative course, the relative ease of requirements regarding what must and must not be done, being deceived by others, confusion induced by habituation to defective reasoning, and comfort in daily life, such as securing food and clothing more easily. Other incentives of a similar nature may also play a role. Deśika claims that an opposite manner of acceptance is found in the Vedic tradition. Hence the fact that other systems have followers does not by itself put their reception on an equal evidentiary footing with reception of the Veda. He invokes the logical maxim, “हेतुदर्शनादर्शनाभ्यां विवेकात्” (“because a distinction is made by observing, or failing to observe, a motivating condition”). Thus concludes verse 114.
+</details>
+
 <details><summary>मूलम्</summary>
 
 प्रेक्षावन्तो महान्तः परिजगृहुरिमं सार्थमङ्गैरनन्तं नेत्थं बाह्यागमानां प्रसृतिरनुपधेस्तद्गृहीतेरभावात् ।  

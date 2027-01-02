@@ -1,6 +1,14 @@
 +++
 title = "047 स्थूलाणुह्रस्वदीर्घेतरदुपनिषदि स्थापितम्"
 +++
+<details><summary>GPT 6 Sol.</summary>
+
+of the verse  
+The Upaniṣad teaches that Brahman is neither gross nor minute, neither short nor long, and so forth. Yet it teaches supreme greatness of Brahman; the negated grossness must therefore be another kind of grossness. Some say that, because all-pervasive beings are spoken of as immeasurable, they lack magnitude. But even when absence is understood as a distinct positive state, the absence of bounded magnitude can be a real character.  
+of Vedānta Deśika's commentary  
+Someone objects that scripture explicitly denies all magnitudes of Brahman: **“Not gross, not minute, not short”**—*अस्थूलमनण्वह्रस्वम्*. How then can Brahman possess an unsurpassed greatness? Deśika replies that scripture elsewhere affirms Brahman's supreme greatness. An exclusion is properly understood as excluding what lies outside the characteristic positively established by authority; one must reconcile statements by distinguishing their respective domains rather than forcing them into contradiction. Here the denial of grossness rejects a mountain-like, locally bounded extent; it does not exclude the infinite greatness of pervasion. Certain teachers therefore regard the all-pervading magnitude of Brahman as a real positive property. Others interpret references to all-pervasive beings as “unlimited” to mean that there is no spatial boundary or determinate magnitude at all. On this understanding all-pervasion is an absence of limitation, because no separate proof warrants restricting Brahman to any region. Such a description is readily available to a philosopher who admits absence as a category. If, however, absences are understood not as independently existing nonentities but as realities characterized by the absence of something else, the very lack of a surrounding boundary may still be described in positive ontological terms. Both interpretations avoid attributing contradictory sizes to Brahman and preserve the intended scriptural greatness.
+</details>
+
 <details><summary>मूलम्</summary>
 
 स्थूलाणुह्रस्वदीर्घेतरदुपनिषदि स्थापितं ब्रह्म तस्मिन् सर्वोत्कृष्टं महत्वं श्रुतमपि तदिह स्थूलतान्या निषिद्धा ।  

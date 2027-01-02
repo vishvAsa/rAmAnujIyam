@@ -1,6 +1,51 @@
 +++
 title = "048 तुच्छत्वं ते"
 +++
+<details><summary>GPT 6 Sol.</summary>
+
+>  
+> “A real thing, grasped as real, is truly so and is unmisapprehended reality.”  
+>
+
+>  
+> “A nonexistent thing, grasped as nonexistent, is similarly just so; what is contrary to such an apprehension is an error.”  
+The proposed inference still has not been established. A scriptural negative statement, for its part, must be interpreted in accordance with scriptural affirmative declarations, or else unrestricted conclusions would ensue. Expressions about modifications being founded on names and speech have already been explained as rejecting the assertion that a product is wholly other than its material source.  
+The opponent objects that the designation of Brahman as “infinite” necessarily entails absence of **limitation by other entities**; if any other entity existed, that absence of limitation would be impossible. This too is denied. The existence of place and time does not by itself place every thing under spatial or temporal limitation: such limitation is existence within a *restricted* place or time. Likewise the existence of something else does not make a thing limited with respect to objects; limitation in this sense consists in one's being characterized by only **restricted other objects**, as in “a cow is white and walking.” But Brahman is not so restricted. Scripture declares:  
+> सर्वं खल्विदं ब्रह्म । — “All this is indeed Brahman.”  
+>  
+> पुरुष एवेदं सर्वम् । — “The Person alone is all this.”  
+These teach that the universe is His body or form, so the account of infinitude is compatible with all the foregoing evidence. The author summarizes it in further verses:
+
+>  
+> “The absence of limitation by things in the One whose body is the universe consists in being neither a subordinate component nor something imposed, being without remainder, greater than all and equally related to all.”  
+>
+
+>  
+> “But one who understands absence of limitation as the sheer nonexistence of any other entity is unfit for reasoned debate, like one intoxicated, mad, foolish, or unable to speak.”  
+>
+
+>  
+> “Moreover, is not the absence of numerical restriction itself observed? If the same objection is raised from evidence and contradiction, the sound conclusion nevertheless rests on what no valid evidence contradicts.”  
+Nor is the world cancelled through analogy, postulation, or other proposed means of knowledge: whether these are classified within or outside the recognized means, their capacities do not extend beyond what has already been examined. All this is intended by “every means of knowledge.” Every means accepted by ourselves and by the opponent is regularly directed toward establishing that Brahman's manifested universe, just like Brahman itself, **exists**. None establishes the world's cancellation. Thus ends the analysis of the alleged conclusion and its failure of proof (verse 47).
+
+of the verse  
+You do not wish to establish the sheer nullity of the world; being neither real nor unreal is afflicted with contradiction and other faults, and is unestablished for your opponents. The opponent's alternative account of being cognized or otherwise described is not one you accept. We too say that the world is false when it is taken under a nature other than its own, or under properties imagined by your doctrine. Therefore the objections already stated necessarily pursue you, however far you retreat.  
+of Vedānta Deśika's commentary  
+The author restates and rejects other conceivable meanings of the conclusion, though they are really impossible, because different disputants have nevertheless imagined them possible. The word “nullity” (*tucchatva*) means nonexistence like that of a flower in the sky. “You do not desire” implies that proving this would make the opponent contradict his own position, since he does not want to bear the designation Madhyamika.  
+Suppose, then, that *mithyātva* means being outside both the real and the unreal. The verse answers “being other than existence and nonexistence”; “and so forth” includes alleged difference from other kinds of entity. What, exactly, can it mean to be distinct from both real and unreal? Does it mean (1) jointly possessing the absolute absence of reality and of unreality; (2) being distinguished from some real and some unreal things; (3) being other than everything denoted by the words “existent” and “nonexistent”; (4) being distinct from Brahman and what is wholly null; (5) lacking the combination of Brahmanhood and sheer nullity; (6) jointly possessing the absolute absence of both; or (7) something else?  
+The first is contradictory, because opposed alternatives do not leave a third possibility. The principle is expressed as:
+
+>  
+> “Where two alternatives contradict one another, no third mode remains.”  
+This is not analogous to something being neither hot nor cold, for no additional alternative has been observed between being and not being. Even the hot/not-hot division does not contain a third possibility.  
+The second merely proves what is already granted: real things differ both from other real things and from nonexistent ones. The third has the same defect, since any particular real entity is other than other entities and there is no single entity that is every real and nonexistent object at once. For the same reason the fourth cannot establish the desired conclusion: we do not say that the world is identical either with Brahman's own nature or with sheer unconditioned nonbeing. This also involves an alternative contrary to what was desired, since a hare's horn, being distinct from a sky-flower, could satisfy a comparable description. The fifth likewise applies to a hare's horn and to Brahman, since Brahmanhood and nullity do not occur **together** in either. The sixth again establishes only what we concede: a disputed world-thing is neither Brahman's own substance nor absolute nonbeing.  
+As for the seventh, can its intended meaning be presented by some distinctive expression or not? If it can, we can examine and refute that particular meaning. If not, the conclusion is merely that the subject possesses some unspecified, indescribable property. Who could disagree with so indefinite a proposition? These alternative definitions accomplish nothing.  
+There is a further problem about establishing the conclusion. In normal inferential arguments some previously established characteristic of the subject is what is to be proved in a contested case. Here the disputed characteristic is not observed either in Brahman or in sheer nothingness, since both are recognized as negative instances of the conclusion. It is not already known in the disputed subject, where the conclusion is itself in question. Nor, as shown earlier, can the term “silver in a shell” adequately establish a positive example. A hypothetical example whose qualification is not recognized by the opponent cannot serve; attempts to prove that qualification will also be refuted. Thus, as the verse states, the proposed “difference from real and unreal” is nowhere independently established for the opponent and cannot be demonstrated in the subject.  
+One objection claims that a pot's difference from **nonexistence** is agreed, while its difference from what is real is established through its difference from cloth or from Brahman. The inferential reason could then be established entirely in the subject, in the manner of an exclusively negative inference used to distinguish one class from another. The reply is obtained simply by removing the negative particle from “unestablished”: according to those descriptions the conclusion is established **everywhere** in the subject, and therefore nothing remains to prove. But, the opponent says, he still accepts some definite attribute denoted by “unreal”; might not that attribute be the conclusion? The answer is “not accepted by you.” Other philosophers explain the term by such features as silver being apprehended as shell, silver unconnected with the shell appearing as though connected with it, or an object of the cognition that occasions a subsequently cancelled transaction. The Advaitin does not want those accounts, because they would entail accepting *anyathā-khyāti* (apprehension otherwise than it is) or *akhyāti* (failure of discrimination), contrary to his own position. Also, the world would then remain real at its own place and time, establishing the opposite of what he wants.  
+“We too hold the world to be false,” the author continues, but only **when it is presented under something other than its own nature**. We neither experience nor hear of a thing possessing mutual nonexistence with itself, or of its absolute identity with a wholly different thing. Moreover, the world is indeed false when construed as possessing forms merely projected by the opponent's doctrine—such as being an illusory transformation of Brahman's ignorance, being indescribable as real or unreal, or being ultimately sublated. The particle “and” adds being taken as connected with what it is not actually connected with.  
+By recalling the charge that the doctrine is covert Buddhism, the author instructs his students that whatever further alternatives are devised to explain indefinability and unreality, the recurring objections—contradiction, opposition to the author's own doctrine, and merely proving an accepted result—cannot be escaped. The word “certainly” indicates that the corresponding reductio arguments satisfy their full conditions. Thus ends the examination of these further senses of unreality (verse 48).
+</details>
+
 <details><summary>मूलम्</summary>
 
 तुच्छत्वं ते न हीष्टं सदसदितरता व्याहतत्वादिदुःस्थाऽसिद्धा चासौ परेषां भवदनभिमतोऽनात्मना वेद्यतादिः ।  

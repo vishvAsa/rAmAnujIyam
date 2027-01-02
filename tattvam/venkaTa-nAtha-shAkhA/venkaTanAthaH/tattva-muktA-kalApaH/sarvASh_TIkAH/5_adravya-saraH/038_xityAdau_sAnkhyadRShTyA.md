@@ -1,6 +1,14 @@
 +++
 title = "038 क्षित्यादौ साङ्ख्यदृष्ट्या"
 +++
+<details><summary>GPT 6 Sol.</summary>
+
+of the verse  
+If, following Sāṅkhya, one imagines gravity in earth and the other elements to be an effect of *tamas*, why not equally imagine lightness in fire and the rest as an effect of *sattva*? If falling arises from *tamas* of the kind you invoke, let it arise directly from that very factor. Invention of yet another quality is burdensome; nevertheless one may admit an additional quality on the authority of reliable instruction, if desired.  
+of Vedānta Deśika's commentary  
+The preceding sections rejected gravity as established by either inference or immediate perception. Someone objects that this would reject gravity altogether and conflict with authoritative teaching. The Sāṅkhyas describe *tamas* as heavy and obstructive, and explain heaviness as an effect of *tamas*. Not everything said by the Sāṅkhyas is rejected: those faithful to the Veda may accept what is congenial to and does not contradict proper authority. Deśika responds by turning the argument around. If heaviness must be accepted because the Sāṅkhyas associate it with *tamas*, then their equally explicit statement that *sattva* is light and illuminative should lead to the postulation of a separate effect called “lightness” in fire and similar things. Yet the opponent has not established that parallel quality. A second difficulty remains: gravity was proposed to explain the fall of matter, and it is said to arise from the *tamas* present in transformations of primordial matter. Why may that same *tamas* not cause the fall directly? An intermediate heaviness-quality serves no necessary explanatory purpose, and invoking it would require a correspondingly artificial lightness-quality. Such additional postulation is indeed “heavy” or cumbersome. But one also meets references in authoritative disciplines to the greater and lesser weights of mustard seeds, beans, mountains, atoms, and other things. Should reliable scriptural instruction establish a special characteristic called gravity, we have no objection to accepting it on that basis. Its sense and domain can also be distinguished according to the interpretive principles already explained. The essential point is that unaided perception and inference have not proved it to be a separate quality, not that one must reject any possible scripturally warranted use of the concept. Thus heaviness as established, where appropriate, by reliable teaching is accommodated.
+</details>
+
 <details><summary>मूलम्</summary>
 
 क्षित्यादौ साङ्ख्यदृष्ट्या यदि किमपि तम(मः)स्कार्यमिष्टं गुरुत्वं तद्वत् कल्प्येत वह्निप्रभृतिषु न कथं सत्त्वकार्यं लघुत्वम् ।  

@@ -1,6 +1,17 @@
 +++
 title = "064 ज्योतिश्शास्त्रं पुराणाद्यपि"
 +++
+<details><summary>GPT 6 Sol.</summary>
+
+of the mūla  
+Astronomical science and the Purāṇas, being accepted as auxiliaries to the Veda, cannot properly be considered mutually destructive. Each discipline is authoritative in the particular function for which it serves the Veda. A person versed in many disciplines should investigate their intended meanings; wherever differences in the earth's circumference and similar matters remain impossible even for sages to reconcile completely, others should refrain from dogmatic judgment.  
+of the author's commentary  
+To resolve apparent conflict between two Vedic-associated branches of learning concerning the circumference of the earth and the divisions of its measurements, the author begins “astronomical science.” The phrase “accepted by the Veda” contains the reason: if each branch destroyed the authority of the other, or one branch defeated the other, the teaching thus defeated could not retain its role as an auxiliary of Vedic learning. How then could two apparently conflicting disciplines both be fully authoritative? The answer is “in their respective functions as branches of learning.” The ten recognised fields of knowledge serve the Veda in different ways. Their authority rests on the particular service that the Veda receives from each, and no conflict has been demonstrated within that proper scope.  
+What about statements outside that scope? The verse responds “the intention must be examined.” One should not insist that the prima-facie meaning of a statement is doctrinally intended when the statement principally concerns something else. Where its genuine intention lies, there is no contradiction in the requisite sense.  
+An objector says that astronomical literature itself contains five distinct systems, while differences between Purāṇic accounts are similarly strong. If even great sages might be perplexed in rejecting one of these accounts, what should be done? The verse answers “what is hard to determine.” The expression “others” means ordinary interpreters such as ourselves, who are not the original seers. On matters of this kind, the appropriate response is restraint rather than unwarranted certainty. Here ends the treatment of apparent contradictions in statements about terrestrial magnitude and related matters.  
+**Textual note:** The verse's `भूपरिध्यादिभे(दे)दैः` contains an uncertain parenthesised reading, here construed as “differences concerning the earth's circumference and similar matters.”
+</details>
+
 <details><summary>मूलम्</summary>
 
 ज्योतिश्शास्त्रं पुराणाद्यपि न हि निगमग्राह्यमन्योन्यबाध्यं विद्यास्थाने तु सर्वं प्रतिनियतनिजोपक्रियांशे प्रमाणम् ।  

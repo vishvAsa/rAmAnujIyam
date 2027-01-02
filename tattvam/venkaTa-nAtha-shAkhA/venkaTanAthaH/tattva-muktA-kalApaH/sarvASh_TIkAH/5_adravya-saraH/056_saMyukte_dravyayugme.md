@@ -1,6 +1,14 @@
 +++
 title = "056 संयुक्ते द्रव्ययुग्मे"
 +++
+<details><summary>GPT 6 Sol.</summary>
+
+of the verse  
+Where two formerly conjoined substances exist, the subsequent cessation of their conjunction is precisely what should be understood by the language of separation. That cessation can follow from the causes which terminate the connection, without an additional property of disjunction. If your distinct disjunction disappears but the substances are still called separated, why would that cognition persist when they join again? The same answer that you give for a later disjunction applies to our account.  
+of Vedānta Deśika's commentary  
+He rejects disjunction (*vibhāga*) as a category entirely different from the destruction of conjunction. When two entities which had previously been conjoined cease to be conjoined, it is precisely that cessation which warrants the expression “separated.” The opponent may suggest that a special quality of disjunction must be introduced as the cause of the destruction of conjunction. Not so. The physical movement or other recognized causal operation already invoked to explain the terminating of the earlier connection can bring about that cessation; a new quality adds nothing. Another objection is that destruction, once it occurs, endures as the prior conjunction's having ended. If mere destruction constituted separation, the things would still be called separate even after a later reunion. Deśika turns the reasoning against the opponent. On the opponent's own theory, the separately postulated disjunction eventually ceases, but the destruction or cessation of that disjunction remains; why would this not then make the two objects appear divided even after they come together again? The objector replies that a later disjunction produces the later judgment of separation, whereas during an intervening reunion such a disjunction has not yet arisen. We answer likewise: during actual renewed conjunction, the positive fact of their reunion prevents a judgment of present separation. When that conjunction subsequently ceases, the judgment of separation is once again appropriate. The temporary absence of such a judgment during union, followed by its return, creates no greater difficulty for our account than for theirs. A separate disjunction-quality is therefore unnecessary.
+</details>
+
 <details><summary>मूलम्</summary>
 
 संयुक्ते द्रव्ययुग्मे सति समुपनतो यस्तु संयोगनाशः संग्राह्योऽयं विभागव्यवहृतिविषयस्सोऽपि तद्धेतुतस्स्यात् ।  

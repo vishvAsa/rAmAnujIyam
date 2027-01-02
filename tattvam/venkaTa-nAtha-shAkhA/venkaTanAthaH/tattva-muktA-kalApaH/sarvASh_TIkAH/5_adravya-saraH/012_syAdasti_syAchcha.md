@@ -1,6 +1,17 @@
 +++
 title = "012 स्यादस्ति स्याच्च"
 +++
+<details><summary>GPT 6 Sol.</summary>
+
+of the verse  
+“It may be”; “it may not be”; “it may both be and not be”; “it may be neither”: combining the last with the first three gives seven predications. This sevenfold account is propounded by adherents of Jina concerning substances and their modes. If a disputant dismissed by an assembly of learned debaters were to demand that all seven apply universally—to his own doctrine, its rival, the debate and its result—in what direction could he flee in confusion?  
+of Vedānta Deśika's commentary  
+An advocate of *anekānta*, unwilling to accept the foregoing criticism, puts forward the celebrated **sevenfold predication** (*sapta-bhaṅgī*). The proposed formulas are: “In some respect it exists”; “in some respect it does not exist”; “in some respect it both exists and does not exist”; and “in some respect it is different from both existence and nonexistence,” understood as indescribable in their terms. Combining the last alternative with each of the first three yields three further formulations: existence with indescribability, nonexistence with indescribability, and existence-and-nonexistence with indescribability. Together these amount to seven predicates.  
+The opponent argues that every object must be expressible through these alternatives. Substance is the underlying thing as it truly exists; a *paryāya* is its adventitious condition or mode. Through substance and mode the world can be described in terms of both existence and nonexistence, and every formulation is said to be justified by distinguishing agreement and difference. The opening of the verse restates that claim.  
+“The final one with the three, three times” indicates the combinatory principle: the fourth or last alternative, that which is different from both existence and nonexistence, is joined **separately** to the first three. Those three composite forms added to the original four yield the sevenfold scheme. This is the system Deśika attributes to the Jaina or *Jina* tradition. His polemical description of the speakers as “dull” expresses his own appraisal; the commentator says he regards even advancing the proposal as displaying the speaker's confusion.  
+The author answers with the second half of the verse. If someone insists that this **indeterminate sevenfold predication** must govern everything, then it must govern the disputant's **own doctrine**, the **opponent's doctrine**, the proceedings of **debate**, and the supposed **results** of that debate. A person thus committed could be described as both defending and denying his own standpoint, finding in his own doctrine its opposite, regarding an objection as a commendation, and recognizing defeat as victory. Even a supposed affirmation of public behavior might count as silence. Deśika presents these results as practical contradictions undermining the proposed universal extension of the sevenfold doctrine. A disputant ejected by an assembly for taking such positions would have no consistent direction in which to flee. Thus concludes the author's rejection of the sevenfold predication (12).
+</details>
+
 <details><summary>मूलम्</summary>
 
 स्यादस्ति स्याच्च नास्ति द्वितयमनुभयं स्यात्त्रिभिश्चान्तिमं त्रिस्सैषोक्ता सप्तभङ्गी जिनसमयजडैर्द्रव्यपर्यायवर्गे ।  

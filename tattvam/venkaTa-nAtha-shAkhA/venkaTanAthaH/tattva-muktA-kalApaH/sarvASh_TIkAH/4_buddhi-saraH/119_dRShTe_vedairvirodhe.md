@@ -1,6 +1,15 @@
 +++
 title = "119 दृष्टे वेदैर्विरोधे"
 +++
+<details><summary>GPT 6 Sol.</summary>
+
+of the verse  
+When remembered tradition is seen to contradict the Veda, it must be set aside; this is established in aphorisms, commentaries and related authorities. The same rule applies to Purāṇas and similar works, since human transmitters can err. Where Purāṇas conflict with one another, their relative authority is determined through differences such as predominantly *sāttvika* character. That criterion is taught in works such as the Matsya Purāṇa in passages that have a definite purport and do not conflict with revelation.  
+of Vedānta Deśika's commentary  
+Because *smṛti* takes its authority from scripture, it has already been shown that a remembered text opposed to scripture lacks authority. The same must hold for Purāṇas and related works, as “When contradiction is seen” explains. The reason for giving *smṛti* less force than the Veda is that human agents may be subject to error, deception and other defects. The possibility of such defects also pertains to the human transmission or composition of Purāṇic material.  
+The opponent asks: even if an account contrary to the Veda is weaker, how should conflicting Purāṇic passages be ranked **against one another**? The reply appeals to a distinction based on whether the underlying account is predominantly characterized by *sattva*, *rajas* or *tamas*. Deśika cites the following verses as reported from the Matsya Purāṇa:
+</details>
+
 <details><summary>मूलम्</summary>
 
 दृष्टे वेदैर्विरोधे स्मृतिपरिहरणं सूत्रभाष्यादिसिद्धं तद्वन्नीतिः पुराणप्रभृतिषु भविनां संभवाद्विभ्रमादेः ।  

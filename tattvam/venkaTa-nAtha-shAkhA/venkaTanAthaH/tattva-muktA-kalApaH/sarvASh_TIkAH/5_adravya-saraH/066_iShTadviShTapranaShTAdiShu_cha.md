@@ -1,6 +1,14 @@
 +++
 title = "066 इष्टद्विष्टप्रनष्टादिषु च"
 +++
+<details><summary>GPT 6 Sol.</summary>
+
+of the verse  
+Expressions concerning what is desired, hated, lost, and so on already describe the object as qualified by states belonging to another—the person concerned. The language of an object's being known can similarly be explained without a new property in the object. Otherwise manifestness would have to exist in qualities as well as substances, and in things past and future. Nor does objecthood invariably require a new effect produced in the object, since that definition does not apply universally.  
+of Vedānta Deśika's commentary  
+He develops the argument against a separately produced manifestness in the object. When speakers call something “desired,” “hated,” or “destroyed,” the practical use of the expression does not require some new intrinsic quality in the object corresponding to every such characterization. The thing is described with reference to desire, aversion, and the like, which reside in another person. The same applies to expressions such as “a known pot” or “a manifest pot”: the knowledge residing in the self already explains the regularity of that description. If a new object-inhering manifestness were required wherever “known” or “manifest” is used, it would also have to be fabricated in qualities and other non-substances, and in objects referred to as known although they belong to the past or future. That proposal is indefensible. The opponent may argue that the grammatical *object* of an action must be that in which the action produces its effect; hence knowledge, as an act, must generate manifestness in what it knows. But that supposed definition of grammatical objecthood is at best a rule applying in many cases, not an exceptionless law. The effect of going is arrival at a village, yet nobody requires a further arrival *of arrival* to make arrival an object in the same causal pattern. One cannot impose a new produced state on every object simply because a verbal form denotes an action. This reinforces the explanation of manifestness through cognition alone.
+</details>
+
 <details><summary>मूलम्</summary>
 
 इष्टद्विष्टप्रनष्टादिषु च परगतैः कथ्यतेऽन्यद्विशिष्टं ज्ञातत्वोक्तावपीत्थं व्यवहृतिनियमास्तावतैवोपपन्नाः ।  

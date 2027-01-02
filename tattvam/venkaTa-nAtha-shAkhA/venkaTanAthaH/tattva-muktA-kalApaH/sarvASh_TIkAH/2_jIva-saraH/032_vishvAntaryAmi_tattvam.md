@@ -1,6 +1,19 @@
 +++
 title = "032 विश्वान्तर्यामि तत्त्वम्"
 +++
+<details><summary>GPT 6 Sol.</summary>
+
+of the mūla  
+The knowledge that ends fear of transmigration for the dispassionate person has as its object the indweller of the world, whether considered in himself or qualified by sentient and insentient bodies. But someone who contemplates other realities, whether through superimposing Brahman-identity on them or according to their own individual nature, does not obtain ascent through the Brahman-channel, the path of light, or liberation.  
+of the author's commentary  
+An objector says that all Upaniṣadic meditations address seekers of freedom, so they should all be mutually optional means to liberation. “The indweller of the world” divides meditations by their object and by the qualification of the meditator. “In himself” may mean Brahman as characterized by his defining and distinguishing attributes, or by his own divine forms. The phrase “with sentient and insentient bodies” includes forms such as Indra or vital breath, considered as bodies of the indwelling Lord. “Dispassionate” indicates that even devotion to the Supreme, when undertaken by one seeking a finite reward, grants that finite reward. A traditional summary states that devotion-yoga may be a means to complete lordly power for one who seeks it.  
+“According to the prescribed manner” can mean taking an entity according to the classification into sentient and insentient, or following the special meditative treatment set forth in a given teaching. “As itself” means neither referring the object finally to Brahman nor contemplating it under a superimposed Brahman-character. “He does not” then states the consequences. Scripture distinguishes the channels of departure:
+
+“Ascending through one of them he reaches immortality; the others are channels of departure in different directions.” Tradition likewise speaks of a single upward channel. The path beginning with light is taught for knowers of Brahman. The aphorism states:
+
+“It leads those whose objects are not merely symbols [to Brahman].” Liberation itself is restricted by the declaration:
+</details>
+
 <details><summary>मूलम्</summary>
 
 विश्वान्तर्यामि तत्त्वं स्वयमिह चिदचिद्विग्रहैर्वा विशिष्टं यस्यामालम्बनं सा भवभयशमनी वीतरागस्य विद्या ।  

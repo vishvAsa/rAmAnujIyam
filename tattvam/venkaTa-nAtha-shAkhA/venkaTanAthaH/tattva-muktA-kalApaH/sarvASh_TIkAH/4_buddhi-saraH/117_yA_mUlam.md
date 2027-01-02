@@ -1,6 +1,18 @@
 +++
 title = "117 या मूलम्"
 +++
+<details><summary>GPT 6 Sol.</summary>
+
+of the verse  
+If a Vedic passage underlies rites such as the aṣṭakā and is indeed a Vedic passage, it must have been studied somewhere by human beings. If it is said that such a passage can be inferred forever without being heard, why could an equally unobserved perception not be posited? If everyone performs a rite on the authority of a preceding tradition, believing it Veda-based, while its original foundation has never been encountered, the result would be the predicament of a succession of blind men.  
+of Vedānta Deśika's commentary  
+After demonstrating that remembered tradition is based on the Veda, the author rejects the Prābhākara claim that observances such as the *aṣṭakā* rite originate in a Vedic passage **permanently available only through inference**. Their proposed inference is: “The Vedic passage serving as the basis for practices such as the aṣṭakā must be studied somewhere else, because it is scripture, just like scripture now actually heard.”  
+Suppose the defender calls that passage “perpetually inferred.” This conflicts with its being Vedic speech. What is scripture, in this context, but a particular combination of phonemes being pronounced somewhere by movements of the palate and other articulatory organs? How can such a passage remain permanently an object of inference alone? At the occasion of its recitation it is heard by speaker and listener.  
+If instead the origin of a traditional rule may simply be a Vedic passage that is always inferred and never encountered, why not invent a similarly forever-inferred **sense perception** as its source? The opponent says there is no evidence for such perception; but the same difficulty applies to the supposed unencountered Veda. “The existence of remembered tradition itself proves an underlying source,” the opponent replies. Certainly it may indicate that there was a source. Yet it does not demonstrate that this source is forever inferable and never heard.  
+Perhaps the Veda serving as the basis of tradition has no other source, so it must be permanently inferred. But the Vedic passage could instead be **actually preserved, though scattered among different teachers or places**. What need is there for a permanently invisible scriptural origin?  
+There is a further difficulty. On the Prābhākara's account all practitioners follow the remembered tradition of their predecessors, and no one ever encounters the scripture underlying the series. Each person therefore relies exclusively upon another person's belief; because no one has apprehended the foundational evidence, acceptance of the practice would resemble a file of blind men following one another without any seeing guide. The hypothesis of an eternally inferred Veda, then, would undermine rather than secure the authority of genuine remembered tradition. Thus ends the rejection of the alleged perpetually inferred scriptural source of the aṣṭakā (117).
+</details>
+
 <details><summary>मूलम्</summary>
 
 या मूलं त्वष्टकादेरियमपि मनुजैः क्वाप्यधीता श्रुतित्वात् सा चेन्नित्यानुमेया प्रसजति न कथं तादृशाध्यक्षकॢप्तिः ।  

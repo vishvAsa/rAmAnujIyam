@@ -1,6 +1,14 @@
 +++
 title = "114 मध्ये यद्यस्ति"
 +++
+<details><summary>GPT 6 Sol.</summary>
+
+of the verse  
+If a universal exists in the interval between individuals, that is contrary to perception; if it does not, it seems separated. If it is wholly in each, it cannot be elsewhere, and if it exists only part by part, no one perceives the whole. It cannot survive the destruction of its bearer or travel to another. Such external objections must not overturn an otherwise unrefuted awareness of universals.  
+of Vedānta Deśika's commentary  
+Deśika next recounts the Buddhist attack on universals and denies its conclusiveness. Is the universal present between two individual cows? If so, that contradicts experience, for no cowhood is perceived in the empty interval. If it is not present there, how does the one universal belong to the separated individuals? Does the universal inhere wholly in each or through one part in each? If wholly in one, its simultaneous occurrence in another seems impossible on the opponent's spatial model. If only partly in each, one should never apprehend the complete universal in a particular individual, whereas that is exactly how it is apprehended. A further objection says that when the individual bearing the universal perishes the universal cannot persist; and since a universal is itself a non-substance, it cannot be said to move from a deceased individual to a later one. Its new production is equally disallowed by the admission that universals are eternal. Deśika's response is to reject the presupposition that such spatial alternatives exhaust the possibilities of a universal. Ordinary cognition of the common nature remains spontaneous and uncontradicted; what is directly established should not be discarded because an opponent demands that its relation to individuals behave like the movement or division of an ordinary body. Hence slogans such as “It did not go there and was not there before” do not disprove the evidence on which knowledge of the universal rests.
+</details>
+
 <details><summary>मूलम्</summary>
 
 मध्ये यद्यस्ति जातिर्मतिविहतमथो नास्ति भिन्ना भवेत् सा तस्मादन्यत्र वृत्तिर्न च सकलमतिः क्वापि कृत्स्नांशवृत्त्योः ।  

@@ -1,6 +1,17 @@
 +++
 title = "045 यत्त्वाकाशोऽवकाशप्रद इति"
 +++
+<details><summary>GPT 6 Sol.</summary>
+
+of the mūla  
+Scripture says that ether provides space; the intended meaning must be that, unlike the elements possessing touch, it does not obstruct bodies by mutual impact, just as the principles preceding it do not. Otherwise how could other kinds of substances afford room? And how could the immersion and emergence attributed to perfected beings, through their extraordinary powers, take place in earth as readily as in water?  
+of the author's commentary  
+It is objected that the relevant scriptures teach that ether assists bodies and other things by giving them room. Therefore perhaps the possibility of going in and out does serve as a sign from which its existence may be inferred. The verse recalls this teaching with “what is said,” then instructs us how to understand the assistance intended by scripture.  
+Ether, unlike earth, water, fire, and air, lacks the kind of tangible resistance by which things with touch impede one another. In this respect it resembles the earlier principles such as egoity and intellect. Its assistance consists in the absence of obstruction to the motion and other activities of living beings. One should carefully determine that to be the intended meaning. There is no other substance called “room” that ether gives.  
+If ether itself is identified with “room,” the verse replies “otherwise.” Since the states or regions of *mahat* and other earlier principles are likewise devoid of touch, they too should count as room on the same principle. One may counter that things with touch do not invariably block one another: tradition describes perfected beings rising through and sinking into earth. The verse responds with “the perfected and others.” This expression includes those whose extraordinary capacities arise through birth, medicines, mantras, austerity, or concentration, and those assisted by such beings. The comparison with water illustrates entry through the separating of portions and their rapid reunion afterward. Some maintain instead that, for perfected beings, the force of their powers removes obstruction to entering earth and other substances altogether, just as ocular radiation is thought to pass through glass even without visible pores. Here ends the examination of what it means for ether to provide room.  
+**Textual note:** The parenthesized alternative in the first line, `अन्योन्यं(न्य)`, is a variant/corrupt transcription. The translation follows the contextual reading “mutual obstruction.”
+</details>
+
 <details><summary>मूलम्</summary>
 
 यत्त्वाकाशोऽवकाशप्रद इति कथितं शास्त्रतस्तत्र याऽसावन्योन्यं(न्य) स्पर्शभाजां विहतिरिह न सा प्राच्यतत्त्वेष्विव स्यात् ।  

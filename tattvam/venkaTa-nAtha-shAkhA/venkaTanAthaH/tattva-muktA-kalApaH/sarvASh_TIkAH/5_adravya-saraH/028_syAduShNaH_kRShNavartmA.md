@@ -1,6 +1,14 @@
 +++
 title = "028 स्यादुष्णः कृष्णवर्त्मा"
 +++
+<details><summary>GPT 6 Sol.</summary>
+
+of the verse  
+Fire is naturally hot, and water likewise is naturally cold. Someone may say that another kind of touch sometimes perceived in these is a transformation of their own qualities, like the salinity imparted to wood and the like by salty ground. Not so: it is proper to distinguish the touch produced by the limiting influence of conjoined substances; moreover, expressions such as “Become cool” do not contradict the nature of fire as something capable of burning.  
+of Vedānta Deśika's commentary  
+With **“Fire is hot”** he explains that even the allocation of hot and cold touch to the elements must follow what is actually perceived. Fire is naturally perceived as hot, and water as cold. An interlocutor objects: at times another kind of touch is encountered both in fire and water. That must be a special modification of each substance itself, as when pieces of wood and similar things acquire salinity through immersion or contact with saline conditions. This is the suggestion introduced at **“another touch.”** He rejects it at **“Not so.”** A transformation such as the imparting of salinity to wood is warranted by the directly observed pattern of varying qualities. In the present instances, however, one actually observes the conjunction of external conditions: water becomes warm through contact with fire and other hot things; other elements become cool through contact with water. That difference must be respected. **“Through conjoined substances”** clarifies the argument. Then, does the address to fire, **“Become cool for Hanumān”**—*शीतो भव हनूमतः*—show that fire itself assumes coldness? This is answered through **“moreover.”** The point is not that coldness arises in fire. Rather, through Sītā's particular resolve or wish, its *capacity to burn* is restrained in that instance. Consequently there is no conflict with its naturally hot character. This concludes the rule distinguishing natural heat and cold from misleading appearances under special conditions.
+</details>
+
 <details><summary>मूलम्</summary>
 
 स्यादुष्णः कृष्णवर्त्मा सलिलमपि तथा शोतमस्तु प्रकृत्या स्पर्शोऽन्योऽप्यत्र दृष्टस्स तु भवतु रुमाक्षिप्तलावण्यवच्चेत् ।  

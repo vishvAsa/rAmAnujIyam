@@ -1,6 +1,17 @@
 +++
 title = "069 प्रत्यक्षादीव मानम्"
 +++
+<details><summary>GPT 6 Sol.</summary>
+
+of the verse  
+A disputed statement can be a means of knowledge, like perception and inference, when defects of its cause and defeating cognitions are absent. Should one argue instead that every disputed sentence is invalid merely because it is a sentence, the claim refutes itself and leads to other defects. Words do not convey their meanings to someone untrained in them because he lacks knowledge of their association with those meanings. Just as the inferential sign fails to establish a conclusion for one ignorant of its pervasion, this does not constitute a defect in language.  
+of Vedānta Deśika's commentary  
+The author rejects the claim that all sentences are invalid, beginning with “Like perception.” The proof is: “A disputed sentence is a means of knowledge because it is free from defects in its causal conditions and from any countervailing or defeating cognition.” Perception or inference provides the illustrative case.  
+He anticipates a counter-inference and replies in “Because it is a sentence.” If the opponent infers “The disputed sentence is not a means of knowledge because it is a sentence,” his own assertion defeats itself. The expression “Self-refutation and the rest” includes contradiction of what he has admitted and contradiction of his own activity. If every sentence were invalid, his teacher's statement would also be invalid; distinctions between his own doctrine and the rival doctrines, being conveyed through words, could not be established. Thus his denial of verbal knowledge destroys the very discourse through which it is expressed.  
+Another objection is raised: if language truly is a means of knowledge, it should illuminate meaning for an untrained person as a lamp illuminates an object. A lamp does not distinguish people who have learned the names of objects from those who have not. The author replies “For the untrained,” giving the reason “Because knowledge of the association is absent.” Awareness of the relation between signifier and signified is a necessary assisting condition for knowledge through testimony, but not in the same manner for perception. Where that auxiliary condition is missing, speech does not produce comprehension; no defect in speech follows.  
+The example is “An inferential mark.” A reason does not generate cognition of the probandum in someone who has not learned the requisite concomitance. That does not make the reason intrinsically defective. It is the same with testimony and knowledge of the word-meaning relation. Thus concludes the validity of sentences free from defects (69).
+</details>
+
 <details><summary>मूलम्</summary>
 
 प्रत्यक्षादीव मानं विमतिपदवचो हेतुदोषाद्यभावाद्वाक्यत्वादप्रमाणं विमतमिति यदि स्वोक्तिबाधादयः स्युः ।  

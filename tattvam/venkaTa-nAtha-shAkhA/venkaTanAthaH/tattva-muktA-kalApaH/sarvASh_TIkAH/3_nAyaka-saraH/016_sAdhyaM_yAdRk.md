@@ -1,6 +1,14 @@
 +++
 title = "016 साध्यं यादृक्"
 +++
+<details><summary>GPT 6 Sol.</summary>
+
+of the verse  
+A conclusion is inferred in a disputed subject only in the form in which it is invariably observed in accepted positive examples. Consequently, an agent inferred for disputed products such as earth must possess karma and the other conditions associated with known agents. It is no reply that the inference is impossible whether such an agent has been established or not: the unacceptable consequence is applied to earth and the other admitted subjects, where the probandum would carry the concomitant features of the positive examples. Deny this and reductio reasoning would fail everywhere.  
+of Vedānta Deśika's commentary  
+Some logicians summarize numerous inferences thus:
+</details>
+
 <details><summary>मूलम्</summary>
 
 साध्यं यादृक् सपक्षे नियतमवगतं स्याद्धि पक्षेऽपि तादृक् तस्मात्कर्मादियुक्तः प्रसजति विमते कार्यताद्यैस्तु कर्त्ता ।  

@@ -1,6 +1,14 @@
 +++
 title = "073 मुक्तिः प्राणाक्षदेहादिभिरुपधिभिरत्यन्तविश्लेषरूपा"
 +++
+<details><summary>GPT 6 Sol.</summary>
+
+of the mūla  
+Liberation consists in complete separation from the limiting adjuncts—life-breath, senses, body, and the rest; being alive, by contrast, is conjunction with them. How, then, could liberation occur while one still lives, given this contradiction? Āpastamba and other authorities refuted that supposition on scriptural and rational grounds. When expressions such as “liberated while living” occur, they are used figuratively, in view of a resemblance to that state.  
+of the author's commentary  
+The author now refutes *jīvanmukti*, a conception entertained by persons who fail to distinguish between primary and secondary uses of words. “Liberation” marks a complete absence of association with the relevant adjuncts. If the word liberation is used for a mere partial removal of some of those adjuncts, the result would be unacceptable overextension: innumerable persons who had only escaped one constraint could be described as liberated. “Being alive” explains that the existence of a soul, which is itself eternal, is not what is meant by *living* in this ordinary expression; rather, living denotes a special association with adjuncts such as bodily instruments. “Because of the contradiction” states the consequence: one cannot maintain both that association and its entire removal at once. The verse also appeals to the statements of great seers, including Āpastamba, as an objection to living liberation; their force was explained earlier. What, then, is to be done with passages such as “one becomes immortal here” and “they become liberated while living”? “The expressions ‘liberated while living’ and the like” answers that, where their literal meaning is impossible, even expressions in scripture and allied authoritative texts may be taken figuratively because of a resemblance to the condition of release. [End of verse 73; refutation of *jīvanmukti*.]
+</details>
+
 <details><summary>मूलम्</summary>
 
 मुक्तिः प्राणाक्षदेहादिभिरुपधिभिरत्यन्तविश्लेषरूपा जीवद्भावोऽपि तैस्सङ्गम इति विहतेर्जीवतस्सा कथं स्यात् ।  

@@ -1,6 +1,20 @@
 +++
 title = "140 गाथा ताथागतानाम्"
 +++
+<details><summary>GPT 6 Sol.</summary>
+
+of the verse  
+The discourses of the followers of the Tathāgata fall away; the Sāṅkhya system of Kapila has vanished from sight; Kaṇāda's teaching has been weakened; the words of Brahmā and Śiva cannot unfold their fragrance. Kumārila's exposition has grown faint, and Prabhākara's doctrine has been driven far away by the weight of its own claims. What doubt could remain concerning Śaṅkara and the others when the three Vedas take refuge in the auspicious altar of Yatipati?  
+of Vedānta Deśika's commentary  
+To secure every auspicious result at the completion of the treatise, Deśika concludes with praise of the revered Rāmānuja, the teacher of all ācāryas in this doctrinal succession. He describes Rāmānuja as removing the darkness constituted by all opposing philosophical positions and employs the verse's series of images to celebrate that achievement. The Buddhist tradition (*Tathāgata*), the Sāṅkhya philosophy associated with Kapila, the Vaiśeṣika doctrine associated with Kaṇāda, doctrines associated with Brahmā and Śiva, the Bhāṭṭa exegesis of Kumārila, the Prābhākara teaching of Guru or Prabhākara, and the Advaita interpretation associated with Śaṅkara are each represented as losing their power before the proper establishment of Vedic meaning by Yatipati. The “three Vedas” or *trayī* are poetically represented as taking their place upon the auspicious sacrificial platform of Rāmānuja's teaching. Deśika's auto-commentary supplies no further detailed rebuttals here: it explicitly identifies the stanza as an *ācārya-stuti*, a concluding hymn of praise to Śrī Rāmānuja, and relates its purpose to the attainment of all auspiciousness through completion of the work.
+
+>
+
+of the colophon  
+Thus ends the fifth *sara*, the *Adravya-sara*, of the *Tattva-muktā-kalāpa* accompanied by the *Sarvārtha-siddhi*, among the works of Śrī Veṅkaṭanātha, the Vedāntācārya, who is independent in all systems of learning and is the lion among poets and logicians. And this treatise is concluded.  
+**Coverage stops at 5.500. The complete numbered text is represented; line-level collation remains outstanding.**
+</details>
+
 <details><summary>मूलम्</summary>
 
 गाथा ताथागतानां गलति गमनिका कापिली क्वापि लीना क्षीणा काणादवाणी द्रुहिणहरगिरस्सौरभं नारभन्ते ।  

@@ -1,6 +1,14 @@
 +++
 title = "131 मानत्रित्वे तु"
 +++
+<details><summary>GPT 6 Sol.</summary>
+
+of the verse  
+When a threefold classification of means of knowledge is accepted in the tradition of Manu and others, additional kinds sometimes mentioned by trustworthy authorities can still be reconciled with it by the principle illustrated by saying “cows and bulls.” Or such enumeration may merely give many-sided illustrations of previously explained items for students' intellectual development. Every school similarly accommodates repeated descriptions in its own texts.  
+of Vedānta Deśika's commentary  
+The objector cites a remembered statement:
+</details>
+
 <details><summary>मूलम्</summary>
 
 मानत्रित्वे तु मन्वाद्यनुमतिविषये तत्र यत्कैश्चिदाप्तैराधिक्यं क्वाप्यधीतं तदपि सुघटितं गोबलीवर्दनीत्या ।  

@@ -1,6 +1,15 @@
 +++
 title = "023 सङ्घातोऽनेकभूतैरपि भवति"
 +++
+<details><summary>GPT 6 Sol.</summary>
+
+of the mūla  
+An aggregate may arise from several different elements, just as it may arise from parts of a single element. Scripture and other authorities establish that a body and the like consist of the five elements. This does not produce an illicit mixture [of distinct elemental kinds]. The restriction governing ordinary designations has been explained in the sūtras in terms of relative predominance; thus even you classify a body and the like as earthly and so forth although other elements are present in them.  
+of the author's commentary  
+There is yet another supposition to be rejected. According to it, although bodies and the like contain several different elements—earth, water and so on—only one element constitutes the material cause and the other elements are merely associated with it. The author refutes this by “an aggregate.” If one holds the doctrine of a composite whole, must one restrict each such whole to a single material nature, or need one not? Under the aggregate theory everything which constitutes the observed assembly serves as its material constituent, according to what is perceived.  
+Nor can the aggregation of heterogeneous elements be denied: that would conflict with observation and even with the opponent's own doctrine. Otherwise, how could the opponent attribute gravity and similar properties to gold and the like, which he considers to belong to the category of fire? Furthermore the *Garbha Upaniṣad* speaks of the body as consisting of the four types of food, with the threefold combination of elements employed in differentiating names and forms:
+</details>
+
 <details><summary>मूलम्</summary>
 
 संघातोऽनेकभूतैरपि भवति यथा ह्येकभूतस्य भागैर्देहादिः पञ्चभूतात्मक इति निगमाद्युक्तिभिश्च प्रसिद्धम् ।  

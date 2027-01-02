@@ -1,6 +1,16 @@
 +++
 title = "008 नित्या धीर्हेतुतोऽस्या"
 +++
+<details><summary>GPT 6 Sol.</summary>
+
+of the verse  
+Those very people who accept that knowledge is eternal and acquires relation to its objects through causes nevertheless place it among qualities and deny that it is a substance. But how could it be a non-substance if it undergoes modification? If modification is rejected, matters would remain exactly as before. If they say that this particular kind of change does not establish substantiality, the result would be unacceptable overextension.  
+of Vedānta Deśika's commentary  
+To counter an internal difference of opinion among adherents of the tradition, the author first reports their claim with “Knowledge is eternal.” The restrictive particle “indeed” in their assertion highlights the inconsistency of their own words. “Among qualities” means in the class of qualities excluded from substancehood.  
+He makes explicit the inconsistency indicated by that particle through the question “How could it be a non-substance?” If knowledge is eternal but, through the operation of differing causal complexes, assumes differing states of being directed towards this or that object, how can it fail to be a substance? Elsewhere no one accepts that something subject to alteration is a non-substance. The neuter expression “what undergoes change” conveys this as a general rule.  
+The words “if modification is rejected” point out the other difficulty. “It would remain as before” means that even when all the required causes are present, knowledge would no more apprehend a particular object than it did before they arose. The opponent suggests that a change consisting merely in a cognition's relation to an object is not the sort of alteration that can establish substantiality; the author repeats this proposal in “through a change of such a kind.” He answers “No”: once the general defining mark applies, how does the presence of a particular subordinate difference remove a thing from the class so defined? “Because of excessive extension” reveals the absurdity: by selecting distinctive subordinate characteristics among entities already acknowledged as substances, one could equally argue that they too are not substances. The words of fellow adherents must therefore be understood in a sense compatible with the teaching of the *Bhāṣya*. Thus ends the rejection of the theory of knowledge as an eternal non-substantial quality (verse 8).
+</details>
+
 <details><summary>मूलम्</summary>
 
 नित्या धीर्हेतुतोऽस्या भवति विषयितेत्येवमिच्छन्त एव द्रव्यत्वं नास्ति बुद्धेरिति गुणगणने तामपि स्थापयन्ति ।  

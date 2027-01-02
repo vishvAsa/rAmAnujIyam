@@ -1,6 +1,16 @@
 +++
 title = "057 भाष्ये भास्वत्प्रभादौ"
 +++
+<details><summary>GPT 6 Sol.</summary>
+
+of the mūla  
+Some interpret the descriptions in the authoritative commentary—of luminous rays being obstructed and growing denser—as permitting, in the light of another philosophical position, an explanation of radiance as a stream. When the two explanations present an apparent contradiction regarding an existing thing, capable students must examine the real intention of the trusted teacher's different statements in accordance with reasoning and the means of knowledge.  
+of the author's commentary  
+The author here mentions an alternative view established in another discussion. The commentary describes the rays of the sun being blocked by the palm and becoming more conspicuous and dense there. Similarly, in explaining reflection, it speaks of rays issuing from the eye and being obstructed at a mirror. These descriptions appear difficult to reconcile with the view that a luminous object and its radiance arise and perish together. Moreover, the radiance of a jewel seems to contract when an obstructing object is brought near and to expand when it is removed.  
+On that basis some argue that a jewel made of all five elements, though firmly constituted through its earthly and other portions, can undergo outward scattering and extension through its fiery component, as fragrances and other qualities are described as passing beyond their bearers. The obstruction of sunlight by an object would then, like the obstruction of rain, imply rays traveling and being stopped. Heat remaining in earth and water after sunshine has passed likewise suggests the spreading and transfer of fiery portions.  
+On this account, the description of luminosity and its source as attribute and bearer in the commentary merely sets out a theory acceptable to another school. Others instead consider luminosity to be produced and destroyed together with its lamp. Sāṅkhya writers employ this analogy when explaining the operation of the senses:
+</details>
+
 <details><summary>मूलम्</summary>
 
 भाष्ये भास्वत्प्रभादौ प्रतिहतिबह(हु)लीभावपूर्वं यदुक्तं तेन स्रोतस्समाधिं परमतनयतः प्राहुरेके प्रभायाम् ।  

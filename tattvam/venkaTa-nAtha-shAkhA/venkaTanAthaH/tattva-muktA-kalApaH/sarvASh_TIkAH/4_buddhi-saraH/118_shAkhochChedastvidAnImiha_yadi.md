@@ -1,6 +1,18 @@
 +++
 title = "118 शाखोच्छेदस्त्विदानीमिह यदि"
 +++
+<details><summary>GPT 6 Sol.</summary>
+
+of the verse  
+If you claim that a Vedic branch has now become extinct, is it extinct everywhere? That is not established: even now the earth is adorned by sages such as Vyāsa and Agastya. Just as the scripture unknown to a present practitioner may nevertheless have been the source of an earlier practitioner's observance, so it may remain preserved elsewhere. Its transmission can extend through places as well as times.  
+of Vedānta Deśika's commentary  
+The logicians may abandon the notion of a Veda perpetually inferable but never heard and instead propose that remembered tradition was based on a branch of scripture that has since been utterly lost. The verse answers with “Extinction of a branch.”  
+How is such extinction to be established? Certainly not by perception, which cannot perceive the absence of a recitation in all places. “But poems and other compositions have disappeared, so Vedic branches can also disappear.” The extinction of one work does not by itself establish the extinction of another. Even if disappearance elsewhere makes the loss of a Vedic branch possible, some definite reason must still establish its disappearance here.  
+Does the claim concern its loss **in this region at the present time**, or its loss in every region? If only in the present region, one is establishing what is conceded, namely that such a branch is not now being recited locally. If loss everywhere is asserted, the claim is contradicted by the continuing existence, in other places, of great sages such as Vyāsa and Agastya, who are held to preserve such knowledge. Thus the universal claim is defeated.  
+One might object that a scriptural passage dispersed among people living elsewhere cannot be the basis of the custom practiced by those living here. But the opponent faces the identical problem when the passage is said to have been entirely lost. How could a wholly extinct text ground a present practice? “Even if the practitioner does not know it, an earlier practitioner knew it and transmitted the observance.” Precisely the same answer is available when a passage is unknown locally but known among teachers elsewhere, from whom it has been transmitted by successive instruction.  
+This is the meaning of “Transmission in sequence.” Knowledge can pass through a sequence of teachers distributed **over space** just as it can pass through a sequence of teachers distributed **over time**. Thus there is no reason to suppose that the source of proper custom must be a completely extinct Vedic branch (118).
+</details>
+
 <details><summary>मूलम्</summary>
 
 शाखोच्छेदस्त्विदानीमिह यदि स मतस्सर्वतश्चेदसिद्धिर्व्यासागस्त्यप्रधानैर्भवति च मुनिभिर्भूषिताऽद्यापि भूमिः ।  

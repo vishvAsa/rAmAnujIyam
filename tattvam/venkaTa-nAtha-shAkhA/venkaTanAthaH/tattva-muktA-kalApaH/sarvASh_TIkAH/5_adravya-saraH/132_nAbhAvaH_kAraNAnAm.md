@@ -1,6 +1,14 @@
 +++
 title = "132 नाभावः कारणानाम्"
 +++
+<details><summary>GPT 6 Sol.</summary>
+
+of the verse  
+One opponent holds that absence, lacking any intrinsic character, can never be produced by causes or itself destroyed; hence prior absence and the rest are eternal. Since everything is surrounded by its absences, the entire world would consequently become devoid of nature. This is wrong: what is spoken of as absence has a determinate character either as another positive state or as a more elaborately qualified state.  
+of Vedānta Deśika's commentary  
+Deśika sets out and refutes an extreme doctrine, associated in the passage with an external school. Its proponent argues that absence has no nature of its own. What has no intrinsic character cannot be the effect of causes and thus cannot be produced; nor can its destruction be required, because what is already nonexistent cannot be made nonexistent anew. Prior absence and similar absences would consequently be eternal and indestructible. But, since each object is surrounded by an indefinite number of its negations—the absence of other things in it and its own absence elsewhere—one could use these eternal absences to reduce all things to being without intrinsic natures. The result would be the doctrine that the world is empty. Deśika denies this consequence at its foundation. What is correctly referred to as the nonoccurrence of one thing in a particular context is grounded in a positive other state, or in a positive state possessing additional relevant determinations. Those states have knowable natures and stand in the causal and temporal relations appropriate to them. Therefore neither the assertion of an intrinsically characterless absence nor the inference to a wholly natureless world follows. The determinate character of reality prevents the attempted derivation of universal emptiness.
+</details>
+
 <details><summary>मूलम्</summary>
 
 नाभावः कारणानां कथमपि विषयो निःस्वभावत्वयुक्तेः नाशोऽप्यस्यानपेक्ष्यः स्वयमसत इति प्रागभावादि नित्यम् ।  

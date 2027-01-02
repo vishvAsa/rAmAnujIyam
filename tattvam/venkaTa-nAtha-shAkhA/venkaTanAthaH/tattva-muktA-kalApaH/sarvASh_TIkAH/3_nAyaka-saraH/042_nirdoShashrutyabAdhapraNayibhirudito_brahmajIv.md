@@ -1,6 +1,52 @@
 +++
 title = "042 निर्दोषश्रुत्यबाधप्रणयिभिरुदितो ब्रह्मजीवानुबन्धी"
 +++
+<details><summary>GPT 6 Sol.</summary>
+
+>  
+> “Whoever knows both *vidyā* and *avidyā* together.”  
+The negative element can properly function by exclusion (*paryudāsa*) and apply to the nearest relevant concept. The alternative interpretation “having reached and remained in death through ignorance” is exceedingly strained; in the absence of contradiction the straightforward reading should not be discarded. It is also consonant with the supplementary text
+
+>  
+> “Taking Brahman-knowledge as one's foundation, to cross death through *avidyā* [action].”  
+Where scripture says
+
+>  
+> “Another *avidyā*, designated action,”  
+the continuation establishes that it concerns action which binds. Similarly the following are interpreted according to their respective contexts:
+
+>  
+> सोऽविद्याग्रन्थिं विकिरतीह सौम्य । — “He, dear one, loosens the knot of ignorance here.”  
+>  
+> अविद्यासञ्चितं कर्म । — “Action accumulated through ignorance.”  
+>  
+> अविद्यातरुसंभूति बीजमेतद् द्विधा स्थितम् । — “This seed of the growth of the tree of ignorance exists in two forms.”  
+The “and the like” in the verse also covers the word *anṛta*, “untruth,” appearing in:  
+> अनृतेन हि प्रत्यूढाः । — “For they are covered by untruth.”  
+>  
+> त इमे सत्याः कामाः अनृतापिधानाः । — “These desires are real, but concealed by untruth.”  
+>  
+> तेषां सत्यानां सतामनृतमपिधानम् । — “Untruth is the covering of those truly existing things.”  
+Because *ṛta* (“truth” or “right”) is used for good action, *anṛta* can here designate its opposite, bad action. Scripture and remembered tradition alike establish that misdeeds obscure knowledge; even the opponent cannot reasonably abandon that principle. The words *asat* and *avyākṛta* should similarly not be pressed into signifying an unreal entity: they designate differences of condition, including the unmanifest.  
+The result is stated by “therefore”: the desired *avidyā*—qualified by indeterminability and the rest—has not been shown to exist. Moreover, the postulation of ignorance in Brahman on the strength of isolated words such as *māyā* conflicts with numerous unequivocal scriptural declarations; this is marked by “furthermore.” Even the general declaration that Brahman is faultless eliminates ignorance insofar as it would be a defect. Scripture also teaches that Brahman is not subject to karma and is intrinsically omniscient. There are hundreds of supplementary declarations such as
+
+>  
+> “In the Lord of higher and lower there are no afflictions or similar evils at all.”  
+Scripture declares Him the giver of liberation, so He is not Himself bound by *māyā*: these beings cross *māyā* through His grace. The opponent objects that
+
+>  
+> “You are indeed our father, who carries us to the farther shore of ignorance,”  
+may designate only a guru who has achieved perfection through yoga while remaining subject to karma. In that particular setting, the teacher may grant passage *indirectly*, in accordance with the character of what he does; yet Brahman is expressly revealed as the **direct** giver of liberation. When Brahman is free from every connection with ignorance, an opponent who fashions ignorance within it through words utterly unsuited to prove such a thing thereby lays himself open to the charge of failure to apprehend and of mistaken apprehension. This is the intention of “ignorance would be yours alone.” Thus ends the demonstration that terms such as *māyā* cannot ascribe defects to Brahman (verse 41).
+
+of the verse  
+The distinction between *māyā* and *avidyā* proposed by those who wish to avoid contradicting scripture's declaration of faultlessness, and who associate them respectively with Brahman and the individual, is likewise fruitless. The purpose of *māyā* is to delude another. If it makes unreal things appear true and makes the enjoyment of them seem real, how does it differ from ignorance? Otherwise, why should it be incapable of cessation?  
+of Vedānta Deśika's commentary  
+Some persons, wishing to preserve the declaration that Brahman is free from defects, devise the following distinction. *Avidyā*, they say, conceals reality from the individual selves which it itself imagines, presents the unreal as real, and produces suffering and other evils. *Māyā*, by contrast, reveals both reality and unreality correctly to Brahman, does not produce suffering, and gives rise to the enjoyment of divine play within the activities of the universe. The author repeats this distinction and then rejects it with “the distinction ... is fruitless.”  
+The reason is given in “for *māyā* [is intended] to bewilder others.” Those who perform tricks through *māyā* are not themselves deluded by it; they delude other persons. But, on the opponent's theory, there are no genuinely existing **others** to be deluded. If the omniscient supreme Lord, possessing *māyā*, sees the imagined individual selves and the imagined instruments of their bewilderment as merely imaginary, how could He intend to bewilder them? How could He play with them? Such a distinction between alleged conditioning factors therefore cannot establish that the individual is defective whereas the Lord is faultless.  
+Suppose the opponent instead maintains that Brahman, through its own *māyā*, perceives those individuals and instruments posited through ignorance as if they were real. This is met by “having displayed unreal objects.” The missing implication is “as real”; “such” means “itself unreal.” If *māyā*, itself unreal, makes objects and instruments of enjoyment—whether produced by itself or by ignorance—and even the enjoyment achieved by them appear real, and thereby initiates transactions with selves that are like reflected images, as a child plays with imagined objects, how is that very *māyā* not ignorance?  
+The opponent may answer: “Because it produces pleasure.” But ignorance too is allowed to produce pleasure. The reply might be refined to “because it produces pleasure unmixed with suffering.” The verse then asks why *māyā* should not be indestructible, if this absence of painful consequence makes it other than ignorance. If the opponent allows that *māyā*, like something beginningless, may also be incapable of cessation, three difficulties arise. First, it conflicts with the opponent's admission that everything unreal is impermanent. Second, there is no coherent basis for declaring unreal something positive, eternal, and never contradicted, just like Brahman's own nature. Alternatively, the account contradicts the verse about “the cessation of all worldly *māyā*” which the opponent has already interpreted to support his position, and renders empty the distinction between eternal and noneternal things. Thus the separation of *māyā* from *avidyā* fails (verse 42).
+</details>
+
 <details><summary>मूलम्</summary>
 
 निर्दोषश्रुत्यबाधप्रणयिभिरुदितो ब्रह्मजीवानुबन्धी मायाविद्याविभागोऽप्यफल इह परोन्मोहनार्था हि माया ।  

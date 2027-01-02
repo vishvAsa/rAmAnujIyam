@@ -1,6 +1,15 @@
 +++
 title = "062 मुक्तौ देहाद्यभावे"
 +++
+<details><summary>GPT 6 Sol.</summary>
+
+of the mūla  
+“If no body remains in liberation, statements that the liberated laugh, play, and enjoy are meaningless. If a body remains, passages declaring the liberated bodiless are contradicted.” Not so. Both states are possible according to the liberated person's desire, harmonizing both classes of text. Scripture denies only bondage to bodies dependent on karma in the case of one now like God.  
+of the author's commentary  
+Having examined the knowledge of the liberated person, the author turns to the capacity for intention, endeavor, and willing action. Is the liberated self free of body, breath, and their activities, or not? “In liberation” raises the objection under each alternative. If no embodied activity can occur, scriptural descriptions of the freed person “laughing and playing” and engaging in enjoyment would have no subject. If a body persists, statements about casting off the body and existing bodiless would be contradicted.  
+The answer follows the Vedānta aphorism teaching both alternatives, as in the analogy of a twelve-day rite. The liberated person may assume or not assume a body as wished; these are states created by choice rather than compulsory karmic consequence. “According to desire” responds to the first objection. “Free of what depends on karma” responds to the second: the texts denying embodiment negate karma-conditioned bodies, not every body a freed person may voluntarily manifest. Where textual statements admit differentiation of their subjects, forcing one set to cancel the other would lead to unwarranted consequences. “Like God” means that the person has obtained likeness to the Lord, explaining how similar descriptions of divine embodiment and divine bodilessness are reconciled. [End of verse 62: Optional embodiment of the liberated self.]
+</details>
+
 <details><summary>मूलम्</summary>
 
 मुक्तौ देहाद्यभावे मुकुलितविषयो जक्षदादिप्रवादस्तत्सत्त्वे चाशरीरश्रुतिविहतिरतः का चिकित्सेति चेन्न ।  

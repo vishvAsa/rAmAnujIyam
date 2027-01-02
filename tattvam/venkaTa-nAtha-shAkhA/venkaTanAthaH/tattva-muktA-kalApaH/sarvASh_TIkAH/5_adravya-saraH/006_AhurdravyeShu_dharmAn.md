@@ -1,6 +1,17 @@
 +++
 title = "006 आहुर्द्रव्येषु धर्मान्"
 +++
+<details><summary>GPT 6 Sol.</summary>
+
+of the verse  
+Some distinguish qualities and modes among the attributes of substances. Once both have the character of properties, the difference amounts only to being innate or adventitious. Others declare modifications illusory, yet take real natures as one, two, or several. How can such accounts of qualities and multiple natures be maintained for supposedly qualityless momentary realities?  
+of Vedānta Deśika's commentary  
+Here Deśika examines the Jaina (*kṣapaṇaka*) classification of attributes into **qualities** (*guṇa*) and **modes** (*paryāya*). Although the two are distinguished by name, the resulting scheme still divides what are in both cases properties. In that usage, qualities are described as **innate**, while modes are **adventitious**. Since both are admitted to have the character of attributes, what substantive gain is there in stressing this further nominal distinction? The classification is not enough to undermine the broader division between substance and what qualifies it.  
+Some Buddhists take all differences of condition, called qualities in this context, to be illusory. Others within the Buddhist traditions assert the reality of certain *svabhāvas* or natures and enumerate them according to the different sensible features: earth is characterized by form, taste, smell and touch; water by form, taste and touch; fire by form and touch; air by touch alone. Thus they describe one object through a plurality of characteristics while officially declining to recognize a distinct substantive bearer of qualities.  
+The author challenges their account with “Let them speak of those natures”: how can the alleged qualities or plurality of natures be sustained by a succession of momentary realities that are **without qualities**? A superimposed property requires a qualifying distinction between what is presented and the underlying reality; superimposition itself depends upon what is concealed and what is disclosed. Without any admitted attributes, that structure is unexplained.  
+If form, taste and the rest are said to be **nothing but the thing's essential nature**, there remains the evident difficulty that they are apprehended through **different sense faculties**. One and the same undifferentiated nature could not account for these distinct modes of sensory disclosure in the proposed way. Nor does it help simply to declare that the many distinct natures apprehended by different senses are numerically one substance while rejecting any distinct properties: that would combine multiple mutually opposed accounts of a thing without the needed distinction of bearer and attribute. The tenable account is to accept a substance possessing several qualities. Hence the distinction between substance and non-substance cannot be avoided. Thus concludes verse 6.
+</details>
+
 <details><summary>मूलम्</summary>
 
 आहुर्द्रव्येषु धर्मान् कतिचन गुणपर्यायवैषम्यभिन्नान् पर्यायाणां गुणत्वे स्थितवति सहजागन्तुतामात्रमेतत् ।  

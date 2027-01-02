@@ -1,6 +1,17 @@
 +++
 title = "019 कस्तूरीचम्पकादौ समविषमतया"
 +++
+<details><summary>GPT 6 Sol.</summary>
+
+of the verse  
+As fragrance is recognized in differing forms in musk, champak flowers and other things, so sound and the other sensible qualities exist as properties both in the three-guṇa substance and in the superior substance beyond it. Once their distinctions have been established by scripture, no confusion of the two need be suspected merely because they share generic descriptions. Whoever raises groundless doubts in this fashion might just as readily suspect the revered preceptor of the gods to be foolish like himself.  
+of Vedānta Deśika's commentary  
+The author establishes that **sound and other sensible qualities occur in the eternal manifestation** as well as in the realm of divine play (*līlā-vibhūti*, the material world), while in that higher domain they are characterized by incomparable excellence.  
+Consider fragrance in musk, champak flowers, and other substances. Even where all are described in common as “fragrant,” each has its own recognizable distinct excellence. Similarly, the presence of sound and the other qualities in **matter constituted by three guṇas** and in **pure-sattva substance** does not entitle us to deny the distinctions established by the relevant evidence. The measures of knowledge apprehending the **bearer** reveal its special character as well as the general kind of property it possesses.  
+One should not claim that musical instruments such as the **vīṇā** and the **flute** must produce a sound of exactly the same kind merely because both are sounds; particular tonal arrangements and their ability to yield distinctive pleasure differ observably. These are examples drawn entirely from the material domain. Much less can one deny the special qualities of the **non-material eternal realm**, attested in *śruti*, *smṛti*, epic, and Purāṇic teachings, together with the incomparable joy associated with experiencing them.  
+The expression “the substance beyond the three guṇas” refers to the substance of **nitya-vibhūti**, transcending ordinary three-guṇa matter. When scripture itself establishes a difference of nature between the two domains, a superficial common word such as “sound” is no reason to confuse them. Unfounded suspicion can be manufactured about anything: by the same ungrounded logic one might even suspect Bṛhaspati, the god's spiritual teacher, to be as foolish as oneself. There is therefore no difficulty in acknowledging **distinctive sounds and sensible qualities in the pure-sattva substance** of the eternal manifestation. Thus concludes the demonstration that sensory qualities can belong to both manifestations (19).
+</details>
+
 <details><summary>मूलम्</summary>
 
 कस्तूरीचम्पकादौ समविषमतया सम्मतस्सौरभादिस्तद्वच्छब्दादयोऽमी त्रिगुणतदधिकद्रव्यनिष्ठा गुणाः स्युः ।  

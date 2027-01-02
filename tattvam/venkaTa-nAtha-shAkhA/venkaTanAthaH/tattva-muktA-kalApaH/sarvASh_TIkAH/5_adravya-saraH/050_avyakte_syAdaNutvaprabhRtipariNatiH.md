@@ -1,6 +1,14 @@
 +++
 title = "050 अव्यक्ते स्यादणुत्वप्रभृतिपरिणतिः"
 +++
+<details><summary>GPT 6 Sol.</summary>
+
+of the verse  
+Sāṅkhyas, Śaivas, and others say that primordial matter develops smallness and related conditions through transformations, as a pillar and a pot arise as different forms; no initial and permanent smallness need be assumed. They also account for changing formations such as human and animal shapes through successive states. That may be granted or not as far as material nature is concerned; but the intrinsically atomic individual self can in no way first acquire its atomic condition.  
+of Vedānta Deśika's commentary  
+Having established magnitude in general, he examines atomic magnitude specifically, in order to defend the self's naturally atomic extent. One rival theory holds that smallness, greatness, and other sizes occur in primordial matter only through changes of its states, as columnhood and pothood arise from particular configurations. Thus no beginninglessly established atomic size exists as an independent property of a piece of matter. Just as a single material may assume human or animal configurations in different spatial arrangements, or may take on one form at an earlier time and another later, a thing which is great at one stage can be minute at another and conversely. Such accounts are found among Sāṅkhyas, Śaivas, and others. Whether this account of matter is finally acceptable or not does not affect the central point at issue. It is conceivable that primordial matter is extensive in a causal state and becomes minute in a later product through transformation. It is likewise conceivable that a causal configuration of subtle particles later manifests distinguishable portions through successive transformations. As long as the doctrine of the Lord as cause and the principal established truths are preserved, the author need not enter a dispute here about a version of material transformation that presents no special objection beyond those already addressed. The essential distinction is this: whatever one says about material atoms, the individual living self does not newly assume atomic existence. Its atomic nature is established as beginningless and endless by the appropriate sources of knowledge. Consequently there can be no origination of its atomic state through a material transformation.
+</details>
+
 <details><summary>मूलम्</summary>
 
 अव्यक्ते स्यादणुत्वप्रभृतिपरिणतिः स्तम्भकुम्भादिनीत्या नाणुत्वं पूर्वसिद्धं नरमृगरचनाद्यप्यवस्थाक्रमेण ।  

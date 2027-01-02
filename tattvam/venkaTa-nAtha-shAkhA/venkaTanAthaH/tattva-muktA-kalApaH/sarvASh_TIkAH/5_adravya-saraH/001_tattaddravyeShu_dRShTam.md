@@ -1,6 +1,19 @@
 +++
 title = "001 तत्तद्द्रव्येषु दृष्टम्"
 +++
+<details><summary>GPT 6 Sol.</summary>
+
+>  
+> “Thus ends the fourth sara, the Buddhi-sara, of the Tattva-muktā-kalāpa accompanied by the Sarvārtha-siddhi.”
+
+of the verse  
+Classes of non-substantial properties are seen to be fixed in their respective substances and to be inseparably established in them. In the same way, the universe is inseparably dependent on the Supreme Lord; because modifications belong to what qualifies him through the relevant intervening substances, defects do not affect his essential nature. Having established this concerning the Lord who is to be contemplated, we shall distinguish the unobstructed properties of substances in order to make these relations clear through varied illustrations and to expose defective reasoning that lacks the required concomitance.  
+of Vedānta Deśika's commentary  
+Having thus examined the group of substances, the author proposes to examine **non-substances** (*adravya*) and indicates the principal purpose of that examination by beginning “In those several substances.” The properties observed in their several bearers are “fixed” in this sense: whatever attribute is proper to a given substance occurs precisely in the bearer appropriate to it. These are the classes of non-substances, each of them **inseparably established** (*apṛthaksiddha*) in the substance that supports it.  
+In the same manner, the entire universe is inseparably established in relation to the Supreme Lord. Because alterations and similar features belong to that which qualifies the Lord **through the interposition of its own substantive bearer**, such changes are not defects of the essential nature of God himself. The phrase “through delimitation by the intervening substances” indicates just this structure: the mutable world qualifies the Lord through its dependence upon him, while its mutations do not become mutations of his intrinsic nature.  
+Once that point has been determined concerning the Lord who is the object of meditation, it becomes appropriate to examine the reliable attributes of substances in detail. “Unobstructed” means established through a genuine means of knowledge and not refuted by any conflicting evidence. These discriminations enable the relation between bearer and attribute to be made clear through many distinct examples. As for the opponent's faulty arguments, they collapse through lack of **universal concomitance** (*vyāpti*). The verse's expression concerning the absence of pervasion refers precisely to that deficiency. Thus concludes the statement of the principal purpose of the investigation of non-substances (1).
+</details>
+
 <details><summary>मूलम्</summary>
 
 तत्तद्द्रव्येषु दृष्टं नियतिमदपृथक्सिद्धमद्रव्यजातं तद्वद्विश्वं परस्य व्यवधिनियमनान्न स्वरूपेऽस्य दोषः ।  

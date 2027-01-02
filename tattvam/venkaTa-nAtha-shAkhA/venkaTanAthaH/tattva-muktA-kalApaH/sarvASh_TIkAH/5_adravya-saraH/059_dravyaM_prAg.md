@@ -1,6 +1,14 @@
 +++
 title = "059 द्रव्यं प्राग्"
 +++
+<details><summary>GPT 6 Sol.</summary>
+
+of the verse  
+Knowledge has already been established as a substance; here we investigate its relation to objects. Following the true account of reason, the commentators call that relation conjunction. Yet even when conjunction is equally present, not everything shines forth in cognition: a further suitability must be admitted, since sense organs are observed to apprehend only their appropriate objects even amid similar relations.  
+of Vedānta Deśika's commentary  
+The text turns to the relation between the knower's cognition and its objects. Addressing philosophers who treat knowledge as a quality, he recalls that the *Buddhi-sara* has already established knowledge as a substance; what is now examined is how it stands related to what it knows. The authors of the traditional commentary, proceeding by sound reasoning, have described the connection of knowledge with objects as *saṃyoga*, conjunction. This need not mean that whenever something is in contact with cognition it is necessarily known. Actual cognition is selective even where the fact of conjunction is the same. An additional requirement of fitness or appropriateness (*yogyatva*) is therefore admitted: cognition apprehends an object with which it is connected when the relevant object is fit to be apprehended. He illustrates with the sense organs. Even where an object is equally available to the senses through the requisite contact, sight apprehends color rather than touch, and the tactile faculty apprehends touch rather than color. The distinction depends on a determinate suitability. In the same way, it is not incoherent that cognition is connected with many things yet actually apprehends only some of them, because the causal accessories and conditions of fitness determine what becomes its object. This establishes the relation of object and apprehending cognition.
+</details>
+
 <details><summary>मूलम्</summary>
 
 द्रव्यं प्राग् बुद्धिरुक्ता परमिह विषयैस्सङ्गमादिर्निरूप्यस्संयोगं भाष्यकाराः प्रथममकथयन्न्यायतत्त्वानुसारात् ।  

@@ -1,6 +1,14 @@
 +++
 title = "091 देवप्रीत्यादिकं वा"
 +++
+<details><summary>GPT 6 Sol.</summary>
+
+of the verse  
+Alternatively, even if an additional meaning for the optative were conceded, let it be the favor and related determinations of the deity, already established. This produces no mutual dependence, no abandonment of scripture, and no burdensome invention. Such divine satisfaction could even be viewed as principal, as a king's satisfaction is in loyal service. Nevertheless, although this interpretation is coherent, no additional verbal denotation is posited, to avoid needless complexity.  
+of Vedānta Deśika's commentary  
+He clarifies the preferred meaning of injunction and, by concession, offers a better candidate than *apūrva* for any additional significance. The optative and similar forms directly express the character of an act such as sacrifice as something to be accomplished through the agent's effort in relation to a desired result. That construction has been more fully explained in the *Vedārtha-saṅgraha* and related works. But suppose, for argument, that one insists on another specific entity as the optative's denotation. It should not be an unauthoritative imagined *apūrva*; the pleasure, approval, or will of the deity already taught by scripture would be a far more reasonable referent. There would be no mutual dependence in learning its meaning, no rejection of authoritative texts, and no new unfounded metaphysical postulate. The pleasure of the Lord might even be called the principal aim by analogy with service to a king, where the king's satisfaction is the immediate point of service. Such an interpretation also has direct scriptural support. Hence if one describes an injunction as a command of a beneficent authoritative person and takes divine command to be signified by the optative, nothing essential in the author's doctrine is injured. Nevertheless, out of caution against multiplying word-meanings unnecessarily, he does not actually posit the additional denotative power. The grammatical form can be adequately understood as expressing the act's dependence upon the agent's effort, without making a separate divine mental state part of its direct linguistic meaning.
+</details>
+
 <details><summary>मूलम्</summary>
 
 देवप्रीत्यादिकं वा विदितमिह विधिप्रत्ययस्यास्तु वाच्यं नात्रान्योन्याश्रयो न श्रुतपरिहरणं नापि कॢप्तिर्गरिष्ठा ।  

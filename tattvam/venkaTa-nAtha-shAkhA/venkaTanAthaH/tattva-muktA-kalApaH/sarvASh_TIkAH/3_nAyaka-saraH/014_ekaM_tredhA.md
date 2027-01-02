@@ -1,6 +1,14 @@
 +++
 title = "014 एकं त्रेधा"
 +++
+<details><summary>GPT 6 Sol.</summary>
+
+of the verse  
+Some propose one reality divided into three; others, a supreme reality beyond the triad; others, three Lords, or some deity besides Viṣṇu governing the universe. Some give the three successive supremacy in different cosmic periods; some suppose a series of Lords, as with Indra and other posts, attained through accumulated merit; still others make the lordship of a single entity like a reflection. All such accounts have been refuted by the foregoing reasoning.  
+of Vedānta Deśika's commentary  
+The author recalls alternative opinions arising from semblances of reasoning, showing that the answers already given apply to them. The view of a threefold division of one being by literal descents, like Rāma and Kṛṣṇa, finds support in statements beginning “One form was divided into three.” But expressions originally teaching:
+</details>
+
 <details><summary>मूलम्</summary>
 
 एकं त्रेधा विभक्तं त्रितयसमधिकं तत्त्वमीशास्त्रयस्ते विष्ण्वन्या मूर्तिरीष्टे प्रभवननियमः कल्पभेदात्त्रयाणाम् ।  

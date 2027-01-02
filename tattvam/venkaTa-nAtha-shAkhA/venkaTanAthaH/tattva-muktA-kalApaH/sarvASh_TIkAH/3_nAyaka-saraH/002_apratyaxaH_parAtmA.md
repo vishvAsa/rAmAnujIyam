@@ -1,6 +1,58 @@
 +++
 title = "002 अप्रत्यक्षः परात्मा"
 +++
+<details><summary>GPT 6 Sol.</summary>
+
+‘The involvement of auxiliaries at the beginning does not negate His independence, since their existence and operation are themselves under His control.’
+
+‘If all other instruments of action were absent, with respect to what would independence be exercised? Even the body that the doer directs serves as an auxiliary.’
+
+‘If one objects that a completely independent being, not dependent on auxiliaries, must either act or not act eternally, that is not so: the succession of His acts accords with His varying free decisions, and the beginningless continuity of volition nowhere runs out of its foundation.’
+
+‘According to their intention, some passages interchange principal and subsidiary factors or describe them as mutually auxiliary; some describe Him as the efficient cause because He has no equal.’
+
+‘He is the goal because He is supremely enjoyable; He is to be served because He is the Master; and He is the refuge for the distressed through the abundance of His power and mercy.’
+
+‘Being inside and outside describes pervasion only where both inside and outside exist. Neither holds literally for an all-pervading entity or an atom, and that mode of pervasion therefore does not apply to them.’
+
+‘An atom cannot perforate an all-pervading entity, nor can the latter perforate atoms. Their relationship is simply whatever is established by valid knowledge.’
+
+‘It is hard either for those who admit space and similar things or for those who reject them to advance objections based on an impossible interpenetration of space.’
+
+‘We admit something that is not split by moving bodies and does not obstruct their movement, since it lacks touch, whether it is pervasive or not.’
+
+‘Those who reject both pervasion and atomic size and deny intermediate size too cannot establish universal nonexistence, for it is subject to the dilemma of existence and nonexistence.’
+
+‘That which can be in conjunction with every embodied thing is pervasive; a substance lacking that possibility is distinguished by such magnitudes as largeness and atomic size.’  
+The revealed statement is:
+
+‘Smaller than the smallest and greater than the greatest.’ Its intention is to communicate pervasion of the whole world, so it causes no conflict between mutually opposed magnitudes.
+
+‘Some, fearing the labour of reflection, call inconceivable the scriptural account of large things being encompassed by what has small dimensions.’ Thus ends the establishment of the Lord through revelation (verse 1 of the third *sara*).
+
+of the verse  
+The supreme Self is not perceptible; hence there is no contradiction by perception in this matter, because an object fit to be seen has not gone unseen. Indeed you yourself accept selves other than your own. Once the bodiless Supreme is established by scripture, the absence of a body does not negate Him; no inference or human assertion can persist in hostility to the Vedas.  
+of Vedānta Deśika's commentary  
+The objection is raised: “If some maker causes sprouts and other things to arise, why is he not seen? Consequently, just as the proposition that the sacrificial post is the sun is opposed by perception, scripture cannot teach a creator.” The author answers “the supreme Self is not perceptible.” Since no one perceives the self of another person, and because there is no case of an object properly available to sight being absent in the case of God, there is no contradiction by direct perception here. The word “here” refers to the production of such effects as *dūrvā* grass. He rejects the Cārvāka's question, “How can an unseen maker be established?” with “Indeed, not even you ...”. The point is that even those non-dualists who are partly materialists do not deny distinct selves. Those selves are distinct and not directly perceptible to one another; accordingly God, perceptible to Himself but not to others, cannot be denied on the ground that others do not see Him.  
+If the opponent acknowledges other selves through inference, he must likewise acknowledge God through scripture, since the two means of knowledge are equally entitled to confidence and because the rejection of what is indirect would then also discredit inference. Among outright materialists, another person conceived as a modification of the elements may indeed be perceptible, yet he is not perceived as qualified by consciousness. If that qualification is established through some other means, why should God not be established similarly? Nothing invalidates such an admission. If it is replied that the other person is perceived as a body, that assumes one has already demonstrated that a self is nothing more than the body; if the self is known to differ from the body, the same difficulty applies to someone else's body.  
+Suppose the objector tries an inference from absence of what must accompany an agent: every agent has a body, and no such body is perceived when a sprout arises. One cannot then evade the difficulty by supposing an imperceptible body, since we do not accept that sprout-production presupposes a body of that kind. Even if such a body were admitted, how could someone dependent upon bodily instruments be the Supreme Lord? Hence the words “when He does not require a body.” The absence of dependence on the body represents the broader point; revelation says:
+
+‘He sees without eyes and hears without ears; without hands or feet He is swift and grasping.’ If instead someone argues that God acts in dependence on bodies, because scripture and tradition establish that every body is His, there is still no inference from an absent necessary condition: scripture establishes Him as embodied in precisely those substances appropriate to each effect.  
+Another objection might rely on an inference such as “the disputed things are not made by an agent, since they do not arise from someone subject to karma.” The author replies “from the Vedas.” Where an authoritative revelation and an inference conflict, revelation can disprove the inference. Otherwise any super-sensible reality, including heaven and hell, could be eliminated by an ingenious inference; for instance: “The disputed act is not a means to happiness unmixed with pain, because it is a means, like sinful action.” The corresponding reasoning can be applied in other cases. Besides, an inference accepted by Naiyāyikas and others as proving God could equally be used to defeat or counterbalance the proposed negative inference. The question whether an inference has or lacks a condition that rules out the opposite case is the same on each side.  
+Someone next claims that the tradition of Kapila, a primordial seer who has achieved perfection, cancels the teaching of Brahman as the cause. The words “nor a human statement” reply to this. The rule about contradictory texts has already established that, when a remembered tradition conflicts with the eternal faultless Veda, the tradition is to be rejected. Otherwise what would stop the teachings of Buddhists and others from overriding the entire Veda? If it is said that those latter teachings might originate in error, that doubt applies equally to Kapila's. “The Sāṅkhya teacher is omniscient and perfectly trustworthy,” the opponent asserts. No: even one who has attained a form of comprehensive knowledge through yogic absorption may at times be mistaken owing to differences in karma. Nor is there any valid proof that he is omniscient. It has therefore been said:
+
+‘If Kapila is omniscient, what proof establishes that Kaṇāda is not? And if both are omniscient, how can their doctrines differ?’  
+One may cite:
+
+‘There they beheld Kapila, the eternal Vāsudeva,’  
+and say that Kapila, being established as an incarnation of the intrinsically omniscient and supremely compassionate Lord, must be trusted. The same reasoning would also favour the Buddha. If the reply is that Buddha was merely entered and employed by the Lord, that can likewise be said of Kapila, without contradiction. Otherwise it becomes unavoidable to attribute a desire to deceive demons and others to the Lord who inspired the Buddha and similar teachers. Moreover He Himself says in a passage beginning:
+
+‘I shall delude human beings.’ Consequently even a sage's utterance, being a humanly communicated statement, must be interpreted without opposing the Veda. Those Mīmāṃsakas who deny God have likewise no secure foundation and are to be assisted by those acquainted with the Upaniṣads.  
+The final verse says:
+
+‘Let those who say “Whoever is not omniscient cannot apprehend an omniscient being” themselves become omniscient through that very denial [if they can].’ Thus concludes the demonstration that nothing valid contradicts God's existence (verse 2).
+</details>
+
 <details><summary>मूलम्</summary>
 
 अप्रत्यक्षः परात्मा तदिह न घटते धातुरध्यक्षबाधो योग्यादृष्टेरभावान्न खलु न भवता स्वीकृतः स्वेतरात्मा ।  

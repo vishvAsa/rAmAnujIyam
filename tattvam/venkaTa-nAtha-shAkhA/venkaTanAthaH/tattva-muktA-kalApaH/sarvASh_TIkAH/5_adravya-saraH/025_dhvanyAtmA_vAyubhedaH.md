@@ -1,6 +1,16 @@
 +++
 title = "025 ध्वन्यात्मा वायुभेदः"
 +++
+<details><summary>GPT 6 Sol.</summary>
+
+of the verse  
+Kumārila and others have taught that audible noise is a particular form of air apprehended through hearing. Why should not phonemes too, apprehended through the same faculty and associated with the same articulatory conditions, be understood in the same way? Differences of loudness and the like should be regarded, as experienced, as properties of phonemes themselves. The same kind of explanation is accepted for tactile properties. Accordingly phonemes are not independently substantial or eternal.  
+of Vedānta Deśika's commentary  
+The author offers an additional criticism of those who attribute both substantiality and eternity to articulate sounds. Even **Kumārila and others**, invoked as proponents of those attributes, have explained that **noise** (*dhvani*) is simply a modification or variety of **air** perceived through hearing. If so, why not regard the approximately **fifty phonemes** as modifications of air in the same manner? They are grasped by the **same faculty**, and arise through related operations of the palate and other articulatory organs.  
+Moreover, the qualities of **intensity, loudness and softness** belong to the actual phonemes, in accordance with the distinctions made by experience. There is no sufficient reason to relegate all such variations to extraneous manifesters and declare the sounds themselves wholly unaffected. Comparable distinctions are acknowledged with respect to **touch**: a minute irritating contact causes pain, whereas the contact of fire produces burning. Their different effects follow from the different properties of the contacts, not merely from an arbitrary transferred quality.  
+If the sound that is called noise is a **condition of air**, what fundamentally distinguishes the syllabic sound from it so as to force a radically different status? A *state* has previously been defined as an **adventitious and inseparably established property**. The phonemes, being such states of air, are neither independent substances nor eternally unalterable entities in their own right. An account that bestows on them both separate substantiality and eternality is therefore unsupported. The fuller treatment of the controversy is to be consulted elsewhere. Thus concludes the rejection of phonemic eternality (25).
+</details>
+
 <details><summary>मूलम्</summary>
 
 ध्वन्यात्मा वायुभेदः श्रुतिविषयतयाऽपाठि तौतातिताद्यैः तद्वत् पञ्चाशदेते समकरणतया वर्णिताः किं न वर्णाः ।  

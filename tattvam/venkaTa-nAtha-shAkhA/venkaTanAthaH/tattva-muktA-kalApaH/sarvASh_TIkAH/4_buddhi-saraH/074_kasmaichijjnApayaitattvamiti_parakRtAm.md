@@ -1,6 +1,16 @@
 +++
 title = "074 कस्मैचिज्ज्ञापयैतत्त्वमिति परकृताम्"
 +++
+<details><summary>GPT 6 Sol.</summary>
+
+of the verse  
+One person, seeing by signs that another has been instructed, “Inform such-and-such a person of this,” conveys that information. Someone else who understands the actions observes the communication and thereby learns what the sentence conveys. Again, an instructor who knows what benefits another points to particular things while naming them; the learner, comprehending this, recognizes the instructor's further acts as intended to teach the associated word meanings.  
+of Vedānta Deśika's commentary  
+The author now begins to show three ways in which someone can originally acquire word-meaning relations with reference to already established facts. One procedure is as follows. A person gestures to another, directing him to tell Devadatta, “A son has been born to you.” The messenger goes and informs Devadatta. A third person who wishes to learn the expression accompanies the messenger. Although unable to understand the words beforehand, he is familiar with the meaning of the gestures and observes the subsequent utterance. Hearing it in this setting, he learns that this sentence communicates the fact of a son's birth. This is explained by “Then.” No injunction to create the birth is being taught; the sentence communicates a pre-existing fact.  
+A different procedure explains acquisition of individual words, also referring to established objects. Mothers, fathers, maternal uncles and other caring persons point with their fingers to children, animals, birds and wild creatures while saying words such as “moon,” names of animals, and similar expressions. A child who grasps the pointing comes to understand the word in relation to the object indicated, and later recognizes such actions of beneficent adults as efforts to teach him. The text describes the process: at first the instructor repeatedly utters the relevant words about particular objects while pointing to them; after a while he speaks without pointing. The person wishing to learn hears the expressions. Because he understands the gestures, he recognizes that the instructor's behavior is meant to teach. When he then notices that mere words, even without accompanying gestures, generate the corresponding understanding, he recognizes that words possess the power to communicate.  
+He reasons: “This word brings this particular object to my awareness. No additional relation between the word and the object is apparent, and no separate inventor of a convention has been observed. By elimination, the word informs me through the very relation of that which conveys to that which is conveyed.” In this way learning can begin from speech about objects already existent. Thus concludes verse 74.
+</details>
+
 <details><summary>मूलम्</summary>
 
 कस्मैचिज्ज्ञापयैतत्त्वमिति परकृतां वीक्ष्य चेष्टां तदन्यस्तस्मै ब्रूते ततस्तद्गमकमिह वचो वेत्ति चेष्टाविदन्यः ।  

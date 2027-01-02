@@ -1,6 +1,15 @@
 +++
 title = "014 स्वस्य स्वेनोपदेशो"
 +++
+<details><summary>GPT 6 Sol.</summary>
+
+of the mūla  
+One cannot impart instruction to oneself; partless supreme Brahman cannot be the other instructor; ignorance cannot teach, being insentient; and you say other bodies lack selves. Suppose a sudden error occurs that someone speaks the truth of reality and is later corrected. Why would just such an error not have occurred before—would not the sole self already have been liberated then?  
+of the author's commentary  
+The verse argues that there can be no liberation on the solitary-self theory because no instructor is possible. Is the self its own teacher, or the disembodied supreme Brahman, or ignorance responsible for the illusion of the world, or some supposed person perceived in a different body? The first half of the verse follows these four alternatives and rejects each in order. The objector might quote “when the individual self, asleep through beginningless illusion, awakens,” to suggest that understanding happens eventually without instruction. But that text does not say it needs no conditions. If the singular “self” supposedly excludes an instructor, its singular number can simply denote one member of a kind and does not establish absolute solitude.  
+Even granting enlightenment without normal instruction, the verse poses a further objection: suppose one merely has the mistaken thought that someone has revealed the truth. Such a useful mistake ought to have arisen earlier in the cases of Śuka and other supposed liberated persons, in which case the solitary real self should already have been released. Perhaps those earlier representations taught others rather than oneself; but the cognition “nonduality is being taught” would already suffice, by implication, to supply the delusion of instruction to oneself. Thus a necessary cause of release is impossible and release is eternally unattainable; alternatively, if causeless liberation or eternal liberation is accepted, scriptures prescribing liberation become purposeless and the original position is abandoned. There is then no point in the dispute. [End of verse 14: Refutation of one embodied self.]
+</details>
+
 <details><summary>मूलम्</summary>
 
 स्वस्य स्वेनोपदेशो न भवति न परब्रह्मणा निष्कलत्वान्नाविद्या चेतयित्री स्वतनुसमधिकं वर्ष्म निर्जीवमात्थ ।  

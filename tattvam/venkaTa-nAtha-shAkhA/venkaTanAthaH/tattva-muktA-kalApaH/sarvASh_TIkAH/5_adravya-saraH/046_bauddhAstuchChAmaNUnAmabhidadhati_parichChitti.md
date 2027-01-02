@@ -1,6 +1,14 @@
 +++
 title = "046 बौद्धास्तुच्छामणूनामभिदधति परिच्छित्तिमाकाशधातुम्"
 +++
+<details><summary>GPT 6 Sol.</summary>
+
+of the verse  
+The Buddhists describe the limitation of atoms as something empty, namely the space-element. If this boundary is not real, however, those atoms would really have no spatial limitation and would become all-pervasive. It has been shown that being absent elsewhere is what constitutes limitation according to their account. If such absence is illusory, the atom would exist everywhere. Recall the earlier discussion of space in the first *sara*.  
+of Vedānta Deśika's commentary  
+He criticizes the Buddhist explanation of measure or boundedness as something ultimately void. Some Buddhist philosophers say that the limitation of atoms is constituted simply by their being surrounded by the space-element (*ākāśa-dhātu*), and that space itself is merely absence or emptiness. Thus a spatial boundary is, on their view, itself a nonentity. Deśika answers with **“In reality.”** If spatial limitation is denied any genuine standing, then, considered as real things, atoms will have no actual limits and must count as all-pervasive. A real existent cannot, in the relevant sense, be both limited and unlimited; there is no third position between these contradictories. On the Buddhist proposal the sole meaning of an atom's having a bounded place is that, while it exists here, it is absent in other places. If that alleged absence elsewhere is declared unreal, the result is its presence elsewhere too, and hence unrestricted existence. Someone might then ask how spatial limitation or non-limitation should be explained in the case of space itself. That issue was already handled in the first *sara*, through the distinctions of limiting conditions and the nature of spatial attribution. The earlier reasoning should be recalled here. Thus the reduction of atomic spatial boundaries to sheer nonbeing is rejected.
+</details>
+
 <details><summary>मूलम्</summary>
 
 बौद्धास्तुच्छामणूनामभिदधति परिच्छित्तिमाकाशधातुं वस्तुस्थित्या परिच्छित्त्यभवनवशतस्स्यादमीशां विभुत्वम् ।  

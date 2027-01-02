@@ -1,6 +1,18 @@
 +++
 title = "100 बाधार्थं यत्समानाधिकरणवचनम्"
 +++
+<details><summary>GPT 6 Sol.</summary>
+
+of the verse  
+Even a sentence of common reference intended to correct an error does not communicate a bare entity without qualifications. In such a sentence one word denotes a thing as apt to bear the mistaken superimposition; the other denotes that same thing with its distinctive true character. If the thing were indicated only as an indeterminate something, what would overthrow the imagined property? If difference were not apprehended, how could an illusion cease while all its causes remained active?  
+of Vedānta Deśika's commentary  
+The opponent says that his theory recognizes common-reference expressions whose purpose is **sublation**, and that therefore such expressions need not convey a qualified entity. The example is “The thief is a post” (*coraḥ sthāṇuḥ*), compared to scriptural expressions such as “All this is the Person” and “Thou art that.” Deśika responds with “Even the expression employed for correction.” An expression of corrective common reference also communicates a qualified object.  
+How? One word designates the object as it was apprehended under a mistaken superimposition—“what was taken to be a thief.” The other word presents that same object with its true differentiating property—“a post.” We therefore understand that what had for some time been taken as a thief is actually a post. Both its status as the former object of mistaken apprehension and its true post-character belong in the correct account of the same object. That is still cognition of a qualified reality.  
+Because thiefhood and posthood are opposed, the apprehension of posthood defeats the previously imposed thiefhood. If posthood too were false, it could not serve to refute thiefhood. Thus the positive presence of an incompatible determining property is part of the condition for correcting an error. The supposed silver in nacre is similarly not dispelled without apprehending nacre and the characteristic properties that identify it.  
+The opponent should not say that perception merely of “something existing” can do all the work of sublation, with no further property needed. The bare object was already apprehended in some fashion during the illusion; the illusion survived that general apprehension. This is the point of “When the thing itself has been indicated.” Unless the differentiating character is grasped, the mistaken cognition would remain, since the relevant cause that sustains the error—the failure to notice the difference—would continue. With that cause still present in full force, how could the error stop? Such distinguishing knowledge is indispensable.  
+Accordingly, as posthood sublates thiefhood in the familiar case, so the revelation of the distinctive true characters of an entity is required for sublating an imposed appearance elsewhere. Otherwise the very distinction between what sublates and what is sublated would disappear. Even statements of correction therefore have a determinate, qualified object. Thus concludes the account of common reference used for sublation (100).
+</details>
+
 <details><summary>मूलम्</summary>
 
 बाधार्थं यत्समानाधिकरणवचनं नाविशिष्टं वदेत्तत्तत्रैकोऽध्यासयोग्याकृति वदति परो भेदयुक्तं तु शब्दः ।  

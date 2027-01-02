@@ -1,6 +1,14 @@
 +++
 title = "127 सम्बन्धे सर्वतुल्ये"
 +++
+<details><summary>GPT 6 Sol.</summary>
+
+of the verse  
+If one and the same relation operates indiscriminately everywhere, qualities, universals, and their possessors would become confused. If the definite natures of each pair prevent such confusion, positing another relation serves no purpose. Conversely, once these differences are put aside, the relation is equally connected with both terms and cannot decide which is the support and which the supported. The difficulty remains if many relations are admitted.  
+of Vedānta Deśika's commentary  
+The independent category of inherence, when made common to all pairs of things, fails to determine their proper restrictions. Why should cowhood inhere only in cows rather than in horses, and why should smell belong to earth rather than to everything else? A universal, undifferentiated connection would produce an indiscriminate mixture of qualities, kinds, and bearers. The opponent replies that the natures of the things connected fix the relevant pairs: cowhood is by its nature connected with cows, smell with earth, and so forth. But if the definite natures of those terms already account for these restrictions, there is no explanatory task for a third entity called inherence. A related asymmetry must also be explained. In an instance of inherence one member is the support (*adhikaraṇa*) and the other the supported thing (*ādheya*). If the distinctive natures of the two members are set aside, while the relation is regarded as equally attached to both, what makes one the support and the other dependent on it? In the absence of an intrinsic distinction, the supported could equally become the support, and the support the supported. Once one admits the natural difference between their roles, inherence adds nothing. Nor is the matter saved by multiplying relations instead of retaining a single relation: for the same difficulty of identifying the bearers and determining the direction of dependence recurs in each instance. Therefore the natural relatedness of qualities and their bearers is adequate, and a separately established *samavāya* is purposeless.
+</details>
+
 <details><summary>मूलम्</summary>
 
 संबन्धे सर्वतुल्ये प्रसजति गुणजात्यादिसङ्कीर्णभावः तत्तद्द्वन्द्वस्वभावादनियतिशमने निष्फलाऽन्यस्य कॢप्तिः ।  

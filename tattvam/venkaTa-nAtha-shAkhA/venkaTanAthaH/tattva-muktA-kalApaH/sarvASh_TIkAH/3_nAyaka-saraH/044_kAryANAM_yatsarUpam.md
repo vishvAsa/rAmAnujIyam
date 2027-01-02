@@ -1,6 +1,14 @@
 +++
 title = "044 कार्याणां यत्सरूपम्"
 +++
+<details><summary>GPT 6 Sol.</summary>
+
+of the verse  
+The Sāṅkhya doctrine that effects require a cause resembling them and made of their qualities was rejected by the author of the *sūtras* in the second chapter, by the example of worms and similar creatures originating from bees or other unlike sources. Consequently, on your own assumption an unreal thing may have pure, unconditioned Reality itself for its origin. “But if the material cause is real the universe would also be real”: that is exactly what we accept.  
+of Vedānta Deśika's commentary  
+Here the author rejects the very principle invoked to invent an unreal material cause for a supposedly unreal world: the claim that the cause and its effect must always be of the same nature. This is signified by “of effects.” In the section of the *Brahma-sūtras* concerning dissimilarity (*na-vilakṣaṇatva-adhikaraṇa*), the Sāṅkhya opponent says that a world constituted by *sattva*, *rajas*, and *tamas* must have a material source similarly constituted; it therefore cannot originate from Brahman, who is said to be without material qualities. The author of the *sūtras* replies:
+</details>
+
 <details><summary>मूलम्</summary>
 
 कार्याणां यत्सरूपं किमपि गुणमयं कारणं कापिलोक्तं तत्क्षिप्तं माक्षिकादेः क्रिमिमुखजनिना सूत्रकारैर्द्वितीये ।  

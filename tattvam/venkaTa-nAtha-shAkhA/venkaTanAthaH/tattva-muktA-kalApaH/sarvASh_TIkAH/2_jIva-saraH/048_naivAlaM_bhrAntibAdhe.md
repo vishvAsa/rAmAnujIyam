@@ -1,6 +1,16 @@
 +++
 title = "048 नैवालं भ्रान्तिबाधे"
 +++
+<details><summary>GPT 6 Sol.</summary>
+
+of the mūla  
+Even the statement “you are that” cannot cancel error if it is itself an utterance sprung from error, for one has been taught at the outset that everything derived from scripture, except Brahman, originates in ignorance. When someone mistaking a rope for a serpent knows that the speaker is deluded, will that speaker's words remove the serpent? And does a serpent in a dream disappear through the mere dream-thought that it is a dream?  
+of the author's commentary  
+An opponent claims that the cognition produced by “you are that” cancels all ignorance and its products. Perception and other sources arise from dispositions producing apparent difference and tell only of differing things, while identity-statements reveal reality. The cognition of difference comes earlier and nondual knowledge later; by a rule of resolving successive contradictions, the later cognition cancels the former. An aphoristic saying states:
+
+“You yourself regard smoke and the like established through illusion as an invalid inferential sign, because their nature is not established—even if the intended object happens to exist by chance.” [End of verse 48: Refutation of cancellation of the world by “you are that.”]
+</details>
+
 <details><summary>मूलम्</summary>
 
 नैवालं भ्रान्तिबाधे परमपि तदिदं तत्त्वमस्यादिवाक्यं भ्रान्तोक्तिर्यद्वदादौ श्रुतिकृतनिखिलभ्रान्तिमूलत्वबोधात् ।  
