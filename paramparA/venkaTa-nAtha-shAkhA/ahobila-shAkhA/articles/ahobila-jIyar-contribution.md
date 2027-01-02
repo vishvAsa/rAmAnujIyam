@@ -742,1072 +742,184 @@ This chapter is devoted to the study of the lives of the holy saints who have de
 
 ### 1. Śrī Ādivaṇ Śaṭhakopa Yatīndra Mahādeśika
 
-According to the *ŚrīSannidhi-guru-paramparā* also known as *Satsampradāyamuktāvali*,[^79] Ādivaṇ Śaṭhakopa Jīyar, the first Pontiff of Śrī Ahobila Maṭha was the son of Śrī Kiḍāmbi Keśavācārya of Tirunārāyaṇapuram (Melkote) in Karnataka. He was born on Thursday, the fifth day of the bright fortnight (*śuklapakṣapañcamī*) of the solar Tamil month
-
-[^79]: By Śaṭhakopa Yatīndra (33rd Pontiff) : pub. K. Anantacharya, Madras, 1914.
-[]
-*Puraṭṭāci* in the cyclic year *Siddhārthi* current in the *śaka* year 1301 and *Kali* year 4480, corresponding to September 18, 1379 A.D.
-
-Ādivaṇ Śaṭhakopa Jīyar was named Śrīnivāsa with due reverence to the Lord of the Seven Hills. He received *pañcasaṁskāra* and early secular education at the feet of his father; and Ghaṭikāśatam Varadācārya (known also as Ghaṭikāśatam Ammāḷ[^80] of Kāñcī took charge of his spiritual education. Śrīnivāsa was fully instructed in both Vedāntic and Prabandhic lore and soon was acclaimed as a great exponent of Rāmānuja-darśana.
-
-The event of his life was his dream – the vision of Lord Lakṣmī Narasiṁha of Ahobilam who beckoned him to Ahobilam where he was to renounce the world even as a Brahmacārin, and was later to be the founder of the great Śrīvaiṣṇava Maṭha. Śrīnivāsa, a scholar of hardly twenty years of age could not grasp the true implications of the dream and hence consulted his *ācārya* Ghaṭikāśatam Varadācārya who asked him to obey the mandate. So, in the prime of his life, he wended his way to Ahobilam with a few followers. Bathing in the holy river Bhavanāśinī and after performing his *nityānuṣṭhāna*, the young Śrīnivāsa started meditating on Lord Nṛsiṁha. Then the Lord
-
-[^80]: Ghaṭikāśatam Varadācārya - great grandson of Naḍādūr Ammāḷ (Vātsya Varadācārya) was known to be a prolific composer capable of composing a hundred verses in a *ghaṭikā* (Nāḻigai - 24 minutes). He was in charge of a *ghaṭikā* (centre of learning) in Kāñcī after his Ācārya, Brahma Tantra Svatantra Jīyar - I. The Ghaṭikā drew many illustrious learners. (*History of Śrīvaiṣṇavism in the Tamil Country - [Post-Rāmānuja]*, p.134.)
-[]
-appeared before him in the guise of an ascetic and Himself bestowed the robes of a *saṁnyāsin* on Śrīnivāsa,[^81] administered in his ears the *preṣamantra*, ordained him into the ascetic order, offered him the *tridaṇḍa* and called him Śrī Śaṭhakopa Jīyar. The Lord revealed to him His real Self and nominated him to be His Ārādhaka, thenceforth bestowed the *Śaṅkha* and *Cakra* from His Divine hands and made this clear command: "Worshipping me, go to villages and towns, grant aspirants the sacred symbols, *mantras* and their significance. Accept their surrender and proceed to sustain the way of Viśiṣṭādvaita as expounded by Āḻvārs, Rāmānuja and Vedāntadeśika."[^82] The Jīyar thus received the charter of Śrī Ahobila Maṭha from its progenitor Lord Nṛsiṁha Himself. This happened on the fifth day of the bright fortnight (*Śuklapakṣapañcamī*) *Puraṭṭāci* month, *Bahudhānya* year (in the *Śaka* year 1301), exactly on his twentieth birthday (*tīrunakṣatra*) – September 18, 1379 A.D. He stayed on in Ahobilam and started an organisation with a band of people possessing missionary zeal, called Ahobila Dāsaris who worked for the uplift of the hill tribes (*ceñcus*) living in and around Ahobilam.[^83] An idol of Lord
-
-[^81]: *Śrī Sannidhiguruparamparā*, p. 21: अहॊबिलॆ श्रीनृसिंहः प्रॆषमन्त्रं स्वयं ददौ।
-[^82]: *Śrī Sat Sampradāya Prakāśikā*, v. 8. ग्रामॆ ग्रामॆ च गत्वा पदकमलनतान् मां गृहीत्वाश्रियश्च।
-[^83]: "Historical Evolution of Śrīvaiṣṇavism in South India" in *Cultural Heritage of India*, IV, p.182.
-[]
-Lakṣmī Nṛsiṁha came into his hands through His grace.[^84] The nucleus of Śrī Ahobila Maṭha may be said to have been laid with his becoming the custodian of worship and ritual in the temple at Ahobilam.
-
-Dream seems to have been the medium through which Lord Nṛsiṁha communicated with the Jīyar. He was asked to proceed to Āḻvār Tirunagari, the birth place of Nammāḻvār, on the banks of the Tāmraparṇi and pay obeisance to the Lord there. So, the Jīyar started his *divyadeśayātrā*, reached Āḻvār Tirunagari where, to his dismay, he found that it was named *Ekādaśarudra-kṣetra* (housing eleven *liṅgas*). The idol of Nammāḻvār was retrieved from a nearby tank[^85] by reciting the *Kaṇṇinuṇ Śiṟuttāmpu* (the *prabandha* by Madhurakavi Āḻvār). The local Śaivite Pāṇḍya king seems to have been converted to Śrīvaiṣṇavism and with his patronage, the idol of Nammāḻvār was consecrated and installed in the temple with due pomp and glory.[^86] Thereupon it is said that the presiding deity of Āḻvār Tirunagari
-
-[^84]: Purisai Naḍādūr Krishnamacarya, *Ācārya Vaibhavam*, p. 232, Sri Viśiṣṭādvaita Research Centre.
-[^85]: *Śrī Sannidhi Guru Paramparā - Satsampradāya Muktāvali*, p. 23 by Śrī Sathakopa Yatīndra Mahādeśika, 33rd Jīyar of Sri Ahobila Maṭha. The idol of Nammāḻvār is said to have come up from the waters to answer the call of the Jīyar even as the idol of Selvapillai came towards Rāmānuja and sat on his lap in the palace of the Mohammedan King at Delhi.
-[^86]: No dates are given in the *Śrī Sannidhi Guru Paramparā*, p.24. and also no name is given to the Pāṇḍya King. In 1400 A.D. or so, when this event happened the Pāṇḍya chiefs held sway over these parts of Tirunelveli district. From Robert Sewell's list of South Indian dynasties, we can cull out one Kulasekhara Pāṇḍya as the reigning chief.
-[]
-conferred on him the title Vaṇ (powerful) Śaṭhakopa and Nammāḻvār added the epithet Ādi (first). Henceforth the Jīyars have always had the prefix - "*Vaṇ Śaṭhakopa*". The Jīyar also built a shrine for Vedāntadeśika there. He received the *haṁsamudrā* from Nammāḻvār himself as a *pāritoṣika* (gift) for the services rendered by him. The *haṁsamudrā* remains even to this day, the official seal of the Ahobila Maṭha and is affixed in all correspondences of the Pontiffs. The Jīyars sign as "Śrī Śaṭhakopa Śrī" and the following are some of their titles: Śrīmad Vedamārga Pratiṣṭhāpanācārya Paramahaṁsa Parivrājakācārya, Sarvatantra Svatantra, Ubhayavedāntācārya, Śrī Bhagavad Rāmānuja Siddhāntanirdhāraṇa Sārvabhauma,[^87] etc. Even to this day the air resounds with this sound of these titles chanted aloud by the *śiṣyas* of Śrī Ahobila Maṭha wherever and whenever the Jīyar goes out in processions.
-
-The Jīyar's services were commemorated by the local chief by the installation of the Jīyar's idol in a shrine built to the west of Nammāḻvār's shrine within the temple. The Jīyars of Śrī Ahobila Maṭha are entitled to the "*Mudal* (first) *Tīrtham*", "*Śrī Śaṭhāri*" and other respects due in the temple.
-
-[^87]: Reference is made in a work entitled the *Padyaprāthamyavāda* (cf. p.241 of *Ācārya Vaibhavam*) to a dialogue through the medium of an *arcaka* that took place between Nammāḻvār and the Jīyar wherein the former is said to have cleared certain doubts of the latter. To cite a couple of doubts: (a) If *parokṣaśruti* and *pratyakṣarūpa bhagavadājñā* are opposed to each other, what has to be followed? (b) What is to be done if an individual has to perform an *aṅgin* opposed to the *aṅga* of his *varṇāśrama dharma*?
-[]
-The Jīyar then returned to Ahobilam and placed the *haṁsa-mudrā* at the feet of Lord Nṛsiṁha who blessed him and is said to have ordained him to be the tutelary head of the 74 *siṁhāsanādhipatis* nominated by Rāmānuja.[^88]
-
-The incident in the Pāṇḍya king's life finds a parallel in the life of the King of Orissa, Mukunda Devarāya by name, who was driven out of his kingdom by the Mohammedans. He resorted to the feet of the Jīyar and with the latter's help was able to regain his lost kingdom. As a mark of gratitude and respect, King Mukunda Devarāya made a grant of *chattra, cāmara, bherī, mṛdaṅga*, elephants, horses and retinue to the Jīyar. He also ordered an artistic palanquin of ivory to be made for the Jīyar, in which he was taken out in procession. (This ivory palanquin is in vogue even today and after the *paṭṭābhiṣekam* of a new Jīyar, he is given the honour of being carried in this palanquin, in a procession.) Reference is made to this incident by the seventh
-
-[^88]: These events are testified by the term "ஆழ்வார் தம் கிருபையாலான அறுபத்து நான்கு முத்திரை வாழ்வே" and the following *śloka* recited by the ancestors:
-`श्रीरामानुजसम्प्रदायपदवीभाजं चतुस्सप्ततिः`
-`श्रीमद्देश्यभवभृतां गुणभृतां सिंहासनस्वायिनाम्।`
-`अध्यक्षत्वमुपेयिवांसमतुलं श्रीमन्नृसिंहाज्ञया`
-`प्राज्ञं वण्शठकोपाख्यमुनिराजधुरीयमीडीमहि॥`
-(*Śrī Sannidhi Guru Paramparā*, pp. 34-35).
-[]
-Jīyar of Śrī Ahobila Maṭha in his Sanskrit play, the *Vāsantikā Pariṇayam*, thus : [^89]
-
-`पूर्वं यस्तु मुकुन्ददेवविभुनारून्धे धृतान्दोलिकः`
-`प्राप्तः श्रीपुरुषोत्तमं रचितवान् भक्तप्रतिष्ठापनम्।`
-`लब्ध्वा दन्ति तुरङ्ग छत्रचामरन्द्रादीनि यमौ पुनश्च विजयी कर्णाटसिंहासनम्॥`
-
-The Jīyar then proceeded to Puruṣottamapurī (modern Pūrī) where he gave discourses on Rāmānuja-siddhānta and defeated many Advaita pandits in debates.[^90] Thus he was able to secure a large number of followers and ordered the installation of the images of Nammāḻvār and Rāmānuja in the temple at Pūrī.
-
-[^89]: By Śaṭhakopa III, 7th Jīyar, ed. by Narasimha Sastri, pub. Vidyatarangini Press, Mysore, 1912 (Telugu characters).
-[^90]: The Ahobilam Inscription of Śrīraṅga Rāya dated 1584-85 says that Śrī Vaṇ Śaṭhakopa Svāmi III, the 7th Jīyar of Śrī Ahobila Maṭha who had installed the idol of Śrīvaiṣṇava Āḻvār at Jagannath approached King Śrīraṅga Rāya and asked for the restoration of the District to its original condition by recovering it from Muslims. From the Inscription it seems that one Mukunda Harichandra of Orissa was a contemporary of this Jīyar. The idea of the installation of Āḻvār idols at Pūrī is corroborated by the play *Vāsantikā Pariṇayam* (see S. Krishnaswamy Iyengar, *Sources of Vijayanagar History*, pp. 233-234). This takes the 7th Jīyar to the end of the 16th century A.D. B.V. Rāmānujam believes in the contemporaneity of Ṣaṣṭha Parāṅkuśa (6th Jīyar) and Aliya Rāma Rāya and Sadāśiva Rāya on the strength of the *Satsampradāya Muktāvali*. As these arguments are fairly conclusive, the traditional dates assigned to some of the Jīyars may have to be post-dated. But S.N. Venkatesa Iyer has "thought it best to stick to the *Sri Sannidhi Guru Paramparā* as the safest course with our present imperfect knowledge of the times" (*History of Ahobila Maṭha*, p.19).
-[]
-The *Guruparamparā* then takes us from Orrisa to the capital of the Karnataka kingdom, presumably Vijayanagar, where the Jīyar stayed for sometime enjoying the patronage of the local king.[^91] It states that the Jīyar met one *Maṇalpākkam* Toḷappar who learnt all the *Śāstras* from the Jīyar. Impressed by Toḷappar's quick mastery of all *Śāstras*, the Jīyar asked him to write *dharma śāstra* digests for Śrīvaiṣṇavas. In accordance with the Jīyar's wish he wrote eight works - *Gṛhyaratnam, Kaṇṭhabhūṣaṇam, Smṛtiratnākara, Pitṛmedhasāra*, and its commentary *Sudhīvilocanam, Daśanirṇaya, Āśaucaśatakam*, and *Āśaucanirṇaya*. He was conferred the title of Vaidika Sārvabhauma by the Jīyar.
-
-The Jīyar then toured Kumbhakoṇam, Śrīraṅgam and Āḻvār Tirunagarī doing *maṅgalāśāsana* to the deities in the *divyadeśas*, administering *pañcasaṁskāra* and accepting *śaraṇāgati* of the devotees, and finally he reached his birth-place, Tirunārāyaṇapuram (Melkote). There, two important events are said to have taken place: (a) The presence of a five-hooded serpent as one of the audience during *Śrībhāṣya-pravacana* of the Jīyar, and (b) the
-
-[^91]: We are not given any details regarding the date or name of the King.
-[]
-installation of Vedāntadeśika's image in the temple precincts[^92] and the renovation of the temple Gopuram. The holy trinity of Śrīvaiṣṇavite worship and pilgrim centres: (a) the Periya Kovil at Śrīraṅgam, (b) Perumāḷ Kovil at Kāñcī and (c) Tiruvenkaṭam - Tirumala, must have demanded the Jīyar's attention. He ordered the construction of the *Sopāna* (steps) leading to Tirumalai Hill. Several rest houses and maṭhas were constructed on the wayside and arrangements were made for their maintenance. Evidence of the Jīyar's influence and of these permanent arrangements can be seen in the Tirumala Tirupati Inscriptions of 1516, 1546 and 1556 A.D. These Inscriptions along with the Ahobilam Inscriptions go to prove the Jīyar's organisational capabilities. Enough to say that the influence of the Maṭha at Tirumala abides to this day; such is the strength of the foundation laid by this Jīyar.
-
-Then came the divine call from Kāñcī, the place of the Jīyar's early education. Here, he ordered the construction of a massive hundred-pillared *maṇṭapa* and a *kalyāṇamaṇṭapam* for seating the Lord Varadarāja and Perundevi Tāyār during *utsava* days. Evidence of this contribution can be
-
-[^92]: Refer *Commemoration Volume* published on the occasion of the Silver Jubilee of the coronation of H.H. the 44th Aḻagiya Siṅgar. Śrī Rāmānuja is believed to have been the incarnation of Ādiśeṣa who appeared as a five-hooded serpent and nodded approval during the Jīyar's exposition of Śrī Rāmānuja's *Śrībhāṣya*. This led to the second event namely, the *punarnirmāṇa* of the gopuram at Tirunārāyaṇapuram and installation of Vedānta at Āḻvār Tirunagari.
-[]
-seen in a pillar of the *maṇṭapam*, wherein is sculptured Lord Nṛsiṁha and facing the Lord is sculptured Śrī Ādivaṇ Śaṭhakopa Svāmī in another pillar. He stayed for sometime here and gave discourses on *Grantha-catuṣṭayam* viz. the *Śrībhāṣya*, the *Gītābhāṣya*, the *Bhagavad-viṣayam* and the *Śrīmad Rahasyatrayasāra*. Here he chanced to meet Udayabhānumiśra, a rich Advaitin from Bengal. This meeting resulted in a challenge to the superiority of the rival systems. The discussions started as usual with the preliminary wager of the loser embracing the religion of the winner. The Jīyar took recourse to the *Śatadūṣaṇī* of Vedāntadeśika and defeated his opponent. Udayabhānumiśra surrendered at the Jīyar's feet and embraced Śrīvaiṣṇavism, had his *pañca-saṁskāra* at the Jīyar's hands and offered all his wealth at the Jīyar's feet. This wealth was utilised for the construction of buildings at Kāñ-ci and a separate temple for Vedāntadeśika, *maṇṭapas* etc. However, nothing more is heard of this Udayabhānumiśra.
-
-The Jīyar then proceeded to Sholinghur expounding the philosophy of Rāmānuja. He met the grandfather of Doḍḍayācārya[^93] who learnt his lessons at the feet of this Jīyar. Pleased by the sincerity of his devotion, the Jīyar ordained him to take charge of the temple affairs at Sholinghur. It is a well
-
-[^93]: Doḍḍayācārya alias Doḍḍa Aiyaṅgār Appan alias Śrīnivāsa alias Mahācārya lived perhaps in the 15th century A.D. Vide N. Jagadeesan, *History of Śrīvaiṣṇavism in the Tamil Country*, p. 26.
-[]
-known fact that the Doḍḍayācārya family, in keeping with the Jīyar's orders is entitled for "*mudal tīrtham*" and other temple honours till this day.
-
-After worshipping Rāmānuja at Śrīperumbūdūr, the Jīyar proceeded to Śrīraṅgam. He was accorded a royal welcome with full temple honours, as a fitting climax, to half a century of strenuous toil of propagating the *sampradāya*. Here too, the Jīyar took upon himself the task of building the temple *prākāra*-walls (as was done in the past by Tirumaṅgai Āḻvār). In the northern entrance of Śrīraṅgam temple, he built a Maṭha and installed an image of Śrī Lakṣmī Nṛsiṁha (and later the Jīyar's image was also installed). He also built a frontal *maṇṭapa* for the Daśāvatārasannidhi at the northern suburb of Śrīraṅgam beyond the temple walls and installed the image of Tirumaṅgai Āḻvār. The idol of Vedāntadeśika was also duly consecrated in front of the Śrīraṅganācciyār *sannidhi* inside the temple precincts, and arrangements were made for the daily worship there. In fact, the Jīyar himself stayed for sometime there and carried on the activities of the Maṭha. In the *Uttara* street at Śrīraṅgam, a big Maṭha was constructed (near the eastern gate of the temple) and Lord Lakṣmī Nṛsiṁha was installed. Having thus given fixity and method to the Maṭha activities and arranged for its continuance, the Jīyar felt himself called upon to proceed to Melkote and perform worship of Lord Tirunārāyaṇa.
-[]
-Here at his birth place, he consecrated the image of Vedāntadeśika, built a Maṭha and personally attended to the rituals of worship. The Jīyar was at this time, advanced in age and felt that his end was approaching.
-
-With his usual great care and foresight, he selected Nampākkam Kṛṣṇamācārya Svāmī, the 'Abhinava Vedāntadeśika' as his successor. He bequeathed the *saṁnyāsin*'s robes and performed *preṣamantropadeśa* to him and named him Śrī Nārāyaṇa Jīyar and installed him as the second pontiff of Śrī Ahobila Maṭha. When we recapitulate the achievements of the Jīyar who had founded a great Śrīvaiṣṇava Maṭha and who, through his ceaseless peregrinations spread Rāmānuja-darśana far and wide, taking innumerable *śiṣyas* within his solacing fold, one cannot but marvel at the intensity of his devotion, determination of purpose, and his great organisational capability, next only to Rāmānuja himself.
-
-The first Jīyar breathed his last at Melkote on Saturday, 11th day (*Ekādaśī*) of dark fortnight (*kṛṣṇapakṣa*) of Caitra month, Bahudhānya year, Kaliyuga 4560 equating to April 1458 A.D. His Bṛndāvan is at Melkote on the banks of Kalyāṇī Puṣkariṇī, an object of reverential worship for his numerous followers. His praises are being duly sung in beautiful verses (*Aḻagiyasiṅgar Pugaḻ Mālai*).
-[]
-His Taniyans (composed by the second Jīyar) are read as under:
-
-`प्रपद्ये निरवद्यानां निष्ठां गुणपदाम्पदाम्।`
-`शरणं भवभीतानां शठकोपाख्यनीश्वरम्॥`
-`केशवार्यकृपापात्रं श्रीशमादिगुणार्णवम्।`
-`श्रीशठारियतीशानं देशिकेन्द्रमहं भजे॥`
-
-#### The First Jīyar in Contemporary Literature and Epigraphical Records
-
-The accounts gleaned from the *Guruparamparās* do not furnish us with any reliable chronological or historical data. But we have satisfactory evidence in contemporary liter- ature and epigraphs which help us fix the times of the Jīyars.
-
-Ādivaṇ Śaṭhakopa Jīyar was the most revered scholar of his times. Many resorted to his feet for spiritual guidance. Maṇavāḷa Māmuṉi (1370-1443 A.D.) who is said to be an incarnation of Śrī Rāmānuja resorted to his feet and obtained *preṣamantropadeśa* and *saṁnyāsāśrama* from the first Jīyar. His other students were Yatirāja Jīyar, Śrīman Nārāyaṇa Jīyar, and Ācci Tiruveṅkaṭācārya.[^94]
-
-The famous Telugu poet who adorned the court of King Kṛṣṇadevarāya of Vijayanagar, Allasāni Peddanna (1509-1530 A.D.) is said to
-
-[^94]: Piṉbaḻagiya Perumāḷ Jīyar, *Āṟāyirappaṭi Guruparamparā-prabhāvam*, p. 597.
-[]
-have had his literary training under one Śaṭhakopa Yati.[^95] He refers to this in his works like the *Harikathāsāra* and the *Manucaritamu*. Of these the first is not extant now and only a few verses from it are quoted in the *Ānandaraṅgacampū*.[^96] He mentions in his *Manucaritamu* that Śaṭhakopa Yati was his *guru* and discribes him as an asylum of learning and dispeller of the darkness of ignorance through the moonlight of his kind looks.[^97] However, since Ādivaṇ Śaṭhakopa flourished between 1379-1458 A.D. and also since the period of Peddanna is accepted by many scholars to be between 1480-1533 A.D. it appears that the Śaṭhakopa he refers to could not have been the first Jīyar of Ahobila Maṭha. He is in all probability the seventh pontiff of the Maṭha whose pontificate is fixed approximately between 1513 and 1522 A.D.
-
-<details><summary>विश्वास-टिप्पनी</summary>
-
-नात्रोचितम् उक्तम्।  
-अहोबिलयतेर् एव कालः ६० वर्षेभ्योऽर्वाचीनः। 
-</details>
-
-
-The T.T.D. Epigraphical Report says that the famous music composer, *Tāḷlapākaṁ Annamācārya* (1424-1503 A. D.) was a contemporary of the first
-
-[^95]: K.A. Nilakanta Sastri, *History of South India*, p. 412.
-[^96]: Śaiva Krishnamurthy, *Peddanna's Concept of Poetry*, Introduction, p.8. शठकोपयतिकण्ठ ...
-[^97]: Cf. Suryanarayana Sastri's edition of *Manucharitramu*, pp. 7-8 for a tribute to Śaṭhakopayati: कोल्लनुन् मद्गुरु विभव, निलमुन् करुणाकटक्ष निबिडज्योत्स्ना-दलितताश्रितजनदुरितच्छन्नगाढध्वान्तसमिति शठकोपयतिन्॥ He is also said to have obtained a village Kokaṭa (in Cuddapah District) as a gift from Emperor Kṛṣṇadevarāya. Critics say that he renamed it Śaṭhakopapura in honour of his *guru* and gave it away to Srivaiṣṇavas. Cf. *Peddanna's Concept of Poetry*, p. 8.
-[]
-
-Jīyar. The songs of this famous composer inscribed on copper plates were found hidden in the underground cellars of the upper Ahobilam temple.[^98] One song reads as follows:[^99]
-
-`चुट्टिदि रकु सुलभमुड हरि तोडु नीड यगु दोरमुनि यितडु`
-`केवल्यमुनकु गनक्य दापल म्रोवै द्रुतलकु दुदिपदमे`
-`पावन म्रुक रूपमे विरजकु नावै युन्नाडिदे यितडु`
-`कापाडग लोकमुल्लकु सुज्ञान दीपमे जगतिकि देजमे`
-`पापालडपन भवपयोधिुलकु तेपै युन्नाडिदे वीतडु`
-`कृपानिधिकि रंगापतिकि गाञ्चीवल्ल्कु वेकटगिरिपतिकि`
-`निरतिनहोबल नृकेसरिकि तत्परुडगु शठकोपमुनि यितडु`
-
-The Jīyar was a disciple of Nainārācārya the apostolic head from 1371 - 1410 A.D. Maṇavāḷa Māmuṉi (1370 - 1442 A.D.), Kaṇḍāḍai Rāmānuja Aiyaṅgār and the first, second and third Brahma Tantra Svatantra Jīyars of Parakāla Maṭha are said to have been the other contemporaries of the Jīyar.
-
-Kaṇḍāḍai Rāmānuja Aiyaṅgār, a disciple of Aḻagiya Maṇavāḷa Jīyar and super- intendent of the free feeding house (Rāmānuja Kūṭam) at Tirumala
-
-[^98]: S.K. Sarasvathi, "Art and Architecture in Vijayanagar", *Epigraphical Report*, p. 280.
-[^99]: "Behold! this is our revered Śaṭhakopa Muni who is easily accessible to all and to whom Lord Hari Himself is the guide and refuge! He is our golden path for final beatitude, the last word in scriptures, the soul pure and free from sin and the boat with which to cross the Virajā river. He is the divine lamp of wisdom illuminating all the worlds, the redeemer of sins and the raft which enables us to cross this ocean of *saṁsāra*. He is an ardent devotee of the presiding deities of Śrīraṅgam, Kāñcī, Veṅkaṭādri and Ahobilam and is a prince among ascetics!"
-[]
-is mentioned in some Inscriptions.[^100] This enables us to fix the date of the Jīyar in the second half of the 15th century A.D. Two other Inscriptions mentioning this Kaṇḍāḍai Rāmānuja Aiyaṅgār are found at Śrī Raṅganātha temple, Śrīraṅgam.[^101] They mention one Kaṇḍāḍai Mādhava Aiyaṅgār as his disciple.
-
-The first three Brahmatantra Svatantra Jīyars had been the heads of the Parakāla Maṭha. The date of the *āsthāna* of the first Jīyar is from 1364 - 1386 A.D.[^102] As per the Kāñcī Inscription dated in Śaka 1282 (29th March 1360 A.D.) he was the pontiff of the Maṭha.[^103] He was a direct disciple of Vedāntadeśika and Nainārācārya along with the first Jīyar of Ahobila Maṭha.
-
-Sāḷuva Narasiṁha was a feudal king of Chandragiri who later extended his control over North Arcot, South Arcot and Chingleput districts, and finally usurped the throne of Vijayanagar.[^104] He is said to have installed the
-
-[^100]: T. T. D. *Inscriptions* Vol. I Serial No. 4 of Śaka 1378 (corresponding to 12th September 1456 A.D.) and No. 23 dated Śaka 1387 (corresponding to 14th April 1465 A.D.) of Sāḷuva Narasiṁha's regime.
-[^101]: A.R. 92 - 1936 - 37 (South Indian Inscription XXIV, No: 357, 355) and A.R. 41 1938 - 39 p. 363 and dated Śaka 1422 (1500 A.D.).
-[^102]: See the succession list of the pontiffs of Śrī Brahma Tantra Svatantra Prakāla Maṭha - "The origin and History of Parakāla Maṭha" by K. Desikachary, p. 23.
-[^103]: A.R. 318 / 1909.
-[^104]: T.T.D. *Inscriptions*, Vol II, s.no.82 (G.T. No. 272), p. 151.
-[]
-image of Lord Lakṣmī Nṛsiṁha on the pathway to Śeṣādri. A few other Inscriptions are found to relate to the period of the first Jīyar.
-
-An Inscription[^105] on a slab set up in a garden near Āḻvār Cheruvu (tank) in Tirupati, Chittoor District, refers to the building of Lakṣmī Nṛsiṁha Maṇṭapa and laying out of a flower garden. It is dated in Śaka 1326 (1404 A.D.). It may be the Vaṇ Śaṭhakopan Nandavanam mentioned in a T.T.D. Inscription.
-
-The second Inscription[^106] in Tamil on the western wall of the second *prākāra* in the Tirumala temple is the record of a *śilāśāsana* which contains among other things a provision that the balance of offerings be made to Aḻagiya Śiṅgar, his Ācārya, Vaṇ Śaṭhakopa Jīyar. This is dated Śaka 1415 (15th June 1493 A.D.) when Sāḷuva Narasiṁha was ruling Vijayanagar. The above Inscription is particularly important for two things: The Jīyar was called Aḻagiya Śiṅgar and a disciple had endowed to perpetuate the memory of his Ācārya.
-
-The third Inscription dated Śaka 1407 (6th June 1485 A.D.) records the execution of a *śilāśāsana*. It gives the information that Vaṇ Śaṭhakopa Jīyar constructed the entrance of the Vasanta Maṇṭapa with stone through the
-
-[^105]: T.T.D. *Inscriptions*, Vol I, p. 457 and A.R. 258 - 1904.
-[^106]: Ibid. Vol. II, No. 70.
-[]
-utilisation of the income of Tiruviḍaiyāṭṭam (village) Pūṅgōḍu but left the stone roof over the *maṇṭapa* unfinished. The *narpaṇam* of 2000 *panams* which the donor paid was to cover the value of verandah work. It also details the festivals when the processional deities shall be taken to this *maṇṭapa*. As S.K. Iyengar observes, this Inscription proves the first Jīyar's activity in Tirupati, the construction of a *maṇṭapa*, the establishment of his reputation as an Ācārya and the building up of a devoted following in the temple town.
-
-We also hear of Vaṇ Śaṭhakopa Maṇṭapa in two other Inscriptions, one occuring at Tirumala[^107] dated Śaka 1427 (1.3.1505 A.D.) and one dated Śaka 1429 (4th October 1508 A.D.).[^108] K.V. Raman refers to an Inscription in Kāñcī Varadarāja temple dated Śaka 1431 (1509 A.D.) mentioning the gift of a land in a village Vaṇ Śaṭhakopapuram, named evidently after the first Jīyar.[^109]
-
-An Inscription in Kāñcī Varadarāja Temple dated 14.1.1517 A.D. mentions that King Kṛṣṇadevarāya visited Kāñcī in the course of his conquests, worshipped Lord Varadarāja and donated 1000 *varāhas* and granted certain villages for provisions of offerrings to the deity with the stipulation that the balance of offerings be utilised for distribution among the disciples of Śaṭhakopa Jīyar. This shows that the first Jīyar had established a
-
-[^107]: T.T.D. *Inscriptions*. Vol II, No: 276.
-[^108]: Ibid Vol II, No. 11.
-[^109]: Ibid. 411.(1919)
-[]
-Maṭha at Kāñcī and that his name was held in high esteem by King Kṛṣṇadevarāya. The Inscription[^110] in the Govindarāja temple in Tirupati dated Śaka 1450 (November 1528 A.D.) mentions a *nandavana* (flower garden) called Vaṇ Śaṭhakopa Nandavanam.
-
-Two Inscriptions are found in Śrī Raṅganāthasvāmī temple, Śrīraṅgam. They mention King Kṛṣṇadevarāya's visit to Śrīraṅgam and a provision for the distribution of a share of offerings to the disciples of Śaṭhakopa Jīyar Maṭha at Śrīraṅgam. All these are unmistakable attestations to the fame and popularity of the first Jīyar of Ahobila Maṭha.
-
-The history of the Ācāryas of the Ahobila Maṭha who succeeded Śrī Ādi Vaṇ Śaṭhakopa Svāmī is dealt with in the following pages. Lord Nṛsiṁha is referred to in Tamil as "Aḻagiya Śiṅgam" or "the Beautiful Lion". As a natural corollary, the Ācāryas of Śrī Ahobila Maṭha who propogated the worship of Lord Nṛsiṁha are referred to as "Aḻagiya Śiṅgars".
+<div class="js_include" url="/notes/sapiens/branches/Aryan/satem/indo-iranian/indo-aryan/jAti-varNa-practice/v1/persons/sage-bloodlines/atriH/kiDAmbi-kulam/articles/AdivaN-shaThakopa-yatiH/anurAdhA_01_r-diva-a-hakopa-yat-ndra-mah-de-ika_en" unfilled newLevelForH1="3" includeTitle="false"> </div>
 
 ### 2. Śrī Nārāyaṇa Yatīndra Mahādeśika
 
-Tirumalai Nampākkam Kṛṣṇamācārya, one of the disciples of the first Jīyar, succeeded him in the pontificate on the fifth lunar day of the bright half of Caitra in the year Bahudhānya in Kaliyuga 4560 (corresponding to Friday,
-
-[^110]: T.T.D. *Inscriptions*, Vol III, G.T. No. 275.
-[]
-9th April 1458 A.D.). He was born in the Tamil month Āvaṇi under star Jyeṣṭhā. He was an erudite scholar and was the author of several works in his *pūrvāśrama*. He is well known as the "author of sixty works" (*Ṣaṣṭi-prabandhanirmātā*).[^111] Chief among his works are the *Īśāvāsyopaniṣad vyākhyā, Puruṣārthasudhānidhi, Rahasyatrayajīvāttu, Rahasyatrayavicāra, Tiruvārādhanakrama, Nyāsadaśakavyākhyā, Yajus-sandhyāvandana-bhāṣya* and *Nyāsaviṁśativyākhyā*. He is also known as "Abhinava Vedāntadeśika." The *Śrī Sannidhi Guruparamparā* ascribes the *Puruṣakāra-mīmāṁsā*, to this Jīyar.[^112]
-
-This Jīyar presided over the Maṭha for a period of fourteen years. He established an *agrahāram* at Madhuramaṅgalam. He installed an image of his Ācārya Śrī Ādi Vaṇ Śaṭhakopa Jīyar in the temple at Melkote (Tirunārāyaṇapuram) and another in the Svāmī's Bṛndāvanam at Melkote.
-
-[^111]: V.K.S.N. Raghavan, *History of Viśiṣṭādvaita Literature*, Ajanta Publications, 1979. pp. 54-55.
-[^112]: *Śrī Sannidhi Guruparamparā*, pp. 49-50. It is a treatise on the principles of mediation required for salvation. It was in two parts viz. *pūrvapakṣa* and *siddhānta*. It is said that some scholars, for reasons not disclosed, took away the *siddhānta* portion and kept it out of circulation. Further, it is stated that the elder Vedānta Rāmānuja Svāmi learnt the *siddhānta* portion of it from his Ācārya and later wrote works like *Śrītatvasiddhāñjana* based on this treatise. But recent researches have identified the author of this work as the fourteenth Jīyar.
-[]
-During his pontificate, the Jīyar travelled throughout South India. He visited Śrīraṅgam, Śrīmuṣṇam, Tiruvahīndrapuram, Tirukkōvalūr, Kāñcī and its eighteen satellite *divyadeśas*, and proceeded *via* Colasiṁhapuram and Tirumala, to Ahobilam. He spent the rest of his life giving discourses to his devotees on the Śrīvaiṣṇava religion and philosophy.
-
-He attained Ācāryan Tiruvaḍi (liberation) at Tirunārāyaṇapuram in the year Nandana, in the Tamil month of Panguni, on Kṛṣṇapakṣa Dvitīyā tithi (March 1473). His Bṛndāvanam is located at Kalyāṇī Tīrtha at Melkote, beside that of his Ācārya.
-
-His Taniyan reads as follows:-
-
-`श्रीशठारियतीशानपदपङ्कजषट्पदम्।`
-`श्रीमन्नारायणमुनिं श्रये श्रीभाष्यदेशिकम्॥`
-
-#### The Second Jīyar in Epigraphical Records
-
-The second Jīyar appears in a few Inscriptions and these help us to fix his chronology. Two Tirupati Inscriptions[^113] falling within the reign of Kṛṣṇadevarāya give him a specific date. One of these occurring in the Govindarāja shrine in Lower Tirupati is a benefaction for the first Jīyar on his birthday (*Puraṭṭāsi-Keṭṭai*) the donor being Nārāyaṇa Jīyar himself. It is in both Tamil and Grantha. Therein, provision was made for five food services
-
-[^113]: T.T.D. *Inscriptions*, Vol. III No. 110 (60 of G.T.) and 114 (160 of G.T.) p. 240.
-[]
-during the *adhyayana utsava*, performed for the Lord of Seven Hills and for thirteen other services on the monthly star of his Ācārya.[^114]
-
-The other Inscription[^115] dated Śaka 1438 (7th November 1516 A.D.) refers to the deposit of 3800 *panams* to be invested for the improvement of irrigation sources and the interest income thereof to be utilised for daily services in the Govindarāja temple. These Inscriptions show that the second Jīyar took certain steps to perpetuate the memory of his illustrious Ācārya by instituting services in his memory in the famous shrines at Tirupathi and Śrīraṅgam and popularising his Maṭha and carrying forward the work of propagation of Rāmānuja-darśana.
-
-A third Inscription[^116] pertaining to this Jīyar is found in the South wall of the central shrine of Periyāḻvār temple at Alipiri. It records the execution of a *Śilāśāsana* in favour of the disciples of Vaṇ Śaṭhakopa Jīyar for providing a certain offering in the Jīyar's *nandavana* (flower garden).
-
-Regarding the date 1516 A.D., S.K Aiyangar[^117] observes: "It is not given by way of a mere indirect reference but is the date of an actual record
-
-[^114]: A similar provision for taking out the deity at Śrīraṅgam on Jyeṣṭhā asterism day was made by Kṛṣṇadevarāya during his visit to Śrīraṅgam in 1517 A.D.
-[^115]: T.T.D. *Inscriptions*, Vol. III. No. 114, p. 240.
-[^116]: Ibid. No. 178, pp. 364-65.
-[^117]: *History of Tirupati*, Vol. II, p. 175.
-[]
-made by the Svāmī himself and must have been put on record necessarily under his orders and it may even be under his supervision and hence could not be brushed aside." K.V. Raman[^118] says that Nārāyaṇa Jīyar lived almost to the end of Kṛṣṇadevarāya's reign (1500-1529 A.D.).
-
-If we are to accept these dates occuring in the Inscription as falling within the pontificate of Nārāyaṇa Jīyar, it is necessary to make an adjustment by putting up the dates of the Jīyars by about sixty years.[^119] The dates assigned to the Jīyars of Ahobila Maṭha are based on dates provided by the *Śrī Sannidhi Guruparamparā*. These dates, though disputed, are still given so that there may be a general chronological background for an account of the Jīyars.+++(5)+++
-
-
+<div class="js_include" url="/notes/sapiens/branches/Aryan/satem/indo-iranian/indo-aryan/jAti-varNa-practice/v1/persons/sage-bloodlines/ajJNAta-gotrAH/articles/anurAdhA_02_r-n-r-ya-a-yat-ndra-mah-de-ika_en" unfilled newLevelForH1="3" includeTitle="false"> </div>
 
 ### 3. Śrī Parāṅkuśa Yatīndra Mahādeśika
 
-This Jīyar was born in Malayāṅkuḷam agrahāram in the Kāñcīpuram District in the Tamil month of Thai under the asterism of Śravaṇa. His *pūrvāśrama* name was Kaṇḍāḍai Kṛṣṇayajvā, indicating that the Svāmī performed many *yāgas*. He assumed the office of pontificate on a full-moon day in Nandana year in the Tamil month of Paṅguni, corresponding to March 1473.
-
-[^118]: *Varadarājasvāmī Temple at Kāñcī*, p.70
-[^119]: V.S. Seshadri, *History of Vaiṣṇavism from Vedic Times to the end of 16th century A.D.*, p. 263.
-[]
-He ably carried forward the work of his two illustrious predecessors. He proceeded from Tirunārāyaṇapuram to Kāñcī where he performed *maṅgalāśāsana* to Lord Varadarāja and Perundevi Tāyār. He gave religious and philosophic discourses to learned scholars on the *Śrībhāṣya* and other texts.
-
-He established *agrahārams* at Nīrvalūr, Uragadam, Nimmili, Kāḍaṅgarai and Kaḷattūr. Then he proceeded to Tirukkōvalūr, Tiruvahin-drapuram, Śrīmuṣṇam and Śrīraṅgam. He stayed for sometime at Śrīraṅgam giving discourses on *Grantha-catuṣṭayam*. At the divine command of Rāmānuja he proceeded to Śrīmuṣṇam to worship the Lord Bhūvarāha. Having spent a worthwhile life, full of service to his *pūrvācāryas* and Lord Nṛsiṁha, the Svāmī attained Ācāryan Tiruvaḍi in the Tamil Month of Thai, Krodhi year (January 1485) on Kṛṣṇapakṣa caturdaśī. His Bṛndāvanam is at Śrīmuṣṇam. He occupied the pontificate for eleven years and ten months.
-
-His Taniyan reads as follows:
-
-`श्रीमन्नाराणमुनेः पदपङ्कजषट्पदम्।`
-`पराङ्कुशमुनिं सम्यग् पराङ्कुशमुनिं भजे॥`
+<div class="js_include" url="/notes/sapiens/branches/Aryan/satem/indo-iranian/indo-aryan/jAti-varNa-practice/v1/persons/sage-bloodlines/ajJNAta-gotrAH/articles/anurAdhA_03_r-par-ku-a-yat-ndra-mah-de-ika_en" unfilled newLevelForH1="3" includeTitle="false"> </div>
 
 ### 4. Śrī Śrīnivāsa Yatīndra Mahādeśika
 
-This Jīyar was born in the Tamil Month of Mārgaḻi under the star Citrā. He assumed office in the Tamil Month of Thai in the Krodhi year corresponding to January 1485 at Śrīmuṣṇam.
-[]
-This svāmī proceeded on his religous tours (*sañcāra*) from Śrīmuṣṇam to Śiṅgarkoil where he gave discourses on Ubhayavedānta texts. He then left for North India via Ahobila to Dvārakā, Gokulam, Mathurā, Avantī(Ujjain) and Ayodhyā and returned to Śiṅgarkoil via Kāñcī. Due to his failing health this Svāmī prayed to Lord Nṛsiṁha to relieve him of his mortal frame, after appointing a suitable successor. Complying to the Svāmī's fervent prayer, Lord Nṛsiṁha appeared in the dream of a certain scholar (who was called "*Sarvatantrasvatantra*" in due recognition of his knowledge of all *śāstras*) and commanded him to proceed to Śiṅgarkoil to don the ochre robes. Accordingly, he proceeded to the Ahobila Maṭha at Śiṅgarkoil where the divine command was intimated to the Jīyar. It was thus that the fifth Jīyar[^120] was initiated into asceticism with the title of "*Sarvatantra svatantra Śaṭhakopa Jīyar*". Subsequently, the elder Svāmī attained *paramapada* in the Tamil month of Citra in the year Pramādica on Kṛṣṇapakṣa caturthī (April
-
-[^120]: V.S. Seshadri, *History of Vaiṣṇavism from Vedic Times to the end of 16th Century A.D.*, p. 264: "When the Jiyar found that the Śrīvaiṣṇavasvāmī was of Teṅgalai sect he wanted to admit him into the Vaḍakalai fold, but the latter was not willing for a second initiation. The Jiyar having no other option, admitted him into the ascetic order and nominated him as the next pontiff, with the stipulation that the practices pertaining to both the traditions be followed in the Maṭha". However, no such reference is found in the *Śrī Sannidhi Guruparamparā*. According to T.A. Swaminatha Aiyar (*Ācārya Carittira Mālā* - Appendix), the first eleven chiefs of the Maṭha (Parakāla Maṭha) were subject to Śrī Ahobila Maṭha because the Parakāla Maṭha tradition includes the recitation of certain Taniyans peculiar to the Ahobila Maṭha. See N. Jagadeesan, *History of Śrīvaiṣṇavism in the Tamil Country (Post-Rāmānuja)*, p.159.
-[]
-1493). His Bṛndāvanam is at Śiṅgarkoil and he was in the pontificate for eight years and three months (1485-1493 A.D.).
-
-His Taniyan reads as follows:-
-
-`श्रीपराङ्कुशयोगीन्द्रचरणाम्बुजषट्पदम्।`
-`श्रीनिवासमुनिं वन्दे श्रीभाष्यमृतसागरम्॥`
+<div class="js_include" url="/notes/sapiens/branches/Aryan/satem/indo-iranian/indo-aryan/jAti-varNa-practice/v1/persons/sage-bloodlines/ajJNAta-gotrAH/articles/anurAdhA_04_r-r-niv-sa-yat-ndra-mah-de-ika_en" unfilled newLevelForH1="3" includeTitle="false"> </div>
 
 ### 5. *Kaṇḍalūr* Śrī Sarvatantrasvatantra Śaṭhakopa Yatīndra Mahādeśika
 
-This Jīyar was born in the Tamil month of Kārtigai under the star Kṛttikā in Ātreya Gotra. He assumed the pontificate in the year Pramādica in Citra month (April 1493) on Kṛṣṇapakṣa dvitīyā tithi.
-
-An erudite scholar, well-borne out by his title "*Sarvatantrasvatantra*", his discourses on religion and philosophy were most sought after by the Śrīvaiṣṇava community. He visited Śrīraṅgam and Tirumala, propagating *Rāmānuja-darśana* and proceeded to the North. He attained Ācāryan Tiruvaḍi in the year Kālayukti in the month of Thai (January 1499) on Kṛṣṇapakṣa navamī Tithi, on the banks of river Kṛṣṇā. His Bṛndāvanam is also situated there. He ruled over the pontificate for five years and nine months (1493 - 1499).[^121]
-
-[^121]: The *Śrī Sannidhi Guruparamparā* mentions that upto the period of this Jīyar there was cordial inter-mingling between the *Vaḍakalai* and *Teṅgalai* sects of the Śrīvaiṣṇava community. P.B. Aṇṇaṅgarācāryar, in his *History of Rāmānuja Darśanam*, p. 34 holds that the Ahobila Maṭha originally followed the *Teṅgalai* tradition but was later on converted to *Vaḍakalai* tradition.
-[]
-His Taniyan reads as follows:
-
-`श्रीनृसिंहदयापात्रं परवादिगजाह्वयम्।`
-`सर्वतन्त्रस्वतन्त्रायं शठकोपमुनिं भजे॥`
-
-***Epigraphical Records***
-
-The T.T.D. Epigraphical Report mentions one Vedānta Śaṭhakopa Jīyar as the fifth pontiff who presided over the Ahobila Maṭha during the reign of Sadāśivarāya.
-
-From the two Inscriptions in Lower Tirupati[^122] we understand that the Jīyar was the spiritual *guru* of the Nandyala royal family. This information is also contained in two other Inscriptions[^123] wherein it is stipulated that the donor's share of the offering (*prasāda*), be made over to their Ācārya.
-
-The T.T.D. Epigraphical Report also states, "this is the same Vedānta Śaṭhakopa Jīyar who regained for Gajapati king, Mukunda Devarāya, his lost kingdom."
+<div class="js_include" url="/notes/sapiens/branches/Aryan/satem/indo-iranian/indo-aryan/jAti-varNa-practice/v1/persons/sage-bloodlines/atriH/articles/anurAdhA_05_ka-al-r-r-sarvatantrasvatantra-a-hakopa-_en" unfilled newLevelForH1="3" includeTitle="false"> </div>
 
 ### 6. Śrī Ṣaṣṭha Parāṅkuśa Yatīndra Mahādeśika
 
-This Jīyar was born in the Tamil month of Thai under star Pūraṭṭādi in Karalappākkam village near Tiruvaḷḷūr in Bharadvāja Gotra. In his *pūrvāśrama* days, he was well-known in literary circles as Vidvān Vaṅgīpuram Veṅkaṭācārya Svāmī.
-
-[^122]: T.T.D. *Inscriptions*, Vol. VII, p. 278.
-[^123]: Ibid. No. 65 and No. 122.
-[]
-Pañcamatabhañjanam Tātācārya[^124] of Kāñcī was his cousin. He received the Pañca- saṁskāra at the hands of Ṣaṣṭha Parāṅkuśa Jīyar. He was appointed as the Śrīkāryam (Secretary) of the Ahobila Maṭha to look after administrative and financial matters of the Maṭha.
-
-This Jīyar was a famous personage of his times. Being well grounded in Jñāna and Anuṣṭhāna, he had a large number of followers and many resorted to His Holy Feet for *pañcasaṁskāra* and *prapatti*.
-
-Ṣaṣṭha Parāṅkuśa was a contemporary of King Sadāśiva Rāya according to the *Śrī Sannidhi Guruparamparā*. It is stated that the Jīyar with his superhuman[^125] powers was able to cure the daughter of the King from the evil effects of certain spirits. As a mark of respect, the King visited Ahobilam and paid obeisance to the Lord and the Jīyar. He also gifted the village of Śrī Bhāṣyapuram on the banks of river Pinākinī. The royal patronage was one of the causes for the Ahobila Maṭha gaining in prominence and prosperity during this period.
-
-[^124]: He later became famous as the royal preceptor of Sadāśiva. His son is the more famous Koṭikanyakādānam Tātācārya. The Tātācāryas trace their origin to Periya Nambi who administered *pañcasaṁskāra* to Rāmānuja. They belong to the Śāṭamarṣaṇa Gotra. According to S.K. Iyengar, they belonged to Toḷappar family (*History of Tirupati*, Vol II, p. 277).
-[^125]: *Ācārya Vaibhavam*, p. 274, Śrī Viśiṣṭādvaita Research Centre, 1992. See also "The Hindu" 13th November, 1966.
-[]
-The Jīyar proceeded in his religious tour to North India. He visited Badarī[^126] and then returned via Tirumala to South India. He visited Madhuramaṅgalam, Nīrvalūr, Iñjimeḍu, Kaḷathūr, Uragaḍam and Kāñcī and then proceeded to Ahobilam. During his pontificate, the Maṭha became a wealthy and powerful institution. The Jīyar himself enjoyed the status of a *rājasaṁnyāsī* and was provided with a paraphernalia consisting of elephants, horses, guards, etc., The Jīyar was assisted in his pontifical duties by one Rāmānuja Aiyaṅgār, who was his *Mudrādhikārī*. The *Śrī Sannidhi Guruparamparā* states that this Jīyar had a divine call from Jvālā Nṛsiṁha to worship the Lord permanently in His cave. Hence at the Lord's command he initiated Iḷaṅkāḍu Kavisārvabhauma Śikhāmaṇi into asceticism and appointed him as his successor and entered the Holy cave in Aṅgirasa year, Māsi month, Kṛṣṇapakṣa pañcamī tithi (February 1513).[^127] It is stated that the Jīyar has authored the following works - *Siddhānta Maṇi Dīpa, Pañcakāla Dīpikā, Prapatti Prayoga*, and *Nṛsiṁha Stava*. He ruled the pontificate for fourteen years and one month from January 1499 to February 1513.
-
-[^126]: Ibid. p. 275.
-[^127]: *Śrī Sannidhi Guruparamparā*, p. 58, states that the Śrī Kāryam Svāmī, who came to know of this later, came to Ahobilam and tearfully prayed for a final *darśan* of the Svāmi. The Svāmī appeared outside the cave, consoled the Śrīkāryam Svāmī, blessed him and then entered the cave, never to return. (Cf. *Ācārya Vaibhavam*, p. 276).
-[]
-His Taniyan reads as follows:
-
-`श्रीमच्छठारिमुनिपादसरोरुहंसं श्रीमत्पराङ्कुशपयोधनलब्धबोधम्।`
-`श्रीमन्नृसिंहवरदं पदमावदान्तं श्रीमत्पराङ्कुशमुनिं प्रणतोऽस्मि नित्यम्॥`
-
-***Epigraphical Records***
-
-Fortunately, Parāṅkuśa II is mentioned in many Inscriptions, which help us to fix his chronology.
-
-Of the twenty-three Inscriptions[^128] at Lower Ahobilam, thirteen fall within the period of King Acyuta Rāya and King Sadāśiva Rāya (1513-1564 A.D.). Six Inscriptions[^129] at Upper Ahobilam belong to King Sadāśiva Rāya's era (1548-1564 A.D.). Parāṅkuśa Jīyar is specifically referred to in three Inscriptions at Lower Ahobilam[^130] and two at Upper Ahobilam.[^131] Mention is made of him in two Inscriptions[^132] as the Trustee of the Ahobilam Temple. The Inscriptions at Lower Ahobilam bear the dates in Śaka 1472 (1550 A.D.) and Śaka 1477 (1555 A.D.). Those at Upper Ahobilam are dated in Śaka 1480 (1558 A.D.) and Śaka 1476 (1564 A.D.). Thus we find that the pontificate of Parāṅkuśa Jīyar II falls between 1550 A.D. and 1564 A.D. and entirely within the reign of King Sadāśiva Rāya. K.V. Raman refers to two
-
-[^128]: A.R. No: 55, 56, 58, 59, 60, 61, 63, 65, 66, 69, 72, 73 and 75, all of 1915 A.D.
-[^129]: Ibid. 78-81 and 87 of 1915.
-[^130]: Ibid. 65, 73-75 of 1915.
-[^131]: Ibid. 79 and 82 of 1915.
-[^132]: Ibid. 65 and 75 of 1915.
-[]
-inscriptions[^133] at Kāñcī which speak of the association of Parāṅkuśa Jīyar II, with the Varadarāja Temple.
-
-Śrī Vāhinipati, the poet-laureate, has praised this Jīyar in his *Guruparamparā Pāramārśa* wherein he refers to the Jīyar as the foremost among Saṁnyāsins, second only to Ādiśeṣa, third behind Bṛhaspati and Śukra, and fourth behind the Holy Trinity, viz. Śiva, Viṣṇu and Brahmā.[^134] Ātreya Ahobila Guru praises the Jīyar as a *Sarvatantrasvatantra* in his work, *Periya Vāccāṉ Piḷḷai's Rāmāyaṇa Pratyeka Śloka Vistaraṇam*. He also eulogises the Jīyar for installing the images of Āḻvārs in many places.
+<div class="js_include" url="/notes/sapiens/branches/Aryan/satem/indo-iranian/indo-aryan/jAti-varNa-practice/v1/persons/sage-bloodlines/AngIrasaH/prajAH_khyAtyAH/bharadvAjaH/bhAradvAjaH/articles/anurAdhA_06_r-a-ha-par-ku-a-yat-ndra-mah-de-ika_en" unfilled newLevelForH1="3" includeTitle="false"> </div>
 
 ### 7. Śrī Śaṭhakopa Yatīndra Mahādeśika
 
-This Jīyar was born in Iḷaṅgāḍu (*agrahāram*) village in Kāñcī District in Bhāradvāja Gotra in the Tamil month of Vaikāśi under star Viśākhā. He assumed the office of pontificate in the Tamil month of Māsi in Āṅgirasa year ( February, 1513) in his twenty-fifth year. He visited many holy shrines from Ahobilam to Rāmeśvaram. Because of his erudition, he was honoured with the titles of "*Śatalekhinī lekhānuguṇa kavitā dhuranthara, kavitārkika kaṇṭhīrava*". He wrote a five-act drama in Sanskrit titled "*Vāsantikā-
-
-[^133]: K.V. Raman, *Varadarāja Svāmī Temple at Kāñcī*, p. 80.
-[^134]: *Vedānta Dīpikā*, 1923 October issue, p. 17. Article titled *Gurparampard Paramarśam*. Cf. V.S. Seshadri, *History of Vaiṣṇavism from Vedic Times to the End of 16th Century A.D.* p. 268.
-[]
-*Pariṇayam*".[^135] He installed the images of Āḻvārs and Ācāryas in the Pūrī temple which he visited. The Inscription at Lower Ahobilam mentions the restoration of the temple-custody to the Jīyar of Ahobila Maṭha after the invaders were driven away by King Śrīraṅgarāya.
-
-The Jīyar visited many *divyadeśas* including Tirumala, Kāñcī, Śrīraṅgam, Tirunārāyaṇapuram, Kumbhakoṇam, Āḻvār Tirunagari and stayed at Śrīraṅgam giving religious discourses. He attained Ācāryan Tiruvaḍi in the year Viṣu, in the Tamil month of Paṅguni on a pūrṇimā day at Śrīraṅgam (April, 1522). He ruled the pontificate for nine years and two months (1513-1522). His Bṛndāvanam is at Śrīraṅgam.
-
-His Taniyan reads as follows:
-
-`श्रीपराङ्कुशयोगीन्द्रचरणाम्बुजसेखरम्।`
-`समस्तशास्त्रपारीणं शठकोपमुनिं भजे॥`
+<div class="js_include" url="/notes/sapiens/branches/Aryan/satem/indo-iranian/indo-aryan/jAti-varNa-practice/v1/persons/sage-bloodlines/AngIrasaH/prajAH_khyAtyAH/bharadvAjaH/bhAradvAjaH/articles/anurAdhA_07_r-a-hakopa-yat-ndra-mah-de-ika_en" unfilled newLevelForH1="3" includeTitle="false"> </div>
 
 ### 8. Śrī Parāṅkuśa Yatīndra Mahādeśika
 
-This Jīyar was born in the Tamil month of Mārgaḻi under star Aśvinī. He was initiated into the ascetic order by his *pūrvācārya* and he took charge as the spiritual head of the Ahobila Maṭha in the Viṣu year, in the month of Paṅguni (April 1522) on a Śukla ekādaśī day. He stayed at Śrīraṅgam for the rest of his life, giving discourses on religious and the philosophical texts like
-
-[^135]: The theme of the drama is the marriage of Lord Nṛsiṁha with Ceñcu Lakṣmī daughter of the chieftain of the hill tribes.
-[]
-the *Śrībhāṣya, Bhagavad Viṣayam* and *Śrutaprakāśikā*, and worshipping Lord Raṅganātha. He attained *paramapada* in the year Heviḷambi in the month of Mārgaḻi (January, 1538) on a Kṛṣṇapakṣa pañcamī tithi. He ruled over the pontificate for fifteen years and nine months (1522-1538).
-
-His Taniyan reads as follows:
-
-`शठकोपयतिनेत्रद्वयपदपङ्कजषट्पदम्।`
-`सर्वशास्त्रार्थतत्त्वज्ञं पराङ्कुशमुनिं भजे॥`
+<div class="js_include" url="/notes/sapiens/branches/Aryan/satem/indo-iranian/indo-aryan/jAti-varNa-practice/v1/persons/sage-bloodlines/ajJNAta-gotrAH/articles/anurAdhA_08_r-par-ku-a-yat-ndra-mah-de-ika_en" unfilled newLevelForH1="3" includeTitle="false"> </div>
 
 ### 9. Śrīman Nārāyaṇa Yatīndra Mahādeśika
 
-This Svāmī was born in the month of Āni under star Tiruvādirai. He became the pontifical head in the year Heviḷambi, in Mārgaḻi month, on a pūrṇimā day (January 1538) at Śrīraṅgam.
-
-This Jīyar stayed at Śrīraṅgam for sometime and then proceeded to Kumbhakoṇam to offer worship to Lord Ārāvamudan. He stayed there for sometime and is said to have developed the temple premises by constructing *maṇṭapas*. Then he proceeded to Śrīmuṣṇam, Tirukkōvalūr, Kāñcī, Tirumala and then to Ahobilam where he is said to have offered worship at all the nine Nṛsiṁha shrines. He took up the task of constructing *maṇṭapas*, buildings steps leading to the shrines at Ahobilam, and dedicating his life to Lord Nṛsiṁha's worship. He attained *paramapada* in the month of Āni in the year Subhakṛt (July 1542) on Kṛṣṇa caturthī. His Bṛndāvanam is at Ahobilam. He ruled the pontificate for four years and six months (1538 - 1542).
-[]
-His Taniyan reads as follows:
-
-`श्रीमन्नृसिंहवरदपराङ्कुशकृपात्रम्।`
-`श्रीमन्नारायणमुनिं वन्दे श्रीभाष्यदेशिकम्॥`
+<div class="js_include" url="/notes/sapiens/branches/Aryan/satem/indo-iranian/indo-aryan/jAti-varNa-practice/v1/persons/sage-bloodlines/ajJNAta-gotrAH/articles/anurAdhA_09_r-man-n-r-ya-a-yat-ndra-mah-de-ika_en" unfilled newLevelForH1="3" includeTitle="false"> </div>
 
 ### 10. Śrī Śaṭhakopa Yatīndra Mahādeśika
 
-This Jīyar was born in the month of Vaikāsi under star Viśākā. He assumed the office of pontificate in the year Subhakṛt, Āni month (July 1542) on Kṛṣṇa pakṣa tṛtīyā tithi.
-
-He set out on his religious tours (*divyadeśasañcāra*) visiting Tirumala, Kāñcī, Śrīperumbūdūr, Tiruvallikkeṇi, Tiruviṇḍantai, Tirunirmalai, Tirucci-ttirakūṭam totalling nearly forty-two holy shrines. He then left for Tirunārāyaṇapuram at the instance of the Lord, and stayed there till the end of his life. He left for his heavenly abode in the year Siddhārthi, in the month of Āni on Kṛṣṇadvādaśī (July 1559). He ruled over the pontificate for seventeen years (1542 - 1559).
-
-His Taniyan reads as under:
-
-`वरदार्यगुरुस्तंबवणाब्जषट्पदम्।`
-`शठकोपमुनिं वन्दे शठारिप्रवणं सदा॥`
+<div class="js_include" url="/notes/sapiens/branches/Aryan/satem/indo-iranian/indo-aryan/jAti-varNa-practice/v1/persons/sage-bloodlines/ajJNAta-gotrAH/articles/anurAdhA_10_r-a-hakopa-yat-ndra-mah-de-ika_en" unfilled newLevelForH1="3" includeTitle="false"> </div>
 
 ### 11. Śrī Śrīnivāsa Yatīndra Mahādeśika
 
-This Svāmī was born in Vaṅgīpuram village in Tiruvaḷḷūr in Bhāradvāja Gotra in the month of Aippaśi under star Mūlam. He assumed
-[]
-the office of pontificate in Āni month, Siddhārthi year (July 1559) at Tirunārāyaṇapuram.
-
-He visited the holy shrines at Tirumala, Tiruvaḷḷūr, Kāñcī and Śrīraṅgam. He stayed for sometime at Śrīraṅgam,[^136] enlightening the people about Śrīvaiṣṇava religion and philosophy. After revisiting Tirunārāyaṇapuram, the Jīyar came to Śrīraṅgam where he spent the rest of his life in the service of the Lord and the propagation of Śrī Rāmānuja Darśana. This Jīyar occupies the pride of place among the Jīyars to have ruled the pontificate for a long period of 38 years and 9 months.[^137] He attained *paramapada* on Kṛṣṇapakṣa Caturdaśī tithi in the month of Citra in Viḷambi year (April 1598). His Bṛndāvanam is at Śrīraṅgam.
-
-His Taniyan reads as follows:
-
-`पराङ्कुशकृपाऽऽसिध्पदाम्भोजैकधारकम्।`
-`श्रीनिवासमुनिं वन्दे मङ्गलानि तनोतु नः॥`
+<div class="js_include" url="/notes/sapiens/branches/Aryan/satem/indo-iranian/indo-aryan/jAti-varNa-practice/v1/persons/sage-bloodlines/AngIrasaH/prajAH_khyAtyAH/bharadvAjaH/bhAradvAjaH/articles/anurAdhA_11_r-r-niv-sa-yat-ndra-mah-de-ika_en" unfilled newLevelForH1="3" includeTitle="false"> </div>
 
 ### 12. Śrīman Nārāyaṇa Yatīndra Mahādeśika
 
-This Svāmī was born in Bhāradvāja Gotra under star Pūraraṭṭh, in the month of Puraṭṭāci at Vaṅgīpuram. He became the pontifical head in the month of Citra in the year Viḷambi on Kṛṣṇa Pakṣa daśamī tithi (April 1598) at Śrīraṅgam. He then proceeded in his *sañcāra* to Tirunārāyaṇapuram. He
-
-[^136]: *Ācārya Vaibhavam*.
-[^137]: Ibid, p. 282.
-[]
-stayed for sometime there, worshipping the Lord and paying obeisance to his *pūrvācārya* Śrī Ādivaṇ Śaṭhakopa Svāmī at his Bṛndāvanam there. He has the distinction of having discoursed on the *Śrībhāṣya* twelve times (*dvādaśā vṛtti*) there.
-
-Then he proceeded to Ahobilam, Tirumala, Tiruvaḷḷūr, Kāñcī and returned to Tirunārāyaṇapuram. He attained Ācāryan Tiruvaḍi in the month of Puraṭṭāci, in Āṅgirasa year on Kṛṣṇapakṣa ṣaṣṭī tithi (September, 1632 ). He ruled over the pontificate for 34 years and 5 months. His Bṛndāvanam is at Tirunārāyaṇapuram.
-
-His Taniyan reads as follows:
-
-`श्रीपराङ्कुशयोगीन्द्र श्रीनिवासपदाश्रयम्।`
-`श्रीमन्नारायणमुनिं वन्दे वेदान्तदेशिकम्॥`
+<div class="js_include" url="/notes/sapiens/branches/Aryan/satem/indo-iranian/indo-aryan/jAti-varNa-practice/v1/persons/sage-bloodlines/AngIrasaH/prajAH_khyAtyAH/bharadvAjaH/bhAradvAjaH/articles/anurAdhA_12_r-man-n-r-ya-a-yat-ndra-mah-de-ika_en" unfilled newLevelForH1="3" includeTitle="false"> </div>
 
 ### 13. Śrī Vīrarāghava Yatīndra Mahādeśika
 
-This svāmī was born in Tiruvaḷḷūr (Vaṅgīpuram agrahāram) in Bhāradvāja Gotra in the month of Āni under star Uttarāṣāḍhā. He became the pontifical head in the year Āṅgirasa in the month of Puraṭṭāci on Kṛṣṇapakṣa pañcamī tithi (September 1632) at Tirunārāyaṇapuram.
-
-He started his *divyadeśa sañcāra* visiting Śrīraṅgam, Tirumāliruñjōlai, and Āḻvār Tirunagari. He stayed for sometime there worshipping the Lord and paying his obeisance at the shrines of Nammāḻvār and Ādi Vaṇ Śaṭhakopa
-[]
-Svāmī.[^138] Following the instructions given by Nammāḻvār in his dream, the Jīyar gave discourses on *Bhagavad viṣaya* for more than a year, there. Then he proceeded to Śrīvilliputtūr, and after visiting Tiruppullāṇi, proceeded to Ahobilam and then decided to spend the rest of his life at Śrīraṅgam, enlightening his disciples in Śrīvaiṣṇava religion and philosophy through his discourses.
-
-He attained *paramapada* in the year Naḷa, in the month of Aippaśi on Kṛṣṇapakṣa ṣaṣṭhī tithi (October 1676). He ruled over the pontificate for 44 years and one month. He has the credit of having ruled over the Maṭha for a very large number of years next only to Ādi Vaṇ Śaṭhakopa. Hence he is referred to the *Śrī Sannidhi* cirlces respectfully as the Elder Śrī Vīrarāghava Śaṭhakopa Svāmī. His Bṛndāvanam is at Śrīraṅgam.
-
-His Taniyan reads as under:-
-
-`श्रीमन्नारायणमुनेः पदपङ्कजहंसकम्।`
-`वीरराघवयोगीन्द्रं वन्दे वरगुणार्णवम्॥`
+<div class="js_include" url="/notes/sapiens/branches/Aryan/satem/indo-iranian/indo-aryan/jAti-varNa-practice/v1/persons/sage-bloodlines/AngIrasaH/prajAH_khyAtyAH/bharadvAjaH/bhAradvAjaH/articles/anurAdhA_13_r-v-rar-ghava-yat-ndra-mah-de-ika_en" unfilled newLevelForH1="3" includeTitle="false"> </div>
 
 ### 14. Śrīman Nārāyaṇa Yatīndra Mahādeśika
 
-This Svāmī was born in the month of Āḍi under star Uttarāṣāḍham. He became the pontifical head on Kṛṣṇapakṣa pañcamī tithi in the year Naḷa in the month of Aippaśi corresponding to the month of October 1676. He stayed at
-
-[^138]: *Ācārya Vaibhavam*, p. 284.
-[]
-Śrīraṅgam for sometime giving religious and philosphical discourses and performing *pañcasaṁskāra* and *prapatti* for those who so desired.
-
-This Jīyar wrote the *Ācārya Guṇādarśa*[^139] in compliance with the request of his disciples who wanted their *guru* to expound on *Guru Paramparāprabhāva*. The *Puruṣakāra Mīmāṁsā*[^140] (ascribed by the *Śrī Sannidhi Guruparamparā* to the second Jīyar) is said to be authored by this Jīyar. He has also written the *Gītārthasaṅgrahavibhāga, Gītārtha-saṅgrahasāra* and *Jijñāsāsūtrabhāṣya-Bhāvaprakāśikā*.
-
-He then proceeded to Kumbhakoṇam and then to his native place Pullambūtanguḍi, where he paid his obeisance to Lord Valvilli Rāma and Hemāmbhujavalli Tāyār. He visited many *divyadeśas* in and around Tanjore. Later the Jīyar attained *Paramapada* at Tirukkaṇḍiyūr on the banks of river Kāverī on an *amāvāsyā* day in the year Akṣaya in the month of Āḍi (August 1686). He ruled over the pontificate for 9 years and 10 months. His Bṛndāvanam is a Tirukkaṇḍiyūr.
-
-[^139]: D. No: 16566 - GOML - This Manuscript is complete. It describes the qualities of a Preceptor in the light of Viśiṣṭādvaita Vedānta. Reference is made to Rāmānuja and Vedāntadeśika.
-[^140]: See G. Sakuntala's Ph.D. Thesis, "*Concept of Śrī as Puruṣkāra according to Nārāyaṇamuni's Puruṣakāra Mīmāṁsā*".
-[]
-His Taniyan reads as under:
-
-`श्रीवीरराघवमुनेर्निखिलस्यैकजीवनम्।`
-`समाश्रयेमहि श्रीमन्नारायणमुनीश्वरम्॥`
+<div class="js_include" url="/notes/sapiens/branches/Aryan/satem/indo-iranian/indo-aryan/jAti-varNa-practice/v1/persons/sage-bloodlines/bhRguH/dvitIyajanmani_bhRguH/chyavanaH/ApnavAna/aurvaH/jamadagniH/articles/anurAdhA_14_r-man-n-r-ya-a-yat-ndra-mah-de-ika_en" unfilled newLevelForH1="3" includeTitle="false"> </div>
 
 ### 15. Śrī Vīrarāghava Yatīndra Mahādeśika
 
-This Svāmī was born at Eśānūr near Kāñcī in Thaṭṭai in Vādhūla Gotra in the month of Thai under star Citrā. He assumed the office of the pontificate in the year Akṣaya in the month of Āḍi (August 1686) on pūrṇimā tithi.
+<div class="js_include" url="/notes/sapiens/branches/Aryan/satem/indo-iranian/indo-aryan/jAti-varNa-practice/v1/persons/sage-bloodlines/bhRguH/dattakAH/taTTai-kulam/articles/anurAdhA_15_r-v-rar-ghava-yat-ndra-mah-de-ika_en" unfilled newLevelForH1="3" includeTitle="false"> </div>
 
-He travelled from Tirukkaṇḍiyūr visiting many *divyadeśas* enroute, like Tirukkōvalūr and then reached Kāñcī. He settled down at Kāñcī and discoursed on the *Śrībhāṣya* and other texts in accordance to the wishes of his disciples who resorted to his holy feet from far and wide. In the year Bhava, in the month of Puraṭṭāci (October 1694), this Jīyar attained *paramapada* on Kṛṣṇapakṣa ekādaśī tithi at Kāñcī. He ruled over the pontificate for 8 years and 2 months. His Bṛndāvanam is at Kāñcī.
-
-His Taniyan reads as follows:-
-
-`श्रीनारायणयोगीन्द्रपदांभोजैकजीवनम्।`
-`भजे श्रीहृत्कल्पाणवीरराघवयोगिनम्॥`
-[]
 ### 16. Śrī Śaṭhakopa Yatīndra Mahādeśika
 
-This Svāmī was born in Sōkatūr agrahāram (near Kāñcī) in the month of Mārgaḻi under star Mṛgaśīrṣa. He became the pontifical head in the year Bhava, in the month of Puraṭṭāci (October 1694) on Kṛṣṇapakṣa daśamī tithi.
-
-After paying his obeisance to the Lord at Kāñcī, this Svāmī proceeded on his *divyadeśa* tour of the Southern districts. He reached Tiruvahindrapuram where he performed *maṅgalāśāsana* to Lord Devanātha and Lord Hayagrīva. It was at that time, that a scholar, named Tirunārāyaṇapuram Devanāthācār Svāmī resorted to the holy feet of the Jīyar. He gave discourse on the *Grantha-catuṣṭaya* before the Jīyar Svāmī and had his *prapatti* done by the Jīyar. Then he fervently prayed to the Jīyar to grant him the ochre robes and take him into the ascetic fold. Accordingly, he was initiated into the *tūrīyāśrama* (asceticism) and the Jīyar handed the Tridaṇḍa to him and named him Keśava Śaṭhakopa Jīyar and ordained him to write a *Vyākhyāna* for *Tiruvāymoḻi*. Obeying his Ācārya's command, he wrote the *Padinenāyirappaḍi* and placed it at the holy feet of his guru. The Jīyar blessed his work and asked him to give discourses on *darśana granthas*.
-
-Śrī Śaṭhakopa Jīyar then proceeded on tours to Tirukkōvalūr, Śrīmuṣṇam, Citrakūṭam, Teralundūr, Kumbhakoṇam and Tiruvindalūr. He stayed for sometime at Kumbhakoṇam during which time Kiḍāmbi Śrī Veṅkaṭācārya Svāmī paid obeisance to the Jīyar and gave philosophical discourses in his presence.
-[]
-The Jīyar attained *paramapada* in the year Bahudhānya, in the month of Vaikāśi (June 1698) on Śuklapakṣa aṣṭamī tithi at Kumbhakoṇam. He ruled over the pontificate for 3 years and 8 months. His Bṛndāvanam is at Kumbhakoṇam.
-
-His Taniyan reads as under:
-
-`कल्याणराजवमुनेः कृपापात्रं दयानिधिम्।`
-`सर्वशास्त्रार्थतत्त्वज्ञं शठकोपमुनिं भजे॥`
+<div class="js_include" url="/notes/sapiens/branches/Aryan/satem/indo-iranian/indo-aryan/jAti-varNa-practice/v1/persons/sage-bloodlines/ajJNAta-gotrAH/articles/anurAdhA_16_r-a-hakopa-yat-ndra-mah-de-ika_en" unfilled newLevelForH1="3" includeTitle="false"> </div>
 
 ### 17. Śrī Vīrarāghava Vedānta Yatīndra Mahādeśika
 
-This Svāmī was born in the month of Puraṭṭāci in Tiruveḷḷiyaṅguḍi under the Śatabhiṣak star. He became the pontifical head in the year Bahudhānya, in the month Vaikāśi, on Śuklapakṣa pañcamī tithi (June 1698).
+<div class="js_include" url="/notes/sapiens/branches/Aryan/satem/indo-iranian/indo-aryan/jAti-varNa-practice/v1/persons/sage-bloodlines/ajJNAta-gotrAH/articles/anurAdhA_17_r-v-rar-ghava-ved-nta-yat-ndra-mah-de-ik_en" unfilled newLevelForH1="3" includeTitle="false"> </div>
 
-He proceeded in his *divyadeśa sañcāra* from Kumbhakonam to Śrīraṅgam and then to Tiruveḷḷiyaṅguḍi. He stayed for sometime there, doing *maṅgalāśāsana* to Śrī Kolavilli Rāma and Marakatavallī Tāyār. Later he proceeded to Śrīraṅgam and stayed there for sometime giving religious discourses at Rāmānuja's *sannidhi* inside the temple premises. He gave discourses for twelve times on the *Śrībhāṣya*, fifteen times on the *Bhagavad Viṣaya*, ten times on the *Gītā Bhāṣya* and ten times on *Śrīmad*
-[]
-*Rahasyatrayasāra*.[^141] He was instrumental in providing the Lord with many *divyābharaṇas*.
-
-The Svāmī then proceeded to Tirunārāyaṇapuram and paid his obeisance to the Lord there. He stayed for sometime at the Bṛndāvanam of Śrī Ādivaṇ Śaṭhakopa Svāmī, then he returned to Śrīraṅgam and proceeded on a tour of the southern districts of Tirukkaṇḍiyūr, Kūḍalūr, Pullambūdaṅguḍi and Kumbhakoṇam. He also ordered many *divya* ornaments to be made for adorning Lord Valvilli Rāma and Lord Ārāvamudan. After worshipping at Tirumala, he proceeded to Śrī Ahobilam, the abode of nine Narasiṁhas. Then he went to Tiruvaḷḷūr to pay obeisance to Lord Vīrarāghava and Goddess Kanakavallī. Next in his itinerary were Śrīperumbūdūr, Tiruvallikkeṇi, Tirunirmalai and Kāñcī. Then he proceeded to Tirupputkuḻi, the abode of Lord Vijayarāghava.
-
-This Svāmī fell ill there and attained *paramapada* in the year Pramādica in the month of Thai on Kṛṣṇapakṣa prathamā tithi (January 1734). He ruled over the pontificate for 35 years and 7 months. His Bṛndāvanam is at Tirupputkuḻi.
-
-His Taniyan is as under:
-
-`श्रीमन्नारायणमुनिं श्रीशठारिपदाश्रयम्।`
-`श्रीवीरराघवमुनिं वन्दे वेदान्तदेशिकम्॥`
-
-[^141]: *Ācārya Vaibhavam*, p. 291.
-[]
 ### 18. Śrīman Nārāyaṇa Yatīndra Mahādeśika
 
-This Svāmī was born in the month of Puraṭṭāci under star Āyilyam in the family of Vīravalli at Tiruvaḷḷūr. He became the pontifical head in Pramādica year in the month of Thai (January 1734) on śuklapakṣa ekādaśī tithi. He proceeded from Tirupputkuḻi to Kāñcī and then to Śrīraṅgam where he stayed for sometime, giving discourses on *Grantha catuṣṭaya*. At that time, one Koil Kaṇḍāḍai Appan Svāmī resorted to the holy feet of the Jīyar and learnt the philosophical truths expounded in the *Śrībhāṣya* from him. Appan Svāmī was in charge of the Daśāvatāra *sannidhi* at Śrīraṅgam which was handed over to the ancestors of Appan Svāmī by Śrī Ādi Vaṇ Śaṭhakopa Svāmī. Obeying the divine command, Appan Svāmī handed over the Daśāvatāra *sannidhi* along with its property, landed and monetary, to the Jīyar. It is also interesting to note that the silver *vigraha* of Lord Raṅganātha which is one of the many idols carried by the Jīyar in the silver *maṇṭapa*, in all his *sañcāras* (tours) and to which special *pūjās* and offerings are made day and night by the Jīyar, is the *vigraha* which had once adorned the house of Appan Svāmī and was handed over by his ancestor to the Ahobila Maṭha.
-
-This Svāmī attained *paramapada* in the year Rākṣasa in the month of Āḍi (July 1735) in Kṛṣṇapakṣa ekādaśī tithi. He ruled over the pontificate for 18 months. His Bṛndāvanam is at Śrīraṅgam.
-[]
-His Taniyan reads as follows:
-
-`श्रीमद्रराघववेदान्तमुनिवर्यपदाश्रयम्।`
-`श्रीमन्नारायणमुनिं श्रये श्रीभाष्यदेशिकम्॥`
+<div class="js_include" url="/notes/sapiens/branches/Aryan/satem/indo-iranian/indo-aryan/jAti-varNa-practice/v1/persons/sage-bloodlines/vasiShThaH/kauNDinyaH/articles/anurAdhA_18_r-man-n-r-ya-a-yat-ndra-mah-de-ika_en" unfilled newLevelForH1="3" includeTitle="false"> </div>
 
 ### 19. Śrī Śrīnivāsa Yatīndra Mahādeśika
 
-This Svāmī was born in Tiruvallikeṇi in the Naḍādūr family in the month of Māsi under star Maghā. He became the pontifical head in Rākṣasa year on the month of Āḍi on Kṛṣṇapakṣa navamī tithi (July, 1735). He proceeded from Śrīraṅgam and visited many *divyadeśas* like Kumbhakoṇam, Tiruvahindrapuram, Tirukkōvalūr, Madhurāntakam, Kāñcī, Tirumala and Ahobilam, then returned via Ghaṭikācala, Tirumala, Tiruvaḷḷūr, Tiruvallikkeṇi, Tirunirmalai, Tiruviṇanthai, Tirukkōvalūr, Śrīmuṣṇam and then to Pullambūtaṅguḍi. There, he stayed for sometime, performing *maṅgalāśāsana* to Lord Valvilli Rāma. He attained *paramapada* in the year Krodhana in the month of Māsi (February, 1746 ) on Śuklapakṣa caturthī tithi. He ruled over the pontificate for 10 years and 7 months. His Bṛndāvanam is at Pullambūtaṅguḍi.
+<div class="js_include" url="/notes/sapiens/branches/Aryan/satem/indo-iranian/indo-aryan/jAti-varNa-practice/v1/persons/sage-bloodlines/bhRguH/dvitIyajanmani_bhRguH/chyavanaH/ApnavAna/aurvaH/jamadagniH/naDAtUr/articles/anurAdhA_19_r-r-niv-sa-yat-ndra-mah-de-ika_en" unfilled newLevelForH1="3" includeTitle="false"> </div>
 
-His Taniyan reads as under:-
-
-`श्रीमन्नारायणमुनेः पदपद्ममधुव्रतम्।`
-`श्रीनिवासमुनिं वन्दे वेदान्तद्वयदेशिकम्॥`
-[]
 ### 20. Śrī Vīrarāghava Yatīndra Mahādeśika
 
-This Svāmī was born in Piḷḷaippākkam village near Śrīperumbūdūr (the birthplace of Rāmānuja) in the month of Puraṭṭāci under star Mūla. He became the pontifical head in Krodhana year in the month of Māśi (February, 1746) on Śukla pakṣa tṛthiyā tithi.
+<div class="js_include" url="/notes/sapiens/branches/Aryan/satem/indo-iranian/indo-aryan/jAti-varNa-practice/v1/persons/sage-bloodlines/ajJNAta-gotrAH/articles/anurAdhA_20_r-v-rar-ghava-yat-ndra-mah-de-ika_en" unfilled newLevelForH1="3" includeTitle="false"> </div>
 
-This Svāmī proceeded from Pullambūtaṅguḍi to Śrīraṅgam and then to Tirunārāyaṇapuram and from there to Tirumala and then to Ahobilam. On his way to Ahobilam the Svāmī got the divine call and left for his heavenly abode, in the year Prabhava, in the month of Paṅguni (March, 1748) on Kṛṣṇapakṣa saptamī tithi. He ruled over the pontificate for two years and one month.
-
-It is not known for sure as to where exactly this Svāmī's Bṛndāvanam is situated. The *Śrī Sannidhi Guruparamparā* simply states that it is in the northern region (*Vada deśa*).[^142]
-
-His Taniyan reads as under:
-
-`श्रीनिवासमुनिहृत्पङ्कजवेदान्तसम्भवम्।`
-`श्रीवीरराघवमुनिं कल्याणगुणमाश्रये॥`
-
-[^142]: See p. 77.
-[]
 ### 21. Śrī Parāṅkuśa Yatīndra Mahādeśika
 
-This Svāmī was born in Thaiyār agrahāram in Vaṅgīpuram (in Kāñcī district) in Bhāradvāja Gotra in the month of Paṅguni under star Hastā. He became the pontifical head in the year Prabhava in the month of Paṅguni (March 1748) on Kṛṣṇapakṣa ṣaṣṭhī tithi.
-
-This Svāmī proceeded to Ahobilam and then to Tirumala and from there to Tiruvaḷḷūr. He visited Śrīperumbūdūr, Kāñcī, Tiruvahindrapuram, Kumbhakoṇam and Śrīraṅgam. During his stay at Śrīraṅgam the Svāmī gave discourses on the *Śrībhāṣya* before Vedāntadeśika's *sannidhi* inside the temple precincts. Later, he visited Tirunārāyaṇapuram and the Bṛndāvanam of Śrī Ādivaṇ Śaṭhakopa Svāmī, where he developed an intense desire to write a *prabandha* about his Ācārya. This gained divine approval instantly, by Garuda circling in the sky above. Accordingly, the Svāmī wrote *Śrī Ādivaṇ Śaṭhakopa Svāmī's Aḍaikkalappathu* comprising of eleven verses. This beautiful string of verses beginning with *Ādimuraiyām* extolling Śrī Ādivaṇ Śaṭhakopa Svāmī's greatness is included in the daily *Nityānusandhāna* in Ahobila Maṭha till this day. He also wrote *Satsampradāyasāra* which gives concisely the *Ācāryavaibhava* of all the preceeding Jīyars of Ahobila Maṭha. He also wrote *maṅgala* verses on Lord
-[]
-Nṛsiṁha, Lord Kṛṣṇa and also a few songs to be sung during the cradle ceremony of Lord Kṛṣṇa (*dolotsavam*).
-
-For sometime, the Svāmī stayed at Tirunārāyaṇapuram and then left for Śrīraṅgam. But on his way, the Svāmī fell ill and passed away. He attained *paramapada* in the year Īśvara, in the month of Kārthigai (November, 1757) on Kṛṣṇapakṣa caturthī tithi at Pāḷameḍu. He ruled over the pontificate for 9 years and 8 months. His Bṛndāvanam is at Pāḷameḍu.
-
-His Taniyan reads as under:
-
-`वेदान्तोदारवीरराघवमुनेर्नारायणश्रीनृधि-`
-`श्रीमद्घोरष्टदृष्टहास्ययमिनां कारुण्यवीक्षास्पदम्।`
-`विज्ञातोभयवेदमीलिहृदयं विद्वच्छिरोभूषणं`
-`वन्देयामुनदिनं पराङ्कुशमुनिं वैराग्यभक्त्यान्वितम्॥`
+<div class="js_include" url="/notes/sapiens/branches/Aryan/satem/indo-iranian/indo-aryan/jAti-varNa-practice/v1/persons/sage-bloodlines/AngIrasaH/prajAH_khyAtyAH/bharadvAjaH/bhAradvAjaH/articles/anurAdhA_21_r-par-ku-a-yat-ndra-mah-de-ika_en" unfilled newLevelForH1="3" includeTitle="false"> </div>
 
 ### 22. Śrīman Nārāyaṇa Yatīndra Mahādeśika
 
-This Svāmī was born in Gadādharapuram agrahāram in the month of Āḍi under star Rohiṇī. He became the pontifical head in the year Īśvara, in the month of Mārgaḻi (January, 1758) on Śuklapakṣa pañcamī tithi in Pāḷameḍu.
-
-This Svāmī proceeded to Tirunārāyaṇapuram and paid obeisance to the Lord there. Then he visited the Bṛndāvanam of Śrī Ādivaṇ Śaṭhakopa Svāmī and stayed for six months there. Responding to the divine call, he proceeded to Śrīraṅgam but fell ill on the way. He attained *paramapada* in Pāḷameḍu in the
-[]
-year Bahudhānya in the month of Āḍi (August, 1758) on Kṛṣṇapakṣa ṣaṣṭhī tithi. He ruled over the pontificate for only 7 months, the shortest period of pontificate for any Jīyar of Ahobila Maṭha. His Bṛndāvanam is at Pāḷameḍu.
-
-His Taniyan reads as under:
-
-`विद्याम्भोधिरपारकृत्स्नमुनिराट्छिद्रेक्षदग्धाश्रितं`
-`व्रत्यन्तामृतवर्षिणं तनुभृतां त्राणाय जातोदयम्।`
-`क्षौण्यां ख्यातसमस्ततन्त्रकुशलव्याख्यातृताशालिनं`
-`श्रीनारायणयोगिवर्यमनिशं कारुण्यपूर्णं भजे॥`
+<div class="js_include" url="/notes/sapiens/branches/Aryan/satem/indo-iranian/indo-aryan/jAti-varNa-practice/v1/persons/sage-bloodlines/ajJNAta-gotrAH/articles/anurAdhA_22_r-man-n-r-ya-a-yat-ndra-mah-de-ika_en" unfilled newLevelForH1="3" includeTitle="false"> </div>
 
 ### 23. Śrī Vīrarāghava Yatīndra Mahādeśika
 
-This Svāmī was born in Tiruveḷḷiyaṅguḍi in the month of Āni, under star Uttaraṭṭādi. He became the pontifical head in Bahudhānya year, in the month of Āḍi (August, 1758) on Kṛṣṇapakṣa pañcamī tithi. He proceeded from Pāḷameḍu to Tirunārāyaṇapuram and then to the Bṛndāvanam of Śrī Ādi Vaṇ Śaṭhakopa Svāmī where he stayed for some time. He then proceeded to Ahobilam and after worshipping the nine Nṛsiṁhas, he started his *divyadeśa sañcāra* (tour) visiting Tirumala, Tiruvaḷḷūr, Tirunindravūr, Tiruvallikkeṇi, Śrīperumbūdūr, Kāñcī, Tirukkōvalūr, Kumbhakoṇam and Śrīraṅgam. He then proceeded to Tirunārāyaṇapuram and then to Śrīraṅgapaṭṭiṇam and settled down there. He attained Ācāryan Tiruvaḍi in the year Svabhānu, in the month of Thai (Februrary, 1763) on Śuklapakṣa daśamī tithi. He ruled over the pontificate for 5 years and 6 months. His Bṛndāvanam is at Śrīraṅgapaṭṭiṇam.
-[]
-His Taniyan reads as follows:
-
-`वीरराघववेदान्तनारायणपदाश्रयम्।`
-`श्रीवीरराघवमुनिं श्रये श्रितवत्सलम्॥`
+<div class="js_include" url="/notes/sapiens/branches/Aryan/satem/indo-iranian/indo-aryan/jAti-varNa-practice/v1/persons/sage-bloodlines/ajJNAta-gotrAH/articles/anurAdhA_23_r-v-rar-ghava-yat-ndra-mah-de-ika_en" unfilled newLevelForH1="3" includeTitle="false"> </div>
 
 ### 24. Śrī Parāṅkuśa Rāmānuja Yatīndra Mahādeśika
 
-This Svāmī was born in the Kalyāṇapuram Cakravartī family in the month of Citra under star Punarvasu. He became the pontifical head in the year Svabhānu in the month of Thai (February, 1763) on Śukla pañcamī in Śrīraṅgapaṭṭiṇam. He proceeded to Tirunārāyaṇapuram and then to Śrīraṅgam and from there went to Ahobilam. The King of Gadvāl samasthān, Somabhūpāla, who came to know that the Jīyar was camping at Ahobilam, paid his obeisance to the Jīyar and invited him to visit his Kingdom. Complying to his invitation, the Jīyar visited Gadvāl and did *pañcasaṁskāra* to the King and his family. The king in return made generous endowments in the form of cash, lands and gold ornaments for the Lord.[^143] The Jīyar later proceeded to Tirumala and then to Tirunārāyaṇapuram where he gave religious and philosophical discourses. Then he wrote *Śrīprapatti, Śrī Nṛsiṁha maṅgalāśāsana, Śrīstava* and *Śrīpañcāśat*.
-
-On his way to Śrīraṅgam, near Kokkarāyanpeṭṭai, the Svāmī fell ill and attained *puramapada* in the year Manmatha, in the month of Māsi (March,
-
-[^143]: *Ācārya Vaibhavam*, p. 303 and *Śrī Nṛsiṁha Priyā*, Special issue, p. 30, June 1992.
-[]
-1776) on Kṛṣṇapakṣa Tṛtīyā tithi. He ruled over the pontificate for 13 years and one month. His Bṛndāvanam is at Kokkarāyanpeṭṭai.
-
-His Taniyan reads as follows:-
-
-`श्रीवीरराघवमुनिवृतिमोनिभूरि-श्रीमत्पदाब्जसममाश्रयलब्धबोधम्।`
-`श्रीवीरराघवमुनीन्द्रकृपावलम्बं श्रीमत्पराङ्कुशयतीन्द्रगुरुं भजामः॥`
+<div class="js_include" url="/notes/sapiens/branches/Aryan/satem/indo-iranian/indo-aryan/jAti-varNa-practice/v1/persons/sage-bloodlines/bhRguH/dvitIyajanmani_bhRguH/chyavanaH/ApnavAna/aurvaH/jamadagniH/chakravarti-kulam/articles/anurAdhA_24_r-par-ku-a-r-m-nuja-yat-ndra-mah-de-ika_en" unfilled newLevelForH1="3" includeTitle="false"> </div>
 
 ### 25. Śrī Śrīnivāsa Yatīndra Mahādeśika
 
-This Svāmī was born in the month of Āḍi under Svāti star. He assumed the office of the pontificate in the year Manmatha in the month of Paṅguni (1776, March) in Śuklapakṣa pañcamī tithi.
-
-The Svāmī was well-versed in *Tarka, Mīmāṁsā* and other *śāstras* and was a *Pañcakālaparāyaṇa* in his *pūrvāśrama*. He gave religious and philosophical discourses on *Śrībhāṣya, Śatadūṣaṇi, Nyāyapariśuddhi* and *Nyāyasiddhāñjana* after becoming the pontifical head. He was well-grounded in *jñāna* and *anuṣṭhāna* and adorned the pontifical seat like a *Yatisārvabhauma*.
-
-Jealous of the Jīyar's erudition and scholastic achievements, one of his disciples dared to poison him.[^144] But the Svāmī's benedictory glance was enough to make the disciple accept his crime and beg for the Svāmī's
-
-[^144]: *Ācārya Vaibhavam*, p. 313.
-[]
-forgiveness which was granted instantly. This incident was actually instrumental in attracting innumerable devotees into the Jīyar's fold.
-
-This Svāmī then proceeded to Śrīraṅgam and did *maṅgalāśāsana* to Lord Raṅganātha. He is said to have recited the following *śloka* while praying to the Lord[^145] —
-
-`श्रीरङ्गेशयः फणिपतिशयने दक्षिणां वीक्षमाणः`
-`ख्यातं श्रीताश्रुतीये प्रणवपरिणतं तद्विमानं च दिव्यम्।`
-`आद्यं व्यक्तं स्वयं च स्थलमतिशुभदं नायिकारङ्गपूर्वीं`
-`भूमेर्वैकुण्ठमेतत् जगति विजयते सहाजेन्द्रपुसितम्॥`
-
-The Jīyar proceeded on a tour of Southern districts visiting Kumbhakoṇam, Tiruvahindrapuram, Kāñcī and other places. Wishing to visit Badarikāśrama, the Jīyar proceeded northwards. He was confronted on the way by an evil sorcerer who threatened the Jīyar and his entourage. By invoking the Lord through *Nṛsiṁha anuṣṭup-mantra*, the Jīyar made the sorcerer ineffective. He fell at the Jīyar's feet asking for his pardon.[^146]
-
-Unnerved by these threats the Svāmī proceeded to Gadvāl, where at a village named Sūrāpuram (Cuddapa district) he met a great scholar Kirīṭi Veṅkaṭācārya who challenged the Jīyar to a literary debate on Viśiṣṭādvaita philosophy. The Jīyar argued that a knowledge of the *kāraṇavastu* was
-
-[^145]: *Ācārya Vaibhavam*, p. 313.
-[^146]: *Śrī Nṛsiṁha Priyā*, Special issue, p. 31, June 1992. *Satsampradāya Muktāvali*, p. 87
-[]
-enough as *kāryavastu* became self-evident through this knowledge, Veṅkaṭācārya Svāmī took the opposite stand. The debate continued for fifteen days and on the night before the concluding date, Lord Nṛsiṁha appeared in the Jīyar's dream and advised him to argue his point after referring to the *Śrutaprakāśikā* and *Śatadūṣaṇī*. Obeying the Lord's command. The Jīyar emerged victorious in the debate whereupon the Sūrāpuram King became his disciple and granted many endowments in cash and kind to Ahobila Maṭha and honoured the Jīyar by carrying him in a palanquin on his shoulders. After staying for sometime at Sūrāpuram, accepting the hospitality of Veṅkaṭācārya Svāmī, the Jīyar proceeded on his tour.
-
-The king of Gadvāl, Somabhūpāla received the Jīyar with full state honours on his arrival at the capital. He stayed for sometime there and the king donated many ornaments to the Lord and gave a generous grant in kind to the Maṭha. Later the Jīyar proceeded to Ahobilam and after worshipping the nine Nṛsiṁhas, he went on a tour of Tirumala, Tiruvaḷḷūr, Tirunindravūr, Tiruallikkeṇi, Śrīperumbūdūr, Kāñcī, Tiruvahīndrapuram, Tiruccitrakūṭam, Śrīmuṣṇam and Kumbhakoṇam. There he stayed for sometime and wrote *Saccaritrartnāvali, Śrī Nṛsiṁhastava* and *Śrī Nṛsiṁhamaṅgala*. He then proceeded to Śrīraṅgam and then to Tirunārāyaṇapuram and then came down to Pullambūtaṅguḍi and settled there. At that time, Tanjore was ruled by King Serfoji (1796-1833). Lord Nṛsiṁha appeared in the king's dream and directed
-[]
-him to make endowments in kind to Ahobila Maṭha. Whereupon, the king invited the Jīyar to his royal abode and paid obeisance to him relating his dream to the Jīyar. The Jīyar was pleasantly surprised by the king's donation of a village near Pullambūtaṅguḍi to Ahobila Maṭha for the daily worship of the Lord. Therefore the village came to be called Śrī Nṛsiṁhapuram. The Jīyar in turn, gave his holy sandals to the king who accepted and worshipped them with great veneration.[^147]
-
-The Jīyar then returned to Pullambūtaṅguḍi and ordered a Maṭha to be constructed at Nṛsiṁhapuram. He stayed there giving religious and philosophical discourses on Vedānta texts. Later due to old age, the Jīyar passed away. He attained *paramapada* in the year Prajotpatti, in the month of Kārtigai (30.11.1811) on pūrṇimā tithi. His Bṛndāvanam is at Nṛsiṁhapuram. He ruled over the pontificate for 35years and 8 months. This Jīyar is said to be an *aṁśa* of Vainateya (Garuḍa).[^148] Even today devotees are miraculously cured of their illness by praying at his Bṛndāvanam. It was also during his pontifical period that the largest amount of landed property was acquired by Ahobila Maṭha.[^149]
-
-[^147]: *Ācārya Vaibhavam*, p. 313.
-[^148]: See "The Hindu", November 13, 1966.
-[^149]: *Ācārya Vaibhavam*, p. 313.
-[]
-His Taniyan reads as under:-
-
-`श्रीवासवीरराघववर्यपराङ्कुशादि-रामानुजार्यमुनिभिश्चिरसेवनीयः।`
-`संप्रेक्षितं करुणया परिपूर्णबोधं श्रीश्रीनिवासयतिशेखरमाश्रयामः॥`
+<div class="js_include" url="/notes/sapiens/branches/Aryan/satem/indo-iranian/indo-aryan/jAti-varNa-practice/v1/persons/sage-bloodlines/bhRguH/dvitIyajanmani_bhRguH/chyavanaH/ApnavAna/aurvaH/jamadagniH/articles/anurAdhA_25_r-r-niv-sa-yat-ndra-mah-de-ika_en" unfilled newLevelForH1="3" includeTitle="false"> </div>
 
 ### 26. Śrī Raṅganātha Yatīndra Mahādeśika
 
-This Svāmī was born in the month of Āḍi under star Pūram at Gadādharapuram in Śrīvatsa Gotra. He became the pontifical head in the year Prajotpatti, in the month of Kārtikai, on Śuklapakṣa pañcamī tithi (21.11.1811).
+<div class="js_include" url="/notes/sapiens/branches/Aryan/satem/indo-iranian/indo-aryan/jAti-varNa-practice/v1/persons/sage-bloodlines/bhRguH/dvitIyajanmani_bhRguH/chyavanaH/ApnavAna/aurvaH/jamadagniH/articles/anurAdhA_26_r-ra-gan-tha-yat-ndra-mah-de-ika_en" unfilled newLevelForH1="3" includeTitle="false"> </div>
 
-This Jīyar proceeded from Nṛsiṁhapuram to Tiruādanūr, Kumbhakoṇam and then to Śrīraṅgam. From there he went to Tirunārāyaṇapuram and stayed there for sometime. The ruler of Mysore Śrī Kṛṣṇarāja Kaṇṭhīrava Sārvabhauma, sent his emissary to meet the Jīyar and to invite the Jīyar to Mysore. Complying to his request, the Jīyar proceeded to Mysore where he was received with full royal honours. Lord Lakṣmī Nṛsiṁha was placed on a golden swing (*dolā*) inside a silver *maṇṭapa* and many ornaments were donated by the King. A *vajra* vessel was also made for the Lord's Tiruvārādhana. After enjoying royal hospitality for sometime the Jīyar started on his prerignations.
-[]
-The Jīyar went to Ahobilam and then to Tirumala, Tiruvaḷḷūr, Kāñcī, Tirukkōvalūr, Tiruvahindrapuram, and then to Kumbhakoṇam. From there he proceeded via Śrīraṅgam to Śrīvilliputtūr. There the Jīyar was instrumental in building a Maṭha in the *sannidhi* street and also performing many renovations in the Āṇḍāḷ *sannidhi*. Then he visited the nine Tirupathis in South India, doing *maṅgalāśāsana* to the deities there and then returned to Nṛsiṁhapuram. Here, he arranged for the construction of a Bṛndāvanam for his predecessor, the 25th Jīyar and installed his image there. He also established an *agrahāra* (Brahmin settlement) nearby called Śrīraṅganāthapuram. Complying to the request of his disciplies the Jīyar wrote a manual on the daily rites to be followed by the Ahobila Maṭha titled *Śrī Sannidhi Āhnika*. He also wrote a few verses on Lord Nṛsiṁha. Due to his old age, the Jīyar left for his heavenly abode in the year Sarvadhārī, in the month of Mārgaḻi (20.12.1828) on Śuklapakṣa caturdaśī tithi. He ruled over the pontificate for 17 years and one month. His Bṛndāvanam is at Śrī Nṛsiṁhapuram. This Jīyar was the son of the 25th Jīyar in his *pūrvāśrama*.
-
-His Taniyan reads as under:
-
-`श्रीवीरराघवयतीन्द्रपराङ्कुशादि-रामानुजार्यकमलाब्धिरविप्रसिध्वर्यैः।`
-`संप्रेक्षितं करुणया परिपूर्णबोधं श्रीरङ्गनाथयतिशेखरमाश्रयामः॥`
-[]
 ### 27. Śrī Vīrarāghava Vedānta Yatīndra Mahādeśika
 
-This Svāmī was born in the month of Vaikāśi, under star Aviṭṭam in Gadādharapuram in Ilanagar (Kāñcī). He became the pontifical head in the year Sarvadhārī in the month of Mārgaḻi on Śuklapakṣa pañcamī tithi (10.1.1829).
-
-He toured Pillambūtaṅguḍi, Ādanūr, Kumbhakoṇam, Tiruccitrakūṭam, Tiruvahindrapuram, Kāñcī, Tiruvaḷḷūr, Tirumala and then proceeded to Ahobilam. After worshipping the nine Nṛsiṁhas, he stayed for sometime at Lower Ahobilam and paid his obeisance to Lord Prahlādavarada. The reigning King of Gadvāl, a *Śrī Sannidhiśiṣya*, paid his respects to the Jīyar and invited him to visit Gadvāl. Responding to his invitation the Jīyar visited Gadvāl and stayed there for sometime.
-
-This Jīyar has many works to his credit. He has written the *Vaikuṇṭha Vijaya Campū*[^150] (a retaliation to *Nīlakaṇṭha Vijaya Campū*), *Caṇḍamāruta Vyākhyāna, Tātparya Ratnāvalī, Brahmasabdavādārtha, Viśeṣa Tarka Vāda, Vṛttisūtra in Vyākaraṇa, Vyākaraṇaśloka for Mahābhāṣya, Saṁkramaṇa-nirṇaya, Jayantinirṇaya, Strīsaṁskāraviṣayanirṇaya, Mūlamantrajapa-nirṇaya, Nyāsollāsa, Kṛpāsāgarastava, Daśāvarādirghagāyatrī-japanirṇayaśloka, Yativiṣaye sudarśanahomābhāvanirṇaya, Kṣiraṇa-
-
-[^150]: See *Viśiṣṭādvaitakośa*, preface - p. xv: वैकुण्ठविजयः शैवकतॄनीलकण्ठविजयचम्पुप्रतिभटः।
-[]
-*distavam, Nandādhīpastava, Vihageśvarastava, Śrī Lakṣmī Nṛsiṁhastava Śrīvaṇśaṭharīstava, Śrī Vīrarāghavastavam, Śrī Ghaṭisūtranirṇayam, Śrī Lakṣmī Nṛsiṁha maṅgalam*, and *Śrī Śrīnivāsa Yatīndra Mahādeśika Daśakam*.
-
-This Jīyar was a famous personage during his pontifical term. The rapport between this Jīyar and the King of Gadvāl can be understood from the fact when the Jīyar fell ill, he left the Ahobila Maṭha in charge of the King of Gadvāl and authorised him to find a suitable successor to the pontificate.[^151]
-
-This Jīyar attained *paramapada* in the year Khara, in the month of Āvaṇi, in Śuklapakṣa aṣṭamī tithi (17.8.1831). His Bṛndāvanam is on the banks of river Kṛṣṇā in Gadvāl district. He ruled over the pontificate for a short period of 2 years and 7 months. This Jīyar was the grandson of the 25th Jīyar and the son of the 26th Jīyar in their *pūrvāśrama*.
-
-His Taniyan reads as under:
-
-`श्री श्रीनिवासयतिशेखरलब्धबोधं श्रीरङ्गनाथयतिपुर्यपदाब्जभृङ्गम्।`
-`श्रीवीरराघवमुनिस्फुरितम्लिभृङ्गैः श्रीनाथभक्तिभरिताश्रयमाश्रयामः॥`
+<div class="js_include" url="/notes/sapiens/branches/Aryan/satem/indo-iranian/indo-aryan/jAti-varNa-practice/v1/persons/sage-bloodlines/bhRguH/dvitIyajanmani_bhRguH/chyavanaH/ApnavAna/aurvaH/jamadagniH/articles/anurAdhA_27_r-v-rar-ghava-ved-nta-yat-ndra-mah-de-ik_en" unfilled newLevelForH1="3" includeTitle="false"> </div>
 
 ### 28. Śrī Raṅganātha Śaṭhakopa Yatīndra Mahādeśika
 
-This Svāmī was born in the month of Āvaṇi under star Mūlam in the Naḍādūr family in Śrīvatsa Gotra in Tirukkuruṅguḍi. His *pūrvāśrama* name
-
-[^151]: There was a gap of about two years before a worthy successor could be found by the king of Gadvāl.
-[]
-was Śrī Vānamāmālācārī. This Svāmī and his younger brother Śrī Veṅkaṭanārāyaṇācār Svāmī were well known scholars in their village. So excellent were their memory skills, that they could discourse on the *Śrībhāṣya, Śrutaprakāśikā* and *Īḍu Muppattāṟāyirappaṭi* without referring to the concerned books. Both of them were well-grounded in *jñāna* and *anuṣṭhāna*.
-
-There was an interregnum for a period of one year and eleven months after the passing away of the 27th Jīyar. The King of Gadvāl, who was given the charge of nominating a suitable successor to the pontifical throne, called for a *vidvatsadas* (a meeting of eminent scholars) to make his selection. The choice naturally fell on Tirukuruṅguḍi Svāmī who was well-qualified, with excellent communication skills to elucidate on the subtleties of the Viśiṣṭādvaita system of philosophy. He was able to establish his superiority in literary debates too, by winning over his adversaries with the greatest ease. In response to the King's request, this Svāmī donned the ochre robes and became the pontifical head in the year Vijaya, in the month of Āni, on Kṛṣṇapakṣa pañcamī tithi (7.7.1833).
-
-In the hierarchy of Ahobilam Maṭha Jīyars, this Svāmī is placed on par with Śrī Ādi Vaṇ Śaṭhakopa Svāmī, Śrī Ṣaṣṭha Parāṅkuśa Svāmī and Śrī
-[]
-Śrīnivāsa Yatīndra Mahādeśika. He is also said to have granted succour to his afflicted devotees through his mantric powers.[^152]
-
-This Svāmī proceeded from Gadvāl to Ahobilam, Tirumala, Tiruvaḷḷūr, Śrī Perumbūdūr, Kāñcī and Madhurāntakam where he stayed for sometime performing *maṅgalāśāsana* to Lord Kodaṇḍa Rāma and Goddess Janakavallī. He also gave religious and philosophical discourses to his devotees.
-
-An incident is related in the Jīyar's life, when a rich devotee who was proud of his wealth, offered many pomegranate fruits and gold coins to the Jīyar. In order to humble his pride, the Jīyar ordered that both be offered to the Lord and then distributed equally among the devotees who had gathered there. The rich devotee realised his mistake and fell at the Jīyar's feet asking for his forgiveness.
-
-Even when the Jīyar was at Madhurāntakam, he felt that his health was failing, and promptly appointed Lālāpeṭṭai Vajram Svāmī to look after the *nityārādhana* of the Lord who later appointed Ilanagar Gadādharapuram Śrī Cakravarti Svāmī to succeed him. The Jīyar attained *paramapada* in the year Durmukhi, in the month of Mārgaḻi on Kṛṣṇapakṣa saptamī tithi (29.12.1836). He ruled over the pontificate for three years and five months. It is to be noted
-
-[^152]: *Ācārya Vaibhavam*, p. 320.
-[]
-here that the 33rd and 34th Jīyars who were to follow had great respect for this Jīyar's erudition and resorted to his holy feet for guidance, many a time.
-
-The Jīyar's Bṛndāvanam is at Madhurāntakam.
-
-His Taniyan reads as under:-
-
-`श्रीवासहृत्पतिवीरराघवहादिवेदान्तसंयमिमौलिस्त्सायकमौलिभाजः।`
-`संप्रेक्षितं करुणया परिपूर्णबोधं श्रीरङ्गनाथशठकोपमुनिं भजामः॥`
+<div class="js_include" url="/notes/sapiens/branches/Aryan/satem/indo-iranian/indo-aryan/jAti-varNa-practice/v1/persons/sage-bloodlines/bhRguH/dvitIyajanmani_bhRguH/chyavanaH/ApnavAna/aurvaH/jamadagniH/naDAtUr/articles/anurAdhA_28_r-ra-gan-tha-a-hakopa-yat-ndra-mah-de-ik_en" unfilled newLevelForH1="3" includeTitle="false"> </div>
 
 ### 29. Śrī Parāṅkuśa Yatīndra Mahādeśika
 
-This Svāmī was born in Lālāpeṭṭai in Vajram family in the month of Caitra under the star Citrā. He became the pontifical head in the year Durmukhi in the month of Kārthigai, on Śuklapakṣa navamī tithi (17.11.1836).
-
-This Svāmī proceeded from Madhurāntakam to Kāñcī, Tirupputkuḻi, and then to Tiruppāṟkaḍal on the banks of the river Pālār. Finding his health to be deteriorating, he decided to stay there permanently. He called upon Ilanagar Gadādharapuram Cakravartiyācāriār Svāmī to become the pontifical head. Obeying the Ācārya's command, he took to *saṁnyāsāśrama* under the name of *Śrīnivāsa Vedānta Mahādeśika*.
-
-The 29th Jīyar wrote the *Śrī Lakṣmī Nṛsiṁhasuprabhātam*. When he was at Tiruppāṟkaḍal, the Svāmī fell ill and passed away. He attained *paramapada* in the year Heviḷambi in the month of Mārgaḻi on Kṛṣṇapakṣa
-[]
-caturdaśī tithi (10.12.1837). He ruled over the pontificate for one year and one month. His Bṛndāvanam is at Tiruppāṟkaḍal.
-
-His Taniyan reads as follows:-
-
-`विप्राम्भोधिसुधद्युतिव्रतिभिराट् श्रीवासरङ्गाधिप-`
-`श्रीमद्घोरष्टदृष्टद्युतिविरयोद्योगीश्वरैरेन्दहम्।`
-`रक्षाशिक्षणठारिसेप्यमिरक्षालोकितं सादरं`
-`विद्यावारिनिधिं पराङ्कुशयतीन्द्राख्यं मुनीन्द्रं भजे॥`
+<div class="js_include" url="/notes/sapiens/branches/Aryan/satem/indo-iranian/indo-aryan/jAti-varNa-practice/v1/persons/sage-bloodlines/ajJNAta-gotrAH/articles/anurAdhA_29_r-par-ku-a-yat-ndra-mah-de-ika_en" unfilled newLevelForH1="3" includeTitle="false"> </div>
 
 ### 30. Śrī Śrīnivāsa Vedānta Yatīndra Mahādeśika
 
-This Svāmī was born in Ilanagar Gadādharapuram in Śrīvatsa Gotra in the month of Mārgaḻi, under star Viśākhā. His *pūrvāśrama* name was Vidvān Cakravartiyācārya. He became the pontifical head in the year Durmukhi in the month of Paṅguni on Śuklapakṣa navamī tithi (15.3.1837).
-
-This Svāmī proceeded from Tiruppāṟkaḍal to Kāñcī, Śrīperumbūdūr, Tiruvaḷḷūr, Tirunindravūr, Tiruvallikkeṇi, Tirunirmalai, Tiruvidavendai, Madhurāntakam, Tirvahindrapuram, and then to Kumbhakoṇam. There, he presented a golden *kavaca* to Lord Ārāvamudan.
-
-Then he visited Pullambūtaṅguḍi and Ādanūr and stayed for sometime at Nṛsiṁhapuram. He was instrumental in constructing the *bṛndāvanams* for his *pūrvācāryas* who were enshrined there.
-
-This Svāmī has ten compositions to his credit. He wrote *Śrī Nṛsiṁhamaṅgalāśāsana, Śrī Nṛsiṁhamaṅgalam, Śrī Raṅganāthamaṅgalam*,
-[]
-*Śrī Śrīnivāsamaṅgalam, Śrī Gītācāryan maṅgalam, Śrī Śārṅgapāṇi maṅgalam*[^153] *Śrī Lakṣmīnṛsiṁha Suprabhātam, Śrī Raṅganātha Suprabhātam, Śrī Śrīnivāsa Suprabhātam*, and *Śrī Lakṣmīnṛsiṁha Prapatti*. This Svāmī's *Śrī Lakṣmī Nṛsiṁha Suprabhātam* is included in the *Nityānusandhānam* of the Ahobila Maṭha till this day.
-
-This Jīyar then visited the *divyadeśas* in the Southern districts and returned to Śrī Nṛsiṁhapuram and settled down there. He attained *paramapada* in the year Subhakṛt in the month of Puraṭṭāci on Kṛṣṇapakṣa caturthī tithi (27.9.1842). He ruled over the pontificate for five years and six months. His Bṛndāvanam is at Nṛsiṁhapuram.
-
-His Taniyan reads as follows:-
-
-`श्रीवासकृत्पतिवीरराघवहादिवेदान्तदेशिकपराङ्कुशलक्ष्मणार्यः।`
-`संप्रेक्षितं करुणया परिपूर्णबोधं श्रीश्रीनिवासनिगमान्तगुरुं भजामः॥`
+<div class="js_include" url="/notes/sapiens/branches/Aryan/satem/indo-iranian/indo-aryan/jAti-varNa-practice/v1/persons/sage-bloodlines/bhRguH/dvitIyajanmani_bhRguH/chyavanaH/ApnavAna/aurvaH/jamadagniH/articles/anurAdhA_30_r-r-niv-sa-ved-nta-yat-ndra-mah-de-ika_en" unfilled newLevelForH1="3" includeTitle="false"> </div>
 
 ### 31. Śrīman Nārāyaṇa Yatīndra Mahādeśika
 
-This Svāmī was born in Śrīraṅgam in the Viñjimūr family, in the month of Kārtigai under star Makhā. He became the pontifical head in the year Subhakṛt in the month of Kārtigai on Śuklapakṣa pañcamī tithi (7.12.1842).
-
-[^153]: See *Satsampradāya muktāvali*, p. 162.
-[]
-He proceeded from Nṛsiṁhapuram to Ādanūr, Pullambūtaṅguḍi, Kumbhakoṇam, Kāñcī and Tiruvaḷḷūr. There he ordered for a silver elephant vehicle to be made for the Lord Vīrarāghava, which could be taken out during the Lord's procession on festival days. Then, the Svāmī proceeded to Tirumala, Colasiṁhapuram, Śrīperumbūdūr, Tirunindravūr, Tiruvallikkeṇi, and via Tiruvahindrapuram he came to Śrī Nṛsiṁhapuram. There he gave discourses on *ubhaya vedānta* texts to his disciples. It was then that he wrote two works - *Śrī Nṛsiṁha maṅgalam* and *Śāṅgaprapatti niṣṭhā*.
-
-Desirous of solitude, the Svāmī proceeded to a small hamlet on the banks of river Kāverī called Tyāgarājapuram and settled down there, worshipping Lord Lakṣmī Nṛsiṁha. The Svāmī attained *paramapada* in the year Parābhava, in the month of Paṅguni on Śuklapakṣa caturdaśī tithi (30.3.1847). He ruled over the pontificate for four years and four months. His Bṛndāvanam is at Tyāgarājapuram.
-
-His Taniyan reads as under:
-
-`श्रीरङ्गनाथयतिवर्यकृपाब्धिसौधं श्रीवासवेदशिखरायदयावलम्बम्।`
-`वैराग्यभक्तिसुभृशद्गुणसागरं श्रीनारायणश्रितशिरोयतिगुरुमाश्रयामः॥`
+<div class="js_include" url="/notes/sapiens/branches/Aryan/satem/indo-iranian/indo-aryan/jAti-varNa-practice/v1/persons/sage-bloodlines/ajJNAta-gotrAH/articles/anurAdhA_31_r-man-n-r-ya-a-yat-ndra-mah-de-ika_en" unfilled newLevelForH1="3" includeTitle="false"> </div>
 
 ### 32. Śrī Vīrarāghava Yatīndra Mahādeśika
 
-This Svāmī was born in Śrīvilliputtūr, in the month of Caitra under star Pūraṭṭādi. Since his native place was Ādanūr, this Svāmī was popularly
-[]
-known as Ādanūr Aḻiyasiṅgar. He became the pontifical head in the year Parābhava in the month of Paṅguni on Śukalapakṣa pañcamī tithi (30.3.1847).
-
-This Svāmī proceeded from Tyāgarājapuram to Kumbhakoṇam and then to Pullambūtaṅguḍi, Ādanūr and then to Śrīraṅgam, Āḻvār Tirunagari and the nine southern Tirupatis, Vānamāmalai, Tirukkuruṅguḍi, Madurai, Madhurāntakam and Kāñcī. Here, he visited the eighteen satellite *divyadeśas* around Kāñcī and then proceeded to Tirunārāyaṇapuram via Tirupputkuḻi. He stayed for sometime there doing *maṅgalāśāsana* to Lord and Śrī. The local king Śrī Kṛṣṇarāja Kaṇṭhīrava Sārvabhauma sent an invitation to the Jīyar to visit Mysore. The Jīyar complied with his request and stayed for sometime at Mysore accepting royal patronage. Later, he proceeded to Colasiṁhapuram and Tirumala and then decided to settle down at Tiruvaḷḷūr, because of his age.[^154]
-
-The Svāmī chose as his successor a learned paṇḍit well-versed in the *Bhāṣya* and *Rahasya Granthas* called Parandūr Vaṅgīpuram Vedānta Tātācārya Svāmī, who was hardly 26 years of age. He was initiated into the *saṁnyāsāśrama* and was named Śrī Śaṭhakopa Yatīndra Mahādeśika. The elder Jīyar attained *paramapada* in the year Pramādica in the month of
-
-[^154]: This Svāmī was quite old (*vayo-vṛddha*) when he became the pontifical head and was affectionately called 'Tātā-Svāmī' or grandfather because of his age. See *Ācārya vaibhavam*, p. 329.
-[]
-Puraṭṭāci on Śuklapakṣa caturthī tithi (30.10.1853). He ruled over the pontificate for 6 years and 7 months. His Bṛndāvanam is at Tiruvaḷḷūr.
-
-His Taniyan reads as under:
-
-`श्रीवासहृत्पतिवीरराघवहादिवेदान्तमानिलयवेदशिरोयतीन्द्रेः।`
-`संप्रेक्षितं करुणया परिपूर्णबोधं श्रीवीरराघवयतीन्द्रगुरुं भजामः॥`
+<div class="js_include" url="/notes/sapiens/branches/Aryan/satem/indo-iranian/indo-aryan/jAti-varNa-practice/v1/persons/sage-bloodlines/ajJNAta-gotrAH/articles/anurAdhA_32_r-v-rar-ghava-yat-ndra-mah-de-ika_en" unfilled newLevelForH1="3" includeTitle="false"> </div>
 
 ### 33. Śrī Śaṭhakopa Yatīndra Mahādeśika
 
-This Svāmī was born in Parandūr village in Vaṅgīpuram family in the month of Puraṭṭāci, under star Viśākhā. He was popularly known as Vaṅgīpuram Vidvān Śrī Vedāntācārya Svāmī in his *pūrvāśrama*. He was initated into asceticism and became the pontifical head in the year Pramādica in the month of Āvaṇi on the 10th day of the Śuklapakṣa (12.9.1853).
-
-After assuming the office of the pontificate, he proceeded from Tiruvaḷḷūr to Śrīperumbūdūr, Madhurāntakam, Tirukkōvalūr, Tiruvahin-drapuram, Tiruccitrakūṭam, Śrīmuṣṇam, Kumbhakoṇam, Tiruvinnagar, Pullambūtaṅguḍi, Ādanūr, and Śrī Nṛsiṁhapuram. He stayed there for sometime worshipping at the Bṛndāvanam of his *pūrvācāryas*.[^155]
-
-He then proceeded on a tour of South India, going up to Rāmeśvaram and then to Śrīraṅgam. Later, he proceeded to Tirunārāyaṇapuram and visited the Bṛndāvanam of Śrī Ādi Vaṇ Śaṭhakopa Svāmī . He then visited
-
-[^155]: The Bṛndāvanams of his three *pūrvācāryas* 25th, 26th & 30th Jīyars are at Śrī Nṛsiṁhapuram.
-[]
-Colasiṁhapuram and returned to Tiruvaḷḷūr. This Jīyar seemed to have followed this itinerary thrice in his lifetime. He is said to have blessed thousands of devotees, performing *samāśrayaṇa* and accepting *bharanyāsa* for those who resorted to his holy feet. He is also said to have given discourses on *Śrībhāṣya* and *Rahasya-granthas*.
-
-It goes to the credit of this Svāmī for having built a *sannidhi* for Svāmī Deśika and installing his idol at Nāgapaṭṭiṇam. In his scholastic erudition, he was placed on par with Rāmānuja, Deśika, Ādi Vaṇ Śaṭhakopa Svāmī, Ṣaṣṭha Parāṅkuśa and Śrīnivāsa Yatīndra Mahādeśika. He was instrumental in adorning the Lord and Śrī at Tiruvaḷḷūr with new ornaments, and acquiring landed property for the temple there. He ordered the construction of a big building for Ahobila Maṭha there. His style of delivering lectures and the comparative ease with which he outclassed and won over his opponents in literary and philosophical debates, attracted the masses to him.
-
-An incident[^156] is related in his pontifical rule which makes interesting reading and bears testimony to the Svāmī's divine charisma. While on a tour of the modern Karnataka State, the Svāmī and his entourage were confronted by a group of dacoits in the thick jungle. The Svāmī is said to have informed the dacoit leader that he could take whatever valuables he wished, but only
-
-[^156]: *Ācārya vaibhavam*, p. 333.
-[]
-after the Jīyar performed the *dolotsava* to Lord Kṛṣṇa. To this, the dacoit leader agreed and even while the *maṅgalārati* was being performed to the Lord, the dacoit leader and his gang shouted and wailed as if in great pain. The Svāmī then ordered the holy water to be sprinkled on the dacoits. Only after this, they were pacified and it came to be known through the dacoits leader that during the *pūjā* they seemed to be attacked by hordes of lions and the holy water drove them away. The dacoits then fell at the Jīyar's feet begging for forgiveness.
-
-The Jīyar seems to have enjoyed the royal patronage of the Mahārāja of Mysore. The Āsthāna Vidvān of the Mysore Kingdom was one Rāma Śāstrī who underrating the Jīyar's erudition by his youth, invited him to a literary debate[^157], without paying due respect to the Jīyar. But, the *Āsthāna vidvān* was easily defeated and he fell at the Jīyar's feet requesting his pardon for misjudging his scholastic achievements.
-
-The Jīyar wrote the *Guruparamparā* of the Ahobila Maṭha titled *Satsampradāya Muktāvali*, based on the *Ācārya Guṇādarśa* and *Sat Sampradāyasāra* by the earlier Jīyars. He had also written almost half of his autobiography in that book. One of his disciples Tiruvaḷḷūr Thaṭṭai Kṛṣṇamācārya was instrumental in publishing that work.
-
-[^157]: *Ācārya vaibhavam*, p. 335.
-[]
-He was very popular among the literary cliches of his era because of his interesting philosophical discourses. He was visited often by one Vidvān Tirupputkuḻi Svāmī who used to discuss matters of current interest with him. He donated a sum of Rupees ten thousand for making a golden chariot for Lord Devarāja at Kāñcī which was finished during his life-time.
-
-The Svāmī attained *paramapada* in the year Pramādi in the month of Āvaṇi on Kṛṣṇapakṣa daśamī tithi (10.9.1879). He ruled over the pontificate for 26 years. His Bṛndāvanam is at Tiruvaḷḷūr.
-
-His Taniyan reads as under:
-
-`श्रीरङ्गनाथशठकोपयतीन्द्रपादु-पद्मप्रवणचित्तमुदारबोधम्।`
-`श्रीवीरराघवयतीन्द्रकृपावलम्बं श्रीमच्छठारियतिशेखरमाश्रयामः॥`
+<div class="js_include" url="/notes/sapiens/branches/Aryan/satem/indo-iranian/indo-aryan/jAti-varNa-practice/v1/persons/sage-bloodlines/AngIrasaH/prajAH_khyAtyAH/bharadvAjaH/bhAradvAjaH/articles/anurAdhA_33_r-a-hakopa-yat-ndra-mah-de-ika_en" unfilled newLevelForH1="3" includeTitle="false"> </div>
 
 ### 34. Śrī Śaṭhakopa Rāmānuja Yatīndra Mahādeśika
 
-This Svāmī was born in the village of Attipaṭṭu in his uncle's house in the year Śrīmukha in the month of Kārthigai under star Uttarāḍam (November, 1813).
-
-His paternal grandfather belonged to Iñjimeḍu village and had the title of Māḍabhūṣi. This Svāmī was brought up at his maternal grandparents' place at Attipaṭṭu and hence he became known as Attipaṭṭu Jīyar. Reference is made to this Svāmī in the book *Sārabodhinī*, a commentary on *Śrīmad Rahasyatrayasāra* by the 42nd Jīyar. The relevant *maṅgalaśloka* reads as under:
-[]
-`स्तुतिपुलकाङ्कितगात्रं नृहरेर्बोधाब्धुना लसन्नेत्रम्।`
-`वन्दे शठरिपुग्रामावरजसुनीन्द्रं मदीयकुलनाथम्॥`
-
-The Svāmī's *pūrvāśrama* name was Vidvān Māḍabūṣi Śrīnivāsa-rāghavācārya Svāmī. In accordance to the wish of his Ācārya Śrī Śaṭhakopa Yatīndra he donned the ochre robes and became the pontifical head in the year Pramādica in the month of Āvaṇi in Kṛṣṇapakṣa ekādaśī tithi (12.9.1879) on his 61st birthday.
-
-This Svāmī is described as *Vayovṛddha* (old in age) *Jñānavṛddha* (ripe in knowledge) and *Śīlavṛddha* (perfect in conduct) by his disciples.[^158] He was a *pañcakāla-parāyaṇa* and an epitome of a *paramaikāntin*. He was popularly called Ṛṣi Svāmī because he had learnt all the four Vedas. He has many works to his credit. They are as follows:
-
-*Śrī Nṛsiṁhaṣaṣṭipādavārṇanam, Adhikaraṇa Sārāvalī Vyākhyāna, Nyāsaviṁśati Vyākhyāna, Sāmānyaviśeṣādinyāyasaṅgraha, Kavihṛdaya-rañjanī, Ākāśāśrayasamarthana, Ānantya- nirṇaya, Brahmasūtrārtha- mañjarī, Maṇipravāḷa Gītāvyākhyānam, Sāradīpikāhṛdayam, Vikṣāraṇya māhātmyam, Maṇipravāḷa Vyākhyāna* on *Nālāyirappadi, Tiruevvuḷ vaimaḻi* in Tamil, *Aḍaikalappattu* for *Śrī Lakṣmī Nṛsiṁha, Kiṅgrheśa stuti*, and *Vedagiri Varṇanam*.
-
-[^158]: *Ācārya vaibhavam*, p. 338.
-[]
-The *Aḍaikalapattu* on Śrī Lakṣmī Nṛsiṁha is being recited daily in the worship of the Lord in the Ahobila Maṭha as also in the houses of Śrīsannidhi disciples. Interesting anecdotes are related extolling the Svāmī's *prabhāva* and *sākṣātkāra* of Lord Lakṣmī Nṛsiṁha.[^159] The following *śloka* was also prevalent in the Jīyar's time regarding his *saulabhya* (easy accessibility).
-
-`न चलति निजवर्णधर्मतो यः सम्मतिरात्मसुहृद्विपक्षपक्षे।`
-`न हरति न च हन्ति किञ्चिदुच्चैः सितमनसस्तमवेहि विष्णुभक्तम्॥`
-
-The Jīyar stayed at Tiruvaḷḷūr for sometime. Because of his failing health he could not go on religious tours, though he wished to visit many *divyadeśas*. During his stay at Tiruvaḷḷūr he decked the Lord Vīrarāghava with many ornaments and also ordered a golden chariot to be made for the Lord which could be used during festival times. The Jīyar Svāmī used to call Lord Lakṣmī Nṛsiṁha as Mahāsvāmī and Lord Vīrarāghava as Māsvāmī (*Mā* meaning 'mine or my' in Telugu, *Mā* also means Lakṣmī and *Mā* meaning the offering of sweet flour to the Lord on (*amāvasyā*) the new moon day). It is to be noted that the rituals of worship (*pūjākrama*) as devised by this Svāmī (viz., *kaṭṭiyam, eccharika* and *anugraha*) are still being adhered to, for Lord Vīrarāghava.
-
-[^159]: Śrī Purisai Naḍādūr Kṛṣṇamācārya Svāmī has recalled two instances from the Svāmī's life which he had heard from his *pūrvācāryas*. *Ācārya vaibhavam*, pp. 340-346.
-[]
-The 37th Jīyar Śrī Piḷḷaipākkam Svāmī and the 41st Jīyar resorted to this Svāmī's holy feet for refuge. The former wrote the *Ācārya Saptati* and the latter *Mahāsvāmigadyam*, in praise of this Jīyar.
-
-Having adorned the pontifical throne with great prowess, the Svāmī attained *paramapada* in the year Citrabhānu, in the month of Puraṭṭāci on Kṛṣṇapakṣa daśamī tithi (5.10.1882). He ruled over the pontificate for three years and one month. His Bṛndāvanam is at Tiruvaḷḷūr.
-
-His Taniyan reads as under:
-
-`श्रीमद्वीरराघवदुहानिलिशोरवेङ्ककार्यात्मज-`
-`श्रीवासश्रुतिसीमयोगिकुलजिद्ब्रोगीन्द्रवीक्षास्पदम्।`
-`विख्यातं सपदिमादिगुरुराट्तर्ष्यं विपाञ्चित्तं`
-`वन्दे श्रीशठकोपलक्ष्मणमुनिं वैराग्यवाराकरम्॥`
+<div class="js_include" url="/notes/sapiens/branches/Aryan/satem/indo-iranian/indo-aryan/jAti-varNa-practice/v1/persons/sage-bloodlines/AngIrasaH/prajAH_khyAtyAH/bharadvAjaH/bhAradvAjaH/articles/anurAdhA_34_r-a-hakopa-r-m-nuja-yat-ndra-mah-de-ika_en" unfilled newLevelForH1="3" includeTitle="false"> </div>
 
 ### 35. Śrī Raṅganātha Yatīndra Mahādeśika
 
-This Svāmī was born in Poṉvilainda Kaḷathūr in Chingleput district in Bhāradvāja Gotra of Vaṅgīpuram family in the month of Vaikāśi under star Keṭṭai. His *pūrvāśrama* name was Vidvān Nṛsiṁhācārya. He was entrusted with the job of looking after the daily rituals in Śrī Sannidhi in the time of Attippaṭṭu Jīyar.
-
-Obeying his Ācārya's command, this Svāmī took to *saṁnyāsāśrama* in the year Citrabhānu in the month of Puraṭṭāci (3.10.1982). He was well
-[]
-versed in *Tarka śāstra* and was an expert in delivering lectures on *Śrībhāṣya* and other Vedāntic texts.
-
-After staying for sometime in Tiruvaḷḷūr, the Jīyar started on his religious tour, proceeding to Tirumala, Tirupati, Tirunindravūr, Tiruvallikkeṇi, Śrīperumbūdūr, Kāñcī and then to Tūppul. He also visited all the *agrahāras* in and around Kāñcī and then returned to Tiruvaḷḷūr. It was during this Jīyar's time that *saṁprokṣaṇa* was done to the Lord Vīrarāghava temple at Tiruvaḷḷūr.
-
-The Jīyar was of a generous disposition and no one who came to visit him and pay his respects went empty handed.[^160] The Jīyar is said to have done *samāśrayaṇa* to the 42nd Jīyar (of Iñjimeḍu) Vidvān Tirukkoṭṭiyūr Svāmī. It is also said that Piḷḷaippākkam Jīyar (37th Jīyar) looked after the affairs of the Maṭha during the Jīyar's pontifical period.
-
-He attained *paramapada* in the year Sarvadhārī in the month of Āḍi on Śuklapakṣa caturthī tithi (10.8.1888). He ruled over the pontificate for 5 years and 10 months. His Bṛndāvanam is at Tiruvaḷḷūr.
-
-[^160]: Śrī Purisai Naḍādūr Kṛṣṇamācārya Svāmī relates a couple of incidents in the Jīyar's pontifical period illustrating his generosity. See *Ācārya vaibhavam*, pp. 349-350.
-[]
-His Taniyan reads as under:
-
-`श्रीमच्छ्रीवीरराघवद्रुतिभकुद्गुरुसद्वपादाब्जभृङ्गं`
-`श्रीमच्छ्रीरघुङ्गवमनगुरुशेर्खलधवेदान्तयुग्मम्।`
-`श्रीमन्नारायणाब्धुतिशिखरतारारातिरामानुजार्य-`
-`प्रेक्षापात्रं भजामो गुरुवरमनघं रङ्गनाथं यतीन्द्रम्॥`
+<div class="js_include" url="/notes/sapiens/branches/Aryan/satem/indo-iranian/indo-aryan/jAti-varNa-practice/v1/persons/sage-bloodlines/AngIrasaH/prajAH_khyAtyAH/bharadvAjaH/bhAradvAjaH/articles/anurAdhA_35_r-ra-gan-tha-yat-ndra-mah-de-ika_en" unfilled newLevelForH1="3" includeTitle="false"> </div>
 
 ### 36. Śrī Śrīnivāsa Yatīndra Mahādeśika
 
-This Svāmī was born in Kāñcī district at Parandūr in the month of Āḍi under star Pūṣya. His *pūrvāśrama* name was Vidvān Vaṅgīpuram Raṅgācārya Svāmī. He became the pontifical head in the month of Āḍi in the year Sarvadhārī under star Svāti (13.8.1888).[^161]
-
-He stayed for sometime at Tiruvaḷḷūr, worshipping the Lord there and giving discourses on the Śrīvaiṣṇava religion and philosophy to his disciples. He was the brother of the 33rd Jīyar in his *pūrvāśrama* and was a famous exponent of *Śrībhāṣya* during his times.[^162] The Jīyar visited the following
-
-[^161]: There was a legal controversy in the appointment of this Jīyar. His predecessor, the 35th Jīyar (Kaḷathūr Svāmi) attained *paramapada* without appointing a successor. The 36th Jīyar was appointed by the disciples of the Ahobila Maṭha who were gathered at Tiruvaḷḷūr. Some of the disciples who were located outside Tiruvaḷḷūr desired to install the well-known pandit of Coladeśa, Śrī Saṭṭarka Vācaspati Kurucci Raṅgācārya Svāmī and hence filed a case in the High Court. However the judgement was in favour of Parandūr Svāmī and the problem was legally resolved. The related case and the ensuing judgement are recorded in the corresponding *Law Journal*. See *Ācārya vaibhavam*, p. 353.
-[^162]: It is stated that when this Jīyar attained *paramapada* Śrīmuṣṇam Śrī Svarṇam Kṛṣṇamācārya Svāmī is believed to have said that *Śrībhāṣyam* itself is 'dead and gone'. See *Ācārya vaibhavam*, p. 353.
-[]
-*divyadeśas* Śrīperumbūdūr, Kāñcī, Madurāntakam, Tiruahindrapuram, Kumbhakoṇam, Pullambūtaṅguḍi, Ādanūr, and Śrīraṅgam. He was respected for his depth of knowledge in *Tarka śāstra, Vedānta śāstra* and *Śrībhāṣya*.
-
-The Jīyar proceeded to Pādūr at the request of his disciples and stayed for sometime there lecturing on Vedānta Philosophy. He attained *paramapada* in the year Viḷambi in the month of Mārgaḻi, on pūrṇimā tithi (27.12.1898). The Jīyar's Bṛndāvanam is in the western *prākāra* of the Pādūr temple. His idol has been installed there by the 40th Jīyar later. He ruled over the pontificate for 10 years and 4 months.
-
-His Taniyan reads as under:
-
-`श्रीनारायणवेदमीलिपतिराट्पादारविन्दाश्रयं`
-`ख्यातश्रीशठकोपदेशिकमणेर्लब्धागमान्तद्वयम्।`
-`श्रीमद्रघुवरीणयोगिवरण्यस्यात्मरक्षाभरं`
-`सेवे श्रीनिधियोगिवर्यमनघं निर्बाधबोधोदयम्॥`
+<div class="js_include" url="/notes/sapiens/branches/Aryan/satem/indo-iranian/indo-aryan/jAti-varNa-practice/v1/persons/sage-bloodlines/AngIrasaH/prajAH_khyAtyAH/bharadvAjaH/bhAradvAjaH/articles/anurAdhA_36_r-r-niv-sa-yat-ndra-mah-de-ika_en" unfilled newLevelForH1="3" includeTitle="false"> </div>
 
 ### 37. Śrī Vīrarāghava Śaṭhakopa Yatīndra Mahādeśika
 
-This Svāmī was born in Piḷḷaippākkam near Śrīperumbūdūr in the year Krodhi in the month of Māśi (March 1845) under star Pūṣya. His father's name was Vīrarāghavācārya Svāmī, belonging to the famous Komāṇḍūr Iḷayavalli family. His *pūrvāśrama* name was Gopālācārya and he learnt the *ubhayavedānta* at the feet of his father. He had his *pañcasaṁskāra* done by the famous Tirupputkuḻi Svāmī (Mahāmahopādhyāya Kṛṣṇa Tātācārya). Completing *Adhyātma śāstra* first under the 33rd Jīyar, he studied next under
-[]
-the 34th Jīyar. Recognising his erudition, the 34th Jīyar (Attipaṭṭu Aḻagiasiṅgar) appointed him as the *Śrīkāryam* of the Ahobila Maṭha which post he continued under the 35th Jīyar also. He had his *prapatti* done by the 34th Jīyar. He learnt *Divyaprabandham* from a *Paramaikāntin* Śrī Śaṭhakopācārya of Kāyār.
-
-Then he proceeded to the *divyadeśas* of the South doing *maṅgalāśāsana* to the Āḻvārs en route. He participated in the Brahmotsava at Āḻvār Tirunagarī during the month of Māsi. He developed *vairāgya* and distaste for worldly life and had his *āpatsaṁnyāsa* (immediate asceticism) done by his Bhagavadviṣaya Ācārya Pūvirundavalli Śrīnivāsarāghavācārya Svāmī. He had his *preṣamantropadeśa* from Teṅkanikoṭṭai Svāmī at Tiruvaḷḷūr in the year Heviḷambi in the month of Āḍi on pūrṇimā tithi under star Uttarāṣāḍhā and was conferred the name of *Śrī Vīrarāghava Śaṭhakopa*. After the *Saṅkalpamahotsava*, the Svāmī proceeded to Kāñcī. He came to know that the 36th Jīyar had attained *paramapada* and complying to the request of his disciples he became the pontifical head in the year Viḷambi in the month of Thai (31.1.1899).
-
-The Jīyar proceeded to Tiruvahindrapuram where he restored the *utsavas* in the temple after settling the dispute among the Śrīvaiṣṇavas there.[^163]
-
-[^163]: *Śrī Nṛsiṁha Priyā*, Twelfth Annual Number, English edition, p. 35.
-[]
-He remained there to supervise the Brahmotsava in the temple and has documented his experiences in a beautiful record named *Vedāntadeśikotsava Vaibhavam* for the sake of posterity. Later, he proceeded to Śrī Nṛsiṁhapuram where he took ill suddenly and attained *paramapada* in the year Vikārī in the month of Mārgaḻi on pūrṇimā tithi (16.12.1899). This Svāmī did not nominate his successor and hence there was an interregnum for about five and a half years between 1899-1905. The Jīyar's Bṛndāvanam is at Śrī Nṛsiṁhapuram. He ruled over the pontificate for eleven months.
-
-His Taniyan reads as under:
-
-`अस्त्यत्रैव विशेषो बुध इति शठजित्सूनुहृन्मान्या मुनिभ्या`
-`मेकीभूयोदितस्यामिह निरुपाधिकं प्रेषितं सद्गुरुभ्याम्।`
-`वेदान्तद्वन्द्वमन्त्रप्रविविदिषुमुखैः शिक्षितं शान्तिगुप्त्यैः`
-`आदर्शं श्रीवीरराघवशठमथनगुरुं संयमीन्द्रं भजामि॥`
+<div class="js_include" url="/notes/sapiens/branches/Aryan/satem/indo-iranian/indo-aryan/jAti-varNa-practice/v1/persons/sage-bloodlines/vishvAmitraH/articles/anurAdhA_37_r-v-rar-ghava-a-hakopa-yat-ndra-mah-de-i_en" unfilled newLevelForH1="3" includeTitle="false"> </div>
 
 ### 38. Śrī Śrīnivāsa Śaṭhakopa Yatīndra Mahādeśika
 
-This Svāmī was born in the year Siddhārthi in the month of Thai on Śukla dvādaśī under star Tiruvādirai (Janurary 1860) at Kumbhakoṇam. His *pūrvāśrama* name was Tirukkuḍantai Ilanagar Gadādharapuram Śrīvatsāṅka Vidvān Cakravarthi Veṅkaṭācārya Svāmī. He was well-versed in *Tarkaśāstra* and had the good fortune of delivering lectures on Vedānta in the immediate presence of the 37th Jīyar and won accolades from him. As there was an interregnum of five and half years between the previous Jīyar and this Jīyar, the daily rituals of the Maṭha were carried out by the Śrīkāryam svāmī.
-[]
-The disciples appealed to the Government to appoint a head to the Ahobila Maṭha. The British Governor ordered the preparation of electoral rolls of the Maṭha's disciples and after the casting of votes, it was found that the majority favoured the Gadādharapuram Svāmī to be the head of the Maṭha.
-
-The Maṭha rose once again to become the centre of influence and revered seat of learning. The Jīyar became the pontifical head in the year Viśvāvasu in the month of Āḍi in pūrṇimā tithi under star Uttarāḍham (17.7.1905) at Nṛsiṁhapuram. He stayed for sometime there enlightening his disciples on *Granthacatuṣṭaya* and doing *pañcasaṁskāra* and *prapatti* to his devotees. He proceeded on *sañcāra* to Pullambūtaṅguḍi, Ādanūr, Kumbhakoṇam, Tiruvinnagar, Teralundūr, Tiruviṇḍalūr, Tirukkaṇḍiyūr, Tanjore, Appakūḍathān, Anbil, Vaḍuvūr, Tiruppuliyūr and Tirukkaṇṇapuram.
-
-A devotee from north named Bālamukundācārya became his disciple and it was with his help that the Uttara Ahobila Maṭha was established at Puṣkaram. He also renovated a number of Maṭha-buildings and Bṛndāvanams of previous Jīyars. Knowing that his end was nearing, he appointed a learned *Vyākaraṇa* Vidvān Raṅgācārya Svāmī as his successor. He attained *paramapada* in the year Saumya, in the month of Citra, on Kṛṣṇapakṣa aṣṭamī tithi (12.5.1909). His Bṛndāvanam is at Śrī Nṛsiṁhapuram. His idol was installed by the 40th Jīyar later. There are two available works about this Jīyar. They are []
-Kārakkurichi Vaṅgīpuram Vidvān and *Vaibhava Prakāśikā* by Vaṅgīpuram Raṅgācārya Svāmī.
-
-His Taniyan reads as under:
-
-`श्रीमच्छठारिजिह्वर्यवीरराघवशठारियतिशेखरदेशिकेन्द्रः।`
-`संप्रेक्षितं करुणया परिपूर्णबोधं श्रीश्रीनिवासशठकोपमुनिं भजामः॥`
+<div class="js_include" url="/notes/sapiens/branches/Aryan/satem/indo-iranian/indo-aryan/jAti-varNa-practice/v1/persons/sage-bloodlines/AngIrasaH/prajAH_khyAtyAH/bharadvAjaH/bhAradvAjaH/articles/anurAdhA_38_r-r-niv-sa-a-hakopa-yat-ndra-mah-de-ika_en" unfilled newLevelForH1="3" includeTitle="false"> </div>
 
 ### 39. Śrī Parāṅkuśa Yatīndra Mahādeśika
 
-This Svāmī was born in Rājamannārkōil (Mannārguḍi) in Urupattūr Cakravartī family in the month of Viśākhā under star Bharaṇi. He became the pontifical head in the year Saumya, in the month of Viśākhā on Śuklapakṣa dvitīyā tithi (21.5.1909). He was known in his *pūrvāśrama* as Vyākaraṇa Raṅgācārya. He took to the ochre robes at the instance of the 38th Jīyar. He visited Pullambūtaṅguḍi Ādanūr, and Rājamannārkōil. He renovated the Maṭha at Mannārguḍi and was instrumental in making a silver *maṇḍapa* for Lord Lakṣmī Nṛsiṁha. He also ordered the construction of the northern wall at the temple of Lord Vīrarāghava at Tiruvaḷḷūr. He performed *pañcasaṁskāra* and *bharanyāsa* to his devotees and gave lectures on philosophy and religion as propounded in the *granthacatuṣṭaya*.
-
-Feeling that his health was failing, he called upon Kārakkuricci Vidvān Veṅkaṭakṛṣṇamācārya Svāmī to take to the ascetic order and succeed him. He named his successor Śrī Raṅganātha Śaṭhakopa. He attained *paramapada* in the year Rākṣasa in the month of Viśākhā in Śuklapakṣa pañcamī tithi
-
-[]
-(20.5.1915). His Bṛndāvanam is at Mannārguḍi. He ruled the pontificate for six years.
-
-His Taniyan reads as under:
-
-`श्रीवीरराघवयतीन्द्रपदाब्जभृङ्गं श्रीमच्छठारियतित्त्रयं कृपाप्तबोधम्।`
-`श्री श्रीनिवासशठजिह्वलिपुर्यधीशान् पराङ्कुशयतीन्द्रगुरुं भजामः॥`
+<div class="js_include" url="/notes/sapiens/branches/Aryan/satem/indo-iranian/indo-aryan/jAti-varNa-practice/v1/persons/sage-bloodlines/bhRguH/dvitIyajanmani_bhRguH/chyavanaH/ApnavAna/aurvaH/jamadagniH/chakravarti-kulam/articles/anurAdhA_39_r-par-ku-a-yat-ndra-mah-de-ika_en" unfilled newLevelForH1="3" includeTitle="false"> </div>
 
 ### 40. Śrī Raṅganātha Śaṭhakopa Yatīndra Mahādeśika
 
-This Svāmī was born in Kārakkuricci Agrahāram on the banks of the river Tāmraparaṇī in the Vaṅgīpuram family in the year Virodhikṛt in the month of Mārgaḻi under star Viśākhā. He became the pontifical head in the year Pramādica in the month of Caitra under star Pūṣya (17.4.1913). After the 39th Jīyar attained *paramapada* in May 1915, this Svāmī proceeded on his *divyadeśasañcāra* to Śrīraṅgam, Āḻvār Tirunagari, Tirumāliruñjōlai and then proceeded to Hyderabad.
+<div class="js_include" url="/notes/sapiens/branches/Aryan/satem/indo-iranian/indo-aryan/jAti-varNa-practice/v1/persons/sage-bloodlines/AngIrasaH/prajAH_khyAtyAH/bharadvAjaH/bhAradvAjaH/articles/anurAdhA_40_r-ra-gan-tha-a-hakopa-yat-ndra-mah-de-ik_en" unfilled newLevelForH1="3" includeTitle="false"> </div>
 
-During that period, Ahobilam had become inaccessible because of the fear of dacoits and evil spirits. It should be said to the credit of this Svāmī that he was able to allay these fears of the devotees by his *mantric* powers. He visited Ahobilam and performed worship to the *Nava Nṛsiṁhas* there. Many devotees resorted to his holy feet for freedom from miseries of this world and bliss in the world thereafter. He ordered many gold and silver vessels to be made, which were utilised for the worship of the Lord. He built Maṭhas at many places and was instrumental in making the Maṭha rich and prosperous.
-
-[]
-He wrote the *Maṇipravāḷa Dīpikā* which elucidates in simple term, the philosophical truths found in the *Śrībhāṣya*. He also wrote the *Satsampradāya Prakāśikā* and *Śrībhāṣya dūṣaṇaparihāra*.[^164] He also established an Agrahāra called *Śrī Raṅganātha Śaṭhakopapuram*. Many treatises have been written extolling the Jīyar's erudition - *Yatīndra Guṇadarpaṇa, Śrī Raṅganātha Śaṭhakopa Yatīndra Mahādeśika Śatakam* and *Paramācārya Navaka*. His devotion to Lord Nṛsiṁha earned accolades for him from his disciples who lovingly called him "*Śrī Lakṣmī Nṛsiṁha Divya Pādukā Sevaka*."
-
-He visited Tirumala, Tirunārāyaṇapuram, Madurai and Tuvarimān. Realising that his health was failing, he called upon one of his disciples, Śrī Gopāla Rāmabhadrācārya Svāmī to succeed him as the pontifical head. He attained *paramapada* in the year Dundubhi, in the month of Thai on Kṛṣṇapakṣa trayodaśī tithi (14.1.1923). His Bṛndāvanam is at Tuvarimān *agrahara*. He ruled the pontificate for 9 years and 9 months.
-
-His Taniyan reads as under:
-
-`श्रीमच्छठारियतिशेखरलब्धबोधं श्रीरङ्गनाथयतिपुर्यकृपेकपाम्।`
-`श्रीमत्पराङ्कुशयतीन्द्रदयावलम्बं श्रीरङ्गनाथशठकोपमुनिं भजामः॥`
-
-[^164]: All these works are published.
-
-[]
 ### 41. Śrī Lakṣmī Nṛsiṁha Śaṭhakopa Yatīndra Mahādeśika
 
-This Svāmī was born in Kārakkuricci agrahāram in Vādhūla gotra in the year Ānanda in the month of Mārgaḻi under Pūraṭṭādi star (Dec. 1854). His *pūrvāśrama* name was Taṭṭai Gopāla Rāmabhadrācārya Svāmī. He became the pontifical head in the year Dundubi in the month of Thai (17.1.1923). He was the oldest Jīyar to became the pontifical head of Ahobila Maṭha. It is to be noted that even at this advanced age, this Svāmī performed his daily duties (*nityakarmas*) to perfection. He gave religious discourses on the *granthacatuṣṭaya* as also on *Nyāyasiddhāñjana* and *Śatadūṣaṇī*. He travelled from Tuvarimān up to Rāmeśvaram in the South and Tirumala in the North. Taking into consideration his age and the prevailing mode of transport and poor road conditions, his *divyadeśa sañcāra* performing *maṅgalāśāsana* to the Lord and doing *pañcasaṁskāra* should be commended. He has authored the following works: *Śrī Lakṣmī Nṛsiṁha Dhyānasopāna, Śrī Vedapādāśīstava, Daśāvatāra Vedapādastava, Nityaprārthanākārikāvalī, Ācāryadinacaryā* and *Śrī Mahāsvāmigadya* (on the 34th Jīyar).
-
-The Jīyar was able to acquire nearly two and a half lakh Rupees worth of land for the Ahobila Maṭha. He ordered the construction of new buildings for Ahobila Maṭha at Tirumala, Tiruppullāṇi and Vaḍuvūr. He installed the idols of the 33rd and 34th Jīyars in the silver *maṇḍapa*. He also installed the idol of 40th Jīyar and also his own image at Tiruvaḷḷūr. He also made anew
-
-[]
-the Śrī Śaṭhāri in the silver *maṇṭapa*. Finding his health to be failing, he appointed Māḍabhūṣi Iñjimeḍu Vidvān Raṅganāthācārya as his successor after initiating him into the ascetic order with full honours. He was named Śrī Raṅga Śaṭhakopa Yatīndra Mahādeśika. However, he recovered soon and for nearly 13 years both the Jīyars adorned the Ahobila Maṭha. He attained *paramapada* on Śuklapakṣa pañcamī tithi. His Bṛndāvanam is at *Daśāvatāra sannidhi* at Śrīraṅgam.
-
-His Taniyan reads as under:
-
-`श्रीमच्छठारिंशठकोपयतीन्द्ररङ्ग-कार्यात्मजातमुनिभ्यः गुरुसार्वभौमैः।`
-`संप्रेक्षितं करुणया परिपूर्णबोधं लक्ष्मींनृसिंहशठकोपमुनिं भजामः॥`
+<div class="js_include" url="/notes/sapiens/branches/Aryan/satem/indo-iranian/indo-aryan/jAti-varNa-practice/v1/persons/sage-bloodlines/bhRguH/dattakAH/taTTai-kulam/articles/anurAdhA_41_r-lak-m-n-si-ha-a-hakopa-yat-ndra-mah-de_en" unfilled newLevelForH1="3" includeTitle="false"> </div>
 
 ### 42. Śrī Śrīraṅga Śaṭhakopa Yatīndra Mahādeśika
 
-This Svāmī was born in Iñjimeḍu in Bhāradvāja Gotra in the year Bahudhānya in the month of Thai under star Uttarāṣāḍha (21.1.1879). He was known in his *pūrvāśrama* as Vidvān Iñjimeḍu Raṅganāthācārya. He had his Vedāntic teachings under Śrīmuṣṇam Svāmī (Svarṇam Kṛṣṇamācārya Svāmī) and had *bharanyāsa* done by him. In recognition of this Svāmī's erudition he was appointed as the *Āsthāna vidvān* by the 41st Jīyar. Under instructions from his *guru*, he wrote *sampradāya granthas* like *Uktiniṣṭhābharaṇam, Nyāsaniṣṭhāmīmāṁsā* and also *vyākhyāna* on the *Rahasyatrayasāra* called the *Sārabodhinī*. He also wrote *śrāddhamantrabhāṣyam, Upākarmanirṇaya, Kṛttikādīpanirṇaya, Śrīvaiṣṇavasadācāranirṇaya* and *Gītārthasaṅgra-
-
-[]
-*havyākhyāna*. He wrote a *bhūmikā* (Preface) for *Tattvatīkā* and *Viśiṣṭādvaita Kośa* (a dictionary of Viśiṣṭādvaita terms). He was initiated into asceticism in the year Śukla in the month of Caitra (April 1929). He became the pontifical head in the year Viṣu, in the month of Aippaśi (24.10.1941). He was instrumental in establishing a *Vedapāṭhaśālā* at Madhurāntakam and also bringing out a monthly journal of Ahobila Maṭha, *Śrī Nṛsiṁhapriyā* and in establishing a Maṭha at Bombay. The Veda Pāṭhaśālā has since developed into a famous centre of learning and is flourishing well in present day, and is sought after by young students eager to learn the Vedas. The Monthly Journal is having a wide circulation in the present day. The Chief Editor of the journal is the Ahobila Maṭha Jīyar and his editorial provides interesting reading to students of philosophy and religion and laymen alike. The Ahobila Maṭha at Bombay (Chembūr) is the centre of attraction to the Maṭha's devotees there, and is flourishing well under the patronage of Śrīvaiṣṇava *Śrīsannidhiśiṣyas*.
-
-He travelled from Śrīraṅgam to Hyderabad and then to Tirunārāyaṇapuram, Kāñcī and Tiruvaḷḷūr. Finding that his health was failing, he appointed Paruthipaṭṭu Vaṅgīpuram Vidvān Lakṣmī Nṛsiṁhācārya Svāmī as his successor who was formally initiated into the ascetic fold in Vikṛti year in the month of Thai (7.2.1951). For two years both the Jīyars adorned the Ahobila Maṭha and enlightened the disciples in Śrīvaiṣṇava Sampradāya. The
-
-[]
-elder Jīyar attained *paramapada* in the year Nandana, in the month of Māsi in Kṛṣṇapakṣa prathamā tithi (1.3.1953). His Bṛndāvanam is at Tiruvaḷḷūr. He ruled the pontificate for twenty-four years and one month.
-
-Śrī Pādūr Purāṇam Svāmī (Śrī Rāghavācārya) has written a work called *Vaibhava Sudhā* in 500 verses about this Svāmī.
-
-His Taniyan reads as under:
-
-`श्रीरङ्गेशयतीन्दुना करुणास्री स्रावितिं प्रेषितं`
-`ख्यातश्रीरङ्गसिंहकारिमुनिनाऽऽबुद्धजेन्द्रिन्द्रम्।`
-`दान्तिशान्तिदयादिभिः शुभगुणैर्भान्तं बुधाग्रेसरं`
-`श्रीमद्रङ्गशठारियोगिनृपतिं श्रेयोनिधिं संश्रये॥`
+<div class="js_include" url="/notes/sapiens/branches/Aryan/satem/indo-iranian/indo-aryan/jAti-varNa-practice/v1/persons/sage-bloodlines/AngIrasaH/prajAH_khyAtyAH/bharadvAjaH/bhAradvAjaH/articles/anurAdhA_42_r-r-ra-ga-a-hakopa-yat-ndra-mah-de-ika_en" unfilled newLevelForH1="3" includeTitle="false"> </div>
 
 ### 43. Śrī Vīrarāghava Śaṭhakopa Yatīndra Mahādeśika
 
-This Svāmī was born to Devanārvilāham Vidvān Paruthipaṭṭu Vaṅgīpuram Tiruvenkaṭācārya Svāmī in the year Plava, in the month of Kṛttikā under star Pūrāḍa. His *pūrvāśrama* name was Vidvān Lakṣmī Nṛsiṁhācārya Svāmī. He graduated from Tiruvaiyāru College taking his degree in Tarka and was awarded the Tarka Śiromaṇi title. He was also the Principal of Madhurāntakam College. He was a *pañcakāla parāyaṇa* who considered his own house to be a temple. He took to asceticism in Vikṛti year in the month of Thai (9.2..1951). He travelled from Rāmeśvaram in the south to Himālayas in the north and performed one of his *cāturmāsyavratas* at Ṛṣīkeśa. He built *Vedapāṭhaśālās* at Madhurāntakam and Pādūr and renovated the Rājagopuram at Pullambūtaṅguḍi and Tiruvaḷḷūr. He renovated the
-
-[]
-Ahobila Maṭhas at Cuddappa, Vānamāmalai and Tirukkōṭṭiyūr. Many golden utensils were ordered to be made for the worship of Lord Lakṣmī Nṛsiṁha. A golden palanquin was also made for the Lord.
-
-The Jīyar contributed many articles to journals like *Vedāntadīpikā* and *Śrī Nṛsiṁhapriyā* and also published some works of Attipaṭṭu Jīyar. After finishing his *cāturmāsyavrata* at Ṛṣīkeśa, the Jīyar came to Delhi, where he stayed for sometime doing *pañcasaṁskāra* and *prapatti* to those who resorted to his holy feet.
-
-While returning South from Delhi, the Jīyar fell ill and attained *paramapada* at Naimiśāraṇya in the year Hemalamba, in the month of Kṛttikā on Śuklapakṣa tṛtīya tithi (24.11.1957). His Bṛndāvanam is at Naimiśāraṇya. He was the only Jīyar to have travelled so far across the length and breadth of India. He ruled the pontificate for five years and ten months.
-
-His Taniyan reads as under:
-
-`श्रीमत् श्रीरङ्घपूणवीरराघवारिपुणा संयमीन्द्रेण दृब्`
-`न्यस्तात्मानं नृसिंहं नृहरिश्ठजिह्वागिणेतुः प्रसादात्।`
-`प्राज्ञ-श्रीरङ्गकारिप्रभवयतिपतिः प्रापितलक्ष्मींनृसिंहा-`
-`स्थानं सेवे यतीन्द्रं सकलगुणनिधिं वीरराघ्वशठारिम्॥`
+<div class="js_include" url="/notes/sapiens/branches/Aryan/satem/indo-iranian/indo-aryan/jAti-varNa-practice/v1/persons/sage-bloodlines/AngIrasaH/prajAH_khyAtyAH/bharadvAjaH/bhAradvAjaH/articles/anurAdhA_43_r-v-rar-ghava-a-hakopa-yat-ndra-mah-de-i_en" unfilled newLevelForH1="3" includeTitle="false"> </div>
 
 ### 44. Śrī Vedānta Deśika Yatīndra Mahādeśika
 
-This Jīyar was born in Mukkūr on the banks of the river Ceiyyār to Vidvān Raṅgācārya Svāmī and Raṅganāyakī, in the year Manmatha in the
-
-[]
-month of Āvaṇi under star Hastā (August 1895). His *pūrvāśrama* name was Mukkūr Rājagopālācārya Svāmī. He under_c_went his studies in the *Vedapāṭhaśālā* at Śrīmuṣṇam. He studied Śrīvaiṣṇava theology under renowned scholars like Taiyyār Māḍabhūṣi Śrīnivāsācārya, Śrīmuṣṇam Kṛṣṇamācārya and Naḍādūr Kṛṣṇamācārya. He also gained a strong foundation in *Tarka śāstra* from Śrī Cakravartyācārya Svāmī of Tillayāmbur. Śrī Kāśī Kuppusvāmī Aiyaṅgār taught him the *Divyaprabandham*. Soon he established himself as an able teacher and began to give religious and philosophical discourses which were appreciated by connossieur and common man alike.
-
-However he was called upon by the 40th Jīyar to accompany him in his wide travels at the instance of the 41th Jīyar . He took charge of the affairs of the Ahobila Maṭha at Kāñcī. He became the Āsthāna Vidvān of the Ahobila Maṭha during the reign of the 42nd Jīyar.
-
-During the brief period of the 43rd Jīyar's reign, Śrī Rājagopālācārya accompanied him in his sojourn to North India, and when the Jīyar left for his heavenly abode in the holy land of Naimiśāraṇya, he was called upon by his disciples to take over the leadership of the Maṭha. He was reluctant at first, but he found the call of duty to be irresistible and in the year Hemalamba in the month of Kṛthikā under Śravaṇa star, he donned the ochre robes and became the pontifical head on 27.11.1957 and settled down to purposive work. Before
-
-[]
-returning to the South, he visited Puṣkara where his lectures in Sanskrit and Hindi on *Śrīmad Rahasyatrayasāra* received wide acclaim. From Puṣkara he went to Tirumala and then to Tirukkaṇḍalam where he composed *Śrī Lakṣmī Nṛsiṁha Karāvalamba Stotra*. During the first 25 years of his pontificate he travelled far and wide reaching upto Rāmeśvaram in the South, widening the circle of Śrīvaiṣṇavas and strengthening the base of Śrīvaiṣṇavism by training scholars in Śrīvaiṣṇava lore and renovating Vaiṣṇava temples.
-
-The annual Mālola Vidvatsadas became a memorable event in his time, which attracted scholars from far and wide. He was also instrumental in setting to metre the *Śrībhāṣya* to make it easy for memorising. He was endowed with excellent communication skills and could put across his point to the layman and philosopher alike. He has authored the following works:-
-
-*Śrī Lakṣmī Nṛsiṁha Karāvalamba Stotra, Śārīraka Adhikaraṇakramabodhinī, Brahmasūtrārthapadyamālikā, Viśiṣṭādvaita-siddhāntatattvasaṅgraha, Lakṣmīnṛsiṁhaprapatti, Dayāsāgaraśataka, Pañcāmṛta stotra, Maṅgalamālikā* relating to all the Jīyars of Ahobila Maṭha and *Sadupadeśa*.
-
-His *Dayāsāgaraśatakam* is in praise of Lakṣmī Nṛsiṁha and the Jīyars of Ahobila Maṭha who have propagated the worship of the Lord Mālola Nṛsiṁha all over the country. Written in simple Sanskrit, the poem has universal appeal. The Lord is imagined as an ocean of compassion
-
-[]
-(*dayāsāgara*), a fire that burns the evil past of the devotees, a repository of good qualities mentioned in the *Tāpanīya Upaniṣad* and an all-encompassing companion who takes within his fold the prayers of Brahmins, Ceñchus the hunters, farmers and soldiers with equal pleasure. From the 53rd verse onwards Mālola journeys down the hierarchy of the Jīyars of Ahobila Maṭha. The 98th verse is autobiographical.
-
-In keeping with the vision of the founder of Ahobila Maṭha, the Jīyar was a great builder. He established a Bṛndāvana at Naimiśāraṇya for the 43rd Jīyar, built a temple at Mukkūr, Nammāḻvār's *sannidhi* at Kāñcī, established a Maṭha at Pullambūtaṅguḍi, built a *sannidhi* for Tāyār at Iñjimeḍu, a Rājagopuram at Ahobilam, a *maṇṭapa* for Citra-utsava at Tiruvaḷḷūr, a temple to Lakṣmī Nṛsiṁha, Lakṣmī Nārāyaṇa and Lord Hayagrīva and a *Kalyāṇamaṇṭapa* at Bombay, the Hṛttāpanāśinī tank at Tiruvaḷḷūr, and established Ahobila Maṭhas at Tiruvahindrapuram, Hyderabad, Bangalore and Vānamāmalai, and a large building for the Sanskrit College at Madhurāntakam. When one lists all these intellectual and administrative achievements in a *saṁnyāsin*'s life, a good deal of which has to be spent in the ritural worship of the presiding deity Śrī Malola Nṛsiṁha, one will be struck with a sense of wonder.
-
-All this work pales into insignificance beside the Jīyar's launching the construction of the Śrīraṅgam Rājagopuram when he entered his 84th year, in
-
-[]
-1979. When he intimated this idea (which was conveyed to him through a dream by Lord Lakṣmī Nṛsiṁha) to his disciples, they were wonderstruck by the magnitude of the task as also the Jīyar's advanced age. But backed by immense reserves of will power, and armed with his engineering intuition and guided by child-like faith he went ahead with his task ordained by the Lord. Making arrangements for financial expenses which crossed the one crore mark, he personally supervised the construction work day in and day out. The residents of Śrīraṅgam will bear ample testimony to his untiring efforts which reached completion in 1985. With 13 tiers built at a cost of Rs.15 million, the Rājagopuram is the tallest tower in Asia, 165 feet in length and 150 feet in breadth and rising up to 226 feet in height.
-
-An intellectual, a spiritual guide, a generous benefactor, a great builder, the Jīyar was also a great lover of art. Despite his tiring schedule, the Jīyar always had time to encourage artists who spread the message of *bhakti* (devotion). When he found that his health was failing, he called upon the *āsthāna Vidvān* Villivalam Kṛṣṇamācārya to take over the Maṭha affairs after granting him the ochre robes in the year Prajāpati, in the month of Aippasi (21.10.91). This Jīyar performed over 35 *cāturmāsyavratas* and attained heavenly abode in the year Aṅgirasa in the month of Āḍi (16.8.92). His Bṛndāvanam is at Śrīraṅgam.
-
-[]
-His Taniyan reads as under:
-
-`श्रीरङ्गनाथशठकोपयतीन्द्रदृष्टं लक्ष्मींनृसिंहलज्जितकरुणैकपात्रम्।`
-`श्रीवीरराघवशठकोपमुह्यम् वेदान्तदेशिकयतीन्द्रमहं प्रपद्ये॥`
+<div class="js_include" url="/notes/sapiens/branches/Aryan/satem/indo-iranian/indo-aryan/jAti-varNa-practice/v1/persons/sage-bloodlines/AngIrasaH/prajAH_khyAtyAH/bharadvAjaH/bhAradvAjaH/articles/anurAdhA_44_r-ved-nta-de-ika-yat-ndra-mah-de-ika_en" unfilled newLevelForH1="3" includeTitle="false"> </div>
 
 ### 45. Śrī Nārāyaṇa Yatīndra Mahādeśika
 
-This Svāmī was born in Villivalam in North Arcot district in Akṣaya year in the month of Kārtikai under star Uttaraṭṭādi (December 12,1926) to Paḷaveri Cakravartī Nṛsiṁhācārya Svāmī and Raṅganāyakī. His *pūrvāśrama* name was Kṛṣṇamācārya Svāmī. He studied at the feet of his father, but after his father's demise at a very early age, he turned to his elder brother Nārāyaṇācārya Svāmī for guidance. He had his *upākarma* done by his elder brother at the appropriate time. The requisite basic education necessary for under - standing the Śrīvaiṣṇava philosophy was imparted by the Svāmī's elder brother who was conferred the title of *Vedāntavādavadūka* for his proficiency in philosophy.
+<div class="js_include" url="/notes/sapiens/branches/Aryan/satem/indo-iranian/indo-aryan/jAti-varNa-practice/v1/persons/sage-bloodlines/bhRguH/dvitIyajanmani_bhRguH/chyavanaH/ApnavAna/aurvaH/jamadagniH/chakravarti-kulam/articles/anurAdhA_45_r-n-r-ya-a-yat-ndra-mah-de-ika_en" unfilled newLevelForH1="3" includeTitle="false"> </div>
 
-Śrī Kṛṣṇamācārya was a student of the Madras University passing the Nyāya Śiromaṇi Certificate in 1949 with honours, from the Madurāntakam college. He received the first prize for general proficiency. Later, he had the good fortune of learning the *nyāya* and *mīmāṁsa śāstras* at the feet of the 42nd and 43rd Jīyars of Ahobila Maṭha. He had served as Tamil Pandit in the Ramakrishna Vidyalaya, Chingleput for four years from 1956 and later, as
-
-[]
-Nyāya Professor in the Śrī Ahobila Maṭha Sanskrit College, Madurāntakam till 1965. He was appointed as the *Āsthāna Vidvān* of the Maṭha by the 44th Jīyar in 1966 and he had been the joint-editor of the journal "*Śrī Nṛsiṁha Priyā*" (Tamil) since 1982.
-
-Settling down at Madras Śrī Kṛṣṇamācārya had been regularly giving discourses in *Śrībhāṣya, Śrīmad Rahasyatrayasāra, Śrīmad Rāmāyaṇa, Śrīmad Bhāgavatam, Tiruppāvai* and *Bhagavad Gītā* at various places in the country for the past 30 years. His discourses delivered in the conventional style on the *granthacatuṣṭaya* were a source of perennial interest to his friends and disciples. He was a Board Member of the Ahobila Maṭha Sanskrit Vidyā Abhivardhinī Sabhā which manages the Maṭha's Oriental High Schools at Madurāntakam and West Mambalam, as also the Sanskrit College at Madurāntakam and in this capacity his contribution is significant. His scholarly commentaries on the *Upaniṣads* and *Viṣṇu Pūrāṇa* which are published serially in the "*Śrī Nṛsiṁha Priyā*" have now been compiled and published in book form by Śrī Viśiṣṭādvaita Research Centre, Madras.
-
-The 44th Jīyar suddenly took ill in October 1991, and immediately sent for Śrī Kṛṣṇamācārya to take up the reins of the Maṭha. His formal induction into *saṁnyāsāśrama* amidst traditional rituals took place on October 21st 1991. It will be significant to note that Śrī Kṛṣṇamācārya had his *pañcasaṁskāra* from the 42nd Jīyar, *bharanyāsa* under 43rd Jīyar and
-
-[]
-*preṣamantropadeśa* from the 44th Jīyar at Śrī Ahobilam. He recalls to this day, with great veneration, his close association with these Ācāryas and mentions nostalgically many interesting ancedotes during the short period when he was called upon to attend to the personal needs of the 42nd Jīyar for sometime.[^165]
-
-Once the formal *paṭṭābhiṣeka* cermony (24.8.1992) was over, His Holiness took the *āśrama* name of "*Śrī Vaṇ Śaṭhakopa Śrī Nārāyaṇa Yatīndra Mahādeśika*"[^166] and donned the *haṁsamudrā* (signet ring) to execute the administrative duties which invariably form part of the pontifical head's officaldom. He took to his task with seriousness, and the five years of his pontifical rule are enough testimony to his capacity as a good administrator. He was a scholar (*vidvān*) and a capable administrator (*samartha*).[^167] The *Śrīkāryam* of Ahobila Maṭha has listed four outstanding qualities of the present Jīyar. They are: *dātṛtva, priyavaktṛtva, dhīratva* and *ucitajñatā*.[^168] which qualities cannot be acquired, but are only natural to him. The Jīyar has stated in no uncertain terms after his assumption of the pontifical office that his duty was only to live up to the training, guidance and ideals of his *pūrvācāryas* and carry on the torch of their glorious tradition for the benefit
-
-[^165]: *Śrī Nṛsiṁha Priyā*, part 2, Nov. 1994, p. 50. See also *Saptati Malar*, p. vii, 21st Nov. 1996.
-[^166]: In respectful memory of his brother Śrī Nārāyaṇācārya.
-[^167]: *Saptati Malar*, p. 59.
-[^168]: Ibid. p. 58.
-
-[]
-of *śiṣyas* and aspirants. Adhering to the guidelines laid by Svāmī Deśika, His Holiness enlightens the masses by his discourses and interesting educative writings, and performs his daily and enjoined duties through his dedicated *ārādhanā* to Śrī Mālola Nṛsiṁha - "*Adhyātmagranthanirmāṇam, anekeṣāṁ ca bodhanam, arcāvatāra sevā ca*."
-
-The Jīyar took upon himself the task of making the forest shrines of Ahobilam more accessible to the devotees, by taking Śrī Mālola Nṛsiṁha (*utsava* deity) to Ahobilam for eight times and providing the pleasure of having the *darśan* of the *mūla* and *utsava* idols in unison for five times starting from 26.11.1992, on 3.3.1993, 3.10.1993, 20.3.1994 and 8.10.1995. He was instrumental in constructing 32 steps leading to the Bhairava tank at Ahobilam at a cost of Rs.15,000. In March 1993, His Holiness bedecked Lord Prahlādavarada at Ahobilam with golden *śaṅkha, cakra* and *abhayahasta*, a golden crown and foot-rest and a golden *yajñopavīta* at a cost of Rs.17 lakhs. In October 1994, he renovated the holy tank in front of the Ahobilam temple. He performed the *abhigamana* and *ijyārādhana* for Śrī Mālola Nṛsiṁha in the *maṇṭhapa* adjoining the tank on 31.10.1996. A new chariot was ordered to be made for Lord Prahlādavarada at a cost of Rs.24 lakhs and this was presented on 5.3.1996 and on this occasion a new pathway leading to Śrī Chatravaṭa Nṛsiṁha *sannidhi* was laid.
-
-[]
-The Jīyar's contributions to the renovation of other *divyadeśa* temples are innumerable and his visit to Badrīkāśrama is a memorable one, as those who travelled in his entourage will vouchsafe. Suffice it to say, he has travelled across the length and breadth of India[^169] in his onerous task of carrying out the divine command of Lord Nṛsiṁha. His literary contribution is also very significant. Noteworthy among his works is the *Sudhīpriyā*, a *nithyagrantha* commentary on the *Śrīvaiṣṇavasadācāranirṇaya* of Śrī Raṅganātha Yatīndra, the 26th pontiff. It took nearly seven valuable years to compile this work and its speaks volumes for the Jīyar's *Ācārya bhakthi* because he had undertaken this work at the instance of the 42nd Jīyar. He has performed four *cāturmāsya vratas*. The establishment of several Trusts to take care of the various activities of the Maṭha is a signficant event during the Jīyar's pontifical rule. They are: the Save Trust, Smart Trust, Samrāṭ Trust, Viśiṣṭādvaita Research Centre and Śrī Nṛsiṁha Priyā Trust.[^170] In the midst of his very busy schedule the Jīyar is presently writing a commentary on *Śrīmad Rahasyatrayasāra* which is being published serially in the *Śrī Nṛsiṁha Priyā*.
-
-Carrying the mantle of his forbears in propagating the Śrīvaiṣṇava religion and philosophy, His Holiness, the 45th Jīyar of Ahobila Maṭha
-
-[^169]: For a detailed account of H.H. the Jīyar's sojourns, see *Saptati Malar*, pp. 32-38.
-[^170]: For details see *Saptati Malar*, pp. 107 - 108.
-
-[]
-demonstrates how spirituality and monasticism can be effectively practised in a secular society.
-
-His Taniyan reads as under:-
-
-`श्रीमदूरङ्गशठारिसंयमिधुरन्धरलब्धधृगान्तसद्व्यं`
-`श्रीमद्वीररघुद्वहस्ययमिहृब्जात्स्थायिपादार विन्दाश्रयम्।`
-`श्रीमद्देवयदेशिकम्पतेः कारुण्यवीक्षास्पदं`
-`सेवे रघुपरीणशासनवशं नारायण योगिनम्॥`
-
-The above is a brief description of the lives of the saints of Śrī Ahobila Maṭha. The onerous task started by Śrī Ādi Vaṇ Śaṭhakopa is continuing into the future also.
-
----
 
 []
 ## SELECT WORKS
