@@ -1,5 +1,5 @@
 +++
-title = "+परित्यज्य — SV-टिप्पनी-विमर्शः"
+title = "परित्यज्य — SV-टिप्पनी-विमर्शः"
 +++
 
 Evaluation (2026-12-25, Gemini Hydrogen) of SV's comment on Ahobila Nārāyaṇa Muni's (*Rahasya-traya-jīvātu*, Ch. 3 *Carama-śloka*) remark at the close of his summary of Vedānta Deśika's interpretation of *sarva-dharmān parityajya*.

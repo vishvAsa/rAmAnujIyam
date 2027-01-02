@@ -41,7 +41,7 @@ Tracking imports from `/media/vvasuki/vData/text/granthasangrahaH/AgamaH/vaiShNa
 - `YOGAVALLĪ.pdf` (`GPT 5.5 Th?`) → `kriyA/venkaTa-nAtha-shAkhA/gopAla-deshika-shAkhA/tirumalai-kRShNamAchAryaH/yoga-vallI.md`
 - `Bhedavada Anantacharya English Translation.pdf` (`GPT 5.5 Th?`) → `tattvam/pramANa-sankalanam/advaita-khandana_bhedavada/`
 - `Pramanyavada_Khandana_Translation.pdf` (`GPT 5.5 Th?`) → `tattvam/pramANa-sankalanam/madhva-parapaksha-khandana_pramanyavadakhandana/`
-- `tirucchanda-viruttam-vyakhya-uttamur.md` (`उत्तमूर् वीरराघवाचार्यः (En)`) → `kAvyam/drAviDam/4k-divya-prabandha/sarva-prastutiH/05_tiruch-Chanda_viruttam_tiru-maLHisai-ALHvAr_752-871/_index.md`
+- `tirucchanda-viruttam-vyakhya-uttamur.md` (`उत्तमूर् वीरराघवाचार्यः (En)`) → `rAmAnujIya-kAvyam/content/drAviDam/4k-divya-prabandha/sarva-prastutiH/05_tiruch-Chanda_viruttam_tiru-maLHisai-ALHvAr_752-871/_index.md`
 
 ### `AgamaH_vaiShNavaH` & Other Repos
 - `Lakshmi_Tantra_English_Translation_Chapters_1-57.md` (`GPT 6 Sol.`) → `AgamaH_vaiShNavaH/.../divyasamhita_laksmitantra/sarva-prastutiH/01..14.md`
@@ -85,7 +85,7 @@ Tracking imports from `/media/vvasuki/vData/text/granthasangrahaH/AgamaH/vaiShNa
 | Hayaśīrṣopākhyāna main chapters | `Hayashira_Upakhyana_complete_English_translation.md` | GPT 5.6 Sol. | `mahAbhAratam/.../347_hayashira-upAkhyAnam_abhinava-ranganAtha-TIkA/` | Done (`00`, `01_bhUShaNam`, `02_dIdhiti-sheShaH`) |
 | Pārameśvara Ch. 2+ excerpts (check coverage) | `Paramesvarapadyavivrti_Nrsimhajvan_Unabridged_Philosophical_Translation.md` | GPT 5.6 Sol. | `AgamaH_vaiShNavaH/.../parameshvara-saMhitA/` | Done (`001` covers full philosophical selection & Appendix) |
 
-### Batch B — Divya Prabandham (`4k-divya-prabandha/sarva-prastutiH/`)
+### Batch B — Divya Prabandham (`rAmAnujIya-kAvyam/content/drAviDam/4k-divya-prabandha/sarva-prastutiH/`)
 | Work | Source File(s) in `Trans gpt.rar` | Model | Target Path | Status |
 | :--- | :--- | :--- | :--- | :--- |
 | Tiruppallāṇḍu PVP (EN) | `tiruppallandu_vyakhyanam_no_opening_notes.pdf` | Claude / 5.5 | `01_tirup-pallaNDu.../00_tiru-pallANDu` | Done |

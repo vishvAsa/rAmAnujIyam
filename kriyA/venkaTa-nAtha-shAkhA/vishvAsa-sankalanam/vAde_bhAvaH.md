@@ -90,7 +90,7 @@ Video: [TW](https://youtu.be/FBmo0YvfPgA)
 > सॆऱिव् इल्लाप् बुद्धर्-उडऩ् **सेर्न्दु कॆट्टार्**  
 जीवऩैयुम् ईशऩैयुम् **चितैक्कप् पार्त्तार्** *
 
-[TW](/rAmAnujIyam/kAvyam/drAviDam/4k-divya-prabandha/bAlochita-sangrahaH) ।
+[TW](/rAmAnujIya-kAvyam/drAviDam/4k-divya-prabandha/bAlochita-sangrahaH) ।
 
 #### Cause-speculation
 > तद् इदम्  
@@ -145,7 +145,7 @@ yAmuna is more like VD - much more brutal fun.
 दार्शनिक-हास्यानि - [TW](https://groups.google.com/g/hindu-vidyA/c/TQ1M9HVxf4g)
 
 ## क्वचिद् असहिष्णुता
-दिव्य-प्रबन्धेषु यथा - [TW](/rAmAnujIyam/kAvyam/drAviDam/4k-divya-prabandha/bAlochita-sangrahaH) । 
+दिव्य-प्रबन्धेषु यथा - [TW](/rAmAnujIya-kAvyam/drAviDam/4k-divya-prabandha/bAlochita-sangrahaH) । 
 
 ## वितण्डा-पात्रम्
 सङ्कल्पसूर्योदये [वादयति](/kAvyam/laxyam/rUpakam/sankalpa-sUryodayaH/sarva-prastutiH/02_pratimata-bhangaH/) -
