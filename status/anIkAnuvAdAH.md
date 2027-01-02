@@ -33,14 +33,14 @@ Tracking imports from `/media/vvasuki/vData/text/granthasangrahaH/AgamaH/vaiShNa
 - `Siddhantasiddhanjana-English-Translation.pdf` (`GPT 5.5 Th?`) → `lokAchAryAdi/content/tattvam/anantAryaH/siddhAnta-siddhAnjanam/01b..04b.md`
 - `Sariravada_Translation.docx` (`GPT 5.5 Th?`) → `lokAchAryAdi/content/tattvam/anantAryaH/sharIravAdaH.md`
 - `Sri-Vibhutva-Nirnaya_translation.pdf` (`GPT 5.5 Th?`) → `lokAchAryAdi/content/tattvam/private/vAdhUla-varadaH_shrI-vibhutva-nirNayaH.md`
-- `karyadhikarana_translation_original_only.pdf` (`GPT 5.5 Th?`) → `tattvam/venkaTa-nAtha-shAkhA/kastUri-rangaH/kAryAdhikaraNa-tattvam.md` & `pramANa-sankalanam/prameya-adhikarana-vada_karyadhikaranavada-srirangacarya/`
+- `karyadhikarana_translation_original_only.pdf` (`GPT 5.5 Th?`) → `tattvam/venkaTa-nAtha-shAkhA/kastUri-rangaH/kAryAdhikaraNa-tattvam.md`
 - `Agama-sara_English_translation_clean.pdf` (`GPT 5.5 Th?`) → `tattvam/venkaTa-nAtha-shAkhA/laxmI-pura-shrInivAsaH/Agama-sAraH.md`
 - `dravidatreya_darshanam_translation_clean.pdf` (`GPT 5.5 Th?`) → `tattvam/venkaTa-nAtha-shAkhA/DT-tAtAchAryaH/polaka-rAma-shAstri-khaNDanam/draviDAtreya-darshanam.md`
 - `Adhikarana_Saravali_complete_translation_no_editorial_note.pdf` (`GPT 5.5 Th?`) → `tattvam/rAmAnujaH/brahma-sUtrANi/shrI-bhAShyam/venkaTa-nAthaH/adhikaraNa-sArAvalI/sarva-prastutiH/`
 - `Tattvatraya-Chulukartha-Sangraha-Translation.pdf` (`GPT 5.5 Th?`) → `tattvam/venkaTa-nAtha-shAkhA/venkaTanAthaH/rahasya-traya-sAraH/kumAra-varadaH/tattva-traya-chulukArtha-sangrahaH/`
 - `YOGAVALLĪ.pdf` (`GPT 5.5 Th?`) → `kriyA/venkaTa-nAtha-shAkhA/gopAla-deshika-shAkhA/tirumalai-kRShNamAchAryaH/yoga-vallI.md`
 - `Bhedavada Anantacharya English Translation.pdf` (`GPT 5.5 Th?`) → `tattvam/venkaTa-nAtha-shAkhA/prativAdi-bhayankara-anantAchAryaH/bhedavAda-tat-kratu-nyAya-vichAraH.md`
-- `Pramanyavada_Khandana_Translation.pdf` (`GPT 5.5 Th?`) → `tattvam/pramANa-sankalanam/madhva-parapaksha-khandana_pramanyavadakhandana/`
+- `Pramanyavada_Khandana_Translation.pdf` (`GPT 5.5 Th?`) → `tattvam/venkaTa-nAtha-shAkhA/prati-mAdhvaH/kirITi-venkaTAchAryaH_prAmANyavAda-khaNDanam/`
 - `tirucchanda-viruttam-vyakhya-uttamur.md` (`उत्तमूर् वीरराघवाचार्यः (En)`) → `rAmAnujIya-kAvyam/content/drAviDam/4k-divya-prabandha/sarva-prastutiH/05_tiruch-Chanda_viruttam_tiru-maLHisai-ALHvAr_752-871/_index.md`
 
 ### `AgamaH_vaiShNavaH` & Other Repos
