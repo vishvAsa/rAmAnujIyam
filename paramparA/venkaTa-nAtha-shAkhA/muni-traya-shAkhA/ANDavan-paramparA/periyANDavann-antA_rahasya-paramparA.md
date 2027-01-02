@@ -153,7 +153,7 @@ title = "पॆरिय्-आण्डवन्न्-अन्ता रह�
 अपूर्यत मनोरथः ॥ ३४ ॥
 
 ## यामुनः
-<div class="js_include" url="/rAmAnujIyam/kAvyam/padyam/rAmAnuja-stutiH/yatirAjasaptatiH_venkaTanAtha-kRtA/vigAhe_yAmunam.md" unfilled newLevelForH1="5" includeTitle="false"> 
+<div class="js_include" url="/rAmAnujIya-kAvyam/padyam/rAmAnuja-stutiH/yatirAjasaptatiH_venkaTanAtha-kRtA/vigAhe_yAmunam.md" unfilled newLevelForH1="5" includeTitle="false"> 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 विगाहे यामुनं तीर्थं  
@@ -170,7 +170,7 @@ title = "पॆरिय्-आण्डवन्न्-अन्ता रह�
 </div>  
 
 ## राममिश्रः मणल्-काल्-नम्बिः
-<div class="js_include" url="/rAmAnujIyam/kAvyam/padyam/rAmAnuja-stutiH/yatirAjasaptatiH_venkaTanAtha-kRtA/anujjhita-rAma-mishraH.md" unfilled newLevelForH1="5" includeTitle="false">   
+<div class="js_include" url="/rAmAnujIya-kAvyam/padyam/rAmAnuja-stutiH/yatirAjasaptatiH_venkaTanAtha-kRtA/anujjhita-rAma-mishraH.md" unfilled newLevelForH1="5" includeTitle="false">   
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -188,7 +188,7 @@ title = "पॆरिय्-आण्डवन्न्-अन्ता रह�
 </div>
 
 ## उय्यक्कॊण्डर्-पुण्डरीकाक्षः 
-<div class="js_include" url="/rAmAnujIyam/kAvyam/padyam/rAmAnuja-stutiH/yatirAjasaptatiH_venkaTanAtha-kRtA/namasyAmi_puNDarIkAxaH_uyyakkoNDAr.md" unfilled newLevelForH1="5" includeTitle="false"> 
+<div class="js_include" url="/rAmAnujIya-kAvyam/padyam/rAmAnuja-stutiH/yatirAjasaptatiH_venkaTanAtha-kRtA/namasyAmi_puNDarIkAxaH_uyyakkoNDAr.md" unfilled newLevelForH1="5" includeTitle="false"> 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -206,7 +206,7 @@ title = "पॆरिय्-आण्डवन्न्-अन्ता रह�
 </div>  
 
 ## नाथमुनिः
-<div class="js_include" url="/rAmAnujIyam/kAvyam/padyam/rAmAnuja-stutiH/yatirAjasaptatiH_venkaTanAtha-kRtA/nAthena_muni-nAthena.md" unfilled newLevelForH1="5" includeTitle="false"> 
+<div class="js_include" url="/rAmAnujIya-kAvyam/padyam/rAmAnuja-stutiH/yatirAjasaptatiH_venkaTanAtha-kRtA/nAthena_muni-nAthena.md" unfilled newLevelForH1="5" includeTitle="false"> 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -224,7 +224,7 @@ title = "पॆरिय्-आण्डवन्न्-अन्ता रह�
 </div>  
 
 ## शठकोपः
-<div class="js_include" url="/rAmAnujIyam/kAvyam/padyam/rAmAnuja-stutiH/yatirAjasaptatiH_venkaTanAtha-kRtA/yasya_sArasvatam_shaThakopaH.md" unfilled newLevelForH1="5" includeTitle="false">  
+<div class="js_include" url="/rAmAnujIya-kAvyam/padyam/rAmAnuja-stutiH/yatirAjasaptatiH_venkaTanAtha-kRtA/yasya_sArasvatam_shaThakopaH.md" unfilled newLevelForH1="5" includeTitle="false">  
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 

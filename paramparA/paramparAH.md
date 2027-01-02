@@ -23,7 +23,7 @@ Koyilozhuku cannot be taken too seriously beyond a limit - unless you can substa
 
 Comments elsewhere 
 
-- on 3k-paDi - see that file : [TW](/rAmAnujIyam/kAvyam/drAviDam/aitihyam/3k_guru-paramparA-prabhAvaH).
+- on 3k-paDi - see that file : [TW](/rAmAnujIya-kAvyam/drAviDam/aitihyam/3k_guru-paramparA-prabhAvaH).
 - venkaTAchala-itihAsa-mAlA [TW](/purANam_vaiShNavam/kAvyam/gadyam/sthala-mahimA/venkaTAchalaH/itihAsa-mAlA)
 
 
