@@ -2,6 +2,11 @@
 title = "रहस्य मात्रुगै"
 
 +++
+<details><summary>रहस्यमातृका - विस्तारः (द्रष्टुं नोद्यम्)</summary>
+
+chillarai_raHaSyangaL_1; Poundarikapuram Srimad Andavan Asramam; 1998 ([Pramāṇa (`in.darsana.visistadvaita.vadakalai.desika-rahasya.rahasyamatrka`)](https://indike.org/pramana/in.darsana.visistadvaita.vadakalai.desika-rahasya.rahasyamatrka), Scan of a printed edition hosted by the Internet Archive (archive.org); the ancient text is in the public domain; the edition's own matter (introduction, notes) may be under copyright — shown with attribution).
+</details>
+
 १।१  
 श्रीमते निगमान्तमहादेशिकाय नमः   
 रहस्यमातृका  

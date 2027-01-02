@@ -15,3 +15,9 @@ title = "02 जन्माद्यधिकरणम्"
 
 <div class="js_include" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/sarva-prastutiH/05_taittirIyopaniShat/23-42_vAruNy-upaniShat/33-42_bhRgu-vallI/33_brahma-jijnAsA" newLevelForH1="5" includeTitle="false"> </div>
 
+<details><summary>लक्ष्मणाचार्यः (टिप्पणी)</summary>
+
+लक्ष्मणाचार्यचरणकरुणालब्धबुद्धिना ॥ लघ्वी लक्ष्मणदासेन टिप्पण्यत्र विरच्यते ।
+
+भाष्यं चेद्व्यवृणोत्स्वयं यतिपतिर्व्याख्यानवाचां तथा गाम्भीर्यादनवस्थितिमितमतिर्दूरे जनस्तद्विराम् । प्रष्टव्यः कथमीश्वरः स हि न नः प्रत्यक्षरूपो दृशां तद्भाष्यं सचभाष्यकृत्स च हरिः सम्यक् प्रसीदन्तु नः ।
+</details>

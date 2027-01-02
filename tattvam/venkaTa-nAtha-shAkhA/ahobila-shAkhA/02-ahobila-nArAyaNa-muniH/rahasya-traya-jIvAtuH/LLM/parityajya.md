@@ -43,7 +43,7 @@ SV's comment on this line reads:
 ### 1.1 Maṇavāḷa Māmunigaḷ (MM, *lokācārya-śākhā*, 1370–1443 CE)
 
 In his *Vyākhyānam* on Piḷḷai Lokācārya's *Mumukṣuppaḍi*, sūtra 188 (`अत्तै साङ्गमाग विदिक्किऱाऩ्`):
-- [मुमुक्षुप्पडि — चरम-श्लोकः](/rAmAnujIyam/tattvam/lokAchArya-shAkhA/lokAchAryaH/mumuxup-paDi/03_charama-shlokaH/) (Tamil script in [मुमुक्षुप्पडि (तमिऴ्)](/rAmAnujIyam/tattvam/pramANa-maNipravALam/tenkalai_mumuksuppadi_manavalamahamuni/01/)):
+- [मुमुक्षुप्पडि — चरम-श्लोकः](/lokAchAryAdi/tattvam/lokAchAryaH/mumuxup-paDi/03_charama-shlokaH/) (also [मामुनिगळ् (वरवरमुनीन्द्र ग्रन्थमालै)](/lokAchAryAdi/tattvam/lokAchAryaH/mumuxup-paDi/maNavALa-mAmuniH_granthamAlA_ta/)):
 
 > **व्या:** अदावदु, अन्द उबाय स्वीगारत्तै उबायान्दर परित्यागमागिऱ अङ्गत्तोडे कूड विदिक्किऱाऩ् ऎऩ्गै।  
 > प्रक्षाल्य पादावाचामेत् स्नात्वा विधिवदर्चयेत् ।  
@@ -97,7 +97,7 @@ A close reading of the *Carama-śloka* chapter of [*Rahasya-traya-jīvātu*](/rA
      - `वादिकेसरिरम्यजामातृमुनिना कृता`
      - `तत्र भगवान् रम्य-जामातृ-मुनिस् सकल-वेदान्त-सारतया...`
      - `वादिकेसरिणं वन्दे रम्यजामातरं मुनिम्`
-   - Furthermore, NM uses the plural `प्रणीतेषु प्रबन्धेषु` ("in the works composed by..."). VAMJ explicitly refutes the *anuvāda-pakṣa* in multiple works ([तत्त्वदीपः](/rAmAnujIyam/tattvam/shAnkhAntarANi/vAdikesari-saumya-sundara-jAmAtR-muniH_devarAjaH/tattva-dIpaH/05_charama-shloka-vivaraNam/) / [दीपप्रकाशः](/rAmAnujIyam/tattvam/shAnkhAntarANi/vAdikesari-saumya-sundara-jAmAtR-muniH_devarAjaH/tattva-dIpam_dIpa-prakAsha_tattva-nirUpaNam/) and [तत्त्वदीप-सङ्ग्रहः](/rAmAnujIyam/tattvam/shAnkhAntarANi/vAdikesari-saumya-sundara-jAmAtR-muniH_devarAjaH/tattva-dIpa-sangrahaH/)), whereas in this collection MM's explicit attack on *anuvāda-pakṣa* appears in [*Mumukṣuppaḍi-vyākhyānam*](/rAmAnujIyam/tattvam/lokAchArya-shAkhA/lokAchAryaH/mumuxup-paDi/03_charama-shlokaH/) (sūtra 188) alone (not in *Śrīvacanabhūṣaṇa*, *Tattvatraya*, or *Gītārtha-saṅgraha-dīpikā*). Thus NM's citation fits **VAMJ** directly (without excluding MM).
+   - Furthermore, NM uses the plural `प्रणीतेषु प्रबन्धेषु` ("in the works composed by..."). VAMJ explicitly refutes the *anuvāda-pakṣa* in multiple works ([तत्त्वदीपः](/rAmAnujIyam/tattvam/shAnkhAntarANi/vAdikesari-saumya-sundara-jAmAtR-muniH_devarAjaH/tattva-dIpaH/05_charama-shloka-vivaraNam/) / [दीपप्रकाशः](/rAmAnujIyam/tattvam/shAnkhAntarANi/vAdikesari-saumya-sundara-jAmAtR-muniH_devarAjaH/tattva-dIpam_dIpa-prakAsha_tattva-nirUpaNam/) and [तत्त्वदीप-सङ्ग्रहः](/rAmAnujIyam/tattvam/shAnkhAntarANi/vAdikesari-saumya-sundara-jAmAtR-muniH_devarAjaH/tattva-dIpa-sangrahaH/)), whereas in this collection MM's explicit attack on *anuvāda-pakṣa* appears in [*Mumukṣuppaḍi-vyākhyānam*](/lokAchAryAdi/tattvam/lokAchAryaH/mumuxup-paDi/03_charama-shlokaH/) (sūtra 188) alone (not in *Śrīvacanabhūṣaṇa*, *Tattvatraya*, or *Gītārtha-saṅgraha-dīpikā*). Thus NM's citation fits **VAMJ** directly (without excluding MM).
 
 2. **VD does not hold *only* the *anuvāda-pakṣa*:**
    - In [*Rahasya-traya-sāra* Ch. 29 (`परित्यज्य`)](/rAmAnujIyam/tattvam/venkaTa-nAtha-shAkhA/venkaTanAthaH/rahasya-traya-sAraH/sarva-prastutiH/3_pada-vAkya-yojanA-vibhAgaH/29_charama-shlokAdhikAraH/07_pAda-1/08_parityajya/), VD treats the *anuvāda-pakṣa* and *viśiṣṭa-vidhi-pakṣa* (specifically *kārpaṇya-vidhi* or *nairapekṣya-vidhi*) as two legitimate grammatical *yojanās* yielding the same doctrinal conclusion (`योजना-भेद-मात्रतः`, RTS 29.66).
@@ -136,7 +136,7 @@ SV's report ("VAMJ compares it to rajasa tyaga") is **factually exact**. In [त
 > एवं कायक्लेशभीतिनिबन्धनदुष्करत्वबुद्ध्यैव त्यक्तवतो योगिनः कर्मस्वरूपत्यागात् सात्विकत्यागफलभूतकषायपाकमनोनैर्मल्यज्ञानोत्पत्त्यभिवृद्ध्याद्यसिद्धिवत् अस्याऽप्यधिकारिणस्त्यागफलभूतमाकिञ्चन्यं न सिद्ध्यति, निरवशेषत्यागाभावात् ।  
 > विधेयपक्षे, त्यागस्य तथात्वाऽभावात्, सात्विकत्वसम्पत्तेश्च, ज्ञाननिर्वर्त्यत्वम् विद्यत एव । अयमेव सात्विकत्यागः ; “कार्यमित्येव यत्कर्म नियतं कुरु तेऽर्जुन । सङ्गं त्यक्त्वा फलञ्चैव स त्यागस्सात्वि[क]ो मत:॥” (गी. 18-9) इति । अत्र सङ्गो नाम- “मदीयफलसाधनत्वान्मदीयं कर्म” इत्यभिमानविशेषः; सोयमत्रोपायत्वग्रहनिवृत्त्या सिद्ध्यति ।
 
-Note that **only VAMJ** makes this *rājasa-tyāga* comparison; MM's *Mumukṣuppaḍi-vyākhyānam* (sūtra 188) does not, nor does MM's [*Gītārtha-saṅgraha-dīpikā* on Gītā 18.8](/rAmAnujIyam/tattvam/lokAchArya-shAkhA/vara-vara-saumya-sundara-jAmAtR-muniH/gItArtha-sangraha-dIpikA/03_ShaTkam-3_adhyAyAH_13-18/). SV rightly attributes the *rājasa-tyāga* comparison to VAMJ specifically.
+Note that **only VAMJ** makes this *rājasa-tyāga* comparison; MM's *Mumukṣuppaḍi-vyākhyānam* (sūtra 188) does not, nor does MM's [*Gītārtha-saṅgraha-dīpikā* on Gītā 18.8](/lokAchAryAdi/tattvam/vara-vara-saumya-sundara-jAmAtR-muniH/gItArtha-sangraha-dIpikA/03_ShaTkam-3_adhyAyAH_13-18/). SV rightly attributes the *rājasa-tyāga* comparison to VAMJ specifically.
 
 ### 3.2 Evaluating SV's criticism ("coz we shud be ashaktas for saranagati 😂")
 

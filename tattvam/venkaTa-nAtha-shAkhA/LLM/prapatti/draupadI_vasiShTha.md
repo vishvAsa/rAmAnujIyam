@@ -32,13 +32,13 @@ Verified finding (2026-12-21, Gemini Hydrogen) on whether Draupadī is said to h
 ## 3. *Lokācārya-śākhā*
 
 - **Piḷḷai Lokācārya's *Mumukṣuppaḍi* (Tirumantra-prakaraṇa sūtra 16, with Maṇavāḷa Māmunigaḷ's *vyākhyānam*):**
-  - `content/tattvam/lokAchArya-shAkhA/lokAchAryaH/mumuxup-paDi/01_tiru-mantram.md` (l. 387):
+  - `lokAchAryAdi/content/tattvam/lokAchAryaH/mumuxup-paDi/01_tiru-mantram.md` (l. 387):
     `महत्यापदि सम्प्राप्ते स्मर्तव्यो भगवान् हरिः ... ऎऩ्ऱु मुऩ्बे श्रीवसिष्टमहर्षि सॊल्लि वैत्तदै निऩैत्तु, शङ्खचक्रगदापाणे द्वारकानिलयाच्युत । गोविन्द पुण्डरीकाक्ष रक्ष मां शरणागताम् ॥ ऎऩ्ऱु शरणम् पुगुन्द त्रौपदिक्कु...`
 - **Periyavāccān Piḷḷai's *Vyākhyānam* on *Periya Tirumoḻi* 2.3.6 (quoting Embār & Parāśara Bhaṭṭar):**
   - `content/kAvyam/drAviDam/4k-divya-prabandha/sarva-prastutiH/10_pEriya_tiru-moLHi_tiru-mangaiy-ALHvAr_948-2031/02/03.md` (ll. 660–661):
     - Line 660: `तिरेळबदि कदियऱ्‌ऱवळाय्, महत्यापदि संप्राराप्ते स्मर्तव्यो भगवान् हरिः ऎऩ्ऱ वसिष्टरिऩ् उबदेसत्तै निऩैत्ताळ्। ... अदऩाल् हा कृष्ण द्वारकावास रक्ष माम् शरणागतम् ऎऩ्ऱऩळ्।`
     - Line 661: `पर्त्ताक्कळ् अरुगिलिरुक्कुम्बोदु किरुष्णऩ् पेरैच् चॊल्लुवाऩॆऩ् ऎऩ्ऱु ऎम्बारैक् केट्टबोदु, मुऩ्बे अवळ् वसिष्टरिडम् केट्टिरुन्दबडियाले ऎऩ्ऱु मऱुमॊऴियरुळिऩाराम्।` (Embār explains to Parāśara Bhaṭṭar that Draupadī called on Kṛṣṇa despite her husbands' presence *because she had heard this teaching from Vasiṣṭha beforehand*.)
-  - English retelling in `content/paramparA/venkaTa-nAtha-shAkhA/ahobila-shAkhA/purishai-kRShNamAchAryaH/AchArya-vaibhava_en/02_samAShrayaNa-paramparA/02_Bhattar_ParASara_Bhattar.md` (ll. 182–188).
+  - English retelling in [*Ācārya Vaibhavam*: Parāśara Bhaṭṭar](/rAmAnujIya-kAvyam/aitihyam/en/purishai-kRShNamAchAryaH/AchArya-vaibhava_en/02_samAShrayaNa-paramparA/02_Bhattar_ParASara_Bhattar/) (ll. 182–188).
 
 ## 4. Other *Veṅkaṭanātha-śākhā* works
 

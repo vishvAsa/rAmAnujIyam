@@ -1,3 +1,0 @@
-+++
-title = "+acharya-hrdayam"
-+++

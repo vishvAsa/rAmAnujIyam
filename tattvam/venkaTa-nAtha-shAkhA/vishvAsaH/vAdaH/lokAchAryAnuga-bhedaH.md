@@ -383,7 +383,7 @@ Historically some acharyas preferred to do bharanyasam post kalakshepam so that 
 इति रम्यजामातृमुन्य्-उक्त-प्रतिबन्दी शून्या -  
 लक्ष्म्या विभुत्वस्य विरोधे तादृश-बलवद्-बाधाभावात्।  
 अन्याक्षेप्रत्याख्यानं तत्रैव दृश्यताम्।  
-Source: [TW](/rAmAnujIyam/tattvam/lokAchArya-shAkhA/saumya-jAmAtR-muniH/rahasya-traya-kArikAvalI/02_dvayaprakaraNam)
+Source: [TW](/lokAchAryAdi/tattvam/saumya-jAmAtR-muniH/rahasya-traya-kArikAvalI/02_dvayaprakaraNam)
 
 
 ### उपायाङ्गता

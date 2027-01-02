@@ -14,7 +14,7 @@ Tracking imports from `/media/vvasuki/vData/text/granthasangrahaH/AgamaH/vaiShNa
 ## 1. Already Imported (Complete for Source Scope)
 
 ### `rAmAnujIyam`
-- `Yatindramatadipika_Complete_English_Translation.md` (`GPT 5.6 Sol.`) → `tattvam/parichaya-sanxepAH/shrInivAsaH_yatIndra-mata-dIpikA/sarva-prastutiH/` & `tattvam/pramANa-sankalanam/later-vadakalai_yatindramatadipika/sarva-prastutiH/01.md`
+- `Yatindramatadipika_Complete_English_Translation.md` (`GPT 5.6 Sol.`) → `tattvam/parichaya-sanxepAH/shrInivAsaH_yatIndra-mata-dIpikA/sarva-prastutiH/`
 - `Ashtasloki_Complete_{English,Shuddha_Hindi}_Translation.md`, `Ashtashloki_Rajagopalachariar_English_Translation_Revised.md`, `Ashtashloki_Hindi_Translation_With_Pathalocana.md` (`GPT 5.6 Sol.` / `GPT 6 Sol.`) → `tattvam/parAshara-bhaTTaH/aShTa-shlokI/sarva-prastutiH.md` & `AgamaH_vaiShNavaH/.../rahasyatraya-works_astasloki/sarva-prastutiH/01.md`
 - `Purusakara_Mimamsa_Manidipika_Expanded_Collated_English.md` (`GPT 6 Sol.`) → `tattvam/venkaTa-nAtha-shAkhA/ahobila-shAkhA/14-ahobila-nArAyaNa-muniH/puruSha-kAra-mImAMsA/sarva-prastutiH.md`
 - `Lakshmi-Upayatva-Dipa-Translation.pdf` (superseded by `GPT-6.2 Sol`) → `tattvam/venkaTa-nAtha-shAkhA/para-kAla-shAkhA/1737-shrInivAsa-yatiH/laxmy-upAyatva-dIpaH.md`
@@ -25,22 +25,22 @@ Tracking imports from `/media/vvasuki/vData/text/granthasangrahaH/AgamaH/vaiShNa
 - `Rahasya_Traya_Jivatu_Complete_English_Translation.md` / `_Updated_` / `_Revised_Indexed_` (`GPT 6 Sol.`) → `tattvam/venkaTa-nAtha-shAkhA/ahobila-shAkhA/02-ahobila-nArAyaNa-muniH/rahasya-traya-jIvAtuH/`
 - `Aradhana_Karika_2nd_Ahobila_Matha_Yati_English_Translation.md` (`GPT 5.6 Sol.`) → `kriyA/venkaTa-nAtha-shAkhA/ahobila-shAkhA/02-ahobila-nArAyaNa-nitya-granthArAdhana-kArikAH.md`
 - `Nyasa_Vimsati_Narayanamuni_Complete_English_Translation.md` (`GPT 5.6 Sol.`) → `kriyA/venkaTa-nAtha-shAkhA/venkaTanAthaH/nyAsaH/nyAsa-viMshatiH/sarva-prastutiH.md`
-- `Prapanna_Parijata_Source_Checked_Revision_1_to_10.md` (`GPT 6 Sol.`) → `tattvam/pramANa-sankalanam/purvacarya_prapannaparijata/sarva-prastutiH/01.md`
-- `Sudarsana_Suradruma_Complete_English_Translation.md` (`GPT 5.6 Sol.`) → `tattvam/pramANa-sankalanam/siddhanta-samgraha_sudarsanasuradruma/sarva-prastutiH/{01,02,03}.md`
-- `Vijayindra_Parajaya_English_Translation.md` (`GPT 5.6 Sol.`) → `tattvam/pramANa-sankalanam/later-vadakalai_vijayindraparajaya/sarva-prastutiH/{01,02}.md`
+- `Prapanna_Parijata_Source_Checked_Revision_1_to_10.md` (`GPT 6 Sol.`) → `kriyA/venkaTa-nAtha-shAkhA/vAtsya-varadaH/prapanna-pArijAtaH/sarva-prastutiH/`
+- `Sudarsana_Suradruma_Complete_English_Translation.md` (`GPT 5.6 Sol.`) → `tattvam/venkaTa-nAtha-shAkhA/anandALvAr_vedAnta-vAdAvalI/20_vol2_sudarshana-suradrumaH.md`
+- `Vijayindra_Parajaya_English_Translation.md` (`GPT 5.6 Sol.`) → `tattvam/venkaTa-nAtha-shAkhA/prati-mAdhvaH/parakAla-shAkhA/vijayIndra-parAjayaH/`
 - `Bhagavacchastra_Virodha_Bhanga_{English,Hindi}.md`, `Paramatabhanga_Ramadesikacharya_translation.md` (`GPT 5.6 Sol.` / `GPT 6 Sol.`) → `tattvam/venkaTa-nAtha-shAkhA/venkaTanAthaH/chillarai-rahasyangaL/para-mata-bhangaH/`
 - `nikshepa_raksha_translation.pdf` (`GPT 5.5 Th?`) → `kriyA/.../nyAsaH/nixepa-raxA/`
-- `Siddhantasiddhanjana-English-Translation.pdf` (`GPT 5.5 Th?`) → `tattvam/lokAchArya-shAkhA/anantAryaH/siddhAnta-siddhAnjanam/01b..04b.md`
-- `Sariravada_Translation.docx` (`GPT 5.5 Th?`) → `tattvam/lokAchArya-shAkhA/anantAryaH/sharIravAdaH.md` & `pramANa-sankalanam/prameya-adhikarana-vada_sariravada-anandalvar/`
-- `Sri-Vibhutva-Nirnaya_translation.pdf` (`GPT 5.5 Th?`) → `tattvam/lokAchArya-shAkhA/private/vAdhUla-varadaH_shrI-vibhutva-nirNayaH.md`
-- `karyadhikarana_translation_original_only.pdf` (`GPT 5.5 Th?`) → `tattvam/venkaTa-nAtha-shAkhA/kastUri-rangaH/kAryAdhikaraNa-tattvam.md` & `pramANa-sankalanam/prameya-adhikarana-vada_karyadhikaranavada-srirangacarya/`
+- `Siddhantasiddhanjana-English-Translation.pdf` (`GPT 5.5 Th?`) → `lokAchAryAdi/content/tattvam/anantAryaH/siddhAnta-siddhAnjanam/01b..04b.md`
+- `Sariravada_Translation.docx` (`GPT 5.5 Th?`) → `lokAchAryAdi/content/tattvam/anantAryaH/sharIravAdaH.md`
+- `Sri-Vibhutva-Nirnaya_translation.pdf` (`GPT 5.5 Th?`) → `lokAchAryAdi/content/tattvam/private/vAdhUla-varadaH_shrI-vibhutva-nirNayaH.md`
+- `karyadhikarana_translation_original_only.pdf` (`GPT 5.5 Th?`) → `tattvam/venkaTa-nAtha-shAkhA/kastUri-rangaH/kAryAdhikaraNa-tattvam.md`
 - `Agama-sara_English_translation_clean.pdf` (`GPT 5.5 Th?`) → `tattvam/venkaTa-nAtha-shAkhA/laxmI-pura-shrInivAsaH/Agama-sAraH.md`
 - `dravidatreya_darshanam_translation_clean.pdf` (`GPT 5.5 Th?`) → `tattvam/venkaTa-nAtha-shAkhA/DT-tAtAchAryaH/polaka-rAma-shAstri-khaNDanam/draviDAtreya-darshanam.md`
-- `Adhikarana_Saravali_complete_translation_no_editorial_note.pdf` (`GPT 5.5 Th?`) → `tattvam/pramANa-sankalanam/desika-vedanta_adhikaranasaravali/`
+- `Adhikarana_Saravali_complete_translation_no_editorial_note.pdf` (`GPT 5.5 Th?`) → `tattvam/rAmAnujaH/brahma-sUtrANi/shrI-bhAShyam/venkaTa-nAthaH/adhikaraNa-sArAvalI/sarva-prastutiH/`
 - `Tattvatraya-Chulukartha-Sangraha-Translation.pdf` (`GPT 5.5 Th?`) → `tattvam/venkaTa-nAtha-shAkhA/venkaTanAthaH/rahasya-traya-sAraH/kumAra-varadaH/tattva-traya-chulukArtha-sangrahaH/`
 - `YOGAVALLĪ.pdf` (`GPT 5.5 Th?`) → `kriyA/venkaTa-nAtha-shAkhA/gopAla-deshika-shAkhA/tirumalai-kRShNamAchAryaH/yoga-vallI.md`
-- `Bhedavada Anantacharya English Translation.pdf` (`GPT 5.5 Th?`) → `tattvam/pramANa-sankalanam/advaita-khandana_bhedavada/`
-- `Pramanyavada_Khandana_Translation.pdf` (`GPT 5.5 Th?`) → `tattvam/pramANa-sankalanam/madhva-parapaksha-khandana_pramanyavadakhandana/`
+- `Bhedavada Anantacharya English Translation.pdf` (`GPT 5.5 Th?`) → `tattvam/venkaTa-nAtha-shAkhA/prativAdi-bhayankara-anantAchAryaH/bhedavAda-tat-kratu-nyAya-vichAraH.md`
+- `Pramanyavada_Khandana_Translation.pdf` (`GPT 5.5 Th?`) → `tattvam/venkaTa-nAtha-shAkhA/prati-mAdhvaH/kirITi-venkaTAchAryaH_prAmANyavAda-khaNDanam/`
 - `tirucchanda-viruttam-vyakhya-uttamur.md` (`उत्तमूर् वीरराघवाचार्यः (En)`) → `rAmAnujIya-kAvyam/content/drAviDam/4k-divya-prabandha/sarva-prastutiH/05_tiruch-Chanda_viruttam_tiru-maLHisai-ALHvAr_752-871/_index.md`
 
 ### `AgamaH_vaiShNavaH` & Other Repos
@@ -80,7 +80,7 @@ Tracking imports from `/media/vvasuki/vData/text/granthasangrahaH/AgamaH/vaiShNa
 | Jayākhya Intro | `Jayakhya_Samhita_Introduction_English_Translation.md` | GPT 6 Sol. | `AgamaH_vaiShNavaH/content/pAncharAtrAgamaH/jayAkhya-saMhitA/_index.md` | Done |
 | Saccaritra-rakṣā Adhikāra 2 | `satcharitra_adhikara2_translation_revised.pdf` | GPT 5.5 Th? | `rAmAnujIyam/content/kriyA/venkaTa-nAtha-shAkhA/venkaTanAthaH/sach-charitra-raxA/02_Urdhva-puNDra-dhAraNam/` | Done |
 | Śrī Stava (v.10/colophon) | `Sri_Stava_Complete_English_Translation.md` | GPT 6 Sol. | `purANam_vaiShNavam/content/kAvyam/padyam/pramANa-stotrANi/purvacarya_sristava/sarva-prastutiH/02.md` | Done (`01.md` already complete; `02.md` is Śrīraṅgarājastava) |
-| Stotraratna Deśika Bhāṣya (EN) | `Stotra_Ratna_Bhashya_Translation.pdf` | Claude / 5.5 | `purANam_vaiShNavam/.../purvacarya_stotraratna/sarva-prastutiH/01.md` & `rAmAnujIyam/.../purvacarya_stotraratna/sarva-prastutiH/01.md` | Done |
+| Stotraratna Deśika Bhāṣya (EN) | `Stotra_Ratna_Bhashya_Translation.pdf` | Claude / 5.5 | `purANam_vaiShNavam/.../purvacarya_stotraratna/sarva-prastutiH/01.md` | Done |
 | Pāñcarātra-pāramyam (Nov-10 GPT 6 + Upodghāta) | `Sri_Pancaratra_Paramyam_Complete_English_Translation.md` | GPT 6 Sol. | `rAmAnujIyam/content/tattvam/venkaTa-nAtha-shAkhA/uttamUru-vIrarAghavaH/pAncharAtra-pAramyam.md` | Done (Claude + 5.6 + GPT 6 Sol.) |
 | Hayaśīrṣopākhyāna main chapters | `Hayashira_Upakhyana_complete_English_translation.md` | GPT 5.6 Sol. | `mahAbhAratam/.../347_hayashira-upAkhyAnam_abhinava-ranganAtha-TIkA/` | Done (`00`, `01_bhUShaNam`, `02_dIdhiti-sheShaH`) |
 | Pārameśvara Ch. 2+ excerpts (check coverage) | `Paramesvarapadyavivrti_Nrsimhajvan_Unabridged_Philosophical_Translation.md` | GPT 5.6 Sol. | `AgamaH_vaiShNavaH/.../parameshvara-saMhitA/` | Done (`001` covers full philosophical selection & Appendix) |
@@ -127,8 +127,8 @@ Tracking imports from `/media/vvasuki/vData/text/granthasangrahaH/AgamaH/vaiShNa
 ### Batch D — Vedānta, Nyāya, Rahasyas & Stotras (`rAmAnujIyam` / `purANam_vaiShNavam` / `mahAbhAratam`)
 | Work | Source File(s) in `Trans gpt.rar` | Model | Target Path | Status |
 | :--- | :--- | :--- | :--- | :--- |
-| Śatadūṣaṇī Vādas 4–66 + Bhūmikā | `Shatadushani_Source_Based_Revised_Edition_66_Vadas.md`, `Shatadushani_Bhumika_Srivatsankacharya_Complete_English_Translation_FINISHED.md` | GPT 6 Sol. / 5.6 | `rAmAnujIyam/.../desika-vedanta_satadusani/` & `venkaTanAthaH/shata-dUShaNI/sarva-prastutiH/` | Done (Bhūmikā + Vādas 1–66) |
-| Tattvamuktākalāpa (Sarvārthasiddhi, Subodhinī, Devanāthācārya, Bhāvaprakāśa Bhūmikā) | `Sarvartha_Siddhi_English_CUMULATIVE_1.1-5.500_REPAIRED.md`, `Tattva_Mukta_Kalapa_Subodhini_English.md`, `Tattvamuktakalapa_Complete_English_Translation.md`, `Bhavaprakasa_Bhumika_Complete_English_Translation.md` | GPT 6 Sol. | `rAmAnujIyam/static/.../tattva-muktA-kalApaH/sarvASh_TIkAH/` & `desika-vedanta_tattvamuktakalapa/` | Done (500 verses: Sarvārthasiddhi, Devanātha, Subodhinī + Bhūmikā) |
+| Śatadūṣaṇī Vādas 4–66 + Bhūmikā | `Shatadushani_Source_Based_Revised_Edition_66_Vadas.md`, `Shatadushani_Bhumika_Srivatsankacharya_Complete_English_Translation_FINISHED.md` | GPT 6 Sol. / 5.6 | `venkaTanAthaH/shata-dUShaNI/sarva-prastutiH/` | Done (Bhūmikā + Vādas 1–66) |
+| Tattvamuktākalāpa (Sarvārthasiddhi, Subodhinī, Devanāthācārya, Bhāvaprakāśa Bhūmikā) | `Sarvartha_Siddhi_English_CUMULATIVE_1.1-5.500_REPAIRED.md`, `Tattva_Mukta_Kalapa_Subodhini_English.md`, `Tattvamuktakalapa_Complete_English_Translation.md`, `Bhavaprakasa_Bhumika_Complete_English_Translation.md` | GPT 6 Sol. | `rAmAnujIyam/static/.../tattva-muktA-kalApaH/sarvASh_TIkAH/` | Done (500 verses: Sarvārthasiddhi, Devanātha, Subodhinī + Bhūmikā) |
 | Bhagavad-guṇa-darpaṇa (EN & HI) | `Bhagavad_Guna_Darpana_{English,Hindi}_COMPLETE.md` | GPT 6 Sol. | `mahAbhAratam/.../149_viShNu-sahasra-nAma-stotram/TIkA/sarva-prastutiH/` & `rAmAnujIyam/.../bhagavad-guNa-darpaNam/` | Done (1000 names EN & HI + Prastāva) |
 | Gītārtha-saṅgraha-rakṣā & Rakṣāmaṇi | `Gitartha_Sangraha_Rakshamani_English.md`, `gitartha_sangraha_raksha_translation_clean_translation_only.pdf` | GPT 5.6 / 5.5 | `mahAbhAratam/.../bhagavad-gItA-parva/` | Done |
 | Catuḥślokī (PVP & Anbil Gopālācārya) | `chatushloki_periyavachan_pillai_complete_translation.md`, `Chatushloki_Vyakhya_Anbil_Gopalacharya_English_Translation.md` | GPT 5.6 Sol. | `rAmAnujIyam/content/tattvam/yAmunaH/chatush-shlokI/sarva-prastutiH/` | Done |
@@ -138,8 +138,8 @@ Tracking imports from `/media/vvasuki/vData/text/granthasangrahaH/AgamaH/vaiShNa
 | Mantrarājapada-stotra (Mukkur) | `Mantrarajapada_Mukkur_Source_Checked_Revision_4.md` | GPT 6 Sol. | `purANam_vaiShNavam/.../narasiMha-mantra-rAja-pada-stotram.md` | Done |
 | Hayagrīva Sahasranāma | `Hayagriva_Sahasranama_Complete_English_Translation.md` | GPT 6 Sol. | `purANam_vaiShNavam/.../sadagopan_org/` | Done |
 | Pradhāna-śataka | `Pradhana_Satakam_literal_translation_glossed_cited.pdf` | Claude / 5.5 | `rAmAnujIyam/.../venkaTanAthaH/pradhAna-shatakam.md` | Done |
-| Prapanna-pārijāta (Uttamūr Tamil vyākhyā) | `Prapanna_Parijata_Uttamur_Swami_Vyakhya_complete_English_translation.md` | GPT 5.6 Sol. | `rAmAnujIyam/.../purvacarya_prapannaparijata/` | Done |
-| Periyavāccān Piḷḷai Rahasyas | `Periyvachan_Pillai_Rahasyas_Complete_English_Translation.md`, `Rahasya_Traya_Deepikai_Translation.pdf`, `Sakala_Pramana_Tatparyam_Translation.pdf`, `periyavachan_pillai_bharatadi_...pdf`, `Rahasyatraya_Tika_English_Translation.md`, `pre_periyavachan_pillai_rahasyas_{english,hindi}.md` | Claude / 5.6 / 6.0 | `rAmAnujIyam/content/tattvam/lokAchArya-shAkhA/periyav-AchAn-piLLai/` | Done |
+| Prapanna-pārijāta (Uttamūr Tamil vyākhyā) | `Prapanna_Parijata_Uttamur_Swami_Vyakhya_complete_English_translation.md` | GPT 5.6 Sol. | `kriyA/venkaTa-nAtha-shAkhA/vAtsya-varadaH/prapanna-pArijAtaH/sarva-prastutiH/` | Done |
+| Periyavāccān Piḷḷai Rahasyas | `Periyvachan_Pillai_Rahasyas_Complete_English_Translation.md`, `Rahasya_Traya_Deepikai_Translation.pdf`, `Sakala_Pramana_Tatparyam_Translation.pdf`, `periyavachan_pillai_bharatadi_...pdf`, `Rahasyatraya_Tika_English_Translation.md`, `pre_periyavachan_pillai_rahasyas_{english,hindi}.md` | Claude / 5.6 / 6.0 | `lokAchAryAdi/content/tattvam/periyav-AchAn-piLLai/` | Done |
 | Nyāya-pariśuddhi Bhūmikā | `Nyaya_Parishuddhi_Bhumika_English.md` | GPT 6 Sol. | `rAmAnujIyam/.../venkaTanAthaH/nyAya-parishuddhiH/` | Done |
 | Nyāya-siddhāñjana (Śrī-tattva) | `Nyaya_Siddhanjana_{Running_English_Translation,English_Continuation}.md` | GPT 6 Sol. | `rAmAnujIyam/.../venkaTanAthaH/nyAya-siddhANjanam/` | Done |
 | Śrībhāṣya sub-works (Tattva-ṭīkā Bhūmikā, Śrutaprakāśikā Pāñcarātra, Śrībhāṣya-candrikā, Śrībhāṣyopanyāsa) | `Tattva_Tika_Bhumika_Translation.pdf`, `Srutaprakasika_Pancaratra_Adhikara_...md`, `Sri_Bhashya_Chandrika_Pancaratra_English.md`, `Sri_Bhashya_Upanyasa_Complete_English_Translation.pdf` | 5.5 / 5.6 / 6.0 | `rAmAnujIyam/.../shrI-bhAShyam/` | Done |
