@@ -43,7 +43,7 @@ SV's comment on this line reads:
 ### 1.1 Maṇavāḷa Māmunigaḷ (MM, *lokācārya-śākhā*, 1370–1443 CE)
 
 In his *Vyākhyānam* on Piḷḷai Lokācārya's *Mumukṣuppaḍi*, sūtra 188 (`अत्तै साङ्गमाग विदिक्किऱाऩ्`):
-- [मुमुक्षुप्पडि — चरम-श्लोकः](/lokAchAryAdi/tattvam/lokAchAryaH/mumuxup-paDi/03_charama-shlokaH/) (Tamil script in [मुमुक्षुप्पडि (तमिऴ्)](/rAmAnujIyam/tattvam/pramANa-maNipravALam/tenkalai_mumuksuppadi_manavalamahamuni/01/)):
+- [मुमुक्षुप्पडि — चरम-श्लोकः](/lokAchAryAdi/tattvam/lokAchAryaH/mumuxup-paDi/03_charama-shlokaH/) (also [मामुनिगळ् (वरवरमुनीन्द्र ग्रन्थमालै)](/lokAchAryAdi/tattvam/lokAchAryaH/mumuxup-paDi/maNavALa-mAmuniH_granthamAlA_ta/)):
 
 > **व्या:** अदावदु, अन्द उबाय स्वीगारत्तै उबायान्दर परित्यागमागिऱ अङ्गत्तोडे कूड विदिक्किऱाऩ् ऎऩ्गै।  
 > प्रक्षाल्य पादावाचामेत् स्नात्वा विधिवदर्चयेत् ।  
