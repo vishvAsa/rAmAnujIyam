@@ -11,8 +11,8 @@ Orientation, branch signals, key editions, and verification rules for LLM resear
 ## 1. Collection Layout and Śākhā Signals
 
 - **Sections:**
-  - [तत्त्वम्](/rAmAnujIyam/tattvam/) holds doctrinal works; [क्रिया](/rAmAnujIyam/kriyA/) holds *ācāra*/*kriyā* works (including [विश्वास-सङ्कलनम्](/rAmAnujIyam/kriyA/venkaTa-nAtha-shAkhA/vishvAsa-sankalanam/) and [*Sad-anuṣṭhāna-darpaṇam*](/rAmAnujIyam/kriyA/lokAchArya-shAkhA/varadarAja-sad-anuShThAna-darpaNam/)). Shared commentarial blocks also live under the repo's `static/tattvam/` tree.
-  - Under [तत्त्वम्](/rAmAnujIyam/tattvam/), works are organized by *śākhā* / master: [वेङ्कटनाथ-शाखा](/rAmAnujIyam/tattvam/venkaTa-nAtha-shAkhA/) (including [अहोबिल-शाखा](/rAmAnujIyam/tattvam/venkaTa-nAtha-shAkhA/ahobila-shAkhA/) and [परकाल-शाखा](/rAmAnujIyam/tattvam/venkaTa-nAtha-shAkhA/para-kAla-shAkhA/)), [लोकाचार्य-शाखा](/rAmAnujIyam/tattvam/lokAchArya-shAkhA/), [रामानुजः](/rAmAnujIyam/tattvam/rAmAnujaH/), [यामुनः](/rAmAnujIyam/tattvam/yAmunaH/), [नाथमुनिः](/rAmAnujIyam/tattvam/nAthamuniH/), [शाखान्तराणि](/rAmAnujIyam/tattvam/shAnkhAntarANi/), [प्रकीर्णम्](/rAmAnujIyam/tattvam/misc/), and [परिचय-सङ्क्षेपाः](/rAmAnujIyam/tattvam/parichaya-sanxepAH/).
+  - [तत्त्वम्](/rAmAnujIyam/tattvam/) holds doctrinal works; [क्रिया](/rAmAnujIyam/kriyA/) holds *ācāra*/*kriyā* works (including [विश्वास-सङ्कलनम्](/rAmAnujIyam/kriyA/venkaTa-nAtha-shAkhA/vishvAsa-sankalanam/) and [*Sad-anuṣṭhāna-darpaṇam*](/lokAchAryAdi/kriyA/varadarAja-sad-anuShThAna-darpaNam/)). Shared commentarial blocks also live under the repo's `static/tattvam/` tree.
+  - Under [तत्त्वम्](/rAmAnujIyam/tattvam/), works are organized by *śākhā* / master: [वेङ्कटनाथ-शाखा](/rAmAnujIyam/tattvam/venkaTa-nAtha-shAkhA/) (including [अहोबिल-शाखा](/rAmAnujIyam/tattvam/venkaTa-nAtha-shAkhA/ahobila-shAkhA/) and [परकाल-शाखा](/rAmAnujIyam/tattvam/venkaTa-nAtha-shAkhA/para-kAla-shAkhA/)), [लोकाचार्य-शाखा](/lokAchAryAdi/tattvam/), [रामानुजः](/rAmAnujIyam/tattvam/rAmAnujaH/), [यामुनः](/rAmAnujIyam/tattvam/yAmunaH/), [नाथमुनिः](/rAmAnujIyam/tattvam/nAthamuniH/), [शाखान्तराणि](/rAmAnujIyam/tattvam/shAnkhAntarANi/), [प्रकीर्णम्](/rAmAnujIyam/tattvam/misc/), and [परिचय-सङ्क्षेपाः](/rAmAnujIyam/tattvam/parichaya-sanxepAH/).
   - A work's *śākhā* placement is itself a doctrinal signal; name it when reporting a position, since later masters across *śākhā*s do not always gloss terms the same way.
 - ***Rahasya-traya-sāra* queries:** Prefer the unified interleaved [सर्व-प्रस्तुतिः](/rAmAnujIyam/tattvam/venkaTa-nAtha-shAkhA/venkaTanAthaH/rahasya-traya-sAraH/sarva-prastutiH/) edition over separate subtrees.
 - **User's working notes (विश्वासः):** Check [विश्वासः](/rAmAnujIyam/tattvam/venkaTa-nAtha-shAkhA/vishvAsaH/) (`pramANAni/`, `prameyAH/`, `vAdaH/`) and [क्रिया — विश्वास-सङ्कलनम्](/rAmAnujIyam/kriyA/venkaTa-nAtha-shAkhA/vishvAsa-sankalanam/) for the user's framing. Distinguish these notes (including `+++` queries and `विश्वास-टिप्पनी` layers) from primary *mūla* texts.
@@ -45,7 +45,7 @@ Orientation, branch signals, key editions, and verification rules for LLM resear
 
 ## 3. Work-Level Resource Guides
 
-- [*Sad-anuṣṭhāna-darpaṇam*](/rAmAnujIyam/kriyA/lokAchArya-shAkhA/varadarAja-sad-anuShThAna-darpaNam/LLM/resources/) — editions, *pratiphalana*s, *Viśodhanam* refutation, `vishvAsa-sankalanam` notes, and YouTube critique videos.
+- [*Sad-anuṣṭhāna-darpaṇam*](/lokAchAryAdi/kriyA/varadarAja-sad-anuShThAna-darpaNam/LLM/resources/) — editions, *pratiphalana*s, *Viśodhanam* refutation, `vishvAsa-sankalanam` notes, and YouTube critique videos.
 
 ---
 

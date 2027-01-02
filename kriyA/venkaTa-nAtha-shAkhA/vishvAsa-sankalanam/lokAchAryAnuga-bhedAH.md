@@ -80,7 +80,7 @@ Ramanuja acts like chief purushakara in prapatti( coz guruparampara is treated s
 
 दॊड्डयाचार्यसम्प्रदाये प्रपत्तिनाम्ना पञ्चसंस्कारसमये भगवच्-चरणयोश् शिष्यो स्वसदृश-रक्ष्यत्वेन समर्प्यते - [TW](https://youtu.be/BUB929lXvWE?t=211) । ("Offering shishya like flower at feet of perumal")  
 gAdi-PBA-शिष्यः रङ्गनाथार्यः - [TW](https://www.youtube.com/watch?v=5loL0Sy18-Y&t=196s)।  
-सिद्ध-दाताश्रमे [ऽत्र](/rAmAnujIyam/kriyA/lokAchArya-shAkhA/articles/siddha-dAtAshrama-pancha-saMskAraH)। 
+सिद्ध-दाताश्रमे [ऽत्र](/lokAchAryAdi/kriyA/articles/siddha-dAtAshrama-pancha-saMskAraH)। 
 
 #### सौष्ठवम्
 ##### मानसांशाभावः
@@ -169,7 +169,7 @@ gAdi-PBA-शिष्यः रङ्गनाथार्यः - [TW](https://
 प्रपन्न-विषये तु  
 सङ्कल्पस् तत्-प्रकार-भेदव?? वैकल्पिकः ।  
 
-इति वरदराजः [सद्-अनुष्ठान-दर्पणे](/rAmAnujIyam/kriyA/lokAchArya-shAkhA/varadarAja-sadanuShThAna-darpaNam) । 
+इति वरदराजः [सद्-अनुष्ठान-दर्पणे](/lokAchAryAdi/kriyA/varadarAja-sadanuShThAna-darpaNam) । 
 
 > Some claim they do sAttvika tyAga only once in lifetime during 5S. in fact they claim post prapatti sankalpam only not needed for karma as it all gets included in Anukulyasya sankalpam during prapatti. Also its not true that all tks don't do this. Xyz is tk, his acharya told him to do sAttvika tyAgam with every karma. So he does daily. - SV
 

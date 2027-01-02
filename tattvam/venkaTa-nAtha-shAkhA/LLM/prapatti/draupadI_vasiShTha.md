@@ -32,7 +32,7 @@ Verified finding (2026-12-21, Gemini Hydrogen) on whether Draupadī is said to h
 ## 3. *Lokācārya-śākhā*
 
 - **Piḷḷai Lokācārya's *Mumukṣuppaḍi* (Tirumantra-prakaraṇa sūtra 16, with Maṇavāḷa Māmunigaḷ's *vyākhyānam*):**
-  - `content/tattvam/lokAchArya-shAkhA/lokAchAryaH/mumuxup-paDi/01_tiru-mantram.md` (l. 387):
+  - `lokAchAryAdi/content/tattvam/lokAchAryaH/mumuxup-paDi/01_tiru-mantram.md` (l. 387):
     `महत्यापदि सम्प्राप्ते स्मर्तव्यो भगवान् हरिः ... ऎऩ्ऱु मुऩ्बे श्रीवसिष्टमहर्षि सॊल्लि वैत्तदै निऩैत्तु, शङ्खचक्रगदापाणे द्वारकानिलयाच्युत । गोविन्द पुण्डरीकाक्ष रक्ष मां शरणागताम् ॥ ऎऩ्ऱु शरणम् पुगुन्द त्रौपदिक्कु...`
 - **Periyavāccān Piḷḷai's *Vyākhyānam* on *Periya Tirumoḻi* 2.3.6 (quoting Embār & Parāśara Bhaṭṭar):**
   - `content/kAvyam/drAviDam/4k-divya-prabandha/sarva-prastutiH/10_pEriya_tiru-moLHi_tiru-mangaiy-ALHvAr_948-2031/02/03.md` (ll. 660–661):

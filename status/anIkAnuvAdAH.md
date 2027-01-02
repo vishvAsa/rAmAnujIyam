@@ -30,9 +30,9 @@ Tracking imports from `/media/vvasuki/vData/text/granthasangrahaH/AgamaH/vaiShNa
 - `Vijayindra_Parajaya_English_Translation.md` (`GPT 5.6 Sol.`) → `tattvam/pramANa-sankalanam/later-vadakalai_vijayindraparajaya/sarva-prastutiH/{01,02}.md`
 - `Bhagavacchastra_Virodha_Bhanga_{English,Hindi}.md`, `Paramatabhanga_Ramadesikacharya_translation.md` (`GPT 5.6 Sol.` / `GPT 6 Sol.`) → `tattvam/venkaTa-nAtha-shAkhA/venkaTanAthaH/chillarai-rahasyangaL/para-mata-bhangaH/`
 - `nikshepa_raksha_translation.pdf` (`GPT 5.5 Th?`) → `kriyA/.../nyAsaH/nixepa-raxA/`
-- `Siddhantasiddhanjana-English-Translation.pdf` (`GPT 5.5 Th?`) → `tattvam/lokAchArya-shAkhA/anantAryaH/siddhAnta-siddhAnjanam/01b..04b.md`
-- `Sariravada_Translation.docx` (`GPT 5.5 Th?`) → `tattvam/lokAchArya-shAkhA/anantAryaH/sharIravAdaH.md` & `pramANa-sankalanam/prameya-adhikarana-vada_sariravada-anandalvar/`
-- `Sri-Vibhutva-Nirnaya_translation.pdf` (`GPT 5.5 Th?`) → `tattvam/lokAchArya-shAkhA/private/vAdhUla-varadaH_shrI-vibhutva-nirNayaH.md`
+- `Siddhantasiddhanjana-English-Translation.pdf` (`GPT 5.5 Th?`) → `lokAchAryAdi/content/tattvam/anantAryaH/siddhAnta-siddhAnjanam/01b..04b.md`
+- `Sariravada_Translation.docx` (`GPT 5.5 Th?`) → `lokAchAryAdi/content/tattvam/anantAryaH/sharIravAdaH.md` & `pramANa-sankalanam/prameya-adhikarana-vada_sariravada-anandalvar/`
+- `Sri-Vibhutva-Nirnaya_translation.pdf` (`GPT 5.5 Th?`) → `lokAchAryAdi/content/tattvam/private/vAdhUla-varadaH_shrI-vibhutva-nirNayaH.md`
 - `karyadhikarana_translation_original_only.pdf` (`GPT 5.5 Th?`) → `tattvam/venkaTa-nAtha-shAkhA/kastUri-rangaH/kAryAdhikaraNa-tattvam.md` & `pramANa-sankalanam/prameya-adhikarana-vada_karyadhikaranavada-srirangacarya/`
 - `Agama-sara_English_translation_clean.pdf` (`GPT 5.5 Th?`) → `tattvam/venkaTa-nAtha-shAkhA/laxmI-pura-shrInivAsaH/Agama-sAraH.md`
 - `dravidatreya_darshanam_translation_clean.pdf` (`GPT 5.5 Th?`) → `tattvam/venkaTa-nAtha-shAkhA/DT-tAtAchAryaH/polaka-rAma-shAstri-khaNDanam/draviDAtreya-darshanam.md`
@@ -139,7 +139,7 @@ Tracking imports from `/media/vvasuki/vData/text/granthasangrahaH/AgamaH/vaiShNa
 | Hayagrīva Sahasranāma | `Hayagriva_Sahasranama_Complete_English_Translation.md` | GPT 6 Sol. | `purANam_vaiShNavam/.../sadagopan_org/` | Done |
 | Pradhāna-śataka | `Pradhana_Satakam_literal_translation_glossed_cited.pdf` | Claude / 5.5 | `rAmAnujIyam/.../venkaTanAthaH/pradhAna-shatakam.md` | Done |
 | Prapanna-pārijāta (Uttamūr Tamil vyākhyā) | `Prapanna_Parijata_Uttamur_Swami_Vyakhya_complete_English_translation.md` | GPT 5.6 Sol. | `rAmAnujIyam/.../purvacarya_prapannaparijata/` | Done |
-| Periyavāccān Piḷḷai Rahasyas | `Periyvachan_Pillai_Rahasyas_Complete_English_Translation.md`, `Rahasya_Traya_Deepikai_Translation.pdf`, `Sakala_Pramana_Tatparyam_Translation.pdf`, `periyavachan_pillai_bharatadi_...pdf`, `Rahasyatraya_Tika_English_Translation.md`, `pre_periyavachan_pillai_rahasyas_{english,hindi}.md` | Claude / 5.6 / 6.0 | `rAmAnujIyam/content/tattvam/lokAchArya-shAkhA/periyav-AchAn-piLLai/` | Done |
+| Periyavāccān Piḷḷai Rahasyas | `Periyvachan_Pillai_Rahasyas_Complete_English_Translation.md`, `Rahasya_Traya_Deepikai_Translation.pdf`, `Sakala_Pramana_Tatparyam_Translation.pdf`, `periyavachan_pillai_bharatadi_...pdf`, `Rahasyatraya_Tika_English_Translation.md`, `pre_periyavachan_pillai_rahasyas_{english,hindi}.md` | Claude / 5.6 / 6.0 | `lokAchAryAdi/content/tattvam/periyav-AchAn-piLLai/` | Done |
 | Nyāya-pariśuddhi Bhūmikā | `Nyaya_Parishuddhi_Bhumika_English.md` | GPT 6 Sol. | `rAmAnujIyam/.../venkaTanAthaH/nyAya-parishuddhiH/` | Done |
 | Nyāya-siddhāñjana (Śrī-tattva) | `Nyaya_Siddhanjana_{Running_English_Translation,English_Continuation}.md` | GPT 6 Sol. | `rAmAnujIyam/.../venkaTanAthaH/nyAya-siddhANjanam/` | Done |
 | Śrībhāṣya sub-works (Tattva-ṭīkā Bhūmikā, Śrutaprakāśikā Pāñcarātra, Śrībhāṣya-candrikā, Śrībhāṣyopanyāsa) | `Tattva_Tika_Bhumika_Translation.pdf`, `Srutaprakasika_Pancaratra_Adhikara_...md`, `Sri_Bhashya_Chandrika_Pancaratra_English.md`, `Sri_Bhashya_Upanyasa_Complete_English_Translation.pdf` | 5.5 / 5.6 / 6.0 | `rAmAnujIyam/.../shrI-bhAShyam/` | Done |

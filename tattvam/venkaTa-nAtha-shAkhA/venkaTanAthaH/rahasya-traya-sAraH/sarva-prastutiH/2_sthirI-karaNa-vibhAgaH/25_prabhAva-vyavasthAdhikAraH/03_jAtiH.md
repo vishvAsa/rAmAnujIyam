@@ -2950,7 +2950,7 @@ y se **comió** la comida pura y deliciosa **ofrecida** por Vidura ".
 > कृष्णऩ् भीष्मद्रोणादिगळ् गृहङ्गळै विट्टु  
 श्रीविदुरर् तिरुमाळिगैयिले अमुदु सॆय्दाऩ्।
 
-इति श्रीवचनभूषणे ऽध्कारि-निष्ठा-क्रमे [लोकाचार्यः](/rAmAnujIyam/tattvam/lokAchArya-shAkhA/lokAchAryaH/shrI-vachana-bhUShaNam/sarva-prastutiH/3_adhikAri-niShThA-kramaH)।  
+इति श्रीवचनभूषणे ऽध्कारि-निष्ठा-क्रमे [लोकाचार्यः](/lokAchAryAdi/tattvam/lokAchAryaH/shrI-vachana-bhUShaNam/sarva-prastutiH/3_adhikAri-niShThA-kramaH)।  
 तत्र 
 
 > धर्मसंस्थापनार्थम् अवतीर्य …  
